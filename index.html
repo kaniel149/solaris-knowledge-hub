@@ -334,21 +334,42 @@ window.addEventListener('scroll', () => {
 
 // Language switcher
 const langSuffixes = { en: '', es: '-es', he: '-he' };
+// Known files per language (to avoid broken links)
+const esFiles = new Set([
+  '01-market-overview','02-regulations','03-grid-technical','04-costs-pricing',
+  '05-financial-models','06-case-studies','07-solar-resource','08-equipment-suppliers',
+  '09-installation-guide','10-permitting-workflow','11-competitive-landscape','12-business-opportunities',
+  'academy-01-how-solar-works','academy-02-system-sizing','academy-03-equipment-guide',
+  'academy-04-reading-electricity-bills','academy-05-panama-solar-market','academy-06-sales-process',
+  'academy-07-pricing-strategy','academy-08-financing-options','academy-09-site-assessment',
+  'academy-10-system-design','academy-11-installation-process','academy-12-commissioning',
+  'academy-13-monitoring-maintenance','academy-14-customer-management','academy-15-scaling-operations',
+  'academy-README','value-chain','pnl-template','roi-calculator'
+]);
+const heFiles = new Set([...esFiles,
+  'step-01-lead-capture','step-02-qualification','step-03-site-survey','step-04-proposal',
+  'step-05-contract','step-06-permitting','step-07-procurement','step-08-installation',
+  'step-09-commissioning','step-10-operations-maintenance',
+  'company-overview','solar-101','roi-presentation','installation-process','crm-training'
+]);
+
 function setLang(lang) {
   document.querySelectorAll('.lang-switcher button').forEach(b => b.classList.toggle('active', b.textContent === lang.toUpperCase()));
   const suffix = langSuffixes[lang];
+  const available = lang === 'es' ? esFiles : lang === 'he' ? heFiles : null;
   document.querySelectorAll('.card').forEach(card => {
     const href = card.getAttribute('href');
     if (!href || href === '#') return;
-    // Remove any existing language suffix
     const base = href.replace(/-es\.html$/, '.html').replace(/-he\.html$/, '.html');
-    // Add new suffix
-    const newHref = suffix ? base.replace('.html', suffix + '.html') : base;
-    card.setAttribute('href', newHref);
+    const baseName = base.replace('.html', '');
+    // Only add suffix if file exists in that language
+    if (suffix && available && available.has(baseName)) {
+      card.setAttribute('href', baseName + suffix + '.html');
+    } else {
+      card.setAttribute('href', base);
+    }
   });
-  // Update HTML dir for Hebrew
   document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
-  // Store preference
   localStorage.setItem('solaris-lang', lang);
 }
 // Restore saved language
