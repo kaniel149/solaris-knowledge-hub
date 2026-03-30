@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>installation process — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#E91E6322;color:#E91E63;border:1px solid #E91E6344;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Presentations</span>
+</div>
+<a href="index.html">&larr; Back to Index</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>installation process</h1>
+<p class="subtitle">Solaris Panama — Presentations</p>
+</div></div>
+<div class="content"><h1>Presentation Script: What to Expect — The Installation Process</h1>
+<blockquote>
+<p><strong>Audience:</strong> Customers who have signed a contract (pre-installation briefing)
+<strong>Duration:</strong> 15–20 minutes
+<strong>Format:</strong> 10 slides
+<strong>Language:</strong> English</p>
+</blockquote>
+<hr>
+<h2>Slide 1 — Cover</h2>
+<p><strong>Visual:</strong> Friendly image of an installation crew on a roof, professional attire, safety gear. Customer shaking hands with project manager. Solaris logo.</p>
+<p><strong>On Screen:</strong></p>
+<pre><code>YOUR SOLAR JOURNEY
+What to Expect from Contract to Power-On
+
+Welcome to the Solaris family, [Customer Name].
+Here&#39;s everything you need to know
+about what happens next.
+
+Solaris Energy Panama
+</code></pre>
+<p><strong>Speaker Notes:</strong>
+&quot;Welcome, and congratulations on your decision to go solar. Now that we&#39;ve signed the contract, I want to walk you through exactly what happens between today and the day your system goes live. Our goal is that you never feel uncertain about where your project stands. We&#39;ll be in touch at every milestone, and I&#39;m going to give you the whole map right now so there are no surprises.&quot;</p>
+<hr>
+<h2>Slide 2 — Your Project Timeline</h2>
+<p><strong>Visual:</strong> Horizontal timeline with phases, milestones, and approximate durations. Color-coded by phase.</p>
+<p><strong>On Screen:</strong></p>
+<pre><code>PHASE 1          PHASE 2          PHASE 3          PHASE 4          PHASE 5
+Paperwork &amp;      Permits          Equipment        Installation     Go Live!
+Planning         (ASEP)           Procurement
+
+Week 1–2         Week 2–10        Week 3–8          Week 9–12        Week 10–14
+  │                │                 │                  │                │
+Contract        ASEP           Order placed       Crew on site    System live +
+signed         submitted         (parallel)        1–2 days       Monitoring active
++ SLD prep     30–60 days                         installation    ENSA meter change
+</code></pre>
+<p><strong>Total Timeline: 10–16 weeks from contract signing</strong></p>
+<p><strong>Speaker Notes:</strong>
+&quot;The overall project runs 10–16 weeks. The longest phase is the permit — ASEP typically takes 30–60 business days to process our application. This runs in parallel with equipment procurement. By the time the permit is approved, your equipment is either already in our warehouse or on its way. The actual installation is fast — 1–2 days for your system. The complexity is in the preparation.&quot;</p>
+<p><strong>Key Talking Points:</strong></p>
+<ul>
+<li>The wait is normal — it&#39;s not Solaris; it&#39;s the ASEP administrative process</li>
+<li>Solaris tracks the permit weekly and responds to any ASEP requests immediately</li>
+<li>Customers get a WhatsApp update at every major milestone</li>
+</ul>
+<hr>
+<h2>Slide 3 — Phase 1: Paperwork &amp; Planning (Weeks 1–2)</h2>
+<p><strong>Visual:</strong> Document icons with checklist. Engineer reviewing drawings.</p>
+<p><strong>On Screen:</strong>
+<strong>What Solaris Does:</strong></p>
+<ul>
+<li>Prepare the ASEP permit application package</li>
+<li>Commission the Single-Line Diagram (SLD) from our licensed electrical engineer</li>
+<li>Verify all your documents: cédula/RUC, property title, electricity bill</li>
+<li>Finalize the system design based on site survey measurements</li>
+</ul>
+<p><strong>What You Do:</strong></p>
+<ul>
+<li>Provide any additional documents requested (if any)</li>
+<li>Be available by WhatsApp for quick questions</li>
+<li>That&#39;s it — we handle the rest</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;In the first two weeks, you&#39;re mostly waiting while we prepare the permit documents. We may contact you once or twice if we need a document — the most common request is a clear photo of the property title or a copy of a utility bill that matches the address. If we do need something, we&#39;ll tell you exactly what it is and why we need it. Response within 24 hours keeps the project on schedule.&quot;</p>
+<hr>
+<h2>Slide 4 — Phase 2: ASEP Permitting (Weeks 2–10)</h2>
+<p><strong>Visual:</strong> ASEP logo or government building image. Timeline clock graphic. Status bar.</p>
+<p><strong>On Screen:</strong>
+<strong>ASEP is Panama&#39;s energy regulator.</strong>
+Your solar system must be approved by ASEP before installation.</p>
+<p><strong>The Process:</strong></p>
+<ol>
+<li>We submit the application to ASEP (Day 1 after contract)</li>
+<li>ASEP assigns a case number (1–5 days)</li>
+<li>ASEP reviews the application (~30–60 business days)</li>
+<li>ASEP may request additional information (we respond)</li>
+<li>ASEP issues the authorization resolution</li>
+</ol>
+<p><strong>Your Experience:</strong></p>
+<ul>
+<li>You receive a WhatsApp update when submitted</li>
+<li>You receive the ASEP case number</li>
+<li>You receive a WhatsApp update when approved</li>
+<li>You don&#39;t need to contact ASEP at all — we handle it</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;The permit phase is where patience is required. ASEP is a government agency with defined timelines. We have a strong track record of clean first-time submissions — applications that don&#39;t get rejected or require resubmission. That&#39;s why we are thorough in the preparation phase. If ASEP does request additional information — called a &#39;requerimiento&#39; — we respond within their deadline. Our current average permit approval time is [X] weeks.&quot;</p>
+<p><strong>Key Talking Points:</strong></p>
+<ul>
+<li>ASEP approval is not optional — it&#39;s the law</li>
+<li>Solaris tracks the portal every 5 business days</li>
+<li>If your project is delayed by ASEP, we keep you informed</li>
+</ul>
+<hr>
+<h2>Slide 5 — Phase 3: Equipment Procurement (Weeks 3–8)</h2>
+<p><strong>Visual:</strong> Split image: panels being loaded at a factory; customs clearance at Panama port; delivery truck arriving at site.</p>
+<p><strong>On Screen:</strong>
+<strong>Where Your Equipment Comes From:</strong></p>
+<ul>
+<li>Solar panels: [Brand] — manufactured in [China/USA]</li>
+<li>Inverter: [Brand] — manufactured in [China/Germany]</li>
+<li>Racking: aluminum, purpose-built for tropical environments</li>
+<li>BOS (cables, connectors, hardware): high-quality sourced materials</li>
+</ul>
+<p><strong>The Journey:</strong>
+Ocean freight → Panama (Balboa port) → Customs clearance → Solaris warehouse or your site</p>
+<p><strong>Typical Equipment Arrival: 4–8 weeks after order</strong></p>
+<p><strong>Speaker Notes:</strong>
+&quot;Your equipment is ordered the day you sign the contract. Most of our solar panels and inverters come from China — the same Tier 1 brands used in large commercial installations in Europe and the USA. The ocean transit takes about 30–45 days. Customs clearance in Panama typically adds 3–7 days. We have a customs broker who handles this regularly. When your equipment clears customs, we&#39;ll send you a photo and your Payment 2 invoice.&quot;</p>
+<p><strong>Key Talking Points:</strong></p>
+<ul>
+<li>Equipment is ordered immediately after contract signing + first payment</li>
+<li>Payment 2 is due when equipment arrives on-site</li>
+<li>We inspect every shipment for damage on arrival — any issues are handled with the supplier</li>
+</ul>
+<hr>
+<h2>Slide 6 — Phase 4: Installation Day(s)</h2>
+<p><strong>Visual:</strong> Installation crew arriving at a home. Action photo of racking being mounted. Panels going up. Inverter being mounted.</p>
+<p><strong>On Screen:</strong>
+<strong>What Installation Day Looks Like:</strong></p>
+<p><strong>6:30am — Crew arrives</strong></p>
+<ul>
+<li>Introduction, brief walkthrough of the plan</li>
+</ul>
+<p><strong>7:00am–12:00pm — Roof work</strong></p>
+<ul>
+<li>Racking mounted</li>
+<li>Panels installed</li>
+</ul>
+<p><strong>12:00pm–4:00pm — Electrical work</strong></p>
+<ul>
+<li>Inverter mounted</li>
+<li>DC and AC wiring connected</li>
+<li>Grounding system installed</li>
+</ul>
+<p><strong>4:00pm–5:00pm — Cleanup + walkthrough</strong></p>
+<ul>
+<li>Full site cleanup</li>
+<li>Customer walkthrough</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;Installation day is exciting. Our crew of [X] people will arrive at approximately 6:30am — we start early because Panama heat peaks in the afternoon and we want the roof work done in the morning cool. You don&#39;t need to be present the entire day, but we ask that you or a trusted person be available at the property throughout. We&#39;ll do a full walkthrough with you at the end of the day. Your system will be installed but not yet powered on — that happens at commissioning.&quot;</p>
+<hr>
+<h2>Slide 7 — Site Preparation — What You Need to Do</h2>
+<p><strong>Visual:</strong> Checklist graphic. House diagram with areas marked.</p>
+<p><strong>On Screen:</strong>
+<strong>Please Prepare the Following Before Installation Day:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> Clear access to the roof (remove any stored items on roof terraces)</li>
+<li><input disabled="" type="checkbox"> Ensure main electrical panel is accessible (no locked room)</li>
+<li><input disabled="" type="checkbox"> Notify security guard / HOA of crew arrival (if applicable)</li>
+<li><input disabled="" type="checkbox"> Provide WiFi password for inverter monitoring setup</li>
+<li><input disabled="" type="checkbox"> Clear the area below the inverter mounting location (indoor wall space)</li>
+<li><input disabled="" type="checkbox"> Arrange parking space for the crew van/truck if possible</li>
+<li><input disabled="" type="checkbox"> Confirm a contact person will be available on-site all day</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;There are a few simple things we need from you before installation day. The most common issues that slow down installations are: a locked electrical panel room, no access to the WiFi password, or a security guard who doesn&#39;t know the crew is coming. A quick WhatsApp message from you to the guard the day before resolves that. We&#39;ll send you a reminder checklist 3 days before the installation date.&quot;</p>
+<hr>
+<h2>Slide 8 — Commissioning — The Day Your System Goes Live</h2>
+<p><strong>Visual:</strong> Customer and technician together at the inverter. Screen showing live production. Smiling faces.</p>
+<p><strong>On Screen:</strong>
+<strong>Commissioning Day:</strong></p>
+<ol>
+<li><strong>System startup</strong> — Inverter powered on, production begins</li>
+<li><strong>Monitoring app setup</strong> — Installed on your phone, logged in, live data visible</li>
+<li><strong>Production verification</strong> — System confirmed producing expected output</li>
+<li><strong>Customer training</strong> (30 minutes):<ul>
+<li>How to read your monitoring app</li>
+<li>What the inverter lights mean</li>
+<li>Location of disconnect switches</li>
+<li>What to do if you see a fault</li>
+</ul>
+</li>
+<li><strong>Handover package</strong> delivered (warranties, certificates, contacts)</li>
+</ol>
+<p><strong>Payment 3 (final 20%) is due at commissioning.</strong></p>
+<p><strong>Speaker Notes:</strong>
+&quot;Commissioning is the best day of the project. We power the system on for the first time, and you watch your monitoring app show live solar production — your own electricity, from the sun. We&#39;ll spend about 30 minutes walking you through the monitoring app, the safety features, and what to do if anything unexpected happens. Your system is now live and your net metering application to ENSA/Naturgy will be submitted that same day.&quot;</p>
+<hr>
+<h2>Slide 9 — After Commissioning — Net Metering &amp; First Bill</h2>
+<p><strong>Visual:</strong> Timeline showing post-commissioning steps. Annotated electricity bill showing credit.</p>
+<p><strong>On Screen:</strong>
+<strong>What Happens After Commissioning:</strong></p>
+<p><strong>Day 1 after commissioning:</strong>
+Net metering application submitted to ENSA/Naturgy</p>
+<p><strong>15–30 business days later:</strong>
+Utility installs bidirectional meter</p>
+<p><strong>First bill with solar:</strong>
+May not yet show full credit (depends on billing cycle)</p>
+<p><strong>Second bill onward:</strong>
+Full net metering credits appear — your bill reflects net consumption</p>
+<p><strong>What your new bill will show:</strong></p>
+<ul>
+<li>Production → export credits (reduces bill)</li>
+<li>Consumption → charges from grid (when solar isn&#39;t enough)</li>
+<li>Fixed charges remain (~$15–25/month minimum)</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;After commissioning, we submit the net metering application to ENSA or Naturgy on your behalf. They have 15–30 business days to install the bidirectional meter. Until that meter is installed, your solar is producing but you may not yet see credits on your bill. Don&#39;t worry — your savings begin from the moment the system is live, even if the bill accounting catches up a cycle later. Once the bidirectional meter is installed, your bill will reflect your true net consumption.&quot;</p>
+<hr>
+<h2>Slide 10 — Your Ongoing Relationship with Solaris</h2>
+<p><strong>Visual:</strong> Long-term partnership graphic. 25-year timeline with O&amp;M touchpoints marked.</p>
+<p><strong>On Screen:</strong>
+<strong>Your Solar System Is Built to Last 25+ Years.</strong>
+<strong>So Is Our Relationship.</strong></p>
+<p><strong>What Solaris Provides After Commissioning:</strong></p>
+<ul>
+<li>Real-time monitoring with automatic alerts</li>
+<li>O&amp;M service contract (recommended)</li>
+<li>10-year workmanship warranty — free repairs if we caused it</li>
+<li>Emergency WhatsApp support line</li>
+<li>Annual performance report (Premium O&amp;M plan)</li>
+<li>Net metering claim support if the utility has questions</li>
+</ul>
+<p><strong>Your Emergency Contact:</strong>
+📱 Solaris Support: +507 [number] (WhatsApp)
+📧 [support email]
+🕐 Mon–Fri 8am–5pm; Emergency line 24/7</p>
+<p><strong>Speaker Notes:</strong>
+&quot;We are not done when the installation is done. We&#39;re in a 25-year relationship with your rooftop. Our monitoring platform watches your system every minute. If something goes wrong, we&#39;ll often know before you do. We have an O&amp;M maintenance plan — I&#39;ll send you the details via WhatsApp. Maintenance is recommended twice per year, and it&#39;s affordable. Any questions before we wrap up? I&#39;m available on WhatsApp anytime.&quot;</p>
+<hr>
+<p><em>End of Installation Process Presentation Script</em>
+<em>Last updated: March 2026 | Solaris Energy Panama</em></p>
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body></html>

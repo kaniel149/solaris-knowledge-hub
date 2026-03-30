@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Módulo 4.2 — Gestión de Clientes — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academia</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Módulo 4.2 — Gestión de Clientes</h1>
+<p class="subtitle">Solaris Panamá — Academia</p>
+</div>
+</div>
+<div class="content">
+<h1>Módulo 4.2 — Gestión de Clientes</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Módulo 4: Operaciones y Crecimiento</p>
+</blockquote>
+<hr>
+<h2>Descripción General</h2>
+<p>Un cliente solar no es una transacción única. Una relación bien gestionada con el cliente genera referencias, contratos de O&amp;M, ventas adicionales de baterías y prospectos comerciales. Solaris CRM es tu herramienta principal — pero la disciplina para usarlo de forma constante es lo que separa a los mejores del promedio.</p>
+<hr>
+<h2>El Ciclo de Vida del Cliente</h2>
+<pre><code>Prospecto → Propuesta → Contrato → Instalación → Puesta en Servicio → Cliente Activo → Ciclo de Referencias
+                                                              ↑                    |
+                                                              └────────────────────┘
+</code></pre>
+<p>Cada etapa tiene acciones específicas en el CRM, puntos de comunicación y oportunidades para construir la relación.</p>
+<hr>
+<h2>Disciplina en el CRM</h2>
+<h3>Las Reglas de Oro</h3>
+<ol>
+<li><strong>Cada interacción se registra</strong> — llamadas, visitas, mensajes, correos electrónicos</li>
+<li><strong>Cada cambio de etapa se registra inmediatamente</strong> — no al final del día</li>
+<li><strong>Cada tarea tiene un responsable y una fecha límite</strong> — no hay tarea sin asignado</li>
+<li><strong>Ningún prospecto se enfría</strong> — si no hay respuesta en 3 días, programar seguimiento; si aún no hay respuesta en 7 días, enviar un último mensaje de contacto</li>
+<li><strong>Todo negocio cerrado se revisa</strong> — ¿qué funcionó? ¿qué podría mejorar?</li>
+</ol>
+<h3>Rutina Diaria en el CRM (15 minutos)</h3>
+<p><strong>Mañana:</strong></p>
+<ul>
+<li>Revisar tareas del día</li>
+<li>Revisar nuevos prospectos de las últimas 12 horas</li>
+<li>Revisar alertas de monitoreo nocturnas</li>
+</ul>
+<p><strong>Final del Día:</strong></p>
+<ul>
+<li>Registrar todas las interacciones del día</li>
+<li>Establecer tareas de seguimiento para mañana</li>
+<li>Actualizar cualquier etapa del pipeline que haya cambiado</li>
+</ul>
+<hr>
+<h2>Gestión de Prospectos</h2>
+<h3>Estándares de Tiempo de Respuesta</h3>
+<table>
+<thead>
+<tr>
+<th>Fuente del Prospecto</th>
+<th>Tiempo de Respuesta Objetivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Formulario web / WhatsApp</td>
+<td>&lt; 2 horas (mismo día hábil)</td>
+</tr>
+<tr>
+<td>Llamada telefónica (perdida)</td>
+<td>&lt; 30 minutos de devolución</td>
+</tr>
+<tr>
+<td>Referencia</td>
+<td>&lt; 1 hora</td>
+</tr>
+<tr>
+<td>Mensaje en redes sociales</td>
+<td>&lt; 4 horas</td>
+</tr>
+<tr>
+<td>Visita personal / evento</td>
+<td>Inmediato</td>
+</tr>
+</tbody></table>
+<p><strong>Por qué importa la velocidad:</strong> Estudios muestran consistentemente que los prospectos contactados dentro de 5 minutos tienen 9× más probabilidades de convertir que los contactados después de 30 minutos. Los clientes panameños suelen contactar 2–3 empresas — el primero en responder gana.</p>
+<h3>Puntuación de Calificación de Prospectos</h3>
+<p>Evaluar cada prospecto del 1 al 5 en el CRM:</p>
+<table>
+<thead>
+<tr>
+<th>Puntaje</th>
+<th>Criterios</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5 — Caliente</td>
+<td>Es propietario, factura &gt;$200, listo para comprar, tiene presupuesto</td>
+</tr>
+<tr>
+<td>4 — Tibio</td>
+<td>Es propietario, factura $120–$200, interesado pero sin urgencia</td>
+</tr>
+<tr>
+<td>3 — Neutral</td>
+<td>Es propietario, factura $80–$120, investigando</td>
+</tr>
+<tr>
+<td>2 — Frío</td>
+<td>Arrendatario, o factura &lt;$80, o objeción importante</td>
+</tr>
+<tr>
+<td>1 — No calificado</td>
+<td>Número equivocado, competidor, no es un prospecto real</td>
+</tr>
+</tbody></table>
+<p>Prioriza tu tiempo en los de puntaje 4 y 5. No ignores los de puntaje 3 — convierten en 3–6 meses.</p>
+<hr>
+<h2>Comunicación con el Cliente Activo</h2>
+<h3>Actualizaciones Durante la Fase de Instalación</h3>
+<p>Enviar actualizaciones en cada hito para reducir la ansiedad del cliente:</p>
+<table>
+<thead>
+<tr>
+<th>Hito</th>
+<th>Comunicación</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Contrato firmado</td>
+<td>Mensaje de &quot;Bienvenida&quot; con cronograma del proyecto</td>
+</tr>
+<tr>
+<td>Equipo ordenado</td>
+<td>Notificación &quot;Tu equipo ha sido ordenado&quot;</td>
+</tr>
+<tr>
+<td>Instalación programada</td>
+<td>Invitación al calendario + confirmación por WhatsApp</td>
+</tr>
+<tr>
+<td>Día antes de la instalación</td>
+<td>Recordatorio con nombre del técnico y hora de llegada</td>
+</tr>
+<tr>
+<td>Instalación completa</td>
+<td>&quot;¡Tu sistema está instalado! Esto es lo que pasa ahora&quot;</td>
+</tr>
+<tr>
+<td>Presentado a ASEP</td>
+<td>&quot;Documentos presentados — referencia #XXXX&quot;</td>
+</tr>
+<tr>
+<td>Inspección programada</td>
+<td>&quot;Inspección el [fecha] — el inspector necesitará acceso de 9am–12pm&quot;</td>
+</tr>
+<tr>
+<td>Sistema activo</td>
+<td>Mensaje de felicitación con primera captura de pantalla del monitoreo</td>
+</tr>
+<tr>
+<td>Primera factura con solar</td>
+<td>&quot;Cómo leer tu nueva factura — guía adjunta&quot;</td>
+</tr>
+</tbody></table>
+<h3>Puntos de Contacto Post-Instalación</h3>
+<table>
+<thead>
+<tr>
+<th>Momento</th>
+<th>Acción</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>30 días después de activarse</td>
+<td>Consultar: &quot;¿Cómo va la app? ¿Alguna pregunta?&quot;</td>
+</tr>
+<tr>
+<td>Primera factura recibida (60–90 días)</td>
+<td>Guiar al cliente para leer la factura de medición neta</td>
+</tr>
+<tr>
+<td>6 meses</td>
+<td>&quot;¡Tu sistema te ha ahorrado $X hasta ahora!&quot; — compartir datos de producción</td>
+</tr>
+<tr>
+<td>12 meses</td>
+<td>Resumen anual: producción vs. esperado, ahorros vs. costo de electricidad</td>
+</tr>
+<tr>
+<td>18 meses</td>
+<td>&quot;Batería de respaldo&quot; — oportunidad de venta adicional si la red es poco confiable</td>
+</tr>
+<tr>
+<td>24 meses</td>
+<td>Renovación del contrato de O&amp;M</td>
+</tr>
+</tbody></table>
+<h3>Mensajes Plantilla (WhatsApp)</h3>
+<p><strong>Bienvenida post-instalación:</strong></p>
+<blockquote>
+<p>&quot;¡Hola [Nombre]! Tu sistema Solaris ya está instalado. Mientras esperamos que ENSA conecte el medidor bidireccional (generalmente 6–10 semanas), tu sistema ya está produciendo energía y reduciendo tu consumo. Puedes hacer seguimiento en la app FusionSolar — te envío los datos de acceso en breve. Para cualquier pregunta, aquí estoy. — [Nombre del agente], Solaris&quot;</p>
+</blockquote>
+<p><strong>Explicación de la primera factura:</strong></p>
+<blockquote>
+<p>&quot;¡Hola [Nombre]! Llegó tu primera factura con solar. Preparé una explicación rápida de cómo leer la sección de medición neta — [adjuntar guía]. Tu sistema produjo [X] kWh este mes y te ahorró aproximadamente $[Y]. ¡Felicitaciones! Si tienes preguntas, llámame cuando quieras.&quot;</p>
+</blockquote>
+<hr>
+<h2>Programa de Referencias</h2>
+<p>Las referencias son tus prospectos de mayor calidad y menor costo. Construye un programa estructurado:</p>
+<h3>Estructura</h3>
+<table>
+<thead>
+<tr>
+<th>Disparador</th>
+<th>Recompensa</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>La referencia lleva a un contrato firmado</td>
+<td>$150–$200 en efectivo o crédito en factura</td>
+</tr>
+<tr>
+<td>Referencia en proyecto comercial ($30,000+)</td>
+<td>$400–$600</td>
+</tr>
+<tr>
+<td>3+ referencias que cierran</td>
+<td>Recompensa adicional (cena, tarjeta de regalo)</td>
+</tr>
+</tbody></table>
+<h3>Cuándo Pedir Referencias</h3>
+<p><strong>Mejores momentos:</strong></p>
+<ol>
+<li>En la entrega del sistema (el cliente está emocionado y agradecido)</li>
+<li>Al compartir la primera factura con ahorros</li>
+<li>En el seguimiento del hito de 6 meses</li>
+<li>Cuando el cliente te envía un comentario positivo</li>
+</ol>
+<p><strong>Guión:</strong></p>
+<blockquote>
+<p>&quot;¡Me alegra mucho que el sistema esté funcionando tan bien! ¿Conoces a algún vecino, amigo o colega que pudiera beneficiarse de reducir su factura de electricidad? Si instalan con nosotros y mencionan tu nombre, te enviamos $[X] como agradecimiento.&quot;</p>
+</blockquote>
+<p><strong>Seguimiento:</strong> Si dicen &quot;quizás&quot; — enviar tarjeta de referencia con su código único vía WhatsApp dentro de 24 horas.</p>
+<hr>
+<h2>Ventas Adicionales y Cruzadas</h2>
+<h3>Almacenamiento en Batería (Venta Adicional Más Común)</h3>
+<p><strong>A quién acercarse:</strong></p>
+<ul>
+<li>Clientes que se quejan de cortes de electricidad (común en el interior de Chiriquí, algunas zonas de Ciudad de Panamá)</li>
+<li>Clientes cuya factura ha aumentado desde la instalación solar (sumaron A/C, vehículo eléctrico, etc.)</li>
+<li>Clientes que se acercan al límite de medición neta residencial de 10 kW y desean mayor autoconsumo</li>
+</ul>
+<p><strong>Mensaje:</strong></p>
+<blockquote>
+<p>&quot;¡Hola [Nombre]! Notamos que tu sistema ha funcionado excelente. Con los cortes recientes en [área], ¿has pensado en agregar un respaldo de batería? Con tu inversor actual, una batería de 10 kWh mantendría las luces y el refrigerador funcionando durante los cortes. Tenemos una tarifa especial para clientes existentes de Solaris.&quot;</p>
+</blockquote>
+<h3>Referencias Comerciales</h3>
+<p>Los clientes residenciales a menudo son dueños o administran negocios:</p>
+<blockquote>
+<p>&quot;Me comentaste que tienes un restaurante/oficina/negocio — ¿sabes si ya han considerado la energía solar? Los sistemas comerciales suelen tener un ROI aún mejor que el residencial.&quot;</p>
+</blockquote>
+<h3>Actualización de Monitoreo</h3>
+<p>Para clientes sin monitoreo premium:</p>
+<blockquote>
+<p>&quot;Ahora ofrecemos un plan de monitoreo profesional que nos alerta de inmediato si tu sistema no rinde bien — antes de que tú lo notes. Son $35/mes y se paga solo con 2 llamadas de servicio prevenidas al año.&quot;</p>
+</blockquote>
+<hr>
+<h2>Manejo de Quejas de Clientes</h2>
+<h3>Marco de Respuesta</h3>
+<ol>
+<li><strong>Reconocer de inmediato</strong> — aunque aún no tengas la respuesta</li>
+<li><strong>Investigar antes de responder con una solución</strong> — no prometas una solución que no puedes cumplir</li>
+<li><strong>Actualizar en 24 horas</strong> — aunque sea solo &quot;todavía estamos investigando&quot;</li>
+<li><strong>Resolver y confirmar</strong> — confirmar con el cliente que el problema está resuelto a su satisfacción</li>
+<li><strong>Registrar todo</strong> — en caso de reclamos de garantía o disputas posteriores</li>
+</ol>
+<h3>Quejas Comunes</h3>
+<table>
+<thead>
+<tr>
+<th>Queja</th>
+<th>Causa Probable</th>
+<th>Resolución</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>&quot;Mi factura no bajó&quot;</td>
+<td>ASEP/medidor aún no conectado</td>
+<td>Explicar el proceso pendiente de la distribuidora</td>
+</tr>
+<tr>
+<td>&quot;La app no muestra producción&quot;</td>
+<td>Wi-Fi desconectado</td>
+<td>Ayudar al cliente a reiniciar router/Wi-Fi del inversor</td>
+</tr>
+<tr>
+<td>&quot;La producción es menor que la prometida&quot;</td>
+<td>Temporada lluviosa, sombra, suciedad</td>
+<td>Compartir línea base mensual esperada, limpiar paneles</td>
+</tr>
+<tr>
+<td>&quot;El sistema se apagó&quot;</td>
+<td>Corte de red, breaker disparado</td>
+<td>Guiar al cliente para reiniciar; programar visita si es necesario</td>
+</tr>
+<tr>
+<td>&quot;El techo tiene una gotera cerca de los paneles&quot;</td>
+<td>Falla en el sellado de la instalación</td>
+<td>Reparación bajo garantía, programar de inmediato</td>
+</tr>
+</tbody></table>
+<p><strong>Tiempo de respuesta para quejas:</strong></p>
+<ul>
+<li>Crítico (sistema apagado, gotera en techo): <strong>respuesta el mismo día, visita al día siguiente</strong></li>
+<li>No crítico: <strong>respuesta en 24 horas, resolución en 5 días</strong></li>
+</ul>
+<hr>
+<h2>Medición de Satisfacción del Cliente</h2>
+<p>Después de la instalación y de nuevo a los 6 meses, enviar una breve encuesta de satisfacción (WhatsApp o correo electrónico):</p>
+<ol>
+<li>¿Qué tan satisfecho estás con el proceso de instalación? (1–5)</li>
+<li>¿Tu sistema produce la energía que esperabas? (Sí / No / No estoy seguro)</li>
+<li>¿Qué tan probable es que recomiendes Solaris a un amigo? (0–10 — NPS)</li>
+<li>¿Algún comentario o sugerencia?</li>
+</ol>
+<p><strong>Meta de NPS:</strong> 50+ (de clase mundial para una empresa de construcción/energía)</p>
+<p>Hacer seguimiento del NPS por agente de ventas y equipo de instalación — identificar patrones.</p>
+<hr>
+<h2>Errores Comunes en la Gestión de Clientes</h2>
+<ul>
+<li><strong>Hacer silencio después de la instalación</strong> — sin noticias son malas noticias; los puntos de contacto positivos regulares construyen lealtad</li>
+<li><strong>No registrar las interacciones de quejas</strong> — crea responsabilidades y evita el reconocimiento de patrones</li>
+<li><strong>Olvidar pedir referencias</strong> — la mayoría de los clientes referirían si se les pidiera; a la mayoría nunca se les pide</li>
+<li><strong>Enviar mensajes genéricos</strong> — personalizar con el nombre del cliente, tamaño del sistema y datos reales de ahorros</li>
+<li><strong>No dar seguimiento a las oportunidades de venta adicional</strong> — el interés en almacenamiento de batería suele expresarse casualmente; registrarlo y hacer seguimiento a los 12 meses</li>
+</ul>
+<hr>
+<p><em>Siguiente: <a href="15-scaling-operations.md">Módulo 4.3 — Escalando las Operaciones</a></em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

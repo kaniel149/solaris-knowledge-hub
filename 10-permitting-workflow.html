@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panama Solar Permitting Workflow — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#2196F322;color:#2196F3;border:1px solid #2196F344;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Market Research</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1><span class="accent">Panama</span> <span class="accent">Solar</span> Permitting Workflow</h1>
+<p class="subtitle">Solaris Panama — Market Research</p>
+</div>
+</div>
+<div class="content">
+<h1>Panama Solar Permitting Workflow</h1>
+<p><strong>Research Document — Solaris CRM | Panama Market</strong>
+<strong>Date:</strong> March 2026
+<strong>Status:</strong> Comprehensive Research (v1.0)</p>
+<hr>
+<h2>Table of Contents</h2>
+<ol>
+<li><a href="#1-permitting-overview">Permitting Overview</a></li>
+<li><a href="#2-fast-track-residential-10-kw-law-372023">Fast-Track: Residential ≤10 kW (Law 37/2023)</a></li>
+<li><a href="#3-standard-process-10500-kw">Standard Process: 10–500 kW</a></li>
+<li><a href="#4-large-projects-500-kw-generation-concession">Large Projects: &gt;500 kW (Generation Concession)</a></li>
+<li><a href="#5-municipal-construction-permit">Municipal Construction Permit</a></li>
+<li><a href="#6-asep-installer-registration">ASEP Installer Registration</a></li>
+<li><a href="#7-document-templates--checklists">Document Templates &amp; Checklists</a></li>
+<li><a href="#8-timeline-summary-by-system-size">Timeline Summary by System Size</a></li>
+<li><a href="#9-common-issues--solutions">Common Issues &amp; Solutions</a></li>
+<li><a href="#10-permitting-fee-schedule">Permitting Fee Schedule</a></li>
+</ol>
+<hr>
+<h2>1. Permitting Overview</h2>
+<p>Every solar installation in Panama that connects to the grid requires approval from two separate tracks:</p>
+<ol>
+<li><strong>Utility interconnection (net metering):</strong> Filed with the relevant distribution company (ENSA, EDEMET, or EDECHI) which coordinates with ASEP</li>
+<li><strong>Municipal construction permit:</strong> Filed with the local Municipio (city hall) for the structural/building aspect</li>
+</ol>
+<p>Both tracks must be completed before the system is energized. They can run <strong>in parallel</strong>, which is how Solaris minimizes total project timeline.</p>
+<h3>1.1 Permitting Authorities Summary</h3>
+<table>
+<thead>
+<tr>
+<th>Authority</th>
+<th>Responsibility</th>
+<th>Contact</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ENSA</td>
+<td>Net metering approval, Panama City / Colón area</td>
+<td>Panama City offices; ENSA portal</td>
+</tr>
+<tr>
+<td>EDEMET</td>
+<td>Net metering approval, Panama Oeste area</td>
+<td>Arraijan / La Chorrera offices</td>
+</tr>
+<tr>
+<td>EDECHI</td>
+<td>Net metering approval, Chiriquí / western provinces</td>
+<td>David, Chiriquí offices</td>
+</tr>
+<tr>
+<td>ASEP</td>
+<td>Regulatory oversight; appeals; &gt;500 kW licensing</td>
+<td>Panama City; asep.gob.pa</td>
+</tr>
+<tr>
+<td>Municipio de Panamá</td>
+<td>Construction permit, Panama City</td>
+<td>Online portal; Panama City</td>
+</tr>
+<tr>
+<td>Other Municipios</td>
+<td>Construction permit, respective territory</td>
+<td>In-person at Municipio</td>
+</tr>
+<tr>
+<td>SNE</td>
+<td>Import duty certificates (Law 45)</td>
+<td>Panama City; sne.gob.pa</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>2. Fast-Track: Residential ≤10 kW (Law 37/2023)</h2>
+<p>Law 37 of 2023 created a simplified process for residential solar systems ≤10 kW AC. This is Solaris&#39;s standard pathway for all residential projects.</p>
+<h3>2.1 Step-by-Step Process</h3>
+<p><strong>Step 1: Site Survey &amp; Design (Week 1)</strong></p>
+<ul>
+<li>Complete Solaris site survey form</li>
+<li>Prepare single-line electrical diagram</li>
+<li>Calculate system specs and verify within 150% self-consumption limit</li>
+<li>Photograph existing electrical panel, roof, and meter</li>
+</ul>
+<p><strong>Step 2: Prepare Application Package (Week 1–2)</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> Completed ENSA/EDEMET/EDECHI application form (download from distributor website)</li>
+<li><input disabled="" type="checkbox"> Property ownership document (escritura) or tenant letter</li>
+<li><input disabled="" type="checkbox"> National ID (cédula) of property owner</li>
+<li><input disabled="" type="checkbox"> Copy of most recent electricity bill (shows account number and meter number)</li>
+<li><input disabled="" type="checkbox"> Single-line electrical diagram (signed by licensed electrician)</li>
+<li><input disabled="" type="checkbox"> Equipment specification sheets (panel datasheet, inverter datasheet)</li>
+<li><input disabled="" type="checkbox"> Inverter certifications (UL 1741 or IEC 62109+62116)</li>
+<li><input disabled="" type="checkbox"> Electrical contractor license copy (Solaris license)</li>
+<li><input disabled="" type="checkbox"> Municipal construction permit (or application receipt)</li>
+</ul>
+<p><strong>Step 3: Submit to Distribution Company (Week 2)</strong></p>
+<ul>
+<li>Submit via online portal (ENSA has online pre-application) OR in-person at distribution company office</li>
+<li>Request application confirmation/receipt with reference number</li>
+</ul>
+<p><strong>Step 4: Technical Review (Weeks 2–5)</strong></p>
+<ul>
+<li>Distribution company reviews documentation for completeness: 3–7 business days</li>
+<li>If documents incomplete: correction request sent (adds 1–2 weeks)</li>
+<li>Technical approval issued: conditional interconnection permission</li>
+</ul>
+<p><strong>Step 5: Municipal Construction Permit (parallel, Weeks 2–5)</strong></p>
+<ul>
+<li>Submit simultaneously with utility application</li>
+<li>Required documents: see Section 5</li>
+<li>Processing time: 2–4 weeks</li>
+</ul>
+<p><strong>Step 6: Installation (Weeks 5–6)</strong></p>
+<ul>
+<li>Install panels, inverter, mounting, wiring</li>
+<li>Typical residential install: 1–2 days</li>
+<li>Do NOT energize until utility approval is in hand</li>
+</ul>
+<p><strong>Step 7: Post-Installation Inspection (Week 6–7)</strong></p>
+<ul>
+<li>Notify distribution company that installation is complete</li>
+<li>Distribution company technician visit: typically 1–2 weeks after notification</li>
+<li>Technician verifies: installation matches approved design; disconnect accessible; labeling correct</li>
+</ul>
+<p><strong>Step 8: Bidirectional Meter Installation (Week 7–10)</strong></p>
+<ul>
+<li>After inspection approval, distribution company schedules meter replacement</li>
+<li>Wait: 1–3 weeks for meter installation appointment</li>
+<li>Customer&#39;s power will be briefly interrupted (~30–60 minutes) during meter swap</li>
+</ul>
+<p><strong>Step 9: Final Approval &amp; Energization</strong></p>
+<ul>
+<li>Sign interconnection agreement with distribution company</li>
+<li>Close AC disconnect; system begins generating</li>
+<li>Confirm bidirectional meter is recording import and export</li>
+</ul>
+<p><strong>Total timeline (residential ≤10 kW, smooth process): 8–12 weeks</strong></p>
+<h3>2.2 Common Delays</h3>
+<table>
+<thead>
+<tr>
+<th>Issue</th>
+<th>Typical Delay Added</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Incomplete documents on first submission</td>
+<td>+1–3 weeks</td>
+</tr>
+<tr>
+<td>Municipal permit delayed (holiday, staffing)</td>
+<td>+1–4 weeks</td>
+</tr>
+<tr>
+<td>Meter installation backlog</td>
+<td>+1–4 weeks</td>
+</tr>
+<tr>
+<td>Customer unavailable for inspection</td>
+<td>+1–2 weeks</td>
+</tr>
+<tr>
+<td>Exceeded 150% self-consumption ratio (redesign needed)</td>
+<td>+1–2 weeks</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>3. Standard Process: 10–500 kW</h2>
+<p>For commercial and industrial systems from 10 kW to 500 kW, the process is similar to the residential fast-track but with additional technical documentation requirements and longer review times.</p>
+<h3>3.1 Step-by-Step Process</h3>
+<p><strong>Step 1: Pre-Application Grid Study (optional but recommended for &gt;100 kW)</strong></p>
+<ul>
+<li>Contact distribution company&#39;s Departamento Técnico</li>
+<li>Request hosting capacity confirmation for the specific connection point</li>
+<li>Timeline: 2–4 weeks; may be free or $200–500 fee</li>
+<li><strong>Solaris recommendation: Always do this for projects &gt;50 kW before proposal commitment</strong></li>
+</ul>
+<p><strong>Step 2: Engineering Design</strong></p>
+<ul>
+<li>Certified electrical engineer (with ASEP license) prepares:<ul>
+<li>Single-line diagram (SLD)</li>
+<li>Three-line diagram (TLD) for three-phase systems</li>
+<li>Equipment layout drawing</li>
+<li>Structural assessment letter (licensed structural engineer)</li>
+<li>Load flow / string design documentation</li>
+</ul>
+</li>
+<li>Timeline: 1–2 weeks</li>
+</ul>
+<p><strong>Step 3: Application Package Assembly</strong></p>
+<table>
+<thead>
+<tr>
+<th>Document</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Distribution company application form</td>
+<td>ENSA Form FDGER-xxx or equivalent</td>
+</tr>
+<tr>
+<td>Property documents (escritura)</td>
+<td>Owner&#39;s legal title</td>
+</tr>
+<tr>
+<td>Commercial registration (Registro Público)</td>
+<td>For commercial/corporate owners</td>
+</tr>
+<tr>
+<td>Electricity account + bill</td>
+<td>12 months preferred</td>
+</tr>
+<tr>
+<td>Single-line diagram (engineer-stamped)</td>
+<td>Licensed electrical engineer</td>
+</tr>
+<tr>
+<td>Three-line diagram (engineer-stamped)</td>
+<td>Three-phase systems</td>
+</tr>
+<tr>
+<td>Equipment datasheets + certifications</td>
+<td>Panels + inverter + protection relay</td>
+</tr>
+<tr>
+<td>Structural assessment letter</td>
+<td>Licensed structural/civil engineer</td>
+</tr>
+<tr>
+<td>Contractor license + insurance</td>
+<td>Solaris ASEP license + liability insurance</td>
+</tr>
+<tr>
+<td>Municipal construction permit</td>
+<td>Or application receipt (parallel track)</td>
+</tr>
+</tbody></table>
+<p><strong>Step 4: Submit &amp; Track Application</strong></p>
+<ul>
+<li>Submit to distribution company technical department (in-person for large projects)</li>
+<li>Obtain numbered receipt; track via regular follow-up calls</li>
+<li>Technical review: 4–10 weeks</li>
+</ul>
+<p><strong>Step 5: Technical Queries / Additional Requirements</strong></p>
+<ul>
+<li>Distribution company may request:<ul>
+<li>Harmonics study (for systems &gt;100 kW)</li>
+<li>Power factor correction plan</li>
+<li>Dedicated protection relay specifications</li>
+<li>Transformer documentation (if MV connection)</li>
+</ul>
+</li>
+<li>Respond promptly to avoid timeline slippage</li>
+</ul>
+<p><strong>Step 6: Conditional Approval</strong></p>
+<ul>
+<li>Written conditional approval letter from distribution company</li>
+<li>May include specific conditions (relay settings, inspection requirements, meter type)</li>
+</ul>
+<p><strong>Step 7: Installation</strong></p>
+<ul>
+<li>Install per approved design</li>
+<li>Do not deviate from approved single-line diagram without re-notification</li>
+<li>Quality documentation during installation (photos per Solaris protocol)</li>
+</ul>
+<p><strong>Step 8: As-Built Documentation</strong></p>
+<ul>
+<li>Prepare as-built drawings reflecting any field changes</li>
+<li>Critical for MV systems and large C&amp;I projects</li>
+</ul>
+<p><strong>Step 9: Final Inspection</strong></p>
+<ul>
+<li>Distribution company technical staff + ASEP representative (for larger projects)</li>
+<li>Verify: installation matches approved design; protection relay settings; labeling; access</li>
+</ul>
+<p><strong>Step 10: Interconnection Agreement &amp; Meter Installation</strong></p>
+<ul>
+<li>Sign formal interconnection agreement</li>
+<li>Bidirectional commercial meter installed (may be a larger 3-phase meter)</li>
+<li>For MV connections: ETESA or distribution company installs MV metering</li>
+</ul>
+<p><strong>Total timeline (10–100 kW): 12–20 weeks</strong>
+<strong>Total timeline (100–500 kW): 16–28 weeks</strong></p>
+<hr>
+<h2>4. Large Projects: &gt;500 kW (Generation Concession)</h2>
+<p>Projects above 500 kW fall outside the net metering framework and require a <strong>generation concession</strong> from ASEP.</p>
+<h3>4.1 Key Steps</h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Activity</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Grid connection feasibility study (ETESA or distributor)</td>
+<td>3–6 months</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Environmental impact assessment (MiAmbiente)</td>
+<td>4–18 months (category-dependent)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>ASEP concession application</td>
+<td>Filing + 6–12 months review</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Land rights documentation</td>
+<td>Concurrent</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Financial close + EPC contract</td>
+<td>Concurrent</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Construction</td>
+<td>3–9 months</td>
+</tr>
+<tr>
+<td>7</td>
+<td>ETESA/distribution company commissioning</td>
+<td>1–3 months</td>
+</tr>
+<tr>
+<td><strong>Total (&gt;1 MW ground mount)</strong></td>
+<td></td>
+<td><strong>18–36 months</strong></td>
+</tr>
+</tbody></table>
+<p><strong>Note:</strong> Large-project development is beyond Solaris&#39;s initial scope. This section is included for reference when customers inquire about projects above 500 kW.</p>
+<hr>
+<h2>5. Municipal Construction Permit</h2>
+<h3>5.1 Overview</h3>
+<p>The <strong>permiso de construcción</strong> (construction permit) is required from the local Municipio for all solar installations that modify a building structure. This runs <strong>in parallel</strong> with the utility application.</p>
+<h3>5.2 Required Documents (Standard)</h3>
+<table>
+<thead>
+<tr>
+<th>Document</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Application form</td>
+<td>Available at Municipio or online (Panama City)</td>
+</tr>
+<tr>
+<td>Architectural drawing showing panel layout</td>
+<td>Top-view of roof with panel positions</td>
+</tr>
+<tr>
+<td>Structural assessment letter</td>
+<td>From licensed structural engineer</td>
+</tr>
+<tr>
+<td>Property ownership document</td>
+<td>Escritura or RUC for commercial</td>
+</tr>
+<tr>
+<td>Owner ID (cédula or passport)</td>
+<td></td>
+</tr>
+<tr>
+<td>Contractor ID + license</td>
+<td>Solaris engineer/contractor license</td>
+</tr>
+<tr>
+<td>Application fee payment receipt</td>
+<td>See fee schedule below</td>
+</tr>
+</tbody></table>
+<h3>5.3 Timeline by Municipality</h3>
+<table>
+<thead>
+<tr>
+<th>Municipality</th>
+<th>Process</th>
+<th>Typical Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Panama City (Municipio de Panamá)</td>
+<td>Online portal (ePanama.gob.pa)</td>
+<td>2–4 weeks</td>
+</tr>
+<tr>
+<td>David (Municipio de David)</td>
+<td>In-person at Alcaldía</td>
+<td>2–4 weeks</td>
+</tr>
+<tr>
+<td>Santiago (Municipio de Santiago, Veraguas)</td>
+<td>In-person</td>
+<td>3–5 weeks</td>
+</tr>
+<tr>
+<td>La Chorrera (Municipio de Arraiján/Chorrera)</td>
+<td>In-person</td>
+<td>2–4 weeks</td>
+</tr>
+<tr>
+<td>Chitré (Municipio de Chitré)</td>
+<td>In-person</td>
+<td>2–4 weeks</td>
+</tr>
+<tr>
+<td>Colón (Municipio de Colón)</td>
+<td>In-person</td>
+<td>3–6 weeks</td>
+</tr>
+</tbody></table>
+<h3>5.4 Panama City Online Portal</h3>
+<p>Panama City has an online construction permit portal at <strong>ePanama.gob.pa</strong>. Solar installations:</p>
+<ul>
+<li>Register as &quot;Instalación de Sistema de Energía Solar Fotovoltaica&quot;</li>
+<li>Category: Minor works / obras menores (for residential &lt;100 kW)</li>
+<li>Upload all documents digitally</li>
+<li>Pay fee online</li>
+</ul>
+<hr>
+<h2>6. ASEP Installer Registration</h2>
+<h3>6.1 Why This is Required</h3>
+<p>Solaris must be registered with ASEP as an <strong>instalador autorizado de sistemas de energía renovable</strong> (authorized renewable energy system installer). Without this registration:</p>
+<ul>
+<li>Distribution companies will not process interconnection applications submitted by Solaris</li>
+<li>Customer warranty from ASEP perspective may be voided</li>
+<li>Legal risk for operating as unlicensed contractor</li>
+</ul>
+<h3>6.2 Registration Steps</h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Action</th>
+<th>Cost / Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Obtain ASEP Electrical Contractor License (Licencia de Contratista Eléctrico)</td>
+<td>Exam + application; ~$300 fee; 4–8 weeks</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Register company with ASEP as renewable energy installer</td>
+<td>$200–500 fee; 2–4 weeks</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Provide proof of qualified electricians on staff</td>
+<td>Certifications + experience letters</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Submit liability insurance certificate</td>
+<td>Minimum $100,000 coverage</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Renew annually</td>
+<td>Annual fee + updated documents</td>
+</tr>
+</tbody></table>
+<p><strong>Priority:</strong> ASEP registration should be Solaris&#39;s <strong>first administrative step</strong> before accepting paid projects.</p>
+<hr>
+<h2>7. Document Templates &amp; Checklists</h2>
+<h3>7.1 Solaris Standard Application Package (Residential)</h3>
+<p>Solaris should maintain <strong>pre-filled templates</strong> for:</p>
+<ul>
+<li>ENSA net metering application form (fillable PDF)</li>
+<li>Single-line diagram template (standard residential; adjust per project)</li>
+<li>Equipment data sheet compilation (Huawei + LONGi standard package)</li>
+<li>Electrical contractor cover letter (Solaris letterhead)</li>
+<li>Checklist for application package completeness review before submission</li>
+</ul>
+<h3>7.2 Quality Control — Application Review</h3>
+<p>Before submitting any application, a senior Solaris technical staff member must verify:</p>
+<ul>
+<li><input disabled="" type="checkbox"> All fields on distributor application form completed</li>
+<li><input disabled="" type="checkbox"> Meter number from electricity bill matches application</li>
+<li><input disabled="" type="checkbox"> System capacity within net metering limit (≤500 kW, or ≤10 kW for fast-track)</li>
+<li><input disabled="" type="checkbox"> Inverter on ASEP/distributor accepted list</li>
+<li><input disabled="" type="checkbox"> Single-line diagram signed and stamped by licensed engineer</li>
+<li><input disabled="" type="checkbox"> All equipment datasheets included</li>
+<li><input disabled="" type="checkbox"> Photo of existing electrical panel included</li>
+<li><input disabled="" type="checkbox"> Municipal permit or application receipt included</li>
+<li><input disabled="" type="checkbox"> All pages signed by property owner</li>
+</ul>
+<p><strong>An incomplete application is the single most common cause of delays. Invest time in getting it right the first time.</strong></p>
+<hr>
+<h2>8. Timeline Summary by System Size</h2>
+<table>
+<thead>
+<tr>
+<th>System Type</th>
+<th>ASEP/Utility Process</th>
+<th>Municipal Permit</th>
+<th>Total Project</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Residential ≤10 kW</td>
+<td>8–12 weeks</td>
+<td>2–4 weeks (parallel)</td>
+<td><strong>8–14 weeks</strong></td>
+</tr>
+<tr>
+<td>Small commercial 10–100 kW</td>
+<td>12–18 weeks</td>
+<td>3–5 weeks (parallel)</td>
+<td><strong>12–20 weeks</strong></td>
+</tr>
+<tr>
+<td>Large commercial 100–500 kW</td>
+<td>16–26 weeks</td>
+<td>4–8 weeks (parallel)</td>
+<td><strong>16–28 weeks</strong></td>
+</tr>
+<tr>
+<td>Industrial &gt;500 kW (concession)</td>
+<td>12–24+ months</td>
+<td>varies</td>
+<td><strong>18–36 months</strong></td>
+</tr>
+</tbody></table>
+<p><strong>Customer communication:</strong> Always quote the <strong>upper range</strong> of the timeline at the proposal stage. Under-promise and over-deliver on timeline.</p>
+<hr>
+<h2>9. Common Issues &amp; Solutions</h2>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Cause</th>
+<th>Solution</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Application returned — incomplete</td>
+<td>Missing documents</td>
+<td>Use Solaris checklist; assign dedicated permits coordinator</td>
+</tr>
+<tr>
+<td>Feeder capacity exceeded</td>
+<td>Grid hosting limit</td>
+<td>Pre-check feeder capacity before proposal; size down or change connection point</td>
+</tr>
+<tr>
+<td>Customer ownership dispute</td>
+<td>Property in trust/inherited</td>
+<td>Obtain notarized authorization letter from all owners</td>
+</tr>
+<tr>
+<td>Structural letter rejected</td>
+<td>Engineer not ASEP-licensed</td>
+<td>Maintain list of ASEP-licensed engineers; verify before hiring</td>
+</tr>
+<tr>
+<td>Meter installation delayed months</td>
+<td>ENSA/EDECHI backlog</td>
+<td>Follow up weekly; escalate to supervisor contact; document all calls</td>
+</tr>
+<tr>
+<td>Inverter not on approved list</td>
+<td>Non-certified equipment</td>
+<td>Only order from Solaris approved equipment list; pre-verify with distributor</td>
+</tr>
+<tr>
+<td>Municipal permit delays</td>
+<td>Incomplete drawings</td>
+<td>Use certified draftsman; include all required dimensions and views</td>
+</tr>
+<tr>
+<td>Law 37 fast-track rejected</td>
+<td>&gt;10 kW AC system</td>
+<td>Re-confirm system sizing; if truly &gt;10 kW, route to standard process</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>10. Permitting Fee Schedule</h2>
+<table>
+<thead>
+<tr>
+<th>Fee</th>
+<th>Amount (USD)</th>
+<th>Payable To</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ENSA net metering application</td>
+<td>$0–50</td>
+<td>ENSA (varies)</td>
+</tr>
+<tr>
+<td>Bidirectional meter upgrade</td>
+<td>$80–150</td>
+<td>Distribution company</td>
+</tr>
+<tr>
+<td>ASEP installer registration</td>
+<td>$300–500</td>
+<td>ASEP</td>
+</tr>
+<tr>
+<td>Municipal permit (residential)</td>
+<td>$50–200</td>
+<td>Municipio</td>
+</tr>
+<tr>
+<td>Municipal permit (commercial &lt;500 kW)</td>
+<td>$100–400</td>
+<td>Municipio</td>
+</tr>
+<tr>
+<td>Customs broker fee</td>
+<td>$300–800</td>
+<td>Agente de Aduanas</td>
+</tr>
+<tr>
+<td>SNE import exemption certificate</td>
+<td>$50–200</td>
+<td>SNE</td>
+</tr>
+<tr>
+<td>Licensed engineer (drawings)</td>
+<td>$400–700</td>
+<td>Engineering firm</td>
+</tr>
+<tr>
+<td>Structural engineer certification</td>
+<td>$300–600</td>
+<td>Structural firm</td>
+</tr>
+</tbody></table>
+<p><strong>Solaris should include all permitting costs as a fixed-price line item in every proposal.</strong> Typical permitting package prices:</p>
+<ul>
+<li>Residential (≤10 kW): $800–$1,500 all-in</li>
+<li>Commercial (10–100 kW): $2,000–$4,000 all-in</li>
+<li>Industrial (100–500 kW): $4,000–$8,000 all-in</li>
+</ul>
+<hr>
+<p><em>Sources: ASEP Resolution AN No. 5779 (amended 2020); Law 37 of 2023; ENSA Technical Requirements for Renewable Energy Interconnection; Municipio de Panamá Online Permit Portal; SNE procedural guidelines; field experience from Panama solar installers.</em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

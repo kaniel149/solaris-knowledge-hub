@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solaris Panama — Value Chain Blueprint — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#9C27B022;color:#9C27B0;border:1px solid #9C27B044;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Operations</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1><span class="accent">Solaris</span> <span class="accent">Panama</span> — Value Chain Blueprint</h1>
+<p class="subtitle">Solaris Panama — Operations</p>
+</div>
+</div>
+<div class="content">
+<h1>Solaris Panama — Value Chain Blueprint</h1>
+<h2>The Complete Solar Process: From Lead to O&amp;M</h2>
+<blockquote>
+<p>Each step = a module inside the Solaris CRM
+Each module = screens, forms, automations, reports</p>
+</blockquote>
+<hr>
+<h2>Overview — 12 Steps</h2>
+<pre><code>LEAD → SURVEY → ANALYSIS → DESIGN → PROPOSAL → CONTRACT → PROCURE → INSTALL → CONNECT → COMMISSION → HANDOVER → O&amp;M
+  1       2         3          4         5           6          7          8         9          10           11       12
+</code></pre>
+<hr>
+<h2>Step 1: 📥 Lead Capture</h2>
+<h3>What Happens</h3>
+<ul>
+<li>Lead enters from: WhatsApp, Instagram, Facebook, website, referral, or field contact</li>
+<li>Automatically registered in CRM with source, date, and status</li>
+<li>Assigned to sales representative within 30 minutes (business hours) / 2 hours (off-hours)</li>
+</ul>
+<h3>CRM Requirements</h3>
+<ul>
+<li><strong>Lead form:</strong> Name, phone, email, business/property type, address, source</li>
+<li><strong>Automation:</strong> WhatsApp webhook → new lead created</li>
+<li><strong>Alert:</strong> If not responded to within 2 hours → escalation to sales manager</li>
+<li><strong>Statuses:</strong> New → Contacted → Survey Scheduled → Qualified → Lost</li>
+</ul>
+<h3>Key Panama-Specific Fields</h3>
+<ul>
+<li>Province (Panama City / Chiriquí / Herrera / Veraguas / Other)</li>
+<li>Distribution company (ENSA / EDEMET / EDECHI)</li>
+<li>Monthly electricity bill (USD) — critical qualifier</li>
+<li>Property type (own / rent — only owners can apply for net metering)</li>
+<li>Business sector (retail / industrial / agricultural / residential)</li>
+</ul>
+<h3>Database Fields</h3>
+<pre><code class="language-sql">leads: id, name, phone, email, business_type, property_type,
+       address, province, distributor (ENSA/EDEMET/EDECHI),
+       monthly_bill_usd, source (whatsapp/instagram/facebook/website/referral/field),
+       status, assigned_to, notes, created_at, updated_at
+</code></pre>
+<hr>
+<h2>Step 2: 📸 Site Survey</h2>
+<h3>What Happens</h3>
+<ul>
+<li>Physical visit to the site</li>
+<li>Photos: roof (drone + manual), electrical panel, meter, surroundings</li>
+<li>Measurements: usable area, tilt, orientation, shading, obstacles</li>
+<li>Distance check: roof → electrical panel → ENSA/EDEMET/EDECHI meter</li>
+<li>Panama-specific checks: roof age, corrosion, coastal proximity, flood risk</li>
+</ul>
+<h3>CRM Requirements</h3>
+<ul>
+<li><strong>Survey module</strong> with structured form:<ul>
+<li><input disabled="" type="checkbox"> Roof photo (aerial — drone if available)</li>
+<li><input disabled="" type="checkbox"> Roof photo (close-up — material and condition)</li>
+<li><input disabled="" type="checkbox"> Electrical panel (interior + exterior)</li>
+<li><input disabled="" type="checkbox"> Electricity meter (number + reading + type)</li>
+<li><input disabled="" type="checkbox"> Surroundings (trees, adjacent buildings, shading sources)</li>
+<li><input disabled="" type="checkbox"> Roof measurements (length × width × tilt angle)</li>
+<li><input disabled="" type="checkbox"> Roof orientation (azimuth bearing)</li>
+<li><input disabled="" type="checkbox"> Distance: roof → panel (m)</li>
+<li><input disabled="" type="checkbox"> Distance: panel → meter (m)</li>
+<li><input disabled="" type="checkbox"> Roof type (concrete flat / zinc corrugated / clay tile / metal deck / other)</li>
+<li><input disabled="" type="checkbox"> Roof condition (good / fair / requires repair)</li>
+<li><input disabled="" type="checkbox"> Roof age (estimated years)</li>
+<li><input disabled="" type="checkbox"> Coastal proximity (km from sea)</li>
+<li><input disabled="" type="checkbox"> Panel phase: single-phase 120/240V / three-phase 208/120V</li>
+<li><input disabled="" type="checkbox"> Main breaker amperage</li>
+<li><input disabled="" type="checkbox"> Internet/Wi-Fi availability (for monitoring)</li>
+<li><input disabled="" type="checkbox"> Flood risk assessment</li>
+</ul>
+</li>
+<li><strong>Map:</strong> GPS pin of installation location</li>
+<li><strong>Photo gallery:</strong> All photos linked to lead/project</li>
+<li><strong>Checklist:</strong> All items must be complete before advancing to analysis</li>
+</ul>
+<h3>Database Fields</h3>
+<pre><code class="language-sql">site_surveys: id, lead_id, project_id, survey_date, surveyor_id,
+  -- Roof
+  roof_type (concrete_flat/zinc_corrugated/clay_tile/metal_deck/membrane/other),
+  roof_condition (good/fair/repair_needed),
+  roof_age_years, roof_length_m, roof_width_m,
+  roof_usable_area_m2, roof_angle_deg, roof_azimuth_deg,
+  -- Shading
+  shading_hours_peak, shading_sources, shading_direction,
+  -- Electrical
+  panel_type, panel_phase (single/three), main_breaker_amps,
+  panel_distance_m, meter_number, meter_type (standard/smart/bidirectional),
+  meter_distance_m, distributor (ENSA/EDEMET/EDECHI),
+  -- Environment
+  coastal_km, flood_risk (none/low/medium/high),
+  wifi_available bool, monitoring_plan,
+  -- Access
+  roof_access (ladder/stairs/scaffolding/crane), drone_possible bool,
+  -- Location
+  lat, lng, province, address,
+  -- Status
+  status (draft/complete/approved), notes,
+  created_at, updated_at
+
+site_survey_photos: id, survey_id, photo_url, photo_type
+  (roof_aerial/roof_close/panel_exterior/panel_interior/meter/
+   surroundings/shading/access/other), caption, created_at
+</code></pre>
+<hr>
+<h2>Step 3: ⚡ Electricity Analysis</h2>
+<h3>What Happens</h3>
+<ul>
+<li>Collect 6–12 months of electricity bills from ENSA/EDEMET/EDECHI</li>
+<li>Calculate: monthly average consumption, peak month, dry/wet season split</li>
+<li>Identify tariff tier structure (residential tier 1–4 / commercial / industrial MV)</li>
+<li>Calculate annual cost and potential solar savings</li>
+<li>Determine optimal system size based on consumption profile and self-consumption ratio</li>
+</ul>
+<h3>CRM Requirements</h3>
+<ul>
+<li><strong>Bill entry module:</strong> Enter 12 months of bills (kWh + $)</li>
+<li><strong>Automated analysis:</strong> Detect tariff tier; calculate averages; flag anomalies</li>
+<li><strong>System sizing engine:</strong> Recommend system size (kW) = annual consumption × target coverage % / (PSH × 365 × PR)</li>
+<li><strong>Anti-oversizing check:</strong> Verify system annual generation ≤ 150% of annual consumption (ASEP rule)</li>
+</ul>
+<h3>Key Panama Tariff Tiers (ENSA reference)</h3>
+<ul>
+<li>Tier 1: 0–100 kWh/month → $0.09/kWh</li>
+<li>Tier 2: 101–300 kWh/month → $0.15/kWh</li>
+<li>Tier 3: 301–500 kWh/month → $0.18/kWh</li>
+<li>Tier 4: &gt;500 kWh/month → $0.22/kWh</li>
+<li>Commercial LV: $0.18–0.20/kWh + possible demand charge</li>
+</ul>
+<h3>Database Fields</h3>
+<pre><code class="language-sql">electricity_analysis: id, lead_id, project_id,
+  bill_months_count, avg_monthly_kwh, max_monthly_kwh, min_monthly_kwh,
+  annual_kwh, avg_monthly_usd, annual_usd,
+  tariff_type (residential_tier1/2/3/4/commercial_lv/commercial_mv/industrial),
+  weighted_avg_rate_usd, demand_charge_usd_kw,
+  recommended_system_kw, coverage_pct,
+  antioversize_check bool, notes, created_at
+
+bill_months: id, analysis_id, month, kwh, usd_total, tariff_tier
+</code></pre>
+<hr>
+<h2>Step 4: 🏗️ System Design</h2>
+<h3>What Happens</h3>
+<ul>
+<li>Full technical design using PVGIS / PVsyst or equivalent tool</li>
+<li>Equipment selection: panels, inverter, mounting, cables, protection</li>
+<li>String configuration and layout diagram</li>
+<li>Annual yield calculation with Panama weather data</li>
+<li>Structural loading check</li>
+<li>Single-line electrical diagram (by licensed engineer)</li>
+</ul>
+<h3>CRM Requirements</h3>
+<ul>
+<li><strong>Design module</strong> with:<ul>
+<li>Panel selection (brand, model, Wp, quantity)</li>
+<li>Inverter selection (brand, model, kW)</li>
+<li>Mounting system type</li>
+<li>Expected annual generation (kWh/yr)</li>
+<li>Performance ratio (%)</li>
+<li>String layout diagram (upload PDF/image)</li>
+<li>Single-line diagram (upload)</li>
+</ul>
+</li>
+<li><strong>Equipment library:</strong> Pre-loaded specs for Solaris standard equipment list</li>
+<li><strong>Yield calculator:</strong> Integrated with province → PSH lookup table</li>
+</ul>
+<h3>Design Output Documents</h3>
+<ol>
+<li>Equipment list (BOM — bill of materials)</li>
+<li>Single-line diagram (for ENSA/EDEMET/EDECHI application)</li>
+<li>Panel layout drawing (for municipal permit)</li>
+<li>Performance report (kWh/yr projection by month)</li>
+<li>Structural loading summary (for engineering letter)</li>
+</ol>
+<hr>
+<h2>Step 5: 📋 Proposal</h2>
+<h3>What Happens</h3>
+<ul>
+<li>Generate customer-facing proposal from CRM data</li>
+<li>Include: system specs, equipment brands, annual generation, financial projections (savings, payback, IRR)</li>
+<li>Professional PDF with Solaris branding</li>
+<li>Present to customer (in person or digital)</li>
+<li>Customer signs or requests revisions</li>
+</ul>
+<h3>CRM Requirements</h3>
+<ul>
+<li><strong>Proposal generator:</strong> Auto-populate from steps 1–4</li>
+<li><strong>Financial model:</strong> Pre-built model (tariff × generation → savings → payback → IRR)</li>
+<li><strong>Financing options:</strong> Cash / bank loan calculator built-in</li>
+<li><strong>Proposal PDF:</strong> Solaris branded; customer can receive via email or WhatsApp</li>
+<li><strong>Version tracking:</strong> Track proposal versions if customer requests changes</li>
+<li><strong>E-signature:</strong> Optional digital acceptance</li>
+</ul>
+<h3>Proposal Contents</h3>
+<ol>
+<li>Solaris company introduction</li>
+<li>Customer consumption summary</li>
+<li>Proposed system: equipment + specs</li>
+<li>Annual generation projection (monthly chart)</li>
+<li>Financial summary: investment, savings, payback, IRR</li>
+<li>Financing options (monthly payment vs. electricity bill)</li>
+<li>ASEP net metering explanation</li>
+<li>Warranty summary</li>
+<li>Solaris O&amp;M service offering</li>
+<li>Next steps + timeline</li>
+<li>Signature block</li>
+</ol>
+<hr>
+<h2>Step 6: 📝 Contract</h2>
+<h3>What Happens</h3>
+<ul>
+<li>Customer accepts proposal → contract issued</li>
+<li>Contract covers: system specs, price, payment terms, timeline, warranties, ASEP process scope</li>
+<li>Down payment received (typically 30–50% of contract value)</li>
+<li>Project initiated in CRM</li>
+</ul>
+<h3>Contract Key Clauses (Panama-specific)</h3>
+<ul>
+<li><strong>ASEP timeline disclaimer:</strong> &quot;ENSA/EDECHI approval timelines are outside Solaris control; estimated 8–20 weeks&quot;</li>
+<li><strong>Equipment substitution:</strong> Right to substitute equivalent equipment if specified product unavailable (with customer notification)</li>
+<li><strong>Import duty:</strong> Price is net of Law 45/2004 exemption; risk of duty change passed to customer</li>
+<li><strong>Force majeure:</strong> Includes adverse weather (rainy season) affecting installation timeline</li>
+<li><strong>Net metering approval risk:</strong> If ASEP/distributor rejects interconnection, Solaris will work to resolve but cannot guarantee approval timeline</li>
+</ul>
+<h3>Payment Terms (typical)</h3>
+<ul>
+<li>40% deposit upon contract signing</li>
+<li>40% upon equipment delivery to site</li>
+<li>20% upon system energization (final payment)</li>
+</ul>
+<hr>
+<h2>Step 7: 📦 Procurement</h2>
+<h3>What Happens</h3>
+<ul>
+<li>Procurement team orders equipment per BOM</li>
+<li>Equipment ordered from: Proviento, PowerMundo, or direct import (China/Miami)</li>
+<li>Import duty exemption certificate obtained from SNE (if direct import)</li>
+<li>Logistics tracked in CRM</li>
+<li>Equipment received at Solaris warehouse; QC inspection on arrival</li>
+</ul>
+<h3>CRM Requirements</h3>
+<ul>
+<li><strong>Procurement module:</strong> PO management; supplier tracking; delivery status</li>
+<li><strong>Inventory module:</strong> Track stock in Solaris warehouse</li>
+<li><strong>QC checklist:</strong> Verify panel quantity, model, condition; inverter model; hardware</li>
+</ul>
+<h3>Procurement Timeline by Source</h3>
+<ul>
+<li>Local distributor (in-stock): 3–7 days</li>
+<li>Miami / US: 7–14 days</li>
+<li>China (sea): 30–45 days</li>
+</ul>
+<hr>
+<h2>Step 8: 🔧 Installation</h2>
+<h3>What Happens</h3>
+<ul>
+<li>Install crew mobilized; roof survey confirmed before installation day</li>
+<li>Day 1: Mounting structure and panel installation</li>
+<li>Day 1–2: Wiring (DC + AC); combiner boxes; conduit</li>
+<li>Day 2: Inverter installation; AC disconnect; grounding</li>
+<li>Post-install: Labeling (Spanish); photos; checklist</li>
+<li>System NOT energized until ASEP/distributor approval received</li>
+</ul>
+<h3>CRM Requirements</h3>
+<ul>
+<li><strong>Installation schedule:</strong> Calendar view; crew assignment; project site</li>
+<li><strong>Installation checklist:</strong> Per Solaris QA protocol (per Section 9 of installation guide)</li>
+<li><strong>Photo upload:</strong> Mandatory photos at each stage</li>
+<li><strong>Time tracking:</strong> Hours by role (for cost analysis)</li>
+</ul>
+<h3>Installation Quality Gate</h3>
+<p>Before submitting post-installation inspection request:</p>
+<ul>
+<li><input disabled="" type="checkbox"> All mounting torqued to spec</li>
+<li><input disabled="" type="checkbox"> All waterproofing sealed (visual inspection + water test)</li>
+<li><input disabled="" type="checkbox"> All wiring in conduit; labeled</li>
+<li><input disabled="" type="checkbox"> All connections tight</li>
+<li><input disabled="" type="checkbox"> Grounding complete</li>
+<li><input disabled="" type="checkbox"> Labeling complete (Spanish)</li>
+<li><input disabled="" type="checkbox"> Photos: 15+ covering all required angles</li>
+<li><input disabled="" type="checkbox"> QA engineer sign-off</li>
+</ul>
+<hr>
+<h2>Step 9: 🔌 Grid Connection (ASEP / Distributor Approval)</h2>
+<h3>What Happens</h3>
+<ul>
+<li>Submit net metering application to distribution company (ENSA / EDEMET / EDECHI)</li>
+<li>Track application status weekly</li>
+<li>Respond promptly to any correction requests</li>
+<li>Schedule post-installation inspection with distribution company</li>
+<li>Coordinate bidirectional meter installation</li>
+</ul>
+<h3>CRM Requirements</h3>
+<ul>
+<li><strong>Permitting tracker:</strong> Application reference number; submission date; expected response date</li>
+<li><strong>Document vault:</strong> Store all application documents; track versions</li>
+<li><strong>Follow-up reminders:</strong> Weekly ping if no update from distributor</li>
+<li><strong>Status stages:</strong> Submitted → Under Review → Corrections Requested → Approved → Inspection Scheduled → Inspection Complete → Meter Ordered → Meter Installed → Approved</li>
+</ul>
+<h3>ASEP / Distributor Timeline (Panama, 2026)</h3>
+<ul>
+<li>Residential ≤10 kW (Law 37): 4–8 weeks technical approval + 2–4 weeks meter</li>
+<li>Commercial 10–100 kW: 8–16 weeks approval + 2–4 weeks meter</li>
+<li>Commercial 100–500 kW: 16–24 weeks approval + 2–6 weeks meter</li>
+</ul>
+<hr>
+<h2>Step 10: ⚡ Commissioning</h2>
+<h3>What Happens</h3>
+<ul>
+<li>All approvals received; bidirectional meter installed</li>
+<li>Commissioning procedure per Solaris protocol (see installation guide)</li>
+<li>System energized; generation confirmed on monitoring platform</li>
+<li>Performance verification: compare generation to expected at current irradiance</li>
+</ul>
+<h3>CRM Requirements</h3>
+<ul>
+<li><strong>Commissioning report:</strong> Auto-generated; captures date, initial readings, performance test results</li>
+<li><strong>Monitoring setup:</strong> Confirm inverter monitoring connected; customer has app access</li>
+<li><strong>As-built documentation:</strong> Final single-line diagram if any field changes were made</li>
+</ul>
+<hr>
+<h2>Step 11: 🎓 Customer Handover</h2>
+<h3>What Happens</h3>
+<ul>
+<li>On-site handover meeting with customer</li>
+<li>Walk-through: how solar works; how to read monitoring app; what to do if alarm</li>
+<li>Hand over: user manuals, warranty cards, ASEP interconnection agreement copy</li>
+<li>Explain net metering billing process (monthly credit; annual true-up)</li>
+<li>Final invoice and payment collection</li>
+</ul>
+<h3>Handover Package</h3>
+<ol>
+<li>Project completion certificate (signed by customer)</li>
+<li>All warranty documentation (panels, inverter, mounting)</li>
+<li>Monitoring app setup (customer email + password)</li>
+<li>Net metering billing explanation (1-page guide)</li>
+<li>ASEP interconnection agreement copy</li>
+<li>Solaris O&amp;M service brochure + contact information</li>
+<li>Emergency contact card</li>
+</ol>
+<hr>
+<h2>Step 12: 🔄 O&amp;M (Operations &amp; Maintenance)</h2>
+<h3>What Happens</h3>
+<ul>
+<li>System monitored remotely via Solaris platform (FusionSolar / SolarEdge / cloud)</li>
+<li>Annual (or semi-annual) site visits per contracted O&amp;M plan</li>
+<li>Cleaning, inspection, preventive maintenance</li>
+<li>Respond to alerts: underperformance, inverter faults, communication loss</li>
+<li>Annual performance report delivered to customer</li>
+</ul>
+<h3>CRM Requirements</h3>
+<ul>
+<li><strong>O&amp;M module:</strong> Scheduled visit calendar; alert management; performance dashboard</li>
+<li><strong>Customer portal:</strong> Customer sees real-time generation + savings + CO2 avoided</li>
+<li><strong>Alert handling:</strong> Automated alert → ticket → assigned to technician → resolved → closed</li>
+<li><strong>Annual report generator:</strong> 12-month performance summary (kWh generated, kWh saved, USD saved, CO2 avoided)</li>
+</ul>
+<h3>O&amp;M Service Tiers</h3>
+<table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Annual Cost</th>
+<th>Includes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Basic</td>
+<td>$8/kWp/yr</td>
+<td>Remote monitoring only; no site visits</td>
+</tr>
+<tr>
+<td>Standard</td>
+<td>$14/kWp/yr</td>
+<td>1 site visit/yr + cleaning + remote monitoring</td>
+</tr>
+<tr>
+<td>Premium</td>
+<td>$22/kWp/yr</td>
+<td>2 site visits/yr + cleaning + priority SLA 48hr + annual report</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Value Chain Summary</h2>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Owner</th>
+<th>Duration</th>
+<th>CRM Module</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. Lead</td>
+<td>Sales</td>
+<td>Day 1</td>
+<td>Lead Management</td>
+</tr>
+<tr>
+<td>2. Survey</td>
+<td>Technical Sales</td>
+<td>Days 2–5</td>
+<td>Site Survey</td>
+</tr>
+<tr>
+<td>3. Analysis</td>
+<td>Technical Sales</td>
+<td>Days 3–7</td>
+<td>Electricity Analysis</td>
+</tr>
+<tr>
+<td>4. Design</td>
+<td>Engineering</td>
+<td>Days 5–10</td>
+<td>System Design</td>
+</tr>
+<tr>
+<td>5. Proposal</td>
+<td>Sales</td>
+<td>Days 8–12</td>
+<td>Proposal Generator</td>
+</tr>
+<tr>
+<td>6. Contract</td>
+<td>Sales + Legal</td>
+<td>Days 10–20</td>
+<td>Contract Management</td>
+</tr>
+<tr>
+<td>7. Procurement</td>
+<td>Operations</td>
+<td>Days 15–45</td>
+<td>Procurement + Inventory</td>
+</tr>
+<tr>
+<td>8. Installation</td>
+<td>Technical</td>
+<td>Days 30–50</td>
+<td>Installation Scheduler</td>
+</tr>
+<tr>
+<td>9. ASEP/Grid</td>
+<td>Permits</td>
+<td>Weeks 2–20</td>
+<td>Permitting Tracker</td>
+</tr>
+<tr>
+<td>10. Commissioning</td>
+<td>Technical</td>
+<td>Day of energization</td>
+<td>Commissioning Report</td>
+</tr>
+<tr>
+<td>11. Handover</td>
+<td>Technical + Sales</td>
+<td>Day of energization</td>
+<td>Handover Checklist</td>
+</tr>
+<tr>
+<td>12. O&amp;M</td>
+<td>Operations</td>
+<td>Ongoing (25 years)</td>
+<td>O&amp;M Platform</td>
+</tr>
+</tbody></table>
+<hr>
+<p><em>This value chain is the operational core of Solaris Panama. Each step maps to a CRM module, ensuring consistency, quality, and customer satisfaction across every project.</em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>step 05 contract — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#00BCD422;color:#00BCD4;border:1px solid #00BCD444;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">מדריך CRM</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>step 05 contract</h1>
+<p class="subtitle">סולאריס פנמה — מדריך CRM</p>
+</div></div>
+<div class="content"><h1>שלב 05 — חוזה</h1>
+<blockquote>
+<p><strong>מדריך Solaris CRM</strong> | שוק פנמה | שלב 5 מתוך 10</p>
+</blockquote>
+<hr>
+<h2>סקירה כללית</h2>
+<p>שלב החוזה ממיר הצעת מחיר מאושרת להסכם מחייב מבחינה משפטית. שלב זה עוסק בהכנת חוזה ה-EPC, הסבר אבני דרך התשלום ללקוח, גביית התשלום הראשון, והבטחה שכל הדרישות החוקיות תחת החוק הפנמי מולאו.</p>
+<p>חוזה חתום ותשלום ראשוני מאשרים את מחויבות הלקוח ומפעילים את תהליך הרישוי ורכש הציוד. אל תתחילו בשום עבודה — כולל בקשות היתר — ללא חוזה חתום ותשלום ראשון שהתקבל.</p>
+<hr>
+<h2>סוגי חוזים</h2>
+<h3>חוזה EPC (הנדסה, רכש, בנייה)</h3>
+<ul>
+<li>חוזה סטנדרטי ללקוחות מגורים ומסחריים הרוכשים את המערכת ישירות</li>
+<li>הלקוח משלם 40% מראש, 40% עם אספקת הציוד, 20% עם הפעלה</li>
+<li>Solaris הבעלים של הפרויקט עד לאישור ההפעלה הסופי</li>
+</ul>
+<h3>חוזה שירות O&amp;M (תפעול ותחזוקה)</h3>
+<ul>
+<li>תוספת אופציונלית שנחתמת בו-זמנית עם חוזה ה-EPC</li>
+<li>הסכם שירות תחזוקה שנתי או רב-שנתי</li>
+<li>כולל מעקב, ניקוי מתוזמן ו-SLA מענה חירום</li>
+</ul>
+<hr>
+<h2>אבני דרך תשלום</h2>
+<table>
+<thead>
+<tr>
+<th>אבן דרך</th>
+<th>אחוז</th>
+<th>גורם מפעיל</th>
+<th>תזמון משוער</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>תשלום 1 — מקדמה</strong></td>
+<td>40%</td>
+<td>חתימת חוזה</td>
+<td>יום 0</td>
+</tr>
+<tr>
+<td><strong>תשלום 2 — אספקת ציוד</strong></td>
+<td>40%</td>
+<td>פאנלים/ממיר באתר</td>
+<td>שבוע 4–8</td>
+</tr>
+<tr>
+<td><strong>תשלום 3 — הפעלה</strong></td>
+<td>20%</td>
+<td>מערכת מופעלת + עברה בדיקה</td>
+<td>שבוע 10–16</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>התשלום חייב להתקבל לפני שפעילות אבן הדרך מתחילה (תשלום 1 לפני היתרים, תשלום 2 לפני התקנה).</p>
+</blockquote>
+<hr>
+<h2>אמצעי תשלום מקובלים</h2>
+<ul>
+<li>העברה בנקאית (ACH) לחשבון Solaris Panama — מועדף</li>
+<li>המחאה (לחשבונות עסקיים בלבד)</li>
+<li>Zelle / העברה בנקאית (ללקוחות עם חשבונות אמריקאים)</li>
+<li>כרטיס אשראי: מקובל עם עמלת עיבוד של 3.5% (Visa/Mastercard)</li>
+<li>מזומן: מקובל עד $500 בלבד (עמידה ב-AML)</li>
+</ul>
+<blockquote>
+<p>הוציאו תמיד קבלה רשמית (factura) לכל תשלום. נדרש לעמידה במס פנמה.</p>
+</blockquote>
+<hr>
+<h2>דרישות חוקיות (פנמה)</h2>
+<ul>
+<li>החוזה חייב להיות <strong>בספרדית</strong> (או דו-לשוני ספרדית/אנגלית)</li>
+<li>שני הצדדים חייבים לחתום בפני עד, או להשתמש בפלטפורמת חתימה אלקטרונית (למשל, DocuSign, Adobe Sign — שניהם תקפים בפנמה לפי Ley 51 de 2008)</li>
+<li>לחוזים מעל $10,000: אישור נוטריוני מומלץ (לא נדרש חוקית אבל מגן על שני הצדדים)</li>
+<li>לקוחות תאגידיים: נדרש Poder de Representación (ייפוי כוח) או החלטת חברה המרשה את החותם</li>
+<li>תנאי האחריות חייבים לעמוד ב-Ley 45 de 2007 של פנמה (חוק הגנת הצרכן)</li>
+<li>מדיניות ביטול חייבת להיות מצוינת בבירור (ראו למטה)</li>
+</ul>
+<hr>
+<h2>מדיניות ביטול</h2>
+<table>
+<thead>
+<tr>
+<th>שלב</th>
+<th>דמי ביטול</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>לפני הגשת היתרים</td>
+<td>חילוט 10% מהמקדמה (עלויות אדמיניסטרטיביות)</td>
+</tr>
+<tr>
+<td>לאחר הגשת היתרים, לפני הזמנת ציוד</td>
+<td>חילוט 25% מהמקדמה</td>
+</tr>
+<tr>
+<td>לאחר הזמנת ציוד</td>
+<td>חילוט 50% מהמקדמה (עלויות ציוד שאינן ניתנות להחזר)</td>
+</tr>
+<tr>
+<td>לאחר תחילת התקנה</td>
+<td>ללא החזר מקדמה; הלקוח אחראי לעבודה שהושלמה</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>הסבירו תמיד את מדיניות הביטול בעל פה לפני החתימה. לקוחות מופתעים הופכים למחלוקות.</p>
+</blockquote>
+<hr>
+<h2>רשימת משימות</h2>
+<ul>
+<li><input disabled="" type="checkbox"> הצעת מחיר התקבלה על ידי הלקוח (אישור בעל פה או בכתב ב-CRM)</li>
+<li><input disabled="" type="checkbox"> תבנית חוזה נבחרה: EPC מגורים / EPC מסחרי</li>
+<li><input disabled="" type="checkbox"> חוזה מולא בפרטי לקוח נכונים: שם חוקי מלא, cédula/RUC, כתובת</li>
+<li><input disabled="" type="checkbox"> כתובת נכס ותיאור חוקי אומתו</li>
+<li><input disabled="" type="checkbox"> מפרטי מערכת מהצעת מחיר שהתקבלה הוכנסו לחוזה</li>
+<li><input disabled="" type="checkbox"> לוח תשלומים וסכומים ב-USD צוינו</li>
+<li><input disabled="" type="checkbox"> תנאי אחריות כלולים: 10 שנות עבודה, 12 שנות אחריות מוצר פאנל, 25 שנות אחריות תפוקת כוח, אחריות ממיר לפי יצרן</li>
+<li><input disabled="" type="checkbox"> סעיף מדיניות ביטול כלול וברור</li>
+<li><input disabled="" type="checkbox"> חוק שלטון: פנמה מצוין</li>
+<li><input disabled="" type="checkbox"> שיטת יישוב סכסוכים מצוינת (גישור ראשון, ואחר כך בתי משפט פנמיים)</li>
+<li><input disabled="" type="checkbox"> חוזה נשלח ללקוח ב-דוא&quot;ל + WhatsApp לעיון</li>
+<li><input disabled="" type="checkbox"> ניתן ללקוח מינימום 24 שעות לעיון לפני החתימה (נדרש לפי חוק הגנת הצרכן)</li>
+<li><input disabled="" type="checkbox"> שני הצדדים חתמו (חתימה אלקטרונית מקובלת)</li>
+<li><input disabled="" type="checkbox"> עותק חתום הועלה ל-CRM תחת רשומת הליד</li>
+<li><input disabled="" type="checkbox"> תשלום ראשון (40%) התקבל ואושר</li>
+<li><input disabled="" type="checkbox"> קבלת תשלום הוצאה (factura)</li>
+<li><input disabled="" type="checkbox"> שלב CRM הועבר ל-&quot;חוזה חתום&quot;</li>
+<li><input disabled="" type="checkbox"> תהליך בקשת היתר הופעל (ראו שלב 06)</li>
+</ul>
+<hr>
+<h2>שדות CRM למילוי</h2>
+<table>
+<thead>
+<tr>
+<th>שדה</th>
+<th>נדרש</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>contract_status</code></td>
+<td>כן</td>
+<td>טיוטה / נשלח / חתום / בוטל</td>
+</tr>
+<tr>
+<td><code>contract_signed_date</code></td>
+<td>כן</td>
+<td>תאריך חתימה</td>
+</tr>
+<tr>
+<td><code>contract_type</code></td>
+<td>כן</td>
+<td>EPC מגורים / EPC מסחרי</td>
+</tr>
+<tr>
+<td><code>customer_legal_name</code></td>
+<td>כן</td>
+<td>שם חוקי מדויק מ-cédula/RUC</td>
+</tr>
+<tr>
+<td><code>customer_cedula_ruc</code></td>
+<td>כן</td>
+<td>תעודת זהות לאומית פנמית או מזהה מס</td>
+</tr>
+<tr>
+<td><code>total_contract_value_usd</code></td>
+<td>כן</td>
+<td>מחיר מערכת מלא</td>
+</tr>
+<tr>
+<td><code>payment_1_amount</code></td>
+<td>כן</td>
+<td>40% מהסכום הכולל</td>
+</tr>
+<tr>
+<td><code>payment_1_received_date</code></td>
+<td>כן</td>
+<td>תאריך אישור תשלום ראשון</td>
+</tr>
+<tr>
+<td><code>payment_2_amount</code></td>
+<td>כן</td>
+<td>40% מהסכום הכולל</td>
+</tr>
+<tr>
+<td><code>payment_3_amount</code></td>
+<td>כן</td>
+<td>20% מהסכום הכולל</td>
+</tr>
+<tr>
+<td><code>o_m_contract_signed</code></td>
+<td>לא</td>
+<td>כן / לא</td>
+</tr>
+<tr>
+<td><code>contract_document_url</code></td>
+<td>כן</td>
+<td>קישור ל-PDF חתום באחסון CRM</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>טעויות נפוצות</h2>
+<ol>
+<li><p><strong>התחלת בקשות היתר לפני קבלת תשלום 1.</strong> עמלות בקשת ASEP וזמן הכנת מסמכים הם עלויות אמיתיות. לעולם אל תתחילו ללא המקדמה.</p>
+</li>
+<li><p><strong>שימוש בתבנית חוזה מיושנת.</strong> הסביבה המשפטית בפנמה משתנה. ודאו שתבנית החוזה נבדקת על ידי יועץ משפטי מדי שנה. בדקו את תאריך הגרסה בתבנית לפני השימוש.</p>
+</li>
+<li><p><strong>אי-איסוף cédula או RUC של הלקוח.</strong> זה נדרש חוקית בחוזה ובבקשת היתר ASEP. אם הלקוח לא מספק אותו בחתימה, תהליך ההיתר יהיה חסום.</p>
+</li>
+<li><p><strong>חתימה עם מי שאין לו סמכות.</strong> לפרויקטים מסחריים, אמתו תמיד את סמכות החותם. חוזה חתום על ידי עובד לא מורשה אינו ניתן לאכיפה.</p>
+</li>
+<li><p><strong>אי-הסבר לוח התשלומים בבירור.</strong> לקוחות לעיתים מצפים לתזמוני תשלום שונים. עברו על כל אבן דרך במפורש: &quot;תשלום 2 מגיע כשפאנלים וממיר מגיעים לאתר — אשלח לכם תמונה וקישור תשלום באותו יום.&quot;</p>
+</li>
+</ol>
+<hr>
+<h2>טיפים</h2>
+<ul>
+<li><strong>השתמשו בחתימות אלקטרוניות.</strong> DocuSign ו-Adobe Sign מהירים יותר, יוצרים שבילי ביקורת, ותקפים משפטית בפנמה. לקוחות בערים אחרות (דוד, צ&#39;יטרה, קולון) לא צריכים לבוא למשרד שלכם.</li>
+<li><strong>תזמנו &quot;שיחת עיון חוזה&quot;.</strong> הציעו לעבור עם הלקוח על החוזה ב-WhatsApp וידאו לפני שהוא חותם. זה מפחית בקשות תיקון ובונה ביטחון.</li>
+<li><strong>הציעו אפשרויות מימון.</strong> לBanco General, BAC Credomatic ו-Caja de Ahorros יש תוכניות מימון סולארי בפנמה. אם לקוח מהסס לגבי מקדמת 40%, חיבורו לשותף בנקאי יכול להציל את העסקה.</li>
+<li><strong>הכינו את ה-factura (חשבונית) מראש.</strong> חוק פנמה דורש חשבוניות מפורטות. הכינו אותה לפני פגישת החתימה כדי שהתשלום יוכל להיגבות מיד.</li>
+<li><strong>שלחו ללקוח עותק של כל אבני הדרך המרכזיות.</strong> לאחר החתימה, שלחו הודעת &quot;ברוכים הבאים למשפחת Solaris&quot; המסכמת את הצעדים הבאים ולוח הזמנים הצפוי. מגדיר ציפיות מקצועיות.</li>
+</ul>
+<hr>
+<h2>הצעד הבא</h2>
+<p>עם חוזה חתום ותשלום ראשון שהתקבל, יזמו:</p>
+<p><strong><a href="./step-06-permitting.md">שלב 06 — רישוי ←</a></strong></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

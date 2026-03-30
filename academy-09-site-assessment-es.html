@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Módulo 3.1 — Evaluación del Sitio — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academia</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Módulo 3.1 — Evaluación del Sitio</h1>
+<p class="subtitle">Solaris Panamá — Academia</p>
+</div>
+</div>
+<div class="content">
+<h1>Módulo 3.1 — Evaluación del Sitio</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Módulo 3: Operaciones Técnicas</p>
+</blockquote>
+<hr>
+<h2>Descripción General</h2>
+<p>Una evaluación del sitio minuciosa previene sorpresas costosas durante la instalación. En el clima panameño, factores adicionales — humedad, viento, normas de construcción tropical — requieren atención específica que la capacitación genérica suele pasar por alto.</p>
+<p><strong>Cuándo realizarla:</strong> Antes de presentar una propuesta. Nunca presentes una propuesta sin visitar el sitio.</p>
+<p><strong>Tiempo requerido:</strong> 45–90 minutos para residencial, 2–4 horas para comercial.</p>
+<hr>
+<h2>Preparación Previa a la Visita</h2>
+<p>Antes de llegar al sitio:</p>
+<ul>
+<li><input disabled="" type="checkbox"> Revisar la dirección del cliente en Google Earth/Maps — verificar tamaño y orientación del techo</li>
+<li><input disabled="" type="checkbox"> Anotar obstrucciones cercanas (árboles, edificios) visibles en la vista satelital</li>
+<li><input disabled="" type="checkbox"> Revisar PVGIS para el recurso solar aproximado en esa ubicación</li>
+<li><input disabled="" type="checkbox"> Confirmar acceso (códigos de portón, hora de la cita, persona de contacto)</li>
+<li><input disabled="" type="checkbox"> Preparar herramientas: cinta métrica, app de brújula, clinómetro/inclinómetro, cámara, tablero de apuntes</li>
+</ul>
+<p><strong>Herramientas para la evaluación del sitio:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Herramienta</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Smartphone (Google Maps + brújula)</td>
+<td>Orientación del techo</td>
+</tr>
+<tr>
+<td>App SunSurveyor o Solargis</td>
+<td>Análisis de sombras con superposición AR</td>
+</tr>
+<tr>
+<td>Cinta métrica (50m)</td>
+<td>Dimensiones del techo</td>
+</tr>
+<tr>
+<td>Inclinómetro o app</td>
+<td>Medición de la inclinación del techo</td>
+</tr>
+<tr>
+<td>Cámara (alta resolución)</td>
+<td>Documentación</td>
+</tr>
+<tr>
+<td>Probador de voltaje / pinza amperimétrica</td>
+<td>Evaluación del tablero eléctrico</td>
+</tr>
+<tr>
+<td>Tablero de apuntes con formulario de evaluación</td>
+<td>Recolección sistemática de datos</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Evaluación del Techo</h2>
+<h3>Paso 1: Orientación</h3>
+<p>Medir el azimut del techo (dirección en que los paneles quedarán orientados):</p>
+<ul>
+<li><strong>Orientado al sur</strong> (180°): óptimo para Panamá — máxima producción anual</li>
+<li><strong>Este u Oeste</strong> (90° o 270°): aproximadamente 15–20% menos producción que al sur</li>
+<li><strong>Orientado al norte</strong> (0°): evitar — salida significativamente reducida</li>
+<li>Para Panamá, cerca del ecuador, el <strong>sur</strong> es la prioridad; este/oeste es aceptable si el área sur es insuficiente</li>
+</ul>
+<h3>Paso 2: Inclinación del Techo</h3>
+<table>
+<thead>
+<tr>
+<th>Inclinación del Techo</th>
+<th>Descripción</th>
+<th>Rendimiento Solar</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0–5°</td>
+<td>Plano</td>
+<td>Agregar estructura de inclinación para 5–10°</td>
+</tr>
+<tr>
+<td>5–15°</td>
+<td>Inclinación baja</td>
+<td>Bueno para Panamá, autolimpiante con la lluvia</td>
+</tr>
+<tr>
+<td>15–30°</td>
+<td>Inclinación media</td>
+<td>Rango óptimo</td>
+</tr>
+<tr>
+<td>&gt;35°</td>
+<td>Empinado</td>
+<td>Menor rendimiento, riesgos de seguridad para instaladores</td>
+</tr>
+</tbody></table>
+<h3>Paso 3: Área Disponible</h3>
+<p>Medir el área útil del techo:</p>
+<ul>
+<li>Excluir áreas dentro de <strong>50 cm de los bordes del techo</strong> (levantamiento por viento, seguridad)</li>
+<li>Excluir áreas con sombra &gt;20% de las horas pico</li>
+<li>Evitar áreas sobre tragaluces, unidades de A/C, ventilaciones</li>
+<li>Registrar las distancias mínimas requeridas por códigos locales de incendio/construcción (típicamente sendero de acceso de 0.9m)</li>
+</ul>
+<h3>Paso 4: Material y Condición del Techo</h3>
+<table>
+<thead>
+<tr>
+<th>Material</th>
+<th>Calificación</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Concreto/teja</td>
+<td>Excelente</td>
+<td>Resistente y duradero; usar ganchos para teja de barro</td>
+</tr>
+<tr>
+<td>Lámina de zinc/metal (Techo de Zinc)</td>
+<td>Bueno</td>
+<td>El más común en Panamá; verificar condición de los fijadores</td>
+</tr>
+<tr>
+<td>Metal corrugado (Plycem/Fibraforte)</td>
+<td>Bueno</td>
+<td>Revisar fragilidad, grietas por antigüedad</td>
+</tr>
+<tr>
+<td>Teja de barro (Teja)</td>
+<td>Bueno</td>
+<td>Usar ganchos específicos para teja, evitar grietas</td>
+</tr>
+<tr>
+<td>Cemento asbesto</td>
+<td>NO INSTALAR</td>
+<td>Peligroso; requiere remoción por personal certificado</td>
+</tr>
+<tr>
+<td>Membrana/EPDM</td>
+<td>Aceptable</td>
+<td>Solo montaje con lastre o soportes especializados</td>
+</tr>
+<tr>
+<td>Tejas de madera</td>
+<td>Precaución</td>
+<td>Revisar cuidadosamente la integridad estructural</td>
+</tr>
+</tbody></table>
+<p><strong>Señales de alerta — detener y consultar antes de continuar:</strong></p>
+<ul>
+<li>Óxido visible en techo metálico</li>
+<li>Tejas agrietadas o sueltas (&gt;5% del área)</li>
+<li>Manchas de agua/podredumbre visibles en las vigas (si es accesible)</li>
+<li>Techo con más de 25 años de antigüedad sin inspección reciente</li>
+</ul>
+<h3>Paso 5: Capacidad Estructural</h3>
+<p>Los techos residenciales estándar en Panamá soportan una carga adicional de:</p>
+<ul>
+<li><strong>Estructura de lámina metálica:</strong> verificar espaciado y calibre de correas</li>
+<li><strong>Losa de concreto:</strong> típicamente 150–200 kg/m² de capacidad — los paneles solares agregan ~25–30 kg/m²</li>
+<li><strong>Estructura de madera:</strong> confirmar tamaño y espaciado de las vigas; construcciones antiguas pueden necesitar refuerzo</li>
+</ul>
+<blockquote>
+<p><strong>Nota específica para Panamá:</strong> Muchas viviendas en el interior de Panamá tienen techos tradicionales de madera o acero liviano diseñados según normas locales que pueden no cumplir con los requisitos de carga. En caso de duda, exigir una evaluación estructural de un ingeniero antes de proceder.</p>
+</blockquote>
+<hr>
+<h2>Análisis de Sombras</h2>
+<h3>Tipos de Fuentes de Sombra</h3>
+<table>
+<thead>
+<tr>
+<th>Fuente</th>
+<th>Gravedad</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Árboles cercanos</td>
+<td>Alta</td>
+<td>Podar, reubicar paneles, o usar optimizadores</td>
+</tr>
+<tr>
+<td>Edificios adyacentes</td>
+<td>Alta</td>
+<td>Verificar proyección de sombra en solsticio de invierno</td>
+</tr>
+<tr>
+<td>Elementos del techo (ventilaciones, A/C)</td>
+<td>Media</td>
+<td>Redistribuir el diseño de paneles</td>
+</tr>
+<tr>
+<td>Antenas satelitales / antenas</td>
+<td>Baja</td>
+<td>Reubicar la antena</td>
+</tr>
+<tr>
+<td>Polvo / suciedad</td>
+<td>Baja</td>
+<td>Programa regular de limpieza</td>
+</tr>
+</tbody></table>
+<h3>Método de Análisis de Sombras</h3>
+<ol>
+<li>Usar la <strong>app SunSurveyor</strong> (iOS/Android) — apuntar a la obstrucción, la app muestra la trayectoria solar y las horas de sombra</li>
+<li>Evaluar en el <strong>peor caso</strong>: 21 de diciembre (mediodía solar, sol más bajo)</li>
+<li><strong>10% de sombra</strong> durante horas pico = ~5–10% de pérdida de producción anual</li>
+<li><strong>&gt;30% de sombra</strong>: rediseñar el diseño o usar microinversores/optimizadores</li>
+</ol>
+<hr>
+<h2>Evaluación Eléctrica</h2>
+<h3>Tablero Principal (Tablero Principal)</h3>
+<p>Verificar y documentar:</p>
+<ul>
+<li><input disabled="" type="checkbox"> Marca y capacidad del tablero (ej., Siemens, Square D, 100A, 200A, 400A)</li>
+<li><input disabled="" type="checkbox"> Espacios disponibles para el circuito solar</li>
+<li><input disabled="" type="checkbox"> Monofásico (120/240V) o trifásico (120/208V o 240/415V)</li>
+<li><input disabled="" type="checkbox"> Distancia desde la ubicación propuesta del inversor hasta el tablero principal</li>
+<li><input disabled="" type="checkbox"> Antigüedad y condición del cableado (cableado de aluminio en viviendas antiguas = preocupación)</li>
+</ul>
+<p><strong>Requisitos mínimos para la conexión solar:</strong></p>
+<ul>
+<li>Servicio mínimo de 100A para residencial (200A preferible)</li>
+<li>Al menos 2 espacios de breaker monopolar disponibles (o 1 bipolar)</li>
+<li>Verificación de capacidad del tablero: la suma de todos los breakers no debe superar el 120% de la calificación del breaker principal al agregar el breaker solar (la regla NEC del 120% aplica en Panamá)</li>
+</ul>
+<h3>Ubicación del Medidor</h3>
+<ul>
+<li>Anotar ubicación y accesibilidad del medidor de ENSA/Naturgy</li>
+<li>El medidor bidireccional se instalará aquí tras la aprobación de ASEP</li>
+<li>Confirmar que el medidor está en el límite de la propiedad del cliente (no dentro de un recinto cerrado)</li>
+</ul>
+<h3>Problemas con el Cableado Existente</h3>
+<table>
+<thead>
+<tr>
+<th>Problema</th>
+<th>Acción</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cableado antiguo de aluminio</td>
+<td>Informar al cliente — posible peligro, puede necesitar remediación</td>
+</tr>
+<tr>
+<td>Sin puesta a tierra</td>
+<td>Documentar; agregar varilla de tierra como parte de la instalación solar</td>
+</tr>
+<tr>
+<td>Circuitos sobrecargados</td>
+<td>Aconsejar al cliente que lo solucione por separado antes del solar</td>
+</tr>
+<tr>
+<td>Tableros no conformes</td>
+<td>Señalar — puede requerir actualización eléctrica antes de que ASEP apruebe</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Evaluación Ambiental</h2>
+<h3>Humedad y Corrosión</h3>
+<p>La humedad de Panamá (80–95% HR) acelera:</p>
+<ul>
+<li>Corrosión de conectores metálicos</li>
+<li>Degradación de la cubierta del cable</li>
+<li>Ingreso de humedad al inversor</li>
+</ul>
+<p><strong>Lista de verificación de mitigación:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> Inversor con certificación IP65+; IP67+ para instalaciones exteriores</li>
+<li><input disabled="" type="checkbox"> Conectores MC4 IP68 con alivio de tensión</li>
+<li><input disabled="" type="checkbox"> Conductos sellados con desagüe apropiado</li>
+<li><input disabled="" type="checkbox"> Inversor montado en ubicación sombreada y ventilada (no en pared orientada al oeste bajo el sol de la tarde)</li>
+</ul>
+<h3>Exposición al Viento</h3>
+<table>
+<thead>
+<tr>
+<th>Ubicación</th>
+<th>Diseño de Viento</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Interior protegido</td>
+<td>Estándar (90 km/h)</td>
+</tr>
+<tr>
+<td>Ladera abierta / cresta</td>
+<td>Reforzado (110–130 km/h)</td>
+</tr>
+<tr>
+<td>Costa (Pacífico)</td>
+<td>Reforzado (120–140 km/h)</td>
+</tr>
+<tr>
+<td>Costa Caribe</td>
+<td>Zona de huracanes (150+ km/h en eventos)</td>
+</tr>
+</tbody></table>
+<h3>Temperatura y Ventilación</h3>
+<ul>
+<li>Los inversores operan mejor con temperatura ambiente &lt;45°C</li>
+<li>En Panamá, la luz solar directa sobre la pared del inversor puede alcanzar 55–65°C</li>
+<li>Siempre montar el inversor en sombra, con al menos 30 cm de espacio libre en todos los lados</li>
+</ul>
+<hr>
+<h2>Resumen de la Lista de Verificación de Evaluación del Sitio</h2>
+<h3>Techo</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Orientación medida</li>
+<li><input disabled="" type="checkbox"> Inclinación medida</li>
+<li><input disabled="" type="checkbox"> Área útil calculada</li>
+<li><input disabled="" type="checkbox"> Material y condición evaluados</li>
+<li><input disabled="" type="checkbox"> Preocupaciones estructurales anotadas</li>
+<li><input disabled="" type="checkbox"> Fotos tomadas (todos los ángulos)</li>
+</ul>
+<h3>Sombras</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Análisis de sombras completado (app o manual)</li>
+<li><input disabled="" type="checkbox"> Fuentes de sombra identificadas y mapeadas</li>
+<li><input disabled="" type="checkbox"> Decisión: ¿se necesita string estándar u optimizador/microinversor?</li>
+</ul>
+<h3>Eléctrico</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Amperaje y marca del tablero principal anotados</li>
+<li><input disabled="" type="checkbox"> Fase (mono/trifásica) confirmada</li>
+<li><input disabled="" type="checkbox"> ¿Espacios de breaker disponibles?</li>
+<li><input disabled="" type="checkbox"> Distancia del tablero a la ubicación del inversor medida</li>
+<li><input disabled="" type="checkbox"> Ubicación del medidor confirmada</li>
+</ul>
+<h3>Ambiente</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Humedad / exposición costera anotadas</li>
+<li><input disabled="" type="checkbox"> Nivel de exposición al viento anotado</li>
+<li><input disabled="" type="checkbox"> Ubicación de montaje del inversor identificada (sombreada, ventilada)</li>
+</ul>
+<hr>
+<h2>Errores Comunes en la Evaluación</h2>
+<ul>
+<li><strong>No medir el techo</strong> — estimar a partir de imágenes satelitales lleva a conteos de paneles incorrectos</li>
+<li><strong>Omitir sombras ocultas</strong> — un árbol que parece bajo en fotos satelitales puede proyectar sombra significativa</li>
+<li><strong>No verificar la integridad estructural</strong> — el colapso de un techo es una responsabilidad grave</li>
+<li><strong>Ignorar el tablero principal</strong> — tableros subdimensionados o sin espacio para breakers pueden agregar $500–$2,000 al costo del proyecto</li>
+<li><strong>Omitir la verificación de asbesto</strong> — techos más antiguos de zinc/fibrocemento en Panamá pueden contener asbesto; verificación obligatoria</li>
+</ul>
+<hr>
+<p><em>Siguiente: <a href="10-system-design.md">Módulo 3.2 — Diseño del Sistema</a></em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

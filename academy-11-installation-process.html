@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 3.3 — Installation Process — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academy</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Module 3.3 — Installation Process</h1>
+<p class="subtitle">Solaris Panama — Academy</p>
+</div>
+</div>
+<div class="content">
+<h1>Module 3.3 — Installation Process</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Module 3: Technical Operations</p>
+</blockquote>
+<hr>
+<h2>Overview</h2>
+<p>A professional installation protects the customer&#39;s investment, satisfies ASEP inspection requirements, and prevents warranty claims. Panama&#39;s tropical climate — high humidity, intense UV, afternoon storms, and wind — demands construction practices beyond generic solar training.</p>
+<p><strong>Typical installation time:</strong></p>
+<ul>
+<li>Residential 5–10 kWp: <strong>1–2 days</strong> (2-person team)</li>
+<li>Commercial 30–100 kWp: <strong>3–7 days</strong> (3–5 person team)</li>
+</ul>
+<hr>
+<h2>Pre-Installation Preparation</h2>
+<h3>1–2 Days Before</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Equipment delivered and checked against BOM (bill of materials)</li>
+<li><input disabled="" type="checkbox"> Verify panel count, inverter model, cable lengths</li>
+<li><input disabled="" type="checkbox"> All protection devices and connectors on hand</li>
+<li><input disabled="" type="checkbox"> Tools and safety equipment checked</li>
+<li><input disabled="" type="checkbox"> Customer notified of installation date and time</li>
+<li><input disabled="" type="checkbox"> ENSA/Naturgy notified if required (some districts require prior notice)</li>
+<li><input disabled="" type="checkbox"> Work permit posted on site (if municipal requirement applies)</li>
+</ul>
+<h3>Day-Of Equipment Check</h3>
+<pre><code>Panels:    [ ] Count correct  [ ] No visible damage  [ ] Same model/batch
+Inverter:  [ ] Correct model  [ ] No shipping damage
+Cables:    [ ] Correct gauge and length  [ ] Solar-rated (not standard NM cable)
+Connectors: [ ] MC4 IP68  [ ] Same brand as panel manufacturer (or compatible)
+Mounts:    [ ] All rail pieces  [ ] All clamps  [ ] All hardware
+Protection: [ ] Breakers  [ ] SPD  [ ] RCD  [ ] Enclosures
+</code></pre>
+<hr>
+<h2>Safety Requirements</h2>
+<h3>Personal Protective Equipment (PPE)</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Required For</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Hard hat</td>
+<td>All roof work</td>
+</tr>
+<tr>
+<td>Safety harness + lanyard (fall arrest)</td>
+<td>Roofs &gt;2m or pitch &gt;15°</td>
+</tr>
+<tr>
+<td>Non-slip boots</td>
+<td>All roof work</td>
+</tr>
+<tr>
+<td>Safety glasses</td>
+<td>Drilling, cutting, crimping</td>
+</tr>
+<tr>
+<td>Insulated gloves</td>
+<td>Electrical connections</td>
+</tr>
+<tr>
+<td>High-vis vest</td>
+<td>When working near traffic</td>
+</tr>
+</tbody></table>
+<h3>Panama-Specific Safety Considerations</h3>
+<p><strong>Afternoon storms:</strong></p>
+<ul>
+<li>Check weather before starting work each day</li>
+<li>Panama rainy season (May–November): stop roof work if thunder heard within 30km</li>
+<li>Never connect electrical components in rain</li>
+</ul>
+<p><strong>Heat and dehydration:</strong></p>
+<ul>
+<li>Temperatures on zinc roofs can reach 65–70°C in midday sun</li>
+<li>Schedule roof work in early morning (7–11am) during dry season</li>
+<li>Mandatory water breaks every 45 minutes</li>
+</ul>
+<p><strong>Electrical safety:</strong></p>
+<ul>
+<li>Panels are live in daylight — treat all DC cables as energized</li>
+<li>Cover panels with opaque tarps when making live-circuit connections</li>
+<li>Use insulated tools for all DC work</li>
+<li>Two-person rule: never work alone on live circuits</li>
+</ul>
+<hr>
+<h2>Phase 1: Mounting Structure</h2>
+<h3>Step 1: Layout Marking</h3>
+<ul>
+<li>Transfer panel layout from design drawing to roof</li>
+<li>Mark rafter/purlin positions (use stud finder or tap-test for metal roofs)</li>
+<li>Mark anchor points ensuring fasteners hit structural members, not just sheathing</li>
+</ul>
+<h3>Step 2: Install Roof Anchors</h3>
+<p><strong>Metal sheet (zinc) roof:</strong></p>
+<ol>
+<li>Drill pilot hole (same size as fastener root diameter)</li>
+<li>Apply butyl rubber sealant to underside of mount</li>
+<li>Install L-foot or hook with self-drilling hex-head stainless screw</li>
+<li>Apply sealant over fastener head</li>
+<li>Test: tug test — anchor should not move</li>
+</ol>
+<p><strong>Concrete/flat roof:</strong></p>
+<ol>
+<li>Mark and drill anchor holes</li>
+<li>Insert expansion anchors (M8 or M10 stainless)</li>
+<li>Apply waterproof membrane patch if penetrating existing membrane</li>
+</ol>
+<p><strong>Clay tile roof:</strong></p>
+<ol>
+<li>Carefully remove tiles at anchor points (store for reinstallation)</li>
+<li>Install tile hooks through exposed battens</li>
+<li>Reinstall tiles around hooks</li>
+<li>Seal around hooks with compatible roofing sealant</li>
+</ol>
+<h3>Step 3: Install Rails</h3>
+<ol>
+<li>Connect rails to L-feet/hooks using T-bolts and channel nuts</li>
+<li>Use rail splices at joins; ensure splice gaps for thermal expansion</li>
+<li>Align rails using string line — critical for panel alignment</li>
+<li>Torque all bolts to manufacturer specs (typically 10–14 Nm)</li>
+</ol>
+<p><strong>Panama tip:</strong> Use <strong>anodized aluminum rails</strong> (6063-T5 or better). Bare aluminum can pit in Panama&#39;s humidity + industrial atmosphere near the canal.</p>
+<h3>Step 4: Ground Bonding</h3>
+<ul>
+<li>Install grounding lug on each rail section</li>
+<li>Bond all rail sections with 6 mm² bare copper bonding wire</li>
+<li>Run bonding wire to ground rod (or connect to building ground system)</li>
+</ul>
+<hr>
+<h2>Phase 2: Panel Installation</h2>
+<h3>Step 1: Lift Panels to Roof</h3>
+<ul>
+<li>Use rope and panel cradle for roofs &gt;3m; never carry panels up a ladder unsupported</li>
+<li>At least two people for panels &gt;1.8m length</li>
+<li>Do not step on panels</li>
+</ul>
+<h3>Step 2: Install Panels on Rails</h3>
+<ol>
+<li>Slide mid-clamp T-bolts into rail channel</li>
+<li>Position first panel; use end clamps at far end</li>
+<li>Use mid-clamps between adjacent panels</li>
+<li>Leave thermal expansion gap: <strong>minimum 3mm between panels</strong></li>
+<li>Torque mid-clamps and end-clamps to spec (typically 15–20 Nm)</li>
+<li>Verify all panels are flush and aligned</li>
+</ol>
+<h3>Step 3: MC4 Connector Connections</h3>
+<ol>
+<li>Route positive (red) and negative (black) cables in organized runs</li>
+<li>Use cable ties to secure cables to rails every 30 cm — prevents wind vibration damage</li>
+<li>Crimp MC4 contacts using proper MC4 crimping tool (not pliers)</li>
+<li>Connect panels in series (positive of one to negative of next)</li>
+<li>Cap any unused MC4 connectors with MC4 caps — NEVER leave connectors open</li>
+<li>Label string positive and negative at each end</li>
+</ol>
+<p><strong>Critical rule:</strong> Never connect DC strings to inverter until ALL connections are complete and verified.</p>
+<hr>
+<h2>Phase 3: Inverter &amp; Electrical</h2>
+<h3>Step 1: Mount Inverter</h3>
+<ul>
+<li>Choose a shaded, well-ventilated wall — ideally north-facing or under roof overhang</li>
+<li>Clear space: 30 cm top and bottom, 15 cm sides (per manufacturer)</li>
+<li>Avoid mounting where direct sunlight will heat the enclosure</li>
+<li>Height: 1.0–1.8m from ground (comfortable for service access)</li>
+<li>Mount with stainless lag bolts into masonry or wood frame</li>
+</ul>
+<h3>Step 2: DC Wiring from Roof to Inverter</h3>
+<ol>
+<li>Route DC cables in UV-resistant PVC or metal conduit</li>
+<li>At roof penetrations: use watertight conduit fittings; seal with expandable foam + silicone</li>
+<li>Label each conduit: &quot;SOLAR DC — LIVE IN DAYLIGHT&quot;</li>
+<li>At inverter: install DC isolator/disconnect switch before inverter input terminals</li>
+<li>Connect strings: verify polarity with multimeter before inserting MC4</li>
+</ol>
+<p><strong>Polarity check:</strong></p>
+<pre><code>Expected DC voltage = Panel Voc × Number of panels in series × temperature correction
+Measure with multimeter: should match within ±5%
+Positive terminal = more positive voltage (red probe = + lead)
+</code></pre>
+<h3>Step 3: Protection Devices</h3>
+<p>Install per SLD:</p>
+<ol>
+<li>DC protection box: fuses per string, DC main switch, DC SPD</li>
+<li>AC protection box: AC breaker, AC SPD, RCD (30mA)</li>
+<li>Label all devices with ratings and circuit IDs</li>
+</ol>
+<h3>Step 4: AC Connection to Main Panel</h3>
+<ol>
+<li>Install dedicated solar AC circuit breaker in main panel</li>
+<li>Run AC cable in conduit from inverter to main panel</li>
+<li>Connect: inverter AC output → AC protection → main panel solar breaker</li>
+<li>Verify breaker is OFF before connecting</li>
+</ol>
+<h3>Step 5: Grounding System</h3>
+<ol>
+<li>Drive ground rod (minimum 1.5m copper-clad, 16mm diameter) at least 1m from building</li>
+<li>Connect ground rod with 6 mm² bare copper to grounding busbar in main panel</li>
+<li>Bond inverter chassis, mounting rails, AC panel enclosure to ground busbar</li>
+<li>Verify continuity: &lt;1 ohm from panel frame to ground rod</li>
+</ol>
+<hr>
+<h2>Phase 4: Quality Checks (Pre-Commissioning)</h2>
+<p>Before energizing, verify:</p>
+<ul>
+<li><input disabled="" type="checkbox"> All MC4 connectors fully seated (click heard, cannot pull apart by hand)</li>
+<li><input disabled="" type="checkbox"> No exposed conductors anywhere</li>
+<li><input disabled="" type="checkbox"> All conduit entries sealed</li>
+<li><input disabled="" type="checkbox"> Grounding continuity measured: &lt;1 ohm</li>
+<li><input disabled="" type="checkbox"> DC string voltage measured and correct</li>
+<li><input disabled="" type="checkbox"> DC string polarity correct at inverter input</li>
+<li><input disabled="" type="checkbox"> All breakers and switches in OFF position</li>
+<li><input disabled="" type="checkbox"> Roof clear of tools and debris</li>
+<li><input disabled="" type="checkbox"> Inverter mounting secure</li>
+</ul>
+<hr>
+<h2>Panama Humidity &amp; Weatherproofing Checklist</h2>
+<ul>
+<li><input disabled="" type="checkbox"> All roof penetrations sealed with silicone rated for tropical use (neutral cure)</li>
+<li><input disabled="" type="checkbox"> All outdoor electrical enclosures: IP65 minimum; outdoor-rated conduit fittings</li>
+<li><input disabled="" type="checkbox"> MC4 connectors fully mated; no partial connections</li>
+<li><input disabled="" type="checkbox"> Cable trays with weep holes at low points (prevent water pooling)</li>
+<li><input disabled="" type="checkbox"> Inverter: ventilation slots facing down or protected from rain ingress</li>
+<li><input disabled="" type="checkbox"> All dissimilar metals separated with anti-corrosion paste (e.g., zinc and aluminum contact)</li>
+</ul>
+<hr>
+<h2>Common Installation Mistakes</h2>
+<ul>
+<li><strong>Overtightening panel clamps</strong> — cracked panel frames void warranty; use torque wrench</li>
+<li><strong>Mixing MC4 brands</strong> — Amphenol + Stäubli = potential fire hazard; not MC4-compatible</li>
+<li><strong>Inadequate sealing</strong> — one rainy season and a bad roof penetration seal becomes a leak</li>
+<li><strong>Panels installed backward</strong> — positive/negative string wiring error; always confirm polarity</li>
+<li><strong>No panel labeling</strong> — makes future troubleshooting difficult; label each string clearly</li>
+<li><strong>Cutting corners on grounding</strong> — ASEP inspectors check; one missing bond = inspection failure</li>
+</ul>
+<hr>
+<p><em>Next: <a href="12-commissioning.md">Module 3.4 — Commissioning</a></em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

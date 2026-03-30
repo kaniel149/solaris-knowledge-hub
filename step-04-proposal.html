@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>step 04 proposal — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#00BCD422;color:#00BCD4;border:1px solid #00BCD444;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">CRM Guide</span>
+</div>
+<a href="index.html">&larr; Back to Index</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>step 04 proposal</h1>
+<p class="subtitle">Solaris Panama — CRM Guide</p>
+</div></div>
+<div class="content"><h1>Step 04 — Proposal</h1>
+<blockquote>
+<p><strong>Solaris CRM Guide</strong> | Panama Market | Step 4 of 10</p>
+</blockquote>
+<hr>
+<h2>Overview</h2>
+<p>The proposal is the moment where technical data from the site survey becomes a financial decision for the customer. A great proposal clearly shows: what system is being installed, how much it will produce, how much money it will save, how long payback takes, and what the customer gets for their investment.</p>
+<p>In Panama, customers are increasingly financially literate about solar. A sloppy proposal with rounded numbers or vague warranties will lose to a competitor. Precision and professionalism close deals.</p>
+<p><strong>Target:</strong> Proposal delivered within 48 hours of site survey completion.</p>
+<hr>
+<h2>System Sizing Process</h2>
+<h3>Step 1: Calculate Target System Size</h3>
+<ol>
+<li>Get total annual kWh consumption from electricity bill (last 12 months preferred, or 3 months × 4)</li>
+<li>Divide by Panama&#39;s average solar hours (4.5–5.0 peak sun hours/day, depending on location)</li>
+<li>Apply system losses factor (~0.80 for a well-designed system)</li>
+<li><strong>Formula:</strong> <code>System kWp = Annual kWh / (PSH × 365 × 0.80)</code></li>
+</ol>
+<p><strong>Example:</strong> 24,000 kWh/year ÷ (4.8 × 365 × 0.80) = <strong>17.1 kWp system</strong></p>
+<h3>Step 2: Check Roof Fit</h3>
+<ul>
+<li>Verify the calculated kWp fits within the net usable roof area from the site survey</li>
+<li>Standard 400W panel: ~2.0m² per panel</li>
+<li>17.1 kWp ÷ 0.4 kW = 43 panels × 2.0m² = <strong>86m² required</strong></li>
+<li>If roof is too small, size down and explain to customer the reduced offset percentage</li>
+</ul>
+<h3>Step 3: Equipment Selection</h3>
+<ul>
+<li>Select inverter brand and model (Solaris preferred: SolarEdge, Fronius, Sungrow)</li>
+<li>Select panel brand and model (Tier 1 only: JinkoSolar, Canadian Solar, LONGi)</li>
+<li>Determine racking system (flat roof: ballasted tilt frames; pitched: roof-mounted rails)</li>
+<li>Battery storage: include if customer has generator concerns or wants backup (add-on)</li>
+</ul>
+<hr>
+<h2>Panama Pricing Benchmarks (2026)</h2>
+<table>
+<thead>
+<tr>
+<th>System Size</th>
+<th>Typical Price Range</th>
+<th>Price per Watt</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3–5 kWp (small residential)</td>
+<td>$4,500 – $7,500</td>
+<td>$1.40 – $1.60/W</td>
+</tr>
+<tr>
+<td>6–10 kWp (mid residential)</td>
+<td>$8,000 – $14,000</td>
+<td>$1.30 – $1.50/W</td>
+</tr>
+<tr>
+<td>11–20 kWp (large residential)</td>
+<td>$14,000 – $26,000</td>
+<td>$1.25 – $1.45/W</td>
+</tr>
+<tr>
+<td>21–50 kWp (small commercial)</td>
+<td>$25,000 – $60,000</td>
+<td>$1.10 – $1.30/W</td>
+</tr>
+<tr>
+<td>51–100 kWp (commercial)</td>
+<td>$55,000 – $100,000</td>
+<td>$1.00 – $1.20/W</td>
+</tr>
+<tr>
+<td>100+ kWp (industrial)</td>
+<td>Negotiated</td>
+<td>$0.90 – $1.10/W</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>Note: Prices include equipment, installation, permits, and basic monitoring. Battery storage is quoted separately.</p>
+</blockquote>
+<hr>
+<h2>Financial Projections to Include</h2>
+<h3>Required Calculations</h3>
+<ol>
+<li><strong>Current annual electricity cost</strong> (from bill × 12)</li>
+<li><strong>Estimated annual solar production</strong> (kWp × PSH × 365 × 0.80)</li>
+<li><strong>Annual savings</strong> (kWh produced × current tariff rate)</li>
+<li><strong>Simple payback period</strong> (system cost ÷ annual savings)</li>
+<li><strong>25-year savings total</strong> (accounting for 3% annual electricity price escalation)</li>
+<li><strong>Net Present Value (NPV)</strong> at 8% discount rate</li>
+<li><strong>Internal Rate of Return (IRR)</strong></li>
+</ol>
+<h3>Panama Electricity Tariff Rates (Reference 2026)</h3>
+<ul>
+<li>ENSA residential: ~$0.14–0.18/kWh (Baja Tensión tariff)</li>
+<li>Naturgy residential: ~$0.15–0.19/kWh</li>
+<li>ENSA commercial: ~$0.12–0.16/kWh (MT tariff)</li>
+<li>Net metering credit rate: typically ~$0.07–0.10/kWh (review current ASEP resolution)</li>
+</ul>
+<blockquote>
+<p>Always verify current rates — they change. Use the customer&#39;s most recent bill.</p>
+</blockquote>
+<hr>
+<h2>Checklist</h2>
+<ul>
+<li><input disabled="" type="checkbox"> Annual kWh consumption calculated from bill(s)</li>
+<li><input disabled="" type="checkbox"> System size (kWp) calculated using site-specific PSH</li>
+<li><input disabled="" type="checkbox"> Panel count and roof fit verified</li>
+<li><input disabled="" type="checkbox"> Equipment selected: panels, inverter, racking, monitoring</li>
+<li><input disabled="" type="checkbox"> System price calculated (USD, inclusive of all costs)</li>
+<li><input disabled="" type="checkbox"> Financial projections completed: payback, savings, NPV, IRR</li>
+<li><input disabled="" type="checkbox"> Net metering eligibility confirmed (capacity ≤ ASEP limit for net metering)</li>
+<li><input disabled="" type="checkbox"> Payment schedule included: 40% / 40% / 20% milestones</li>
+<li><input disabled="" type="checkbox"> Equipment specifications sheet attached (datasheets for panels + inverter)</li>
+<li><input disabled="" type="checkbox"> Warranty summary included: panels / inverter / workmanship / performance</li>
+<li><input disabled="" type="checkbox"> Project timeline included (weeks from contract signing to commissioning)</li>
+<li><input disabled="" type="checkbox"> Proposal PDF generated in CRM</li>
+<li><input disabled="" type="checkbox"> Proposal reviewed by senior engineer or sales manager</li>
+<li><input disabled="" type="checkbox"> Proposal sent via WhatsApp link within 48 hours of site survey</li>
+<li><input disabled="" type="checkbox"> Follow-up task created (Day 3 check-in)</li>
+</ul>
+<hr>
+<h2>CRM Fields to Fill</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Required</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>system_size_kwp</code></td>
+<td>Yes</td>
+<td>Final sized system</td>
+</tr>
+<tr>
+<td><code>panel_count</code></td>
+<td>Yes</td>
+<td>Number of panels</td>
+</tr>
+<tr>
+<td><code>panel_model</code></td>
+<td>Yes</td>
+<td>Brand + model + wattage</td>
+</tr>
+<tr>
+<td><code>inverter_model</code></td>
+<td>Yes</td>
+<td>Brand + model + kW</td>
+</tr>
+<tr>
+<td><code>system_price_usd</code></td>
+<td>Yes</td>
+<td>Total price including tax</td>
+</tr>
+<tr>
+<td><code>annual_production_kwh</code></td>
+<td>Yes</td>
+<td>Estimated first-year production</td>
+</tr>
+<tr>
+<td><code>annual_savings_usd</code></td>
+<td>Yes</td>
+<td>Estimated first-year savings</td>
+</tr>
+<tr>
+<td><code>payback_years</code></td>
+<td>Yes</td>
+<td>Simple payback</td>
+</tr>
+<tr>
+<td><code>irr_pct</code></td>
+<td>Yes</td>
+<td>25-year IRR</td>
+</tr>
+<tr>
+<td><code>proposal_sent_date</code></td>
+<td>Yes</td>
+<td>Date proposal was delivered</td>
+</tr>
+<tr>
+<td><code>proposal_version</code></td>
+<td>Yes</td>
+<td>v1, v2, v3 (for revisions)</td>
+</tr>
+<tr>
+<td><code>proposal_status</code></td>
+<td>Yes</td>
+<td>Sent / Viewed / Accepted / Declined / Revised</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Proposal Structure (PDF Sections)</h2>
+<ol>
+<li><strong>Cover Page</strong> — Customer name, property address, Solaris logo, date</li>
+<li><strong>Executive Summary</strong> — System size, total price, payback period (1 page)</li>
+<li><strong>Your Solar System</strong> — Equipment list with photos, production estimate, roof layout image</li>
+<li><strong>Financial Analysis</strong> — Savings table (Year 1–25), payback chart, NPV/IRR</li>
+<li><strong>Net Metering Benefits</strong> — How net metering works in Panama, credit explanation</li>
+<li><strong>Our Process</strong> — Timeline from contract to commissioning (graphic)</li>
+<li><strong>Why Solaris</strong> — Warranty terms, certifications, local team, case studies</li>
+<li><strong>Next Steps</strong> — Payment schedule, contract process, contact details</li>
+</ol>
+<hr>
+<h2>Common Mistakes</h2>
+<ol>
+<li><p><strong>Using generic PSH instead of location-specific.</strong> Panama City PSH differs from Chiriquí (higher) and Bocas del Toro (lower due to cloud cover). Use PVGIS or PVWatts with the exact coordinates from the site survey.</p>
+</li>
+<li><p><strong>Not including net metering in the financial analysis.</strong> Panama&#39;s net metering policy (Ley 37 de 2013) allows export credits. Proposals that ignore net metering understate savings and show longer payback periods.</p>
+</li>
+<li><p><strong>Rounding the price.</strong> Customers notice if your $14,000 quote has no itemization. Show panels, inverter, racking, installation labor, and permits as line items. Transparency builds trust.</p>
+</li>
+<li><p><strong>Promising equipment you may not have in stock.</strong> Always verify current inventory or confirmed lead times before specifying a panel/inverter model in a proposal.</p>
+</li>
+<li><p><strong>Sending proposals via PDF attachment.</strong> PDFs get buried. Send a trackable link via WhatsApp. Know when the customer opened it and follow up intelligently.</p>
+</li>
+</ol>
+<hr>
+<h2>Tips</h2>
+<ul>
+<li><strong>Create two options when possible.</strong> Offer a &quot;standard&quot; and &quot;premium&quot; option (different inverter brands, with/without battery). Giving choices increases perceived value and often upsells.</li>
+<li><strong>Call before sending the proposal.</strong> &quot;I&#39;m about to send your proposal — is now a good time to walk through it together?&quot; A shared walkthrough has 2× the close rate of sending cold.</li>
+<li><strong>Highlight the electricity bill savings in year 1 prominently.</strong> That number — &quot;you&#39;ll save approximately $X in the first 12 months&quot; — is what customers remember and share with their spouse or business partner.</li>
+<li><strong>Show a competitor comparison only if asked.</strong> Don&#39;t proactively bring up competitors. If asked, highlight Solaris advantages (local team, warranty, monitoring) without disparaging others.</li>
+</ul>
+<hr>
+<h2>Next Step</h2>
+<p>Once the customer accepts the proposal verbally or in writing:</p>
+<p><strong><a href="./step-05-contract.md">Step 05 — Contract →</a></strong></p>
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body></html>

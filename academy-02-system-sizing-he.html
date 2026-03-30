@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>academy 02 system sizing — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">אקדמיה</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>academy 02 system sizing</h1>
+<p class="subtitle">סולאריס פנמה — אקדמיה</p>
+</div></div>
+<div class="content"><h1>מודול 1.2 — תכנון גודל המערכת</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | מודול 1: יסודות האנרגיה הסולארית</p>
+</blockquote>
+<hr>
+<h2>סקירה כללית</h2>
+<p>תכנון גודל מדויק הוא הבסיס לכל פרויקט סולארי מוצלח. מערכת גדולה מדי — בזבוז כסף של הלקוח. מערכת קטנה מדי — הלקוח לא יראה את החיסכון שציפה לו. מודול זה עובר על תהליך התכנון המלא לפנמה.</p>
+<hr>
+<h2>שלב 1: ניתוח עומס</h2>
+<p>התחל מחשבון החשמל של הלקוח (ENSA או Naturgy). נדרש:</p>
+<ul>
+<li><strong>צריכה חודשית ממוצעת (קוט&quot;ש)</strong> — עדיף 12 חודשים אחרונים אם זמין</li>
+<li><strong>דרישת הספק (kW)</strong> — עבור תעריפים מסחריים</li>
+<li><strong>קטגוריית תעריף</strong> — מגורים, מסחר, תעשייה</li>
+</ul>
+<p><strong>נורמות צריכה טיפוסיות בפנמה:</strong></p>
+<table>
+<thead>
+<tr>
+<th>סוג לקוח</th>
+<th>קוט&quot;ש חודשי</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>דירה קטנה</td>
+<td>200–400 kWh</td>
+<td>מזגן הוא הצרכן העיקרי</td>
+</tr>
+<tr>
+<td>בית עם 3 חדרי שינה ומזגן</td>
+<td>500–900 kWh</td>
+<td></td>
+</tr>
+<tr>
+<td>עסק קטן</td>
+<td>800–2,000 kWh</td>
+<td></td>
+</tr>
+<tr>
+<td>מסעדה/מלון</td>
+<td>2,000–8,000 kWh</td>
+<td></td>
+</tr>
+<tr>
+<td>תעשייה</td>
+<td>10,000–100,000+ kWh</td>
+<td></td>
+</tr>
+</tbody></table>
+<p><strong>כלל אצבע:</strong> מזגנים מהווים 40–60% מהצריכה המגורים בפנמה.</p>
+<hr>
+<h2>שלב 2: יעד הקיזוז</h2>
+<p>קבע איזה אחוז מהחשבון לקזז:</p>
+<ul>
+<li><strong>קיזוז 80–100%:</strong> חיסכון מקסימלי, דורש מערכת גדולה יותר</li>
+<li><strong>קיזוז 50–70%:</strong> עלות ראשונית נמוכה יותר, החזר השקעה מהיר יותר</li>
+<li><strong>מגבלת ASEP:</strong> מדידה נטו למגורים מוגבלת ל-10 kW (מפושט)</li>
+</ul>
+<p>רוב הצעות Solaris למגורים מכוונות לקיזוז <strong>90–100%</strong> לאטרקטיביות מקסימלית ללקוח.</p>
+<hr>
+<h2>שלב 3: חישוב גודל המערכת הנדרש</h2>
+<p><strong>נוסחה:</strong></p>
+<pre><code>גודל מערכת (kWp) = קוט&quot;ש חודשי ÷ (PSH × 30 ימים × PR)
+</code></pre>
+<p><strong>ערכים לשימוש בפנמה:</strong></p>
+<ul>
+<li>PSH: <strong>4.8 שעות/יום</strong> (ממוצע ארצי שמרני)</li>
+<li>PR (יחס ביצועים): <strong>0.78</strong> (מחשיב חום, אבק, הפסדי ממיר)</li>
+</ul>
+<p><strong>דוגמה:</strong></p>
+<ul>
+<li>לקוח צורך 800 kWh/חודש</li>
+<li><code>800 ÷ (4.8 × 30 × 0.78)</code> = <code>800 ÷ 112.3</code> = <strong>7.1 kWp</strong></li>
+<li>עיגול לגודל תקני הבא: <strong>7.5 או 8 kWp</strong></li>
+</ul>
+<hr>
+<h2>שלב 4: ספירת פאנלים</h2>
+<pre><code>מספר פאנלים = גודל מערכת (Wp) ÷ הספק פאנל (Wp)
+</code></pre>
+<p><strong>דוגמה עם פאנלים של 450W:</strong></p>
+<ul>
+<li><code>7,500 Wp ÷ 450 Wp</code> = <strong>16.7 פאנלים → עיגול ל-17 פאנלים</strong></li>
+</ul>
+<p><strong>גדלי פאנלים תקניים בשוק פנמה (2025):</strong></p>
+<ul>
+<li>400W–450W — הנפוץ ביותר למגורים</li>
+<li>500W–580W — מגורים גדולים / מסחר</li>
+<li>600W–700W — מסחר / התקנת קרקע</li>
+</ul>
+<hr>
+<h2>שלב 5: תכנון גודל הממיר</h2>
+<p>דרגת AC של הממיר היא בדרך כלל <strong>90–100% מגודל מערך ה-DC</strong>.</p>
+<ul>
+<li>עבור מערך 7.65 kWp (17 × 450W): השתמש בממיר <strong>6–8 kW</strong></li>
+<li>ממירי מחרוזת מאפשרים יחס DC:AC של עד <strong>120%</strong> (קיצוץ מקובל)</li>
+<li>לאור השמש העז בפנמה, יחס גדלה של 1.1–1.2 נפוץ ומומלץ</li>
+</ul>
+<p><strong>תצורת מחרוזת:</strong></p>
+<ul>
+<li>חשב מתח Voc של המחרוזת: חייב להישאר מתחת למתח הקלט המרבי של הממיר בטמפרטורה מינימלית</li>
+<li>טמפרטורה מינימלית בפנמה: ~15°C (הרים) עד 20°C (חוף)</li>
+<li>מחרוזת טיפוסית: 8–12 פאנלים בטור לממירי מחרוזת</li>
+</ul>
+<p><strong>בדיקה מהירה:</strong></p>
+<pre><code>Voc מחרוזת = Voc פאנל × תיקון טמפרטורה × מספר פאנלים
+חייב להיות &lt; מתח קלט DC מרבי של הממיר
+</code></pre>
+<hr>
+<h2>שלב 6: תכנון גודל הסוללות (מערכות היברידיות)</h2>
+<p>אם הלקוח רוצה גיבוי או עצמאות מהרשת:</p>
+<pre><code>קיבולת סוללה (kWh) = עומס גיבוי יומי (kWh) × ימי אוטונומיה ÷ DoD
+</code></pre>
+<ul>
+<li><strong>DoD (עומק פריקה):</strong> 80–90% לליתיום (LiFePO4), 50% לעופרת-חומצה</li>
+<li><strong>אוטונומיה:</strong> יום אחד לגיבוי, 2–3 ימים לעצמאות מהרשת</li>
+<li>לרוב התקנות ההיברידיות בפנמה: 10–20 kWh סוללה מספיקים לגיבוי לילי</li>
+</ul>
+<hr>
+<h2>שלב 7: בדיקת שטח גג</h2>
+<p><strong>שטח משוער לפאנל:</strong></p>
+<ul>
+<li>פאנל תקני 60/66 תאים: ~1.7 מ&quot;ר (1.7מ&#39; × 1.0מ&#39;)</li>
+<li>פאנל תקני 72 תאים: ~2.0 מ&quot;ר</li>
+</ul>
+<p><strong>דוגמה:</strong></p>
+<ul>
+<li>17 פאנלים × 1.7 מ&quot;ר = <strong>28.9 מ&quot;ר</strong> שטח גג שימושי מינימלי</li>
+<li>הוסף 15–20% מרווח לסגרת, פינויים, נתיבי גישה</li>
+</ul>
+<p><strong>סוגי גגות נפוצים בפנמה:</strong></p>
+<table>
+<thead>
+<tr>
+<th>סוג גג</th>
+<th>נטייה טיפוסית</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>גג אבץ/מתכת</td>
+<td>10–25°</td>
+<td>עיגוד קל, יש לאמת מבנה</td>
+</tr>
+<tr>
+<td>בטון שטוח</td>
+<td>0–5° (הוסף מסגרת הטיה)</td>
+<td>הוסף 5–10° עם סוגריים לניקוי עצמי</td>
+</tr>
+<tr>
+<td>רעף חרס</td>
+<td>15–30°</td>
+<td>השתמש ביחידות עיגוד לרעפים, הימנע מסדקים</td>
+</tr>
+<tr>
+<td>PVC/ממברנה</td>
+<td>0–5°</td>
+<td>עיגוד משקל מאזן או חדירני</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>שעות שיא שמש (PSH) לפי אזור בפנמה</h2>
+<table>
+<thead>
+<tr>
+<th>אזור</th>
+<th>PSH (ממוצע שנתי)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>עיר פנמה / חוף השקט</td>
+<td>5.0–5.5</td>
+</tr>
+<tr>
+<td>צ&#39;יריקי (דוד)</td>
+<td>4.8–5.2</td>
+</tr>
+<tr>
+<td>קוקלה (פנונומה)</td>
+<td>4.5–5.0</td>
+</tr>
+<tr>
+<td>האטלנטי (קולון)</td>
+<td>3.8–4.5</td>
+</tr>
+<tr>
+<td>בוקאס דל טורו</td>
+<td>3.5–4.2</td>
+</tr>
+<tr>
+<td>חצי אי אצ&#39;וארו</td>
+<td>5.0–5.5</td>
+</tr>
+</tbody></table>
+<p>השתמש ב-<a href="https://re.jrc.ec.europa.eu/pvg_tools/">PVGIS</a> לנתונים ספציפיים לאתר — הכנס קואורדינטות GPS.</p>
+<hr>
+<h2>רשימת בדיקה לתכנון גודל</h2>
+<ul>
+<li><input disabled="" type="checkbox"> התקבלו 12 חודשי חשבונות חשמל</li>
+<li><input disabled="" type="checkbox"> חושב ממוצע קוט&quot;ש חודשי</li>
+<li><input disabled="" type="checkbox"> נבחר אחוז קיזוז יעד</li>
+<li><input disabled="" type="checkbox"> הוחל PSH נכון לפי מיקום הפרויקט</li>
+<li><input disabled="" type="checkbox"> הוחל מקדם PR של 0.78</li>
+<li><input disabled="" type="checkbox"> חושב מספר הפאנלים ואומת שטח הגג</li>
+<li><input disabled="" type="checkbox"> אושר גודל הממיר (יחס DC:AC של 90–120%)</li>
+<li><input disabled="" type="checkbox"> אומת מתח המחרוזת בגבולות הממיר</li>
+<li><input disabled="" type="checkbox"> אושר שהמערכת עומדת במגבלות מדידה נטו של ASEP (≤10kW מגורים מפושט)</li>
+</ul>
+<hr>
+<h2>טעויות נפוצות</h2>
+<ul>
+<li><strong>שימוש ב-PSH של עונת היובש</strong> — מנפח הערכות ייצור, מוביל ללקוחות מאוכזבים</li>
+<li><strong>שכחת מקדם PR</strong> — חלוקת kWh גולמי ב-PSH תגזים ב-20–25%</li>
+<li><strong>אי-בדיקת כושר נשיאת הגג</strong> — גגות חלשים מבנית או גגות אזבסט דורשים שיפוץ תחילה</li>
+<li><strong>חד-פאזי לעומת תלת-פאזי</strong> — יש לאמת את חיבור שירות החשמל של הלקוח לפני ציוד הממיר</li>
+<li><strong>התעלמות מהצללה</strong> — אפילו הצללה חלקית על פאנל אחד יכולה להפחית משמעותית את תפוקת המחרוזת</li>
+</ul>
+<hr>
+<p><em>הבא: <a href="03-equipment-guide.md">מודול 1.3 — מדריך ציוד</a></em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

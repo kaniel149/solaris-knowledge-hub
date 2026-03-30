@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Referencia Técnica de la Red Eléctrica de Panamá — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#2196F322;color:#2196F3;border:1px solid #2196F344;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Investigación</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Referencia Técnica de la Red Eléctrica de Panamá</h1>
+<p class="subtitle">Solaris Panamá — Investigación</p>
+</div>
+</div>
+<div class="content">
+<h1>Referencia Técnica de la Red Eléctrica de Panamá</h1>
+<p><strong>Documento de Investigación — Solaris CRM | Mercado de Panamá</strong>
+<strong>Fecha:</strong> Marzo 2026
+<strong>Estado:</strong> Investigación Integral (v1.0)</p>
+<hr>
+<h2>Tabla de Contenidos</h2>
+<ol>
+<li><a href="#1-panorama-general-de-la-arquitectura-de-la-red">Panorama General de la Arquitectura de la Red</a></li>
+<li><a href="#2-sistema-de-transmisi%C3%B3n-de-etesa">Sistema de Transmisión de ETESA</a></li>
+<li><a href="#3-redes-de-distribuci%C3%B3n">Redes de Distribución</a></li>
+<li><a href="#4-normas-de-tensi%C3%B3n-y-frecuencia">Normas de Tensión y Frecuencia</a></li>
+<li><a href="#5-zonas-de-la-red-y-mapa-de-cobertura">Zonas de la Red y Mapa de Cobertura</a></li>
+<li><a href="#6-normas-de-calidad-de-la-energ%C3%ADa">Normas de Calidad de la Energía</a></li>
+<li><a href="#7-puntos-de-interconexi%C3%B3n-solar">Puntos de Interconexión Solar</a></li>
+<li><a href="#8-estabilidad-y-restricciones-de-la-red">Estabilidad y Restricciones de la Red</a></li>
+<li><a href="#9-infraestructura-de-medici%C3%B3n-inteligente">Infraestructura de Medición Inteligente</a></li>
+<li><a href="#10-lista-de-verificaci%C3%B3n-t%C3%A9cnica-para-instaladores-de-solaris">Lista de Verificación Técnica para Instaladores de Solaris</a></li>
+</ol>
+<hr>
+<h2>1. Panorama General de la Arquitectura de la Red</h2>
+<p>Panamá opera un sistema eléctrico organizado verticalmente que fue reestructurado en 1997 (Ley 6). La red física va desde la transmisión de alta tensión a 230 kV, pasando por la subtransmisión y distribución de media tensión, hasta el consumidor final a la tensión de utilización (120/240V o 13.2 kV para uso comercial).</p>
+<h3>1.1 Jerarquía de Tensiones</h3>
+<pre><code>Generación (diversas tensiones)
+          │
+          ▼
+Transmisión: 230 kV (ETESA) — columna vertebral nacional
+          │
+          ▼
+Subtransmisión: 115 kV / 34.5 kV (ETESA)
+          │
+          ▼
+Distribución primaria: 13.2 kV (ENSA / EDEMET / EDECHI)
+          │
+          ▼
+Distribución secundaria: 120/240V (residencial, pequeño comercial)
+          │
+          ▼
+Consumidores finales: 120V / 240V (monofásico) o 208/120V (comercial trifásico)
+</code></pre>
+<h3>1.2 Interconexión del Sistema</h3>
+<p>La red de Panamá está interconectada con los países vecinos a través del <strong>SIEPAC (Sistema de Interconexión Eléctrica de los Países de América Central)</strong>, el sistema de interconexión eléctrica centroamericano. Panamá se conecta mediante:</p>
+<ul>
+<li>Interconexión norte hacia Costa Rica (y de ahí hacia Guatemala)</li>
+<li>Esto permite el comercio transfronterizo de energía, siendo Panamá tanto importador como exportador según las condiciones hidrológicas</li>
+</ul>
+<hr>
+<h2>2. Sistema de Transmisión de ETESA</h2>
+<h3>2.1 Panorama General</h3>
+<p><strong>ETESA (Empresa de Transmisión Eléctrica, S.A.)</strong> es la empresa de transmisión de propiedad estatal, 100% en manos del gobierno panameño. ETESA:</p>
+<ul>
+<li>Posee y opera la <strong>red de transmisión de 230 kV y 115 kV</strong></li>
+<li>Opera el <strong>CND (Centro Nacional de Despacho)</strong> — el centro nacional de despacho y control del sistema</li>
+<li>Realiza la planificación de expansión de la red</li>
+<li>Gestiona la interconexión regional (SIEPAC)</li>
+</ul>
+<h3>2.2 Estadísticas del Sistema de Transmisión (2024)</h3>
+<table>
+<thead>
+<tr>
+<th>Métrica</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Total de líneas de transmisión (km)</td>
+<td>~4,200 km</td>
+</tr>
+<tr>
+<td>Líneas de 230 kV (km)</td>
+<td>~1,800 km</td>
+</tr>
+<tr>
+<td>Líneas de 115 kV (km)</td>
+<td>~2,400 km</td>
+</tr>
+<tr>
+<td>Número de subestaciones</td>
+<td>~65</td>
+</tr>
+<tr>
+<td>Factor de disponibilidad del sistema</td>
+<td>~99.2%</td>
+</tr>
+<tr>
+<td>Pérdidas anuales de transmisión</td>
+<td>~3.5%</td>
+</tr>
+</tbody></table>
+<h3>2.3 CND — Centro Nacional de Despacho</h3>
+<p>El CND realiza la optimización del despacho en tiempo real de todos los generadores (despacho por orden de mérito). Para los desarrolladores solares:</p>
+<ul>
+<li>Los proyectos solares a escala utilitaria deben registrarse ante el CND para la programación del despacho</li>
+<li>El CND publica precios spot por hora del mercado (precios POOL)</li>
+<li>La generación solar distribuida bajo medición neta NO se relaciona directamente con el CND</li>
+</ul>
+<h3>2.4 Acceso a la Transmisión para Proyectos Grandes</h3>
+<p>Para proyectos solares que requieren conexión a nivel de transmisión (generalmente &gt;1 MW):</p>
+<ol>
+<li>Presentar <strong>Solicitud de Estudio de Conexión a la Red</strong> ante ETESA</li>
+<li>ETESA realiza estudios de flujo de potencia y nivel de cortocircuito (~3–6 meses)</li>
+<li>Se proporciona estimación de costo de conexión (puede incluir mejoras de subestación)</li>
+<li>Se firma acuerdo de conexión con ETESA</li>
+<li>Las obras físicas se coordinan con el equipo de ingeniería de ETESA</li>
+</ol>
+<hr>
+<h2>3. Redes de Distribución</h2>
+<h3>3.1 ENSA (Elektra Noreste S.A.)</h3>
+<p><strong>Propietario:</strong> Naturgy (España), operando bajo concesión
+<strong>Cobertura:</strong> Ciudad de Panamá, Provincia de Colón, Darién, provincias orientales</p>
+<table>
+<thead>
+<tr>
+<th>Métrica</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Clientes atendidos</td>
+<td>~550,000</td>
+</tr>
+<tr>
+<td>Líneas de distribución (km)</td>
+<td>~14,000 km</td>
+</tr>
+<tr>
+<td>Capacidad instalada de transformadores</td>
+<td>~1,200 MVA</td>
+</tr>
+<tr>
+<td>Red de media tensión</td>
+<td>Primaria 13.2 kV</td>
+</tr>
+<tr>
+<td>Red de baja tensión</td>
+<td>Secundaria 120/240V</td>
+</tr>
+<tr>
+<td>Energía distribuida anualmente</td>
+<td>~7,500 GWh</td>
+</tr>
+<tr>
+<td>Pérdidas técnicas</td>
+<td>~8–10%</td>
+</tr>
+</tbody></table>
+<p><strong>Para Solaris:</strong> ENSA es la contraparte principal para las solicitudes de medición neta en el área metropolitana de Ciudad de Panamá. ENSA cuenta con un portal en línea para presolicitudes de medición neta.</p>
+<h3>3.2 EDEMET (Empresa de Distribución Eléctrica Metro-Oeste)</h3>
+<p><strong>Propietario:</strong> Grupo Naturgy
+<strong>Cobertura:</strong> Provincia de Panamá Oeste (La Chorrera, Arraiján), suburbios al oeste de Ciudad de Panamá</p>
+<table>
+<thead>
+<tr>
+<th>Métrica</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Clientes atendidos</td>
+<td>~200,000</td>
+</tr>
+<tr>
+<td>Área de cobertura</td>
+<td>Panamá Oeste</td>
+</tr>
+<tr>
+<td>Media tensión</td>
+<td>13.2 kV</td>
+</tr>
+<tr>
+<td>Baja tensión</td>
+<td>120/240V</td>
+</tr>
+</tbody></table>
+<p><strong>Para Solaris:</strong> Importante para la solar residencial en las comunidades dormitorio de Panamá Oeste, que crecen rápidamente.</p>
+<h3>3.3 EDECHI (Empresa de Distribución Eléctrica Chiriquí)</h3>
+<p><strong>Propietario:</strong> Grupo Naturgy
+<strong>Cobertura:</strong> Provincia de Chiriquí, Bocas del Toro, Ngäbe-Buglé, Veraguas (parcial)</p>
+<table>
+<thead>
+<tr>
+<th>Métrica</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Principal ciudad comercial</td>
+<td>David, Chiriquí</td>
+</tr>
+<tr>
+<td>Clientes atendidos</td>
+<td>~180,000</td>
+</tr>
+<tr>
+<td>Área de cobertura</td>
+<td>Panamá occidental</td>
+</tr>
+<tr>
+<td>Demanda agrícola clave</td>
+<td>Cinturón agrícola de Chiriquí</td>
+</tr>
+</tbody></table>
+<p><strong>Para Solaris:</strong> Empresa distribuidora clave para el mercado de Chiriquí y el interior. David es la capital comercial del occidente panameño, con importantes oportunidades de solar agroindustrial.</p>
+<hr>
+<h2>4. Normas de Tensión y Frecuencia</h2>
+<h3>4.1 Tensión de Utilización</h3>
+<p>Panamá utiliza el <strong>estándar de tensión norteamericano</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Aplicación</th>
+<th>Tensión</th>
+<th>Fases</th>
+<th>Frecuencia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Residencial (estándar)</td>
+<td>120/240V</td>
+<td>Monofásico (3 hilos)</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>Pequeño comercial</td>
+<td>120/240V</td>
+<td>Monofásico o trifásico 4 hilos</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>Mediano comercial</td>
+<td>208/120V</td>
+<td>Trifásico 4 hilos (estrella)</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>Gran comercial/industrial</td>
+<td>480/277V</td>
+<td>Trifásico 4 hilos</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>Distribución primaria</td>
+<td>13.2 kV</td>
+<td>Trifásico</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>Subtransmisión</td>
+<td>34.5 kV</td>
+<td>Trifásico</td>
+<td>60 Hz</td>
+</tr>
+</tbody></table>
+<p><strong>Crítico para la adquisición de equipos:</strong> Panamá usa <strong>60 Hz</strong>, <strong>normas de cableado norteamericanas (NEC/NFPA 70)</strong> y <strong>conectores NEMA</strong>. Esto es importante para la selección de inversores y componentes del BOS (balance del sistema).</p>
+<h3>4.2 Tolerancia de Tensión</h3>
+<p>Según las normas de ASEP:</p>
+<ul>
+<li><strong>Tensión en estado estable:</strong> ±5% del nominal para operación continua; ±10% a corto plazo</li>
+<li><strong>Frecuencia:</strong> 60 Hz ± 0.5 Hz (normal); 60 Hz ± 2 Hz (emergencia)</li>
+<li><strong>Desequilibrio de tensión:</strong> ≤3% en el punto de acoplamiento común</li>
+</ul>
+<h3>4.3 Código de Cableado</h3>
+<p>Las instalaciones eléctricas de Panamá siguen el <strong>NFPA 70 (Código Eléctrico Nacional — NEC)</strong>, el estándar de los EE.UU. Todas las instalaciones solares deben cumplir con:</p>
+<ul>
+<li>Artículo 690 del NEC (Sistemas Fotovoltaicos Solares)</li>
+<li>Artículo 705 del NEC (Fuentes de Producción de Energía Eléctrica Interconectadas)</li>
+<li>Enmiendas locales de ASEP y normas técnicas</li>
+</ul>
+<hr>
+<h2>5. Zonas de la Red y Mapa de Cobertura</h2>
+<h3>5.1 Mapa de Zonas de Distribución</h3>
+<table>
+<thead>
+<tr>
+<th>Provincia</th>
+<th>Empresa Distribuidora</th>
+<th>Ciudad Principal</th>
+<th>Características Clave</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Panamá (este)</td>
+<td>ENSA</td>
+<td>Ciudad de Panamá</td>
+<td>Urbano denso; alta carga comercial</td>
+</tr>
+<tr>
+<td>Colón</td>
+<td>ENSA</td>
+<td>Colón</td>
+<td>Logística portuaria; Zona Libre</td>
+</tr>
+<tr>
+<td>Panamá Oeste</td>
+<td>EDEMET</td>
+<td>La Chorrera, Arraiján</td>
+<td>Residencial de rápido crecimiento</td>
+</tr>
+<tr>
+<td>Chiriquí</td>
+<td>EDECHI</td>
+<td>David</td>
+<td>Agricultura; agroindustria</td>
+</tr>
+<tr>
+<td>Veraguas</td>
+<td>EDECHI (parcial) / ENSA</td>
+<td>Santiago</td>
+<td>Interior; buen recurso solar</td>
+</tr>
+<tr>
+<td>Herrera</td>
+<td>EDECHI / cooperativa</td>
+<td>Chitré</td>
+<td>Arco seco; mayor irradiancia solar</td>
+</tr>
+<tr>
+<td>Los Santos</td>
+<td>EDECHI / cooperativa</td>
+<td>Las Tablas</td>
+<td>Mayor GHI en Panamá</td>
+</tr>
+<tr>
+<td>Coclé</td>
+<td>EDECHI</td>
+<td>Penonomé</td>
+<td>Agrícola; ganadería</td>
+</tr>
+<tr>
+<td>Bocas del Toro</td>
+<td>EDECHI</td>
+<td>Bocas del Toro</td>
+<td>Remoto; alta humedad; red insular</td>
+</tr>
+<tr>
+<td>Darién</td>
+<td>ENSA</td>
+<td>La Palma</td>
+<td>Remoto; red débil; generación diésel</td>
+</tr>
+<tr>
+<td>Comarca Ngäbe-Buglé</td>
+<td>EDECHI</td>
+<td>Llano Tugrí</td>
+<td>Electrificación parcial; potencial de microred</td>
+</tr>
+</tbody></table>
+<h3>5.2 Evaluación de la Fortaleza de la Red para Solar</h3>
+<table>
+<thead>
+<tr>
+<th>Zona</th>
+<th>Fortaleza de la Red</th>
+<th>Facilidad de Medición Neta</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Área metro de Ciudad de Panamá</td>
+<td>Fuerte</td>
+<td>Fácil</td>
+<td>Red bien desarrollada; ENSA con experiencia en solar</td>
+</tr>
+<tr>
+<td>Colón</td>
+<td>Moderada</td>
+<td>Moderada</td>
+<td>Cierta congestión; carga industrial</td>
+</tr>
+<tr>
+<td>David, Chiriquí</td>
+<td>Moderada</td>
+<td>Moderada</td>
+<td>EDECHI con experiencia creciente</td>
+</tr>
+<tr>
+<td>Interior (Herrera, Los Santos)</td>
+<td>Más débil</td>
+<td>Más compleja</td>
+<td>Mejor recurso solar; la red puede tener restricciones de capacidad</td>
+</tr>
+<tr>
+<td>Zonas remotas (Darién, islas)</td>
+<td>Débil/Aislada</td>
+<td>N/A</td>
+<td>Aplicaciones fuera de red/microred</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>6. Normas de Calidad de la Energía</h2>
+<h3>6.1 Requisitos para Inversores</h3>
+<p>Los inversores solares conectados a la red de Panamá deben cumplir con:</p>
+<table>
+<thead>
+<tr>
+<th>Parámetro</th>
+<th>Requisito</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Anti-islanding</td>
+<td>Compatible con IEEE 1547 o IEC 62116</td>
+</tr>
+<tr>
+<td>Soporte de tensión (LVRT/HVRT)</td>
+<td>Según ASEP NTC-2024</td>
+</tr>
+<tr>
+<td>Soporte de frecuencia (LFRT)</td>
+<td>59–61 Hz continuo; 57–63 Hz por 10 segundos</td>
+</tr>
+<tr>
+<td>Factor de potencia</td>
+<td>≥0.90 a la salida del inversor</td>
+</tr>
+<tr>
+<td>THD (corriente)</td>
+<td>≤5% a potencia nominal</td>
+</tr>
+<tr>
+<td>Inyección de CC</td>
+<td>≤0.5% de la corriente CA nominal</td>
+</tr>
+<tr>
+<td>Protección contra fallas a tierra</td>
+<td>Requerida</td>
+</tr>
+</tbody></table>
+<h3>6.2 Límites de Armónicos</h3>
+<p>Según las normas de interconexión de ASEP, los inversores solares no deben inyectar armónicos excesivos:</p>
+<table>
+<thead>
+<tr>
+<th>Orden Armónico</th>
+<th>Límite (% del fundamental)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Armónicos impares 3–9</td>
+<td>≤4%</td>
+</tr>
+<tr>
+<td>Armónicos impares 11–15</td>
+<td>≤2%</td>
+</tr>
+<tr>
+<td>Armónicos impares 17–21</td>
+<td>≤1.5%</td>
+</tr>
+<tr>
+<td>Armónicos pares 2–8</td>
+<td>≤1%</td>
+</tr>
+<tr>
+<td>THD</td>
+<td>≤5%</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>7. Puntos de Interconexión Solar</h2>
+<h3>7.1 Baja Tensión (≤100 kW residencial/pequeño comercial)</h3>
+<ul>
+<li>Conectar al tablero de distribución (panel de distribución) existente</li>
+<li>Interruptor de circuito dedicado para la producción solar</li>
+<li>Desconexión CA en el inversor y en el tablero principal</li>
+<li>El medidor bidireccional reemplaza al medidor existente</li>
+</ul>
+<p><strong>Diagrama de conexión típico:</strong></p>
+<pre><code>[Arreglo Solar] → [Combinador CC] → [Inversor] → [Desconexión CA] → [Tablero Principal] → [Medidor Bidireccional] → [Red]
+</code></pre>
+<h3>7.2 Media Tensión (100 kW–500 kW comercial)</h3>
+<ul>
+<li>Conectar al transformador de media tensión de las instalaciones</li>
+<li>Interruptor/fusible y desconexión de MV dedicados</li>
+<li>Relé de protección (sobrecorriente, bajo/sobretensión, frecuencia)</li>
+<li>Medidor bidireccional de MV en el punto de acoplamiento común</li>
+<li>Requiere revisión técnica dedicada de ENSA/EDEMET/EDECHI</li>
+</ul>
+<h3>7.3 Punto de Acoplamiento Común (PAC)</h3>
+<p>El PAC es el punto eléctrico donde el sistema solar y la red de la empresa distribuidora se encuentran. Todos los equipos de protección, medición y desconexión deben instalarse en o cerca del PAC. ASEP requiere:</p>
+<ul>
+<li>Desconexión claramente marcada y accesible</li>
+<li>Indicación visible del estado del sistema solar</li>
+<li>Ajustes de protección coordinados con la empresa distribuidora</li>
+</ul>
+<hr>
+<h2>8. Estabilidad y Restricciones de la Red</h2>
+<h3>8.1 Capacidad de Alojamiento Solar de la Red</h3>
+<p>La red de distribución de Panamá no fue originalmente diseñada para una generación distribuida significativa. La capacidad de alojamiento de la red varía:</p>
+<table>
+<thead>
+<tr>
+<th>Área</th>
+<th>Capacidad Estimada de Alojamiento Solar</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Alimentadores de Ciudad de Panamá</td>
+<td>2–5 MW por alimentador</td>
+<td>Alimentadores urbanos; relativamente fuertes</td>
+</tr>
+<tr>
+<td>Alimentadores suburbanos</td>
+<td>1–3 MW por alimentador</td>
+<td>Variable; algunos con restricciones</td>
+</tr>
+<tr>
+<td>Alimentadores rurales/agrícolas</td>
+<td>500 kW–2 MW por alimentador</td>
+<td>Alimentadores largos; problemas de tensión</td>
+</tr>
+</tbody></table>
+<p>Para proyectos de más de 200 kW, solicitar un <strong>estudio de prefactibilidad de la red</strong> a la empresa distribuidora antes de comprometerse con un punto de conexión específico.</p>
+<h3>8.2 Problema de Elevación de Tensión</h3>
+<p>La inyección solar distribuida en alimentadores rurales con poca carga puede causar <strong>elevación de tensión</strong> más allá de la tolerancia de ±5%. Soluciones:</p>
+<ul>
+<li>Usar inversores con capacidad de potencia reactiva (soporte de VAR)</li>
+<li>Dimensionar el sistema para evitar la exportación neta en la generación máxima</li>
+<li>Coordinar con la empresa distribuidora los ajustes del regulador de tensión</li>
+</ul>
+<h3>8.3 Comportamiento de la Red en Temporada Seca vs. Lluviosa</h3>
+<table>
+<thead>
+<tr>
+<th>Temporada</th>
+<th>Condición de la Red</th>
+<th>Impacto Solar</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Temporada seca (dic–abr)</td>
+<td>Poca hidro; unidades térmicas en operación; posible congestión</td>
+<td>Alta generación solar; precios spot elevados; buen ROI para autoconsumo</td>
+</tr>
+<tr>
+<td>Temporada lluviosa (may–nov)</td>
+<td>Alta generación hidro; precios spot más bajos</td>
+<td>Generación solar reducida (nubes); la red tiene exceso de capacidad</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>9. Infraestructura de Medición Inteligente</h2>
+<h3>9.1 Requisito del Medidor Bidireccional</h3>
+<p>Todos los clientes de medición neta requieren un <strong>medidor bidireccional</strong> (medidor bidireccional). ENSA y EDEMET han venido desplegando progresivamente medidores inteligentes AMI (Infraestructura de Medición Avanzada). Puntos clave:</p>
+<ul>
+<li>ENSA despliega medidores inteligentes Landis+Gyr e Itron en Ciudad de Panamá</li>
+<li>El medidor bidireccional es provisionado por la empresa distribuidora</li>
+<li>El cliente paga la actualización del medidor (~$80–150 USD, incluido en la tarifa de conexión)</li>
+<li>Datos accesibles a través del portal de la empresa distribuidora (con algunas limitaciones)</li>
+</ul>
+<h3>9.2 Integración de Monitoreo</h3>
+<p>Para la plataforma CRM y de monitoreo de Solaris:</p>
+<ul>
+<li>El monitoreo del inversor solar (Huawei FusionSolar, SMA Sunny Portal, Fronius Solar.web) proporciona datos de generación</li>
+<li>Los datos de consumo de la red actualmente deben leerse del medidor inteligente o de la factura de la empresa distribuidora</li>
+<li><strong>En el futuro:</strong> ASEP y las distribuidoras están trabajando en el acceso a datos de medidores por API (integración MDMS) — dar seguimiento a los desarrollos para la integración de la plataforma Solaris</li>
+</ul>
+<hr>
+<h2>10. Lista de Verificación Técnica para Instaladores de Solaris</h2>
+<h3>Preinstalación</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Confirmar la zona de la empresa distribuidora (ENSA / EDEMET / EDECHI)</li>
+<li><input disabled="" type="checkbox"> Verificar la tensión de servicio y la fase (120/240V monofásico vs. 208/120V trifásico)</li>
+<li><input disabled="" type="checkbox"> Revisar la amperaje del interruptor principal y el espacio disponible en el tablero</li>
+<li><input disabled="" type="checkbox"> Confirmar internet/comunicación para el monitoreo del inversor</li>
+<li><input disabled="" type="checkbox"> Solicitar confirmación de capacidad de alojamiento para sistemas &gt;100 kW</li>
+</ul>
+<h3>Selección de Equipos</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Inversor certificado según UL 1741 o IEC 62109+IEC 62116</li>
+<li><input disabled="" type="checkbox"> Función anti-islanding confirmada habilitada</li>
+<li><input disabled="" type="checkbox"> Capacidad de factor de potencia ≥0.90 (idealmente ajustable a ±0.95)</li>
+<li><input disabled="" type="checkbox"> Rango de frecuencia de operación 57–63 Hz</li>
+<li><input disabled="" type="checkbox"> Rango de tensión de operación 108–126V (sistemas 120V) o 216–252V (sistemas 240V)</li>
+</ul>
+<h3>Instalación</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Desconexión CA dedicada instalada y etiquetada (en español)</li>
+<li><input disabled="" type="checkbox"> Todo el conduit y cableado según el Artículo 690 del NEC</li>
+<li><input disabled="" type="checkbox"> Puesta a tierra y unión según el Artículo 250 del NEC</li>
+<li><input disabled="" type="checkbox"> Dispositivos de protección contra sobretensiones CC y CA instalados</li>
+<li><input disabled="" type="checkbox"> Sistema etiquetado con rótulos de advertencia en español</li>
+<li><input disabled="" type="checkbox"> Firma del ingeniero estructural sobre la carga en el techo</li>
+</ul>
+<h3>Documentación</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Diagrama eléctrico unifilar (en español)</li>
+<li><input disabled="" type="checkbox"> Diagrama trilinear para sistemas &gt;100 kW</li>
+<li><input disabled="" type="checkbox"> Fichas técnicas de equipos (paneles, inversor, montaje)</li>
+<li><input disabled="" type="checkbox"> Carta de evaluación estructural</li>
+<li><input disabled="" type="checkbox"> Fotografías de la instalación</li>
+<li><input disabled="" type="checkbox"> Copia de la licencia del contratista eléctrico</li>
+</ul>
+<hr>
+<p><em>Fuentes: Informes Anuales de ETESA 2024; Normas Técnicas ASEP NTC-2024; Requisitos Técnicos de ENSA para la Interconexión de Energías Renovables; IEEE 1547-2018; NEC/NFPA 70 Artículo 690.</em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

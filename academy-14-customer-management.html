@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 4.2 — Customer Management — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academy</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Module 4.2 — Customer Management</h1>
+<p class="subtitle">Solaris Panama — Academy</p>
+</div>
+</div>
+<div class="content">
+<h1>Module 4.2 — Customer Management</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Module 4: Operations &amp; Growth</p>
+</blockquote>
+<hr>
+<h2>Overview</h2>
+<p>A solar customer isn&#39;t a one-time transaction. A well-managed customer relationship generates referrals, O&amp;M contracts, battery upsells, and commercial leads. Solaris CRM is your primary tool — but the discipline to use it consistently is what separates top performers from average ones.</p>
+<hr>
+<h2>The Customer Lifecycle</h2>
+<pre><code>Lead → Proposal → Contract → Install → Commissioning → Active Customer → Referral Loop
+                                                              ↑                    |
+                                                              └────────────────────┘
+</code></pre>
+<p>Every stage has specific CRM actions, communication touchpoints, and opportunities to build the relationship.</p>
+<hr>
+<h2>CRM Discipline</h2>
+<h3>The Golden Rules</h3>
+<ol>
+<li><strong>Every interaction is logged</strong> — calls, visits, messages, emails</li>
+<li><strong>Every stage change is recorded immediately</strong> — not at end of day</li>
+<li><strong>Every task has an owner and a deadline</strong> — no task without an assignee</li>
+<li><strong>No lead goes cold</strong> — if no response in 3 days, set a follow-up; if still no response in 7 days, send a final check-in</li>
+<li><strong>Every closed deal is reviewed</strong> — what worked? what could be better?</li>
+</ol>
+<h3>Daily CRM Routine (15 minutes)</h3>
+<p><strong>Morning:</strong></p>
+<ul>
+<li>Check tasks due today</li>
+<li>Review any new leads from last 12 hours</li>
+<li>Check overnight monitoring alerts</li>
+</ul>
+<p><strong>End of Day:</strong></p>
+<ul>
+<li>Log all interactions from the day</li>
+<li>Set follow-up tasks for tomorrow</li>
+<li>Update any pipeline stages that changed</li>
+</ul>
+<hr>
+<h2>Lead Management</h2>
+<h3>Response Time Standards</h3>
+<table>
+<thead>
+<tr>
+<th>Lead Source</th>
+<th>Target Response Time</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Website form / WhatsApp</td>
+<td>&lt; 2 hours (same business day)</td>
+</tr>
+<tr>
+<td>Phone call (missed)</td>
+<td>&lt; 30 minutes callback</td>
+</tr>
+<tr>
+<td>Referral</td>
+<td>&lt; 1 hour</td>
+</tr>
+<tr>
+<td>Social media message</td>
+<td>&lt; 4 hours</td>
+</tr>
+<tr>
+<td>Walk-in / event</td>
+<td>Immediate</td>
+</tr>
+</tbody></table>
+<p><strong>Why speed matters:</strong> Studies consistently show that leads contacted within 5 minutes are 9× more likely to convert than those contacted after 30 minutes. Panama customers often contact 2–3 companies — first responder wins.</p>
+<h3>Lead Qualification Score</h3>
+<p>Rate each lead 1–5 in CRM:</p>
+<table>
+<thead>
+<tr>
+<th>Score</th>
+<th>Criteria</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5 — Hot</td>
+<td>Owns home, bill &gt;$200, ready to buy, has budget</td>
+</tr>
+<tr>
+<td>4 — Warm</td>
+<td>Owns home, bill $120–$200, interested but not urgent</td>
+</tr>
+<tr>
+<td>3 — Neutral</td>
+<td>Owns home, bill $80–$120, researching</td>
+</tr>
+<tr>
+<td>2 — Cold</td>
+<td>Renting, or bill &lt;$80, or major objection</td>
+</tr>
+<tr>
+<td>1 — Unqualified</td>
+<td>Wrong number, competitor, not a real lead</td>
+</tr>
+</tbody></table>
+<p>Prioritize your time on 4s and 5s. Don&#39;t ignore 3s — they convert in 3–6 months.</p>
+<hr>
+<h2>Active Customer Communication</h2>
+<h3>Installation Phase Updates</h3>
+<p>Send updates at each milestone to reduce customer anxiety:</p>
+<table>
+<thead>
+<tr>
+<th>Milestone</th>
+<th>Communication</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Contract signed</td>
+<td>&quot;Welcome&quot; message with project timeline</td>
+</tr>
+<tr>
+<td>Equipment ordered</td>
+<td>&quot;Your equipment has been ordered&quot; notification</td>
+</tr>
+<tr>
+<td>Install scheduled</td>
+<td>Calendar invite + confirmation WhatsApp</td>
+</tr>
+<tr>
+<td>Day before install</td>
+<td>Reminder with technician&#39;s name and arrival time</td>
+</tr>
+<tr>
+<td>Install complete</td>
+<td>&quot;Your system is installed! Here&#39;s what happens next&quot;</td>
+</tr>
+<tr>
+<td>ASEP submitted</td>
+<td>&quot;Documents submitted — reference #XXXX&quot;</td>
+</tr>
+<tr>
+<td>Inspection scheduled</td>
+<td>&quot;Inspection on [date] — inspector will need access 9am–12pm&quot;</td>
+</tr>
+<tr>
+<td>System live</td>
+<td>Congratulations message with first monitoring screenshot</td>
+</tr>
+<tr>
+<td>First bill with solar</td>
+<td>&quot;How to read your new bill — guide attached&quot;</td>
+</tr>
+</tbody></table>
+<h3>Post-Installation Touchpoints</h3>
+<table>
+<thead>
+<tr>
+<th>Timing</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>30 days after go-live</td>
+<td>Check in: &quot;How&#39;s the app? Any questions?&quot;</td>
+</tr>
+<tr>
+<td>First bill received (60–90 days)</td>
+<td>Walk customer through reading net metering bill</td>
+</tr>
+<tr>
+<td>6 months</td>
+<td>&quot;Your system has saved you $X so far!&quot; — share production data</td>
+</tr>
+<tr>
+<td>12 months</td>
+<td>Annual summary: production vs. expected, savings vs. electricity cost</td>
+</tr>
+<tr>
+<td>18 months</td>
+<td>&quot;Battery storage upgrade&quot; — upsell opportunity if grid is unreliable</td>
+</tr>
+<tr>
+<td>24 months</td>
+<td>O&amp;M contract renewal</td>
+</tr>
+</tbody></table>
+<h3>Template Messages (WhatsApp)</h3>
+<p><strong>Post-installation welcome:</strong></p>
+<blockquote>
+<p>&quot;Hi [Name]! Your Solaris system is now installed. While we&#39;re waiting for ENSA to connect the bidirectional meter (typically 6–10 weeks), your system is already producing power and reducing your consumption. You can track it on the FusionSolar app — I&#39;ll send you the login details shortly. Any questions, I&#39;m here. — [Agent name], Solaris&quot;</p>
+</blockquote>
+<p><strong>First bill explanation:</strong></p>
+<blockquote>
+<p>&quot;Hi [Name]! Your first bill with solar has arrived. I&#39;ve prepared a quick explanation of how to read the net metering section — [attach guide]. Your system produced [X] kWh this month and saved you approximately $[Y]. Congrats! If you have questions, call me anytime.&quot;</p>
+</blockquote>
+<hr>
+<h2>Referral Program</h2>
+<p>Referrals are your highest-quality, lowest-cost leads. Build a structured program:</p>
+<h3>Structure</h3>
+<table>
+<thead>
+<tr>
+<th>Trigger</th>
+<th>Reward</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Referral leads to a signed contract</td>
+<td>$150–$200 cash or bill credit</td>
+</tr>
+<tr>
+<td>Referral in commercial project ($30,000+)</td>
+<td>$400–$600</td>
+</tr>
+<tr>
+<td>3+ referrals that close</td>
+<td>Bonus reward (dinner, gift card)</td>
+</tr>
+</tbody></table>
+<h3>When to Ask for Referrals</h3>
+<p><strong>Best moments:</strong></p>
+<ol>
+<li>At system handover (customer is excited, grateful)</li>
+<li>When sharing the first bill with savings</li>
+<li>At the 6-month milestone check-in</li>
+<li>When customer messages you with a positive comment</li>
+</ol>
+<p><strong>Script:</strong></p>
+<blockquote>
+<p>&quot;I&#39;m really glad the system is working so well! Do you know any neighbors, friends, or colleagues who might benefit from lower electricity bills? If they install with us and mention your name, we&#39;ll send you $[X] as a thank-you.&quot;</p>
+</blockquote>
+<p><strong>Follow up:</strong> If they say &quot;maybe&quot; — send a referral card with their unique code via WhatsApp within 24 hours.</p>
+<hr>
+<h2>Upselling &amp; Cross-Selling</h2>
+<h3>Battery Storage (Most Common Upsell)</h3>
+<p><strong>Who to approach:</strong></p>
+<ul>
+<li>Customers who complain about power outages (common in Chiriquí interior, some Panama City zones)</li>
+<li>Customers whose bill has grown since solar installation (added A/C, EV, etc.)</li>
+<li>Customers approaching the 10 kW residential net metering limit who want more self-consumption</li>
+</ul>
+<p><strong>Message:</strong></p>
+<blockquote>
+<p>&quot;Hi [Name]! We noticed your system has been running great. With the recent outages in [area], have you thought about adding a battery backup? With your existing inverter, a 10 kWh battery would keep your lights and fridge running during cuts. We have a special rate for existing Solaris customers.&quot;</p>
+</blockquote>
+<h3>Commercial Referrals</h3>
+<p>Residential customers often own or manage businesses:</p>
+<blockquote>
+<p>&quot;I noticed you mentioned you run a restaurant/office/store — do you know if they&#39;ve considered solar? Commercial systems often have even better ROI than residential.&quot;</p>
+</blockquote>
+<h3>Monitoring Upgrade</h3>
+<p>For customers without premium monitoring:</p>
+<blockquote>
+<p>&quot;We now offer a professional monitoring plan that alerts us immediately if your system underperforms — before you even notice. It&#39;s $35/month and pays for itself with just 2 prevented service calls per year.&quot;</p>
+</blockquote>
+<hr>
+<h2>Handling Customer Complaints</h2>
+<h3>Response Framework</h3>
+<ol>
+<li><strong>Acknowledge immediately</strong> — even if you don&#39;t have the answer yet</li>
+<li><strong>Investigate before responding with a solution</strong> — don&#39;t promise a fix you can&#39;t deliver</li>
+<li><strong>Update within 24 hours</strong> — even if it&#39;s just &quot;we&#39;re still investigating&quot;</li>
+<li><strong>Resolve and confirm</strong> — confirm with customer that issue is resolved to their satisfaction</li>
+<li><strong>Log everything</strong> — in case of warranty claims or disputes later</li>
+</ol>
+<h3>Common Complaints</h3>
+<table>
+<thead>
+<tr>
+<th>Complaint</th>
+<th>Likely Cause</th>
+<th>Resolution</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>&quot;My bill didn&#39;t go down&quot;</td>
+<td>ASEP/meter not yet connected</td>
+<td>Explain pending utility process</td>
+</tr>
+<tr>
+<td>&quot;App shows no production&quot;</td>
+<td>Wi-Fi disconnected</td>
+<td>Help customer reset router/inverter Wi-Fi</td>
+</tr>
+<tr>
+<td>&quot;Production lower than promised&quot;</td>
+<td>Rainy season, shading, soiling</td>
+<td>Share expected monthly baseline, clean panels</td>
+</tr>
+<tr>
+<td>&quot;System turned off&quot;</td>
+<td>Grid outage, tripped breaker</td>
+<td>Guide customer to reset; schedule visit if needed</td>
+</tr>
+<tr>
+<td>&quot;Roof is leaking near panels&quot;</td>
+<td>Installation seal failure</td>
+<td>Warranty repair, schedule immediately</td>
+</tr>
+</tbody></table>
+<p><strong>Response time for complaints:</strong></p>
+<ul>
+<li>Critical (system down, roof leak): <strong>same day response, next day visit</strong></li>
+<li>Non-critical: <strong>24-hour response, 5-day resolution</strong></li>
+</ul>
+<hr>
+<h2>Customer Satisfaction Measurement</h2>
+<p>After installation and again at 6 months, send a brief satisfaction survey (WhatsApp or email):</p>
+<ol>
+<li>How satisfied are you with the installation process? (1–5)</li>
+<li>Is your system producing the energy you expected? (Yes / No / Not sure)</li>
+<li>How likely are you to recommend Solaris to a friend? (0–10 — NPS)</li>
+<li>Any comments or suggestions?</li>
+</ol>
+<p><strong>NPS target:</strong> 50+ (world-class for a construction/energy company)</p>
+<p>Track NPS by sales agent and installation team — identify patterns.</p>
+<hr>
+<h2>Common Customer Management Mistakes</h2>
+<ul>
+<li><strong>Going silent after installation</strong> — no news is bad news; regular positive touchpoints build loyalty</li>
+<li><strong>Not logging complaint interactions</strong> — creates liability and prevents pattern recognition</li>
+<li><strong>Forgetting to ask for referrals</strong> — most customers would refer if asked; most are never asked</li>
+<li><strong>Sending generic messages</strong> — personalize with customer&#39;s name, system size, and actual savings data</li>
+<li><strong>Not following up on upsell opportunities</strong> — battery storage interest often expressed casually; log it and follow up at 12 months</li>
+</ul>
+<hr>
+<p><em>Next: <a href="15-scaling-operations.md">Module 4.3 — Scaling Operations</a></em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 1.4 — Reading Electricity Bills in Panama — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academy</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Module 1.4 — Reading Electricity Bills in <span class="accent">Panama</span></h1>
+<p class="subtitle">Solaris Panama — Academy</p>
+</div>
+</div>
+<div class="content">
+<h1>Module 1.4 — Reading Electricity Bills in Panama</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Module 1: Solar Fundamentals</p>
+</blockquote>
+<hr>
+<h2>Overview</h2>
+<p>Understanding a customer&#39;s electricity bill is the first step in any solar sale. Panama has two main distributors — <strong>ENSA</strong> and <strong>Naturgy</strong> — with different bill formats and tariff structures. This module teaches you to read both and extract the key data for solar sizing.</p>
+<hr>
+<h2>Panama&#39;s Electricity Distributors</h2>
+<table>
+<thead>
+<tr>
+<th>Distributor</th>
+<th>Coverage</th>
+<th>Website</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>ENSA</strong> (Empresa de Distribución Eléctrica Noreste)</td>
+<td>Eastern Panama (Panamá province east, Darién, Colón)</td>
+<td>ensa.com.pa</td>
+</tr>
+<tr>
+<td><strong>Naturgy</strong> (formerly Union Fenosa)</td>
+<td>Panama City, Panamá Oeste, Chiriquí, Coclé, Veraguas, Bocas del Toro, Herrera, Los Santos</td>
+<td>naturgy.com.pa</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Tip:</strong> The customer&#39;s bill header tells you the distributor. Look for the company logo and account number format.</p>
+</blockquote>
+<hr>
+<h2>ENSA Bill — Key Fields</h2>
+<pre><code>EMPRESA DE DISTRIBUCIÓN ELÉCTRICA NORESTE, S.A.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Cuenta / Account:     [10-digit number]
+Nombre:               [Customer name]
+Dirección:            [Service address]
+Periodo de factura:   DD/MM/YYYY – DD/MM/YYYY  ← billing period (typically 28-31 days)
+
+CONSUMO / CONSUMPTION
+  Lectura anterior:   [previous meter reading in kWh]
+  Lectura actual:     [current meter reading in kWh]
+  Consumo del período: [difference = kWh used this month]  ← KEY NUMBER
+
+IMPORTE / CHARGES
+  Cargo fijo:         $X.XX   ← fixed monthly charge (always paid, even with solar)
+  Energía (kWh):      $X.XX   ← variable charge × consumption
+  Cargo de distribución: $X.XX
+  Subsidio:           -$X.XX  ← subsidy (if applicable, residential &lt;500kWh/month)
+  Impuestos / ITBMS:  $X.XX   ← 7% tax on non-residential
+  TOTAL A PAGAR:      $X.XX   ← total due
+</code></pre>
+<h3>What to Record from ENSA:</h3>
+<ol>
+<li><strong>Monthly kWh</strong> — the &quot;Consumo del período&quot; for each month</li>
+<li><strong>Fixed charge</strong> — the portion that won&#39;t go away with solar</li>
+<li><strong>Variable rate ($/kWh)</strong> — total variable charges ÷ kWh consumed</li>
+<li><strong>Tariff category</strong> — residential (T-10), small commercial (T-20), medium commercial (T-30), large industrial</li>
+</ol>
+<hr>
+<h2>Naturgy Bill — Key Fields</h2>
+<pre><code>NATURGY PANAMÁ, S.A.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+No. de cuenta:        [account number]
+Servicio:             [residential/commercial/industrial]
+Período:              MM/YYYY
+
+DETALLES DE CONSUMO
+  Consumo activo:     XXX kWh   ← energy consumed this month  ← KEY NUMBER
+  Demanda máxima:     X.X kW    ← peak demand (relevant for commercial T-40+)
+
+CONCEPTOS FACTURADOS
+  Cargo por cliente:  $X.XX     ← fixed customer charge
+  Energía activa:     $X.XX     ← energy × rate
+  Cargo por distribución: $X.XX
+  Cargo ETESA:        $X.XX     ← transmission surcharge
+  Fondo de Ahorro:    $X.XX     ← savings fund surcharge
+  ITBMS (7%):         $X.XX     ← tax (commercial only)
+  TOTAL:              $X.XX
+</code></pre>
+<h3>What to Record from Naturgy:</h3>
+<ol>
+<li><strong>Consumo activo (kWh)</strong> — monthly energy consumed</li>
+<li><strong>Demanda máxima (kW)</strong> — for commercial, this drives demand charges</li>
+<li><strong>Tariff category</strong> — T-10 (residential), T-20 (small commercial), T-40 (medium commercial), T-50 (large industrial)</li>
+</ol>
+<hr>
+<h2>Tariff Categories at a Glance</h2>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Category</th>
+<th>Typical Monthly kWh</th>
+<th>Net Metering?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T-10</td>
+<td>Residential</td>
+<td>100–1,500 kWh</td>
+<td>Yes (≤10 kW simplified)</td>
+</tr>
+<tr>
+<td>T-20</td>
+<td>Small commercial</td>
+<td>200–3,000 kWh</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>T-30/T-40</td>
+<td>Medium commercial</td>
+<td>3,000–30,000 kWh</td>
+<td>Yes (requires study)</td>
+</tr>
+<tr>
+<td>T-50</td>
+<td>Industrial / Large</td>
+<td>30,000+ kWh</td>
+<td>Yes (PPA model above 500 kW)</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>How to Calculate Effective Rate ($/kWh)</h2>
+<p>Not all the charges per kWh are recoverable with solar. Some charges are fixed.</p>
+<p><strong>Formula:</strong></p>
+<pre><code>Effective rate = (Total bill – Fixed charges) ÷ Monthly kWh
+</code></pre>
+<p><strong>Example (ENSA residential):</strong></p>
+<ul>
+<li>Total bill: $120</li>
+<li>Fixed charge: $8</li>
+<li>Monthly kWh: 600</li>
+<li>Effective rate = ($120 – $8) ÷ 600 = <strong>$0.187/kWh</strong></li>
+</ul>
+<p><strong>Panama effective rates (2025 approximate):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Effective Rate ($/kWh)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Residential &lt;300 kWh</td>
+<td>$0.12–0.15 (subsidized)</td>
+</tr>
+<tr>
+<td>Residential 300–750 kWh</td>
+<td>$0.16–0.20</td>
+</tr>
+<tr>
+<td>Residential &gt;750 kWh</td>
+<td>$0.20–0.26</td>
+</tr>
+<tr>
+<td>Small commercial</td>
+<td>$0.18–0.24</td>
+</tr>
+<tr>
+<td>Medium commercial</td>
+<td>$0.16–0.22</td>
+</tr>
+<tr>
+<td>Industrial</td>
+<td>$0.12–0.18</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Note:</strong> Panama commercial tariffs include demand charges ($/kW). A solar system alone won&#39;t reduce demand charges unless paired with a battery and demand-management controller.</p>
+</blockquote>
+<hr>
+<h2>12-Month Analysis Template</h2>
+<p>Ask for 12 months of bills (or ENSA/Naturgy can provide consumption history). Record:</p>
+<table>
+<thead>
+<tr>
+<th>Month</th>
+<th>kWh</th>
+<th>Bill Amount ($)</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Jan</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Feb</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Mar</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>...</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Dec</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>TOTAL</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>AVERAGE</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+<p>Then:</p>
+<ul>
+<li>Annual kWh ÷ 12 = <strong>monthly average for sizing</strong></li>
+<li>Use the average, not the highest month, to avoid oversizing</li>
+</ul>
+<hr>
+<h2>Net Metering Credits — How They Appear Post-Solar</h2>
+<p>After ASEP approves your system and ENSA/Naturgy installs the bidirectional meter, the bill will show:</p>
+<p><strong>ENSA net metering section:</strong></p>
+<pre><code>Energía generada / exportada:   XXX kWh
+Crédito por energía exportada:  -$X.XX
+Energía consumida de la red:    XXX kWh
+Cargo neto:                     $X.XX
+</code></pre>
+<p><strong>Naturgy net metering section:</strong></p>
+<pre><code>Energía inyectada:              XXX kWh
+Valor de energía inyectada:     -$X.XX
+Energía tomada de la red:       XXX kWh
+Facturación neta:               $X.XX
+</code></pre>
+<p>The export credit rate is set by <strong>ASEP</strong> (typically = customer&#39;s energy rate, not the wholesale rate). Credits roll forward monthly and expire after 12 months.</p>
+<hr>
+<h2>Practical Tips for Sales</h2>
+<ol>
+<li><strong>Always ask for 12 months of bills</strong> — one month isn&#39;t enough to size accurately</li>
+<li><strong>Look for anomalies</strong> — one very high month might be a one-time event (party, equipment malfunction)</li>
+<li><strong>Note if business hours affect consumption</strong> — some commercial customers run 24/7, others 8-5</li>
+<li><strong>Fixed charges remain after solar</strong> — always show the residual bill in your proposal</li>
+<li><strong>High consumption = better ROI</strong> — customers paying over $200/month typically have the best payback periods</li>
+</ol>
+<hr>
+<h2>Common Bill-Reading Mistakes</h2>
+<ul>
+<li><strong>Confusing kW with kWh</strong> — kW is power (demand), kWh is energy (consumption); only kWh is offset by solar production</li>
+<li><strong>Ignoring ITBMS for commercial</strong> — 7% tax on commercial bills, so commercial savings are larger</li>
+<li><strong>Using current month only</strong> — seasonal variation in Panama can be 30–50% between dry and rainy season</li>
+<li><strong>Forgetting the fixed charge</strong> — a customer paying $8–15/month in fixed charges will never get a $0 bill from solar alone</li>
+</ul>
+<hr>
+<p><em>Next: <a href="05-panama-solar-market.md">Module 2.1 — Panama Solar Market</a></em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

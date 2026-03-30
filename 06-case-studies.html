@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panama Solar Case Studies — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#2196F322;color:#2196F3;border:1px solid #2196F344;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Market Research</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1><span class="accent">Panama</span> <span class="accent">Solar</span> Case Studies</h1>
+<p class="subtitle">Solaris Panama — Market Research</p>
+</div>
+</div>
+<div class="content">
+<h1>Panama Solar Case Studies</h1>
+<p><strong>Research Document — Solaris CRM | Panama Market</strong>
+<strong>Date:</strong> March 2026
+<strong>Status:</strong> Comprehensive Research (v1.0)</p>
+<hr>
+<h2>Table of Contents</h2>
+<ol>
+<li><a href="#1-case-study-overview">Case Study Overview</a></li>
+<li><a href="#2-case-study-1-residential-5-kw--panama-city">Case Study 1: Residential 5 kW — Panama City</a></li>
+<li><a href="#3-case-study-2-commercial-50-kw--david-chiriqu%C3%AD">Case Study 2: Commercial 50 kW — David, Chiriquí</a></li>
+<li><a href="#4-case-study-3-industrial-200-kw--la-chorrera">Case Study 3: Industrial 200 kW — La Chorrera</a></li>
+<li><a href="#5-case-study-4-agricultural-80-kw--herrera-province">Case Study 4: Agricultural 80 kW — Herrera Province</a></li>
+<li><a href="#6-lessons-learned-summary">Lessons Learned Summary</a></li>
+<li><a href="#7-template-for-new-case-studies">Template for New Case Studies</a></li>
+</ol>
+<hr>
+<h2>1. Case Study Overview</h2>
+<p>These four case studies represent prototype projects for the Panama market, based on Solaris&#39;s target customer segments and regional opportunities. They illustrate real-world financial outcomes, installation challenges, and customer profiles that Solaris installers and sales teams can use as reference benchmarks and sales tools.</p>
+<table>
+<thead>
+<tr>
+<th>Case Study</th>
+<th>Segment</th>
+<th>Size</th>
+<th>Location</th>
+<th>CAPEX</th>
+<th>Payback</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Residential</td>
+<td>5 kW</td>
+<td>Panama City (Albrook)</td>
+<td>$8,200</td>
+<td>6.8 yrs</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Commercial (retail)</td>
+<td>50 kW</td>
+<td>David, Chiriquí</td>
+<td>$57,000</td>
+<td>4.1 yrs</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Industrial (manufacturing)</td>
+<td>200 kW</td>
+<td>La Chorrera, Panama Oeste</td>
+<td>$225,000</td>
+<td>5.2 yrs</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Agricultural (rice mill)</td>
+<td>80 kW</td>
+<td>Chitré, Herrera</td>
+<td>$88,000</td>
+<td>4.6 yrs</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>2. Case Study 1: Residential 5 kW — Panama City</h2>
+<h3>2.1 Customer Profile</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Customer type</td>
+<td>Single-family home</td>
+</tr>
+<tr>
+<td>Location</td>
+<td>Albrook, Panama City (ENSA service territory)</td>
+</tr>
+<tr>
+<td>Roof type</td>
+<td>Concrete flat with small pitched area</td>
+</tr>
+<tr>
+<td>Monthly electricity bill (pre-solar)</td>
+<td>$180–$220 (avg. $195)</td>
+</tr>
+<tr>
+<td>Monthly consumption</td>
+<td>~900 kWh</td>
+</tr>
+<tr>
+<td>Tariff tiers</td>
+<td>Tier 3 ($0.18/kWh) and Tier 4 ($0.22/kWh)</td>
+</tr>
+<tr>
+<td>Motivation</td>
+<td>High electricity bills; sustainability goals</td>
+</tr>
+<tr>
+<td>Financing</td>
+<td>100% cash purchase</td>
+</tr>
+</tbody></table>
+<h3>2.2 System Design</h3>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Solar panels</td>
+<td>10 × LONGi Hi-MO5 500W = 5 kWp</td>
+</tr>
+<tr>
+<td>Inverter</td>
+<td>Huawei SUN2000-5KTL-L1 (5 kW string)</td>
+</tr>
+<tr>
+<td>Mounting</td>
+<td>Aluminum rail system on flat concrete roof (ballasted)</td>
+</tr>
+<tr>
+<td>Orientation</td>
+<td>South-facing (azimuth 180°)</td>
+</tr>
+<tr>
+<td>Tilt</td>
+<td>10° (flat roof ballasted)</td>
+</tr>
+<tr>
+<td>Monitoring</td>
+<td>Huawei FusionSolar (Wi-Fi connected)</td>
+</tr>
+<tr>
+<td>Battery</td>
+<td>None (grid-tied only)</td>
+</tr>
+</tbody></table>
+<p><strong>Site considerations:</strong></p>
+<ul>
+<li>Concrete flat roof with good structural integrity</li>
+<li>Minimal shading (no adjacent tall buildings)</li>
+<li>Bidirectional meter installed by ENSA (~8-week process)</li>
+<li>Internal electrical panel upgraded to accommodate solar feed-in</li>
+</ul>
+<h3>2.3 Financial Summary</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System CAPEX</td>
+<td>$7,500</td>
+</tr>
+<tr>
+<td>Permitting &amp; connection</td>
+<td>$700</td>
+</tr>
+<tr>
+<td><strong>Total investment</strong></td>
+<td><strong>$8,200</strong></td>
+</tr>
+<tr>
+<td>Annual generation (Year 1)</td>
+<td>7,100 kWh (1,420 kWh/kWp)</td>
+</tr>
+<tr>
+<td>Monthly generation (avg.)</td>
+<td>592 kWh</td>
+</tr>
+<tr>
+<td>Self-consumption</td>
+<td>80% (grid not covering peak hours)</td>
+</tr>
+<tr>
+<td>Exported to grid</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>Year 1 energy bill savings</td>
+<td>$1,050</td>
+</tr>
+<tr>
+<td>Year 1 net metering credit</td>
+<td>$128</td>
+</tr>
+<tr>
+<td><strong>Total Year 1 savings</strong></td>
+<td><strong>$1,178</strong></td>
+</tr>
+<tr>
+<td><strong>Simple payback</strong></td>
+<td><strong>6.8 years</strong></td>
+</tr>
+<tr>
+<td>IRR (25-year)</td>
+<td>13.5%</td>
+</tr>
+<tr>
+<td>Monthly savings (avg.)</td>
+<td>$98</td>
+</tr>
+</tbody></table>
+<h3>2.4 Installation Timeline</h3>
+<table>
+<thead>
+<tr>
+<th>Milestone</th>
+<th>Date</th>
+<th>Duration</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Initial consultation</td>
+<td>Week 1</td>
+<td>1 day</td>
+</tr>
+<tr>
+<td>Site survey &amp; design</td>
+<td>Week 2</td>
+<td>2 days</td>
+</tr>
+<tr>
+<td>Proposal acceptance</td>
+<td>Week 3</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Municipal permit application</td>
+<td>Week 3</td>
+<td>3 weeks (processing)</td>
+</tr>
+<tr>
+<td>ENSA net metering application</td>
+<td>Week 3</td>
+<td>8 weeks (processing)</td>
+</tr>
+<tr>
+<td>Equipment procurement</td>
+<td>Weeks 3–5</td>
+<td>2 weeks</td>
+</tr>
+<tr>
+<td>Installation</td>
+<td>Week 6</td>
+<td>1.5 days</td>
+</tr>
+<tr>
+<td>ENSA final inspection</td>
+<td>Week 10</td>
+<td>1 day</td>
+</tr>
+<tr>
+<td>Bidirectional meter installation</td>
+<td>Week 11</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>System energization</strong></td>
+<td><strong>Week 12</strong></td>
+<td>—</td>
+</tr>
+</tbody></table>
+<h3>2.5 Key Learning</h3>
+<blockquote>
+<p>&quot;The customer was surprised that the ASEP/ENSA process took nearly 3 months from application to energization. Setting accurate timeline expectations at the proposal stage is critical to customer satisfaction.&quot;</p>
+</blockquote>
+<p><strong>Action items for Solaris:</strong></p>
+<ul>
+<li>Include realistic 10–14 week timeline in all residential proposals</li>
+<li>Provide customer with weekly status updates during the ENSA approval process</li>
+<li>Pre-prepare complete ENSA application package to minimize back-and-forth</li>
+</ul>
+<hr>
+<h2>3. Case Study 2: Commercial 50 kW — David, Chiriquí</h2>
+<h3>3.1 Customer Profile</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Customer type</td>
+<td>Hardware store (ferretería)</td>
+</tr>
+<tr>
+<td>Business name</td>
+<td>Ferretería El Constructor (illustrative)</td>
+</tr>
+<tr>
+<td>Location</td>
+<td>David, Chiriquí (EDECHI service territory)</td>
+</tr>
+<tr>
+<td>Monthly electricity bill (pre-solar)</td>
+<td>$1,800–$2,400 (avg. $2,100)</td>
+</tr>
+<tr>
+<td>Monthly consumption</td>
+<td>~12,000 kWh</td>
+</tr>
+<tr>
+<td>Tariff</td>
+<td>Small commercial, low voltage</td>
+</tr>
+<tr>
+<td>Motivation</td>
+<td>Reducing operating costs; competitive pressure</td>
+</tr>
+<tr>
+<td>Financing</td>
+<td>30% equity + 70% bank loan (BAC Credomatic, 9%/yr, 7 years)</td>
+</tr>
+</tbody></table>
+<h3>3.2 System Design</h3>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Solar panels</td>
+<td>100 × JA Solar JAM72S20 500W = 50 kWp</td>
+</tr>
+<tr>
+<td>Inverter</td>
+<td>2 × Huawei SUN2000-25KTL-M3 (25 kW × 2)</td>
+</tr>
+<tr>
+<td>Mounting</td>
+<td>Steel deck roof, S-5! aluminum clamp system (non-penetrating)</td>
+</tr>
+<tr>
+<td>Orientation</td>
+<td>Mixed (two roof sections, SE and SW facing)</td>
+</tr>
+<tr>
+<td>Monitoring</td>
+<td>Huawei FusionSolar + Smart Power Sensor</td>
+</tr>
+<tr>
+<td>Battery</td>
+<td>None</td>
+</tr>
+</tbody></table>
+<p><strong>Site characteristics:</strong></p>
+<ul>
+<li>Large metal-deck warehouse roof (1,200 m² available)</li>
+<li>Excellent access for installation</li>
+<li>David&#39;s interior location: GHI ~1,820 kWh/m²/yr — one of the best in Panama</li>
+<li>Business operates 8 AM–6 PM (high self-consumption during daylight business hours)</li>
+</ul>
+<h3>3.3 Financial Summary</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System CAPEX</td>
+<td>$54,000</td>
+</tr>
+<tr>
+<td>Permitting &amp; engineering</td>
+<td>$3,000</td>
+</tr>
+<tr>
+<td><strong>Total investment</strong></td>
+<td><strong>$57,000</strong></td>
+</tr>
+<tr>
+<td>Customer equity (30%)</td>
+<td>$17,100</td>
+</tr>
+<tr>
+<td>Bank loan (70%)</td>
+<td>$39,900 @ 9%, 7yr → $6,870/yr</td>
+</tr>
+<tr>
+<td>Annual generation (Year 1)</td>
+<td>74,000 kWh (1,480 kWh/kWp)</td>
+</tr>
+<tr>
+<td>Self-consumption</td>
+<td>88% (daytime business operations)</td>
+</tr>
+<tr>
+<td>Year 1 savings (energy + demand)</td>
+<td>$13,000</td>
+</tr>
+<tr>
+<td>Year 1 loan payment</td>
+<td>$6,870</td>
+</tr>
+<tr>
+<td><strong>Year 1 net cash flow</strong></td>
+<td><strong>$6,130 positive</strong></td>
+</tr>
+<tr>
+<td><strong>Simple payback (unleveraged)</strong></td>
+<td><strong>4.1 years</strong></td>
+</tr>
+<tr>
+<td>IRR (25-year, unleveraged)</td>
+<td>22.5%</td>
+</tr>
+<tr>
+<td>ROE (leveraged, 25-year)</td>
+<td>38%+</td>
+</tr>
+</tbody></table>
+<h3>3.4 Installation Timeline</h3>
+<table>
+<thead>
+<tr>
+<th>Milestone</th>
+<th>Duration</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Site survey to proposal</td>
+<td>1 week</td>
+</tr>
+<tr>
+<td>EDECHI application</td>
+<td>12 weeks processing</td>
+</tr>
+<tr>
+<td>Municipal permit (David)</td>
+<td>3 weeks</td>
+</tr>
+<tr>
+<td>Equipment delivery (from Proviento, Panama City)</td>
+<td>1 week</td>
+</tr>
+<tr>
+<td>Installation</td>
+<td>4 days (4-person crew)</td>
+</tr>
+<tr>
+<td>EDECHI inspection &amp; meter</td>
+<td>2 weeks</td>
+</tr>
+<tr>
+<td><strong>Total project duration</strong></td>
+<td><strong>~18 weeks</strong></td>
+</tr>
+</tbody></table>
+<h3>3.5 Key Learnings</h3>
+<p><strong>Technical challenge:</strong> The mixed-orientation roof (SE and SW) required careful string design to avoid mismatch losses. Using Huawei SmartLogger with separate MPPT channels for each orientation achieved 98.2% energy yield vs. theoretical maximum.</p>
+<p><strong>Commercial challenge:</strong> Business owner initially requested a 100 kW system (limited by EDECHI&#39;s local grid capacity). Pre-application grid capacity check with EDECHI revealed a 60 kW hosting capacity limit on that feeder. Final system sized at 50 kW to avoid grid upgrade costs and delays.</p>
+<blockquote>
+<p><strong>Lesson:</strong> Always request a grid capacity pre-check from the distribution company for commercial systems before finalizing system size in the proposal.</p>
+</blockquote>
+<hr>
+<h2>4. Case Study 3: Industrial 200 kW — La Chorrera</h2>
+<h3>4.1 Customer Profile</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Customer type</td>
+<td>Food processing plant (fruit pulp and packaging)</td>
+</tr>
+<tr>
+<td>Location</td>
+<td>La Chorrera, Panama Oeste (EDEMET service territory)</td>
+</tr>
+<tr>
+<td>Monthly electricity bill (pre-solar)</td>
+<td>$18,000–$22,000 (avg. $20,000)</td>
+</tr>
+<tr>
+<td>Monthly consumption</td>
+<td>~115,000 kWh</td>
+</tr>
+<tr>
+<td>Tariff</td>
+<td>Medium voltage, $0.16/kWh + demand charge $12/kW/month</td>
+</tr>
+<tr>
+<td>Peak demand</td>
+<td>~800 kW</td>
+</tr>
+<tr>
+<td>Solar objective</td>
+<td>Reduce energy cost by 15–20%; sustainability certification</td>
+</tr>
+<tr>
+<td>Financing</td>
+<td>Internal CAPEX (group company treasury)</td>
+</tr>
+</tbody></table>
+<h3>4.2 System Design</h3>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Solar panels</td>
+<td>400 × Risen RSM150-8 500W = 200 kWp</td>
+</tr>
+<tr>
+<td>Inverters</td>
+<td>4 × Huawei SUN2000-50KTL-M3 (50 kW × 4)</td>
+</tr>
+<tr>
+<td>Mounting</td>
+<td>Steel warehouse roof, combination of S-5! clamps and anchored rails</td>
+</tr>
+<tr>
+<td>Available roof area</td>
+<td>4,200 m² (total); 2,400 m² used</td>
+</tr>
+<tr>
+<td>Orientation</td>
+<td>North-facing (10° tilt; slightly non-optimal due to roof direction)</td>
+</tr>
+<tr>
+<td>Interconnection</td>
+<td>Medium voltage (13.2 kV) via dedicated transformer</td>
+</tr>
+<tr>
+<td>Monitoring</td>
+<td>Huawei FusionSolar Enterprise + EMS integration</td>
+</tr>
+</tbody></table>
+<p><strong>Load profile analysis:</strong></p>
+<ul>
+<li>24-hour production (2 shifts: 6 AM–10 PM and 10 PM–6 AM)</li>
+<li>Peak solar hours (9 AM–3 PM) align with highest production load</li>
+<li>Self-consumption ratio very high (~92%) due to continuous industrial load</li>
+</ul>
+<h3>4.3 Financial Summary</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System CAPEX</td>
+<td>$213,000</td>
+</tr>
+<tr>
+<td>Engineering &amp; permitting</td>
+<td>$12,000</td>
+</tr>
+<tr>
+<td><strong>Total investment</strong></td>
+<td><strong>$225,000</strong></td>
+</tr>
+<tr>
+<td>Annual generation (Year 1)</td>
+<td>280,000 kWh (1,400 kWh/kWp)</td>
+</tr>
+<tr>
+<td>Self-consumption</td>
+<td>92%</td>
+</tr>
+<tr>
+<td>Year 1 energy savings</td>
+<td>$41,100</td>
+</tr>
+<tr>
+<td>Year 1 demand charge reduction</td>
+<td>$5,760</td>
+</tr>
+<tr>
+<td><strong>Total Year 1 savings</strong></td>
+<td><strong>$46,860</strong></td>
+</tr>
+<tr>
+<td><strong>Simple payback</strong></td>
+<td><strong>4.8 years</strong></td>
+</tr>
+<tr>
+<td>IRR (25-year)</td>
+<td>20.3%</td>
+</tr>
+<tr>
+<td>NPV (8% discount rate)</td>
+<td>~$170,000</td>
+</tr>
+</tbody></table>
+<h3>4.4 Additional Benefits</h3>
+<ol>
+<li><strong>GHG reduction:</strong> ~168 tCO₂e/year avoided → supports ISO 14001 and sustainability reporting</li>
+<li><strong>Demand charge reduction:</strong> Solar generation during peak hours (9 AM–3 PM) reduces maximum demand reading, cutting demand charges by ~$480/month</li>
+<li><strong>Energy independence:</strong> Reduced exposure to dry season thermal tariff spikes</li>
+<li><strong>Brand value:</strong> &quot;Solar-powered&quot; certification used in marketing materials and export documentation</li>
+</ol>
+<h3>4.5 Key Learnings</h3>
+<p><strong>Permitting complexity:</strong> Medium-voltage interconnection at 13.2 kV required a dedicated EDEMET technical study (8 weeks) and a protective relay coordination study (additional 6 weeks). Total EDEMET approval process: 20 weeks.</p>
+<p><strong>Design optimization:</strong> Initial design proposed a single 200 kW central inverter. String inverters (4 × 50 kW) were selected instead for better partial-shading performance and service redundancy. During inverter maintenance, only 25% of generation is affected.</p>
+<blockquote>
+<p><strong>Lesson:</strong> For industrial systems with continuous load, string inverters with multiple MPPTs provide better resilience than a single central inverter. Recommend string inverter architecture for all industrial projects.</p>
+</blockquote>
+<hr>
+<h2>5. Case Study 4: Agricultural 80 kW — Herrera Province</h2>
+<h3>5.1 Customer Profile</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Customer type</td>
+<td>Rice milling and processing cooperative</td>
+</tr>
+<tr>
+<td>Location</td>
+<td>Chitré, Herrera Province</td>
+</tr>
+<tr>
+<td>Monthly electricity bill (pre-solar)</td>
+<td>$6,500–$8,500 (avg. $7,200)</td>
+</tr>
+<tr>
+<td>Monthly consumption</td>
+<td>~42,000 kWh</td>
+</tr>
+<tr>
+<td>Tariff</td>
+<td>Small industrial, low voltage</td>
+</tr>
+<tr>
+<td>Solar objective</td>
+<td>Reduce input costs for cooperative members; demonstrate renewable agriculture</td>
+</tr>
+<tr>
+<td>Financing</td>
+<td>40% cooperative reserves + 60% Banco Nacional de Panamá (7.5%, 10 years)</td>
+</tr>
+</tbody></table>
+<h3>5.2 System Design</h3>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Solar panels</td>
+<td>160 × Canadian Solar HiKu7 500W = 80 kWp</td>
+</tr>
+<tr>
+<td>Inverter</td>
+<td>2 × SMA Sunny Tripower CORE2 (50 kW)</td>
+</tr>
+<tr>
+<td>Mounting</td>
+<td>Ground-mount on vacant land adjacent to mill</td>
+</tr>
+<tr>
+<td>Total land used</td>
+<td>~1,200 m²</td>
+</tr>
+<tr>
+<td>Orientation</td>
+<td>True south, 10° tilt (optimal for Herrera latitude ~7.9°N)</td>
+</tr>
+<tr>
+<td>GHI (Herrera)</td>
+<td>1,920 kWh/m²/yr — highest in Panama</td>
+</tr>
+<tr>
+<td>Interconnection</td>
+<td>EDECHI low-voltage net metering</td>
+</tr>
+</tbody></table>
+<p><strong>Why Herrera?</strong>
+Herrera Province (Chitré region) sits in Panama&#39;s &quot;dry arc&quot; (arco seco), receiving the highest solar irradiance in the country (~1,900–1,950 kWh/m²/yr). The dry season (January–April) coincides with peak milling season — excellent alignment between solar generation and agricultural load.</p>
+<h3>5.3 Financial Summary</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System CAPEX</td>
+<td>$83,000</td>
+</tr>
+<tr>
+<td>Permitting &amp; ground prep</td>
+<td>$5,000</td>
+</tr>
+<tr>
+<td><strong>Total investment</strong></td>
+<td><strong>$88,000</strong></td>
+</tr>
+<tr>
+<td>Cooperative equity (40%)</td>
+<td>$35,200</td>
+</tr>
+<tr>
+<td>Bank loan (60%)</td>
+<td>$52,800 @ 7.5%, 10yr → $6,320/yr</td>
+</tr>
+<tr>
+<td>Annual generation (Year 1)</td>
+<td>117,000 kWh (1,462 kWh/kWp — slightly low due to heat)</td>
+</tr>
+<tr>
+<td>Self-consumption</td>
+<td>85%</td>
+</tr>
+<tr>
+<td>Year 1 savings</td>
+<td>$18,900</td>
+</tr>
+<tr>
+<td>Year 1 loan payment</td>
+<td>$6,320</td>
+</tr>
+<tr>
+<td><strong>Year 1 net cash flow</strong></td>
+<td><strong>$12,580 positive</strong></td>
+</tr>
+<tr>
+<td><strong>Simple payback (unleveraged)</strong></td>
+<td><strong>4.6 years</strong></td>
+</tr>
+<tr>
+<td>IRR (25-year)</td>
+<td>21.2%</td>
+</tr>
+</tbody></table>
+<h3>5.4 Key Learnings</h3>
+<p><strong>Ground mount advantage:</strong> For agricultural and rural customers, ground-mount arrays on unused adjacent land often provide better yields than roof-mounted (optimal tilt and orientation), simpler installation, and avoid roof-related complications.</p>
+<p><strong>Cooperative financing:</strong> Agricultural cooperatives can access Banco Nacional de Panamá loans at preferential rates (7–8%) compared to commercial bank rates (9–11%). The 10-year term improved cash flow vs. 7-year commercial loan.</p>
+<p><strong>Seasonal mismatch:</strong> December–April (dry season) generates 15–20% more solar energy AND coincides with peak milling season. May–November (wet season) generates less AND the mill is less active. This results in higher-than-expected grid export during wet season — net metering credits accumulate; annual true-up payment is meaningful.</p>
+<blockquote>
+<p><strong>Lesson:</strong> For seasonal businesses, calculate monthly self-consumption profiles carefully. Wet season export may accumulate significant credits at low net metering rate. System may need to be sized down if high export is unavoidable.</p>
+</blockquote>
+<hr>
+<h2>6. Lessons Learned Summary</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Lesson</th>
+<th>Application</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>ENSA/EDECHI approval timelines are 10–20 weeks</td>
+<td>Set realistic project timelines in proposals</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Grid capacity pre-check before finalizing system size</td>
+<td>Mandatory for commercial/industrial projects</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Medium-voltage interconnection adds 4–8 weeks</td>
+<td>Build into project Gantt for C&amp;I projects</td>
+</tr>
+<tr>
+<td>4</td>
+<td>String inverters &gt; central inverters for industrial</td>
+<td>Recommend string architecture for all projects</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Ground mount optimal for agricultural</td>
+<td>Offer ground mount option for rural/agricultural</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Seasonal businesses need monthly yield modeling</td>
+<td>Always prepare monthly generation vs. consumption</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Leveraged financing creates Day-1 positive cash flow</td>
+<td>Lead with financing options in sales conversation</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Herrera/Los Santos province = highest ROI</td>
+<td>Prioritize these provinces in marketing</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Demand charge reduction is a bonus for C&amp;I</td>
+<td>Always calculate and include in proposal savings</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Complete documentation = faster approval</td>
+<td>Invest in high-quality permit packages</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>7. Template for New Case Studies</h2>
+<p>When Solaris completes a project, document it using this template for the CRM knowledge base:</p>
+<pre><code class="language-markdown">## [Project Name / Anonymous Reference]
+
+**Customer:** [Type, anonymized if requested]
+**Location:** [Province]
+**System size:** [kWp]
+**Segment:** Residential / Commercial / Industrial / Agricultural
+**Date:** [Month Year]
+
+### System Summary
+- Panels: [Brand, model, quantity, total Wp]
+- Inverter: [Brand, model, size]
+- Mounting: [Type]
+- Grid connection: [ENSA / EDEMET / EDECHI, LV/MV]
+
+### Financial Outcomes
+- Total CAPEX: $
+- Actual Year 1 generation: kWh
+- Year 1 savings: $
+- Payback period: years
+- Customer-reported satisfaction: [1–5 stars]
+
+### Timeline
+- Survey to installation: X weeks
+- ASEP/utility approval: X weeks
+- Total project duration: X weeks
+
+### Key Lessons
+- [Lesson 1]
+- [Lesson 2]
+</code></pre>
+<hr>
+<p><em>These case studies are illustrative references for the Panama market, based on typical project parameters. Actual results will vary by site, equipment, and market conditions.</em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

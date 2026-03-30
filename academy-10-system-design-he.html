@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>academy 10 system design — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">אקדמיה</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>academy 10 system design</h1>
+<p class="subtitle">סולאריס פנמה — אקדמיה</p>
+</div></div>
+<div class="content"><h1>מודול 3.2 — תכנון מערכת</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | מודול 3: פעולות טכניות</p>
+</blockquote>
+<hr>
+<h2>סקירה כללית</h2>
+<p>תכנון מערכת מתרגם את הערכת האתר למערכת סולארית ניתנת לבנייה, תואמת ומותאמת. מערכת מתוכננת היטב ממקסמת ייצור, עוברת בדיקת ASEP ומונעת בעיות שטח במהלך ההתקנה.</p>
+<hr>
+<h2>קלטי תכנון</h2>
+<p>לפני תכנון, נדרש:</p>
+<table>
+<thead>
+<tr>
+<th>קלט</th>
+<th>מקור</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>צריכת אנרגיה חודשית (kWh)</td>
+<td>חשבון לקוח</td>
+</tr>
+<tr>
+<td>גודל מערכת יעד (kWp)</td>
+<td>מחישוב גדלה (מודול 1.2)</td>
+</tr>
+<tr>
+<td>שטח גג, אוריינטציה, שיפוע</td>
+<td>הערכת אתר</td>
+</tr>
+<tr>
+<td>תוצאות ניתוח הצללה</td>
+<td>הערכת אתר</td>
+</tr>
+<tr>
+<td>מפרטי לוח ראשי (פאזה, אמפראז&#39;)</td>
+<td>הערכת אתר</td>
+</tr>
+<tr>
+<td>בחירת ממיר</td>
+<td>קטלוג ציוד</td>
+</tr>
+<tr>
+<td>בחירת פאנל</td>
+<td>קטלוג ציוד</td>
+</tr>
+<tr>
+<td>נתוני PSH ואקלים מקומיים</td>
+<td>PVGIS או נתוני ETESA</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>שלב 1: פריסת פאנלים</h2>
+<h3>כללי פריסה</h3>
+<ol>
+<li><strong>כוון פאנלים לדרום</strong> בכל פעם שניתן (אופטימלי לקו רוחב פנמה ~8°N)</li>
+<li><strong>הימנע מהצללה שורה-לשורה</strong> — חשב מרווח שורות מינימלי:</li>
+</ol>
+<pre><code>מרווח שורות (מ&#39;) = גובה פאנל × cos(נטייה) + גובה פאנל × sin(נטייה) / tan(זווית_שמש)
+</code></pre>
+<p>לפנמה (קו רוחב 8°N), זווית רוממות שמש מינימלית בפגות הגשם ≈ 58° (קרוב לקו-משווה).
+מרווח שורות טיפוסי לנטייה 10°: 1.0–1.2× גובה פאנל מספיק (זווית השמש הגבוהה של פנמה היא יתרון).</p>
+<ol start="3">
+<li><strong>קיבוץ מחרוזות:</strong> פאנלים באותה מחרוזת צריכים להיות עם אוריינטציה זהה ואין לערבב פאנלים מוצלים ולא מוצלים</li>
+<li><strong>פינויי בטיחות:</strong><ul>
+<li>קצה גג: מינימום 50 ס&quot;מ</li>
+<li>גב: מינימום 20 ס&quot;מ</li>
+<li>היקף סביב פתחי אוורור, אורות גג: 30 ס&quot;מ</li>
+</ul>
+</li>
+</ol>
+<h3>כלי פריסה</h3>
+<table>
+<thead>
+<tr>
+<th>כלי</th>
+<th>שימוש</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aurora Solar</td>
+<td>תכנון מקצועי, סימולציית קרינה</td>
+</tr>
+<tr>
+<td>PVsyst</td>
+<td>מודלינג תשואה מפורט, תקן למסחר</td>
+</tr>
+<tr>
+<td>Helioscope</td>
+<td>פריסת מחרוזת מהירה, ניתוח הצללה</td>
+</tr>
+<tr>
+<td>SketchUp + תוסף</td>
+<td>מודלינג תלת-ממד ידני</td>
+</tr>
+<tr>
+<td>Solaris CRM (מובנה)</td>
+<td>תכנון הצעה יעיל</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>שלב 2: תצורת מחרוזת</h2>
+<h3>גדלת מחרוזת לממירי מחרוזת</h3>
+<p><strong>שלב א: מקסימום פאנלים למחרוזת (בדיקת מתח)</strong></p>
+<pre><code>מקסימום פאנלים במחרוזת = מתח קלט DC מרבי של ממיר ÷ (Voc פאנל × תיקון טמפרטורה)
+</code></pre>
+<p>תיקון טמפרטורה בפנמה בטמפרטורה מינימלית (~18°C):</p>
+<pre><code>תיקון טמפרטורה = 1 + |מקדם טמפרטורה| × (18°C – 25°C)
+</code></pre>
+<p>דוגמה: Voc פאנל = 41.5V, מקדם טמפרטורה = -0.28%/°C</p>
+<pre><code>תיקון = 1 + 0.0028 × (18 – 25) = 1 + 0.0028 × (-7) = 0.980
+Voc מתוקן = 41.5 × 0.980 = 40.7V
+</code></pre>
+<p>אם מתח קלט DC מרבי של ממיר = 1,000V:</p>
+<pre><code>מקסימום פאנלים = 1,000 ÷ 40.7 = 24.6 → מקסימום 24 פאנלים למחרוזת
+</code></pre>
+<p><strong>שלב ב: מינימום פאנלים למחרוזת (בדיקת מתח)</strong></p>
+<pre><code>מינימום פאנלים במחרוזת = מתח התחלת MPPT של ממיר ÷ (Vmp פאנל × תיקון טמפרטורה בטמפרטורה מקסימלית)
+</code></pre>
+<p>טמפרטורה מקסימלית בפנמה: ~38°C</p>
+<pre><code>תיקון = 1 + 0.0028 × (38 – 25) = 1 + 0.0028 × 13 = 1.036
+</code></pre>
+<p>אם MPPT מתחיל ב-200V, Vmp פאנל = 34.0V:</p>
+<pre><code>מינימום פאנלים = 200 ÷ (34.0 × 1.036) = 200 ÷ 35.2 = 5.7 → מינימום 6 פאנלים
+</code></pre>
+<p><strong>גדלי מחרוזת טיפוסיים למגורים בפנמה:</strong></p>
+<table>
+<thead>
+<tr>
+<th>גודל ממיר</th>
+<th>גודל מחרוזת טיפוסי</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3–5 kW חד-פאזי</td>
+<td>6–12 פאנלים</td>
+</tr>
+<tr>
+<td>6–10 kW חד-פאזי</td>
+<td>10–18 פאנלים</td>
+</tr>
+<tr>
+<td>15–30 kW תלת-פאזי</td>
+<td>16–24 פאנלים למחרוזת</td>
+</tr>
+</tbody></table>
+<h3>מחרוזות מרובות וערוצי MPPT</h3>
+<p>לרוב ממירי המחרוזת יש 1–4 ערוצי MPPT. כל ערוץ יכול לטפל ב-1–2 מחרוזות.</p>
+<ul>
+<li>השתמש בערוצי MPPT נפרדים למחרוזות עם אוריינטציות שונות (פיצול מזרח/מערב)</li>
+<li>מחרוזות באותו ערוץ MPPT צריכות להיות מותאמות באורך ובאוריינטציה</li>
+<li>לגגות עם אוריינטציה מפוצלת, שקול ממיר עם שני MPPT או ממירים נפרדים</li>
+</ul>
+<hr>
+<h2>שלב 3: בחירת ממיר וגדלה</h2>
+<h3>יחס DC:AC</h3>
+<pre><code>יחס DC:AC = סה&quot;כ Wp פאנלים ÷ דירוג AC של ממיר (W)
+</code></pre>
+<p>טווח מומלץ: <strong>1.0 – 1.25</strong></p>
+<p>דוגמה: 17 פאנלים × 450Wp = 7,650 Wp DC</p>
+<ul>
+<li>ביחס 1.0: נדרש ממיר AC 7.65 kW → השתמש ב-8 kW</li>
+<li>ביחס 1.15: 7,650 / 1.15 = 6.65 kW → השתמש בממיר 6 או 7 kW</li>
+</ul>
+<p><strong>בפנמה:</strong> יחס של 1.1–1.2 נפוץ ומקובל. קרינה גבוהה פירושה קיצוץ מתרחש לעתים רחוקות; קצת גדלה יתר של DC מפחיתה עלות ממיר תוך ויתור מינימלי על ייצור.</p>
+<h3>תלת-פאזי לעומת חד-פאזי</h3>
+<table>
+<thead>
+<tr>
+<th>שירות לקוח</th>
+<th>סוג ממיר</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>חד-פאזי 120/240V</td>
+<td>ממיר חד-פאזי</td>
+</tr>
+<tr>
+<td>תלת-פאזי 120/208V</td>
+<td>ממיר תלת-פאזי</td>
+</tr>
+<tr>
+<td>תלת-פאזי 240/415V</td>
+<td>ממיר תלת-פאזי (אמת טווח מתח)</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>חשוב:</strong> תמיד אמת את מתח שירות השירות של הלקוח לפני הזמנת הממיר. Naturgy ו-ENSA חד-פאזי למגורים: 120/240V (פאזה מפוצלת). תלת-פאזי מסחרי: אשר עם הכלי.</p>
+</blockquote>
+<hr>
+<h2>שלב 4: גדלת כבלים</h2>
+<h3>כבלי DC</h3>
+<pre><code>זרם כבל DC (A) = Isc (פאנל) × מספר פאנלים במקביל × 1.25 (מקדם בטיחות)
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>זרם (A)</th>
+<th>כבל מינימלי (מ&quot;מ²)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>עד 8A</td>
+<td>4 מ&quot;מ²</td>
+</tr>
+<tr>
+<td>8–15A</td>
+<td>6 מ&quot;מ²</td>
+</tr>
+<tr>
+<td>15–25A</td>
+<td>10 מ&quot;מ²</td>
+</tr>
+<tr>
+<td>25–40A</td>
+<td>16 מ&quot;מ²</td>
+</tr>
+</tbody></table>
+<h3>כבלי AC</h3>
+<p>גודל כבל AC על בסיס זרם יציאה נקוב של ממיר:</p>
+<pre><code>גודל כבל AC → פעל לפי קוד NEC / REP חשמל פנמה
+</code></pre>
+<p>דוגמה: ממיר 8 kW, 240V חד-פאזי:</p>
+<ul>
+<li>זרם AC = 8,000 ÷ 240 = 33.3A</li>
+<li>כבל: 33.3 × 1.25 = 41.7A → השתמש ב-10 מ&quot;מ² THWN נחושת (טוב ל-45A בצינור)</li>
+</ul>
+<hr>
+<h2>שלב 5: מכשירי הגנה</h2>
+<h3>הגנה נדרשת (דרישות ASEP)</h3>
+<table>
+<thead>
+<tr>
+<th>מכשיר</th>
+<th>מפרט</th>
+<th>מיקום</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>פיוז DC או MCB למחרוזת</td>
+<td>1.25 × Isc למחרוזת</td>
+<td>מאחד מחרוזת או ממיר</td>
+</tr>
+<tr>
+<td>מנתק DC ראשי</td>
+<td>לאחר מאחד, לפני ממיר</td>
+<td>נגיש, ניתן לנעילה</td>
+</tr>
+<tr>
+<td>מפסק AC</td>
+<td>1.25 × דירוג AC של ממיר</td>
+<td>קופסת מנתק AC</td>
+</tr>
+<tr>
+<td>SPD סוג II — צד DC</td>
+<td>לפי IEC 61643-31</td>
+<td>צד DC, ליד ממיר</td>
+</tr>
+<tr>
+<td>SPD סוג II — צד AC</td>
+<td>לפי IEC 61643-11</td>
+<td>לוח AC</td>
+</tr>
+<tr>
+<td>RCD/GFCI 30mA</td>
+<td>צד AC</td>
+<td>בין ממיר ולוח</td>
+</tr>
+<tr>
+<td>ממסר אנטי-איים</td>
+<td>מובנה בממיר</td>
+<td>נדרש לחיבור לרשת</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>שלב 6: דיאגרמת קו יחיד (SLD)</h2>
+<p>כל הגשה ל-ASEP דורשת <strong>דיאגרמת קו יחיד</strong> מצוירת וחתומה על ידי <strong>Licenciado en Ingeniería Eléctrica</strong> (מהנדס חשמל מוסמך רשום בפנמה).</p>
+<h3>ה-SLD חייב לכלול</h3>
+<ul>
+<li>מערך PV: ספירת פאנלים, Wp לפאנל, Voc, Isc</li>
+<li>תצורת מחרוזת: פאנלים בטור × במקביל</li>
+<li>מאחד DC (אם משמש): דירוגי פיוז</li>
+<li>ממיר: מותג, דגם, דירוג kW, מפרטי כניסה/יציאה</li>
+<li>מנתק AC</li>
+<li>מכשירי הגנה: דירוגי SPD, דירוגי מפסק, RCD</li>
+<li>מונה דו-כיווני (ENSA/Naturgy)</li>
+<li>חיבור לרשת</li>
+<li>מערכת הארקה: מוט הארקה, קישור</li>
+</ul>
+<h3>סמלי SLD לשימוש</h3>
+<p>השתמש ב<strong>סמלי ANSI/IEEE סטנדרטיים</strong> — אלו מה שמפקחי ASEP מצפים לו:</p>
+<ul>
+<li>מלבן = מתג/מנתק</li>
+<li>עיגול עם צלב = מונה</li>
+<li>זיגזג = עמידות/פיוז</li>
+<li>משולש עם עיגול = סמל ממיר</li>
+<li>ברק = SPD</li>
+</ul>
+<hr>
+<h2>שלב 7: הערכת ייצור</h2>
+<p>השתמש ב-PVsyst או PVGIS למודלינג ייצור שנתי צפוי:</p>
+<p><strong>קלטים:</strong></p>
+<ul>
+<li>מיקום מערכת (GPS)</li>
+<li>גודל מערכת (kWp)</li>
+<li>נטיית פאנל ואזימוט</li>
+<li>הפסדי הצללה (מניתוח)</li>
+<li>דגם פאנל (לנתוני טמפרטורה ופחת)</li>
+</ul>
+<p><strong>פלטים:</strong></p>
+<ul>
+<li>ייצור שנתי (kWh/שנה)</li>
+<li>פרופיל ייצור חודשי</li>
+<li>יחס ביצועים (PR)</li>
+</ul>
+<p><strong>הערכה ידנית (אם אין תוכנה):</strong></p>
+<pre><code>ייצור שנתי (kWh) = kWp × PSH × 365 × PR
+</code></pre>
+<p>דוגמה: 8 kWp, עיר פנמה (PSH = 5.1), PR = 0.78</p>
+<pre><code>שנתי = 8 × 5.1 × 365 × 0.78 = 11,622 kWh/שנה
+ממוצע חודשי = 968 kWh/חודש
+</code></pre>
+<hr>
+<h2>רשימת בדיקה לסקירת תכנון</h2>
+<ul>
+<li><input disabled="" type="checkbox"> פריסת פאנלים מציגה אוריינטציה נכונה ומונעת הצללה</li>
+<li><input disabled="" type="checkbox"> מרווח שורות חושב ואומת</li>
+<li><input disabled="" type="checkbox"> Voc מחרוזת בטמפרטורה מינימלית ≤ מתח DC מרבי של ממיר</li>
+<li><input disabled="" type="checkbox"> Vmp מחרוזת בטמפרטורה מקסימלית ≥ מתח התחלת MPPT של ממיר</li>
+<li><input disabled="" type="checkbox"> יחס DC:AC בין 1.0 ו-1.25</li>
+<li><input disabled="" type="checkbox"> מתח ממיר מתאים לשירות לקוח (120/240V או תלת-פאזי)</li>
+<li><input disabled="" type="checkbox"> כל הכבלים ממוסדים לפי קוד</li>
+<li><input disabled="" type="checkbox"> כל מכשירי ההגנה מפורטים</li>
+<li><input disabled="" type="checkbox"> SLD טוייט ונשלח למהנדס מוסמך לחתימה</li>
+<li><input disabled="" type="checkbox"> הערכת ייצור הושלמה עם PR שמרני</li>
+</ul>
+<hr>
+<h2>טעויות תכנון נפוצות</h2>
+<ul>
+<li><strong>אי-בדיקת מגבלות מתח</strong> — יתר-מתח מסנן ממיר, עלול להזיק לו; תת-מתח מונע התחלת MPPT</li>
+<li><strong>ערבוב פאנלים מלוטים שונים</strong> — הבדלי Voc קלים יכולים לגרום להפסדי אי-התאמה; הזמן מאותו אצוות</li>
+<li><strong>התעלמות מאיזון תלת-פאזי</strong> — למערכות תלת-פאזיות, אזן מחרוזות בין פאזות</li>
+<li><strong>אי-חשבון נפילת מתח כבל</strong> — ריצות ארוכות (&gt;30מ&#39;) דורשות כבל גדול יותר; נפילה &gt;3% היא דגל אדום</li>
+<li><strong>SLD חתום על ידי מהנדס לא-רשום</strong> — ASEP ידחה את הבקשה; אמת רישום MTPE של המהנדס</li>
+</ul>
+<hr>
+<p><em>הבא: <a href="11-installation-process.md">מודול 3.3 — תהליך התקנה</a></em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solaris Panama — ROI Calculation Methodology & Examples — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#FF980022;color:#FF9800;border:1px solid #FF980044;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Financial</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1><span class="accent">Solaris</span> <span class="accent">Panama</span> — ROI Calculation Methodology & Examples</h1>
+<p class="subtitle">Solaris Panama — Financial</p>
+</div>
+</div>
+<div class="content">
+<h1>Solaris Panama — ROI Calculation Methodology &amp; Examples</h1>
+<p><strong>Financial Document — Solaris CRM | Panama Market</strong>
+<strong>Date:</strong> March 2026
+<strong>Version:</strong> 1.0</p>
+<hr>
+<h2>Overview</h2>
+<p>This document defines Solaris Panama&#39;s standard ROI calculation methodology for customer proposals and internal project evaluation. Consistent, accurate financial modeling builds customer trust and ensures Solaris proposals are defensible and reliable.</p>
+<p><strong>Fundamental principle:</strong> ROI for solar in Panama is driven by <strong>avoided electricity cost</strong> (self-consumption value) + <strong>net metering export credits</strong> + <strong>demand charge reduction</strong> (commercial/industrial).</p>
+<hr>
+<h2>Part 1: Input Variables</h2>
+<h3>1.1 Solar Resource Inputs</h3>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Variable</th>
+<th>Source</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Annual GHI (kWh/m²/yr)</td>
+<td>GHI</td>
+<td>PVGIS-5 or NASA POWER per GPS coordinates</td>
+<td>1,650 (Panama City)</td>
+</tr>
+<tr>
+<td>Performance Ratio</td>
+<td>PR</td>
+<td>PVsyst or standard table</td>
+<td>0.80</td>
+</tr>
+<tr>
+<td>Panel degradation (Year 2+)</td>
+<td>d</td>
+<td>Manufacturer data</td>
+<td>0.50%/yr</td>
+</tr>
+<tr>
+<td>Year 1 specific yield (kWh/kWp)</td>
+<td>Y₁</td>
+<td>GHI × PR</td>
+<td>1,320–1,650</td>
+</tr>
+</tbody></table>
+<p><strong>Specific yield by province (conservative estimates):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Province</th>
+<th>Y₁ (kWh/kWp/yr)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Los Santos / Herrera</td>
+<td>1,580–1,650</td>
+</tr>
+<tr>
+<td>Chiriquí (David)</td>
+<td>1,470–1,550</td>
+</tr>
+<tr>
+<td>Veraguas</td>
+<td>1,420–1,500</td>
+</tr>
+<tr>
+<td>Panama City (metro)</td>
+<td>1,350–1,430</td>
+</tr>
+<tr>
+<td>Panama Oeste</td>
+<td>1,360–1,440</td>
+</tr>
+<tr>
+<td>Colón</td>
+<td>1,280–1,360</td>
+</tr>
+</tbody></table>
+<h3>1.2 Financial Inputs</h3>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Variable</th>
+<th>Source</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System capacity (kWp DC)</td>
+<td>S</td>
+<td>Design output</td>
+<td>per project</td>
+</tr>
+<tr>
+<td>All-in installed cost (USD)</td>
+<td>CAPEX</td>
+<td>Solaris quote</td>
+<td>per project</td>
+</tr>
+<tr>
+<td>Customer tariff rate (USD/kWh)</td>
+<td>T₀</td>
+<td>Electricity bill analysis</td>
+<td>$0.19 (commercial)</td>
+</tr>
+<tr>
+<td>Tariff escalation rate (%/yr)</td>
+<td>e</td>
+<td>Historical Panama average</td>
+<td>3.0%/yr</td>
+</tr>
+<tr>
+<td>Self-consumption ratio</td>
+<td>SC</td>
+<td>Load profile analysis</td>
+<td>80–90%</td>
+</tr>
+<tr>
+<td>Net metering credit rate (USD/kWh)</td>
+<td>NMC</td>
+<td>ASEP / distributor</td>
+<td>$0.09</td>
+</tr>
+<tr>
+<td>Demand charge (USD/kW/month)</td>
+<td>DC</td>
+<td>Bill (C&amp;I only)</td>
+<td>$0 (residential)</td>
+</tr>
+<tr>
+<td>O&amp;M cost (USD/kWp/yr)</td>
+<td>OM</td>
+<td>Solaris O&amp;M pricing</td>
+<td>$12</td>
+</tr>
+<tr>
+<td>Discount rate (WACC)</td>
+<td>r</td>
+<td>Customer&#39;s cost of capital</td>
+<td>8%</td>
+</tr>
+<tr>
+<td>Analysis period</td>
+<td>N</td>
+<td>Standard</td>
+<td>25 years</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Part 2: Calculation Methodology</h2>
+<h3>2.1 Annual Generation</h3>
+<p><strong>Year 1 generation:</strong></p>
+<pre><code>E₁ = S × Y₁
+
+Where:
+  S  = System capacity (kWp)
+  Y₁ = Year 1 specific yield (kWh/kWp/yr)
+</code></pre>
+<p><strong>Year n generation (accounting for degradation):</strong></p>
+<pre><code>Eₙ = E₁ × (1 - d)^(n-1)
+
+Where:
+  d = annual degradation rate (0.005 = 0.5%/yr)
+  n = year number (1, 2, 3 ... 25)
+</code></pre>
+<p><strong>Cumulative 25-year generation:</strong></p>
+<pre><code>E_total = E₁ × Σ(1 - d)^(n-1) for n = 1 to 25
+        ≈ E₁ × 22.8  (using d=0.005; geometric series)
+</code></pre>
+<h3>2.2 Annual Savings Calculation</h3>
+<p><strong>Year n savings:</strong></p>
+<pre><code>Savings_n = [Eₙ × SC × Tₙ] + [Eₙ × (1-SC) × NMC] + [DC_savings_n]
+
+Where:
+  SC    = self-consumption ratio
+  Tₙ   = tariff in year n = T₀ × (1 + e)^(n-1)
+  NMC   = net metering credit rate (assumed constant)
+  DC_savings_n = demand charge reduction (year n; C&amp;I only)
+</code></pre>
+<p><strong>Demand charge reduction (C&amp;I):</strong></p>
+<pre><code>DC_savings_n = DC_rate × kW_reduction × 12
+
+Where:
+  DC_rate       = demand charge (USD/kW/month)
+  kW_reduction  = estimated peak demand reduction from solar
+                  (typically 50–70% of AC inverter rated output)
+</code></pre>
+<h3>2.3 Net Annual Cash Flow</h3>
+<pre><code>CF_n = Savings_n - OM_n
+
+Where:
+  OM_n = O&amp;M cost in year n = OM × S (assuming OM stays constant in real terms)
+</code></pre>
+<p><strong>Special cost: inverter replacement</strong>
+At approximately Year 12–15, inverters typically require replacement:</p>
+<pre><code>Inverter_replacement_cost = 0.05 × CAPEX  (rough estimate: ~5% of system cost)
+</code></pre>
+<p>This is modeled as a negative cash flow in Year 12 or 13.</p>
+<h3>2.4 Simple Payback Period (SPP)</h3>
+<pre><code>SPP = CAPEX / Savings_Year1
+
+Note: This is an approximation. For accurate payback, use cumulative cash flow analysis.
+</code></pre>
+<p><strong>Cumulative cash flow payback:</strong>
+Find year N where:</p>
+<pre><code>Σ CF_n (n=1 to N) ≥ CAPEX
+</code></pre>
+<h3>2.5 Net Present Value (NPV)</h3>
+<pre><code>NPV = -CAPEX + Σ [CF_n / (1+r)^n]  for n = 1 to 25
+
+Where:
+  r  = discount rate (WACC)
+  CF_n = net annual cash flow in year n
+</code></pre>
+<p><strong>Decision rule:</strong></p>
+<ul>
+<li>NPV &gt; 0: Project creates value → Recommend</li>
+<li>NPV &lt; 0: Project destroys value → Do not recommend</li>
+</ul>
+<h3>2.6 Internal Rate of Return (IRR)</h3>
+<p>IRR is the discount rate that makes NPV = 0:</p>
+<pre><code>0 = -CAPEX + Σ [CF_n / (1+IRR)^n]  for n = 1 to 25
+</code></pre>
+<p>Solve numerically (use Excel IRR function, PVsyst, or Solaris CRM financial model).</p>
+<p><strong>Decision benchmarks:</strong></p>
+<ul>
+<li>IRR &gt; 15%: Excellent; strong recommendation</li>
+<li>IRR 10–15%: Good; recommend</li>
+<li>IRR 8–10%: Acceptable; may proceed with favorable financing</li>
+<li>IRR &lt; 8%: Marginal; review assumptions or do not proceed</li>
+</ul>
+<h3>2.7 Levelized Cost of Energy (LCOE)</h3>
+<pre><code>LCOE = [CAPEX + Σ OM_n/(1+r)^n] / [Σ Eₙ/(1+r)^n]
+
+For Panama, LCOE is typically: $0.04–0.07/kWh (residential/commercial)
+</code></pre>
+<p>LCOE is used to compare solar cost vs. grid tariff ($0.18–0.22/kWh) — solar is 3–5× cheaper on a per-kWh basis over the system life.</p>
+<hr>
+<h2>Part 3: Worked Examples</h2>
+<h3>Example A: Residential 8 kW — Panama City</h3>
+<p><strong>Inputs:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System capacity</td>
+<td>8 kWp</td>
+</tr>
+<tr>
+<td>Specific yield (Panama City)</td>
+<td>1,400 kWh/kWp/yr</td>
+</tr>
+<tr>
+<td>Year 1 generation</td>
+<td>11,200 kWh</td>
+</tr>
+<tr>
+<td>Customer tariff</td>
+<td>$0.20/kWh (tier 3–4 mix)</td>
+</tr>
+<tr>
+<td>Self-consumption</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>Net metering rate</td>
+<td>$0.09/kWh</td>
+</tr>
+<tr>
+<td>Tariff escalation</td>
+<td>3%/yr</td>
+</tr>
+<tr>
+<td>System cost (installed)</td>
+<td>$10,800 (all-in)</td>
+</tr>
+<tr>
+<td>O&amp;M</td>
+<td>$0 (no O&amp;M contract)</td>
+</tr>
+<tr>
+<td>Degradation</td>
+<td>0.5%/yr</td>
+</tr>
+<tr>
+<td>Discount rate</td>
+<td>8%</td>
+</tr>
+</tbody></table>
+<p><strong>Step 1: Year 1 savings</strong></p>
+<pre><code>Self-consumed:  11,200 × 0.75 × $0.20 = $1,680
+Net metering:   11,200 × 0.25 × $0.09 = $252
+Year 1 savings:                          $1,932
+</code></pre>
+<p><strong>Step 2: Simple payback</strong></p>
+<pre><code>SPP = $10,800 / $1,932 = 5.6 years
+</code></pre>
+<p><strong>Step 3: 25-year cumulative savings (with 3% tariff escalation, 0.5% degradation)</strong></p>
+<p>Using Year 1 savings and growth factor:</p>
+<pre><code>Approx. 25-year savings = $1,932 × 20.5 (escalation/degradation factor) = ~$39,600
+
+(Factor 20.5 accounts for 3% tariff growth offset by 0.5% generation degradation, discounted)
+</code></pre>
+<p><strong>Step 4: Financial metrics</strong></p>
+<pre><code>25-year net benefit = $39,600 - $10,800 = $28,800
+NPV (8%):  ~$11,500
+IRR:       ~17%
+</code></pre>
+<p><strong>Conclusion:</strong> Strong investment. Recommend to customer. Monthly solar savings (~$161) vs. typical current bill of ~$220 = 73% reduction.</p>
+<hr>
+<h3>Example B: Commercial 100 kW — David, Chiriquí</h3>
+<p><strong>Inputs:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System capacity</td>
+<td>100 kWp</td>
+</tr>
+<tr>
+<td>Specific yield (David, Chiriquí)</td>
+<td>1,510 kWh/kWp/yr</td>
+</tr>
+<tr>
+<td>Year 1 generation</td>
+<td>151,000 kWh</td>
+</tr>
+<tr>
+<td>Customer tariff</td>
+<td>$0.19/kWh</td>
+</tr>
+<tr>
+<td>Demand charge</td>
+<td>$10/kW/month</td>
+</tr>
+<tr>
+<td>Peak demand reduction</td>
+<td>60 kW (solar covers midday peak)</td>
+</tr>
+<tr>
+<td>Self-consumption</td>
+<td>88%</td>
+</tr>
+<tr>
+<td>Net metering rate</td>
+<td>$0.09/kWh</td>
+</tr>
+<tr>
+<td>Tariff escalation</td>
+<td>3%/yr</td>
+</tr>
+<tr>
+<td>System cost (installed)</td>
+<td>$120,000</td>
+</tr>
+<tr>
+<td>O&amp;M</td>
+<td>$12/kWp/yr = $1,200/yr</td>
+</tr>
+<tr>
+<td>Degradation</td>
+<td>0.5%/yr</td>
+</tr>
+<tr>
+<td>Discount rate</td>
+<td>8%</td>
+</tr>
+</tbody></table>
+<p><strong>Step 1: Year 1 savings</strong></p>
+<pre><code>Self-consumed:       151,000 × 0.88 × $0.19 = $25,247
+Net metering:        151,000 × 0.12 × $0.09 = $1,631
+Demand reduction:    60 kW × $10 × 12 months  = $7,200
+Year 1 gross savings:                           $34,078
+Less O&amp;M:                                       ($1,200)
+Year 1 net savings:                            $32,878
+</code></pre>
+<p><strong>Step 2: Simple payback</strong></p>
+<pre><code>SPP (unleveraged) = $120,000 / $32,878 = 3.6 years
+</code></pre>
+<p><strong>Step 3: NPV and IRR calculation</strong></p>
+<p>Year-by-year cash flows (simplified):</p>
+<table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Generation (kWh)</th>
+<th>Tariff ($/kWh)</th>
+<th>Net Savings ($)</th>
+<th>NPV Factor (8%)</th>
+<th>PV ($)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>151,000</td>
+<td>$0.190</td>
+<td>$32,878</td>
+<td>0.926</td>
+<td>$30,449</td>
+</tr>
+<tr>
+<td>2</td>
+<td>150,245</td>
+<td>$0.196</td>
+<td>$34,038</td>
+<td>0.857</td>
+<td>$29,171</td>
+</tr>
+<tr>
+<td>3</td>
+<td>149,494</td>
+<td>$0.202</td>
+<td>$35,226</td>
+<td>0.794</td>
+<td>$27,969</td>
+</tr>
+<tr>
+<td>5</td>
+<td>148,005</td>
+<td>$0.214</td>
+<td>$37,681</td>
+<td>0.681</td>
+<td>$25,661</td>
+</tr>
+<tr>
+<td>10</td>
+<td>143,760</td>
+<td>$0.248</td>
+<td>$43,300</td>
+<td>0.463</td>
+<td>$20,048</td>
+</tr>
+<tr>
+<td>12</td>
+<td>142,329</td>
+<td>$0.263</td>
+<td>≈$44,900 - $6,000 (inverter repl.)</td>
+<td>0.397</td>
+<td>≈$15,500</td>
+</tr>
+<tr>
+<td>15</td>
+<td>140,226</td>
+<td>$0.279</td>
+<td>$47,000</td>
+<td>0.315</td>
+<td>$14,805</td>
+</tr>
+<tr>
+<td>20</td>
+<td>136,885</td>
+<td>$0.323</td>
+<td>$52,500</td>
+<td>0.215</td>
+<td>$11,288</td>
+</tr>
+<tr>
+<td>25</td>
+<td>133,641</td>
+<td>$0.374</td>
+<td>$58,500</td>
+<td>0.146</td>
+<td>$8,541</td>
+</tr>
+</tbody></table>
+<p><strong>Summary:</strong></p>
+<pre><code>Total undiscounted 25-yr savings:   ~$1,035,000
+Total PV of savings (8% rate):      ~$390,000
+NPV = $390,000 - $120,000 =         $270,000
+IRR:                                 ~27%
+</code></pre>
+<p><strong>Conclusion:</strong> Exceptional investment. David Chiriquí&#39;s higher solar resource + high self-consumption ratio deliver outstanding returns.</p>
+<hr>
+<h3>Example C: Agricultural 80 kW — Herrera Province (Ground Mount)</h3>
+<p><strong>Inputs:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System capacity</td>
+<td>80 kWp</td>
+</tr>
+<tr>
+<td>Specific yield (Herrera — best in Panama)</td>
+<td>1,620 kWh/kWp/yr</td>
+</tr>
+<tr>
+<td>Year 1 generation</td>
+<td>129,600 kWh</td>
+</tr>
+<tr>
+<td>Facility tariff</td>
+<td>$0.18/kWh</td>
+</tr>
+<tr>
+<td>Self-consumption</td>
+<td>82% (seasonal mismatch — some dry season export)</td>
+</tr>
+<tr>
+<td>Net metering rate</td>
+<td>$0.09/kWh</td>
+</tr>
+<tr>
+<td>Tariff escalation</td>
+<td>3%/yr</td>
+</tr>
+<tr>
+<td>System cost</td>
+<td>$88,000</td>
+</tr>
+<tr>
+<td>O&amp;M</td>
+<td>$12/kWp/yr = $960/yr</td>
+</tr>
+<tr>
+<td>Degradation</td>
+<td>0.5%/yr</td>
+</tr>
+<tr>
+<td>Discount rate</td>
+<td>8%</td>
+</tr>
+<tr>
+<td>Financing</td>
+<td>60% bank loan @ 7.5%, 10 years</td>
+</tr>
+</tbody></table>
+<p><strong>Year 1 Unlevered Savings:</strong></p>
+<pre><code>Self-consumed:   129,600 × 0.82 × $0.18 = $19,143
+Net metering:    129,600 × 0.18 × $0.09 = $2,099
+Gross savings:                              $21,242
+Less O&amp;M:                                  ($960)
+Net savings (unlevered):                   $20,282
+</code></pre>
+<p><strong>Financing (60% bank loan):</strong></p>
+<pre><code>Loan amount:   $52,800 @ 7.5%, 10 years
+Annual payment: ~$6,300/yr
+
+Equity invested (40%):  $35,200
+Year 1 net cash flow (leveraged):
+  Savings:               $20,282
+  Loan payment:         ($6,300)
+  Net:                   $13,982
+
+ROE (Year 1):  $13,982 / $35,200 = 39.7%
+</code></pre>
+<p><strong>Summary metrics:</strong></p>
+<pre><code>Simple payback (unlevered):  4.3 years
+IRR (unlevered, 25yr):       22%
+NPV (8%, unlevered):         ~$145,000
+Leveraged Year 1 ROE:        ~40%
+</code></pre>
+<p><strong>Conclusion:</strong> Outstanding unlevered returns + exceptional leveraged cash flow from Day 1.</p>
+<hr>
+<h2>Part 4: Quick Reference Tables</h2>
+<h3>4.1 Payback Period Quick Lookup</h3>
+<p><em>(Based on Panama City residential tariff; standard system; 80% self-consumption)</em></p>
+<table>
+<thead>
+<tr>
+<th>Monthly Bill (pre-solar)</th>
+<th>Tariff Tier</th>
+<th>System Size</th>
+<th>CAPEX</th>
+<th>Payback</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>$100–150</td>
+<td>Tier 3</td>
+<td>3 kW</td>
+<td>$4,200</td>
+<td>8.5 yr</td>
+</tr>
+<tr>
+<td>$150–220</td>
+<td>Tier 3–4</td>
+<td>5 kW</td>
+<td>$7,000</td>
+<td>7.0 yr</td>
+</tr>
+<tr>
+<td>$220–350</td>
+<td>Tier 4</td>
+<td>8 kW</td>
+<td>$10,500</td>
+<td>6.2 yr</td>
+</tr>
+<tr>
+<td>$350–500</td>
+<td>Tier 4</td>
+<td>12 kW</td>
+<td>$15,000</td>
+<td>5.8 yr</td>
+</tr>
+</tbody></table>
+<p><em>(Based on commercial C&amp;I tariff $0.19/kWh; 88% self-consumption; Panama City)</em></p>
+<table>
+<thead>
+<tr>
+<th>Monthly Bill</th>
+<th>System Size</th>
+<th>CAPEX</th>
+<th>Payback</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>$1,500</td>
+<td>30 kW</td>
+<td>$33,000</td>
+<td>4.4 yr</td>
+</tr>
+<tr>
+<td>$3,000</td>
+<td>60 kW</td>
+<td>$64,500</td>
+<td>4.3 yr</td>
+</tr>
+<tr>
+<td>$6,000</td>
+<td>120 kW</td>
+<td>$126,000</td>
+<td>4.2 yr</td>
+</tr>
+<tr>
+<td>$12,000</td>
+<td>250 kW</td>
+<td>$245,000</td>
+<td>4.1 yr</td>
+</tr>
+<tr>
+<td>$20,000</td>
+<td>400 kW</td>
+<td>$380,000</td>
+<td>3.8 yr</td>
+</tr>
+</tbody></table>
+<h3>4.2 IRR Quick Lookup</h3>
+<p><em>(Panama City; 80% self-consumption; 3%/yr tariff escalation; 0.5%/yr degradation)</em></p>
+<table>
+<thead>
+<tr>
+<th>Tariff ($/kWh)</th>
+<th>5 kW Residential</th>
+<th>50 kW Commercial</th>
+<th>200 kW Industrial</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>$0.15</td>
+<td>10%</td>
+<td>16%</td>
+<td>14%</td>
+</tr>
+<tr>
+<td>$0.17</td>
+<td>12%</td>
+<td>19%</td>
+<td>16%</td>
+</tr>
+<tr>
+<td>$0.19</td>
+<td>14%</td>
+<td>22%</td>
+<td>18%</td>
+</tr>
+<tr>
+<td>$0.22</td>
+<td>18%</td>
+<td>27%</td>
+<td>22%</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Part 5: Common Errors to Avoid</h2>
+<table>
+<thead>
+<tr>
+<th>Error</th>
+<th>Consequence</th>
+<th>Correct Approach</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Using STC-rated output without temperature derating</td>
+<td>Overstated generation by 8–15%</td>
+<td>Use PVGIS yield data with temperature losses</td>
+</tr>
+<tr>
+<td>Assuming 100% self-consumption</td>
+<td>Overstated savings</td>
+<td>Analyze load profile; use realistic SC ratio</td>
+</tr>
+<tr>
+<td>Not modeling seasonal generation variation</td>
+<td>Misleading monthly projections</td>
+<td>Use monthly PVGIS data</td>
+</tr>
+<tr>
+<td>Omitting O&amp;M costs</td>
+<td>Overstated net savings</td>
+<td>Always include $10–20/kWp/yr O&amp;M</td>
+</tr>
+<tr>
+<td>Using current tariff without escalation</td>
+<td>Understated 25-year savings</td>
+<td>Model 3% annual tariff escalation</td>
+</tr>
+<tr>
+<td>Ignoring inverter replacement cost</td>
+<td>Overstated IRR</td>
+<td>Deduct ~$0.05/Wp at Year 13</td>
+</tr>
+<tr>
+<td>Oversizing system past 150% of consumption</td>
+<td>ASEP rejection risk</td>
+<td>Cap at 100–120% of annual consumption</td>
+</tr>
+<tr>
+<td>Using simple payback instead of IRR</td>
+<td>Decision quality</td>
+<td>Always present IRR and NPV alongside payback</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Part 6: Proposal Financial Summary Page</h2>
+<p>Every Solaris customer proposal must include a one-page financial summary:</p>
+<pre><code>┌─────────────────────────────────────────────────────────────┐
+│  SOLARIS SOLAR — FINANCIAL SUMMARY FOR [CUSTOMER NAME]      │
+│  System: [Size] kWp | Location: [Province] | Date: [Month]  │
+├─────────────────────────────────────────────────────────────┤
+│  INVESTMENT                                                  │
+│  Total system cost:             $______                      │
+│  Your current annual electricity bill: $______              │
+│                                                             │
+│  RETURNS                                                     │
+│  Year 1 estimated savings:      $______  /year              │
+│  Year 1 estimated savings:      $______  /month             │
+│  Payback period:                ______ years                 │
+│  25-year total savings:         $______                      │
+│  IRR:                           ______%                      │
+│                                                             │
+│  GENERATION                                                  │
+│  Year 1 solar generation:       ______ kWh                  │
+│  % of your consumption covered: ______%                      │
+│  CO₂ avoided (Year 1):          ______ tonnes               │
+│                                                             │
+│  FINANCING OPTION (if applicable)                           │
+│  Monthly loan payment:          $______  /month             │
+│  Monthly bill after solar:      $______  /month             │
+│  Monthly net savings:           $______  /month             │
+│  Positive from Day 1:           ✅ YES / ❌ NO               │
+└─────────────────────────────────────────────────────────────┘
+</code></pre>
+<hr>
+<p><em>All financial projections are estimates based on available data and assumptions. Actual results may vary based on site conditions, weather variability, equipment performance, tariff changes, and regulatory developments. Solaris provides these projections in good faith; they do not constitute a financial guarantee.</em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

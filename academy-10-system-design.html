@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 3.2 — System Design — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academy</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Module 3.2 — System Design</h1>
+<p class="subtitle">Solaris Panama — Academy</p>
+</div>
+</div>
+<div class="content">
+<h1>Module 3.2 — System Design</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Module 3: Technical Operations</p>
+</blockquote>
+<hr>
+<h2>Overview</h2>
+<p>System design translates the site assessment into a buildable, compliant, optimized solar system. A well-designed system maximizes production, passes ASEP inspection, and avoids field problems during installation.</p>
+<hr>
+<h2>Design Inputs</h2>
+<p>Before designing, you need:</p>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Monthly energy consumption (kWh)</td>
+<td>Customer bill</td>
+</tr>
+<tr>
+<td>System target size (kWp)</td>
+<td>From sizing calculation (Module 1.2)</td>
+</tr>
+<tr>
+<td>Roof area, orientation, pitch</td>
+<td>Site assessment</td>
+</tr>
+<tr>
+<td>Shading analysis results</td>
+<td>Site assessment</td>
+</tr>
+<tr>
+<td>Main panel specs (phase, amperage)</td>
+<td>Site assessment</td>
+</tr>
+<tr>
+<td>Inverter selection</td>
+<td>Equipment catalog</td>
+</tr>
+<tr>
+<td>Panel selection</td>
+<td>Equipment catalog</td>
+</tr>
+<tr>
+<td>Local PSH and climate data</td>
+<td>PVGIS or ETESA data</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Step 1: Panel Layout</h2>
+<h3>Layout Rules</h3>
+<ol>
+<li><strong>Orient panels toward south</strong> whenever possible (optimal for Panama&#39;s latitude ~8°N)</li>
+<li><strong>Avoid row-to-row shading</strong> — calculate minimum row spacing:</li>
+</ol>
+<pre><code>Row spacing (m) = Panel height × cos(tilt) + Panel height × sin(tilt) / tan(sun_elevation)
+</code></pre>
+<p>For Panama (latitude 8°N), minimum sun elevation angle at winter solstice ≈ 58° (near-equatorial).
+Typical row spacing for 10° tilt: 1.0–1.2× panel height is sufficient (Panama&#39;s high sun angle is an advantage).</p>
+<ol start="3">
+<li><strong>String grouping:</strong> panels in the same string should have identical orientation and no mixing of shaded and unshaded panels</li>
+<li><strong>Safety clearances:</strong><ul>
+<li>Roof edge: minimum 50 cm</li>
+<li>Ridge: minimum 20 cm</li>
+<li>Perimeter around vents, skylights: 30 cm</li>
+</ul>
+</li>
+</ol>
+<h3>Layout Tools</h3>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aurora Solar</td>
+<td>Professional design, irradiance simulation</td>
+</tr>
+<tr>
+<td>PVsyst</td>
+<td>Detailed yield modeling, standard for commercial</td>
+</tr>
+<tr>
+<td>Helioscope</td>
+<td>Fast string layout, shade analysis</td>
+</tr>
+<tr>
+<td>SketchUp + Plugin</td>
+<td>Manual 3D modeling</td>
+</tr>
+<tr>
+<td>Solaris CRM (built-in)</td>
+<td>Streamlined proposal design</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Step 2: String Configuration</h2>
+<h3>String Sizing for String Inverters</h3>
+<p><strong>Step A: Maximum panels per string (voltage check)</strong></p>
+<pre><code>Max panels in string = Inverter max DC input voltage ÷ (Panel Voc × temp correction)
+</code></pre>
+<p>Panama temperature correction at minimum temp (~18°C):</p>
+<pre><code>Temp correction = 1 + |temp coefficient| × (18°C – 25°C)
+</code></pre>
+<p>Example: Panel Voc = 41.5V, temp coefficient = -0.28%/°C</p>
+<pre><code>Correction = 1 + 0.0028 × (18 – 25) = 1 + 0.0028 × (-7) = 0.980
+Corrected Voc = 41.5 × 0.980 = 40.7V
+</code></pre>
+<p>If inverter max DC input = 1,000V:</p>
+<pre><code>Max panels = 1,000 ÷ 40.7 = 24.6 → max 24 panels per string
+</code></pre>
+<p><strong>Step B: Minimum panels per string (voltage check)</strong></p>
+<pre><code>Min panels in string = Inverter MPPT start voltage ÷ (Panel Vmp × temp correction at max temp)
+</code></pre>
+<p>Panama max temperature: ~38°C</p>
+<pre><code>Correction = 1 + 0.0028 × (38 – 25) = 1 + 0.0028 × 13 = 1.036
+</code></pre>
+<p>If MPPT start = 200V, Panel Vmp = 34.0V:</p>
+<pre><code>Min panels = 200 ÷ (34.0 × 1.036) = 200 ÷ 35.2 = 5.7 → min 6 panels
+</code></pre>
+<p><strong>Typical string sizes for Panama residential:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Inverter Size</th>
+<th>Typical String Size</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3–5 kW single-phase</td>
+<td>6–12 panels</td>
+</tr>
+<tr>
+<td>6–10 kW single-phase</td>
+<td>10–18 panels</td>
+</tr>
+<tr>
+<td>15–30 kW three-phase</td>
+<td>16–24 panels per string</td>
+</tr>
+</tbody></table>
+<h3>Multiple Strings and MPPT Channels</h3>
+<p>Most string inverters have 1–4 MPPT channels. Each channel can handle 1–2 strings.</p>
+<ul>
+<li>Use separate MPPT channels for strings with different orientations (east/west split)</li>
+<li>Strings on the same MPPT channel should be matched in length and orientation</li>
+<li>For split-orientation roofs, consider a two-MPPT inverter or separate inverters</li>
+</ul>
+<hr>
+<h2>Step 3: Inverter Selection &amp; Sizing</h2>
+<h3>DC:AC Ratio</h3>
+<pre><code>DC:AC ratio = Total panel Wp ÷ Inverter AC rating (W)
+</code></pre>
+<p>Recommended range: <strong>1.0 – 1.25</strong></p>
+<p>Example: 17 panels × 450Wp = 7,650 Wp DC</p>
+<ul>
+<li>At ratio 1.0: need 7.65 kW AC inverter → use 8 kW</li>
+<li>At ratio 1.15: 7,650 / 1.15 = 6.65 kW → use 6 or 7 kW inverter</li>
+</ul>
+<p><strong>In Panama:</strong> A ratio of 1.1–1.2 is common and acceptable. High irradiance means clipping occurs rarely; slightly oversizing DC lowers inverter cost while sacrificing minimal production.</p>
+<h3>Three-Phase vs Single-Phase</h3>
+<table>
+<thead>
+<tr>
+<th>Customer Service</th>
+<th>Inverter Type</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Single-phase 120/240V</td>
+<td>Single-phase inverter</td>
+</tr>
+<tr>
+<td>Three-phase 120/208V</td>
+<td>Three-phase inverter</td>
+</tr>
+<tr>
+<td>Three-phase 240/415V</td>
+<td>Three-phase inverter (verify voltage range)</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Important:</strong> Always verify the customer&#39;s utility service voltage before ordering the inverter. Naturgy and ENSA single-phase residential: 120/240V (split phase). Three-phase commercial: confirm with utility.</p>
+</blockquote>
+<hr>
+<h2>Step 4: Cable Sizing</h2>
+<h3>DC Cables</h3>
+<pre><code>DC cable current (A) = Isc (panel) × Number of panels in parallel × 1.25 (safety factor)
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Current (A)</th>
+<th>Minimum Cable (mm²)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Up to 8A</td>
+<td>4 mm²</td>
+</tr>
+<tr>
+<td>8–15A</td>
+<td>6 mm²</td>
+</tr>
+<tr>
+<td>15–25A</td>
+<td>10 mm²</td>
+</tr>
+<tr>
+<td>25–40A</td>
+<td>16 mm²</td>
+</tr>
+</tbody></table>
+<h3>AC Cables</h3>
+<p>Size AC cable based on inverter rated output current:</p>
+<pre><code>AC cable size → follow NEC / Panama REP electrical code
+</code></pre>
+<p>Example: 8 kW inverter, 240V single-phase:</p>
+<ul>
+<li>AC current = 8,000 ÷ 240 = 33.3A</li>
+<li>Cable: 33.3 × 1.25 = 41.7A → use 10 mm² THWN copper (good for 45A in conduit)</li>
+</ul>
+<hr>
+<h2>Step 5: Protection Devices</h2>
+<h3>Required Protection (ASEP requirements)</h3>
+<table>
+<thead>
+<tr>
+<th>Device</th>
+<th>Specification</th>
+<th>Location</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>DC fuse or MCB per string</td>
+<td>1.25 × Isc per string</td>
+<td>String combiner or inverter</td>
+</tr>
+<tr>
+<td>DC main disconnect</td>
+<td>After combiner, before inverter</td>
+<td>Accessible, lockable</td>
+</tr>
+<tr>
+<td>AC circuit breaker</td>
+<td>1.25 × inverter AC rating</td>
+<td>AC disconnect box</td>
+</tr>
+<tr>
+<td>SPD Type II — DC side</td>
+<td>Per IEC 61643-31</td>
+<td>DC side, near inverter</td>
+</tr>
+<tr>
+<td>SPD Type II — AC side</td>
+<td>Per IEC 61643-11</td>
+<td>AC panel</td>
+</tr>
+<tr>
+<td>RCD/GFCI 30mA</td>
+<td>AC side</td>
+<td>Between inverter and panel</td>
+</tr>
+<tr>
+<td>Anti-islanding relay</td>
+<td>Built into inverter</td>
+<td>Required for grid tie</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Step 6: Single Line Diagram (SLD)</h2>
+<p>Every ASEP submission requires a <strong>Single Line Diagram</strong> drawn and signed by a <strong>Licenciado en Ingeniería Eléctrica</strong> (licensed electrical engineer registered in Panama).</p>
+<h3>SLD Must Include</h3>
+<ul>
+<li>PV array: panel count, Wp per panel, Voc, Isc</li>
+<li>String configuration: panels in series × parallel</li>
+<li>DC combiner (if used): fuse ratings</li>
+<li>Inverter: brand, model, kW rating, input/output specs</li>
+<li>AC disconnect</li>
+<li>Protection devices: SPD ratings, breaker ratings, RCD</li>
+<li>Bidirectional meter (ENSA/Naturgy)</li>
+<li>Grid connection</li>
+<li>Grounding system: earth rod, bonding</li>
+</ul>
+<h3>SLD Symbols to Use</h3>
+<p>Use <strong>standard ANSI/IEEE symbols</strong> — these are what ASEP inspectors expect:</p>
+<ul>
+<li>Rectangle = switch/disconnect</li>
+<li>Circle with cross = meter</li>
+<li>Zigzag = resistor/fuse</li>
+<li>Triangle with circle = inverter symbol</li>
+<li>Lightning bolt = SPD</li>
+</ul>
+<hr>
+<h2>Step 7: Production Estimate</h2>
+<p>Use PVsyst or PVGIS to model expected annual production:</p>
+<p><strong>Inputs:</strong></p>
+<ul>
+<li>System location (GPS)</li>
+<li>System size (kWp)</li>
+<li>Panel tilt and azimuth</li>
+<li>Shading losses (from analysis)</li>
+<li>Panel model (for temperature and degradation data)</li>
+</ul>
+<p><strong>Outputs:</strong></p>
+<ul>
+<li>Annual production (kWh/year)</li>
+<li>Monthly production profile</li>
+<li>Performance Ratio (PR)</li>
+</ul>
+<p><strong>Manual estimate (if no software):</strong></p>
+<pre><code>Annual production (kWh) = kWp × PSH × 365 × PR
+</code></pre>
+<p>Example: 8 kWp, Panama City (PSH = 5.1), PR = 0.78</p>
+<pre><code>Annual = 8 × 5.1 × 365 × 0.78 = 11,622 kWh/year
+Monthly average = 968 kWh/month
+</code></pre>
+<hr>
+<h2>Design Review Checklist</h2>
+<ul>
+<li><input disabled="" type="checkbox"> Panel layout shows correct orientation and avoids shading</li>
+<li><input disabled="" type="checkbox"> Row spacing calculated and verified</li>
+<li><input disabled="" type="checkbox"> String Voc at min temperature ≤ inverter max DC voltage</li>
+<li><input disabled="" type="checkbox"> String Vmp at max temperature ≥ inverter MPPT start voltage</li>
+<li><input disabled="" type="checkbox"> DC:AC ratio between 1.0 and 1.25</li>
+<li><input disabled="" type="checkbox"> Inverter voltage matches customer service (120/240V or three-phase)</li>
+<li><input disabled="" type="checkbox"> All cables sized per code</li>
+<li><input disabled="" type="checkbox"> All protection devices specified</li>
+<li><input disabled="" type="checkbox"> SLD drafted and sent to licensed engineer for signature</li>
+<li><input disabled="" type="checkbox"> Production estimate completed with conservative PR</li>
+</ul>
+<hr>
+<h2>Common Design Mistakes</h2>
+<ul>
+<li><strong>Not checking voltage limits</strong> — over-voltage trips inverter, may damage it; under-voltage prevents MPPT start</li>
+<li><strong>Mixing panels from different lots</strong> — minor Voc differences can cause mismatch losses; order from same batch</li>
+<li><strong>Ignoring three-phase balance</strong> — for three-phase systems, balance strings across phases</li>
+<li><strong>Not accounting for cable voltage drop</strong> — long runs (&gt;30m) need upsized cable; &gt;3% drop is a red flag</li>
+<li><strong>SLD signed by unregistered engineer</strong> — ASEP will reject the application; verify engineer&#39;s MTPE registration</li>
+</ul>
+<hr>
+<p><em>Next: <a href="11-installation-process.md">Module 3.3 — Installation Process</a></em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

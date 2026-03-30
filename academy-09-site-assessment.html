@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 3.1 — Site Assessment — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academy</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Module 3.1 — Site Assessment</h1>
+<p class="subtitle">Solaris Panama — Academy</p>
+</div>
+</div>
+<div class="content">
+<h1>Module 3.1 — Site Assessment</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Module 3: Technical Operations</p>
+</blockquote>
+<hr>
+<h2>Overview</h2>
+<p>A thorough site assessment prevents costly surprises during installation. In Panama&#39;s climate, additional factors — humidity, wind, tropical construction standards — require specific attention that generic training often misses.</p>
+<p><strong>When to do it:</strong> Before submitting a proposal. Never propose without seeing the site.</p>
+<p><strong>Time required:</strong> 45–90 minutes for residential, 2–4 hours for commercial.</p>
+<hr>
+<h2>Pre-Visit Preparation</h2>
+<p>Before arriving at the site:</p>
+<ul>
+<li><input disabled="" type="checkbox"> Review customer&#39;s address on Google Earth/Maps — check roof size and orientation</li>
+<li><input disabled="" type="checkbox"> Note nearby obstructions (trees, buildings) visible in satellite view</li>
+<li><input disabled="" type="checkbox"> Check PVGIS for approximate solar resource at that location</li>
+<li><input disabled="" type="checkbox"> Confirm access (gate codes, appointment time, contact person)</li>
+<li><input disabled="" type="checkbox"> Prepare tools: tape measure, compass app, clinometer/inclinometer, camera, clipboard</li>
+</ul>
+<p><strong>Tools for site assessment:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Smartphone (Google Maps + compass)</td>
+<td>Orientation of roof</td>
+</tr>
+<tr>
+<td>SunSurveyor or Solargis app</td>
+<td>Shade analysis with AR overlay</td>
+</tr>
+<tr>
+<td>Tape measure (50m)</td>
+<td>Roof dimensions</td>
+</tr>
+<tr>
+<td>Inclinometer or app</td>
+<td>Roof pitch measurement</td>
+</tr>
+<tr>
+<td>Camera (high resolution)</td>
+<td>Documentation</td>
+</tr>
+<tr>
+<td>Voltage tester / clamp meter</td>
+<td>Electrical panel assessment</td>
+</tr>
+<tr>
+<td>Clipboard with assessment form</td>
+<td>Systematic data collection</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Roof Assessment</h2>
+<h3>Step 1: Orientation</h3>
+<p>Measure roof azimuth (direction the panels will face):</p>
+<ul>
+<li><strong>South-facing</strong> (180°): optimal for Panama — maximum annual production</li>
+<li><strong>East or West</strong> (90° or 270°): approximately 15–20% less production than south</li>
+<li><strong>North-facing</strong> (0°): avoid — significantly reduced output</li>
+<li>For near-equatorial Panama, <strong>south</strong> is the priority; east/west acceptable if south area is insufficient</li>
+</ul>
+<h3>Step 2: Tilt (Pitch)</h3>
+<table>
+<thead>
+<tr>
+<th>Roof Pitch</th>
+<th>Description</th>
+<th>Solar Performance</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0–5°</td>
+<td>Flat</td>
+<td>Add tilt racking for 5–10° tilt</td>
+</tr>
+<tr>
+<td>5–15°</td>
+<td>Low pitch</td>
+<td>Good for Panama, self-cleaning in rain</td>
+</tr>
+<tr>
+<td>15–30°</td>
+<td>Medium pitch</td>
+<td>Optimal range</td>
+</tr>
+<tr>
+<td>&gt;35°</td>
+<td>Steep</td>
+<td>Reduced yield, safety concerns for installers</td>
+</tr>
+</tbody></table>
+<h3>Step 3: Available Area</h3>
+<p>Measure usable roof area:</p>
+<ul>
+<li>Exclude areas within <strong>50 cm of roof edges</strong> (wind uplift, safety)</li>
+<li>Exclude areas shaded &gt;20% of peak hours</li>
+<li>Avoid areas above skylights, HVAC units, vents</li>
+<li>Note minimum clearances required by local fire/building codes (typically 0.9m access path)</li>
+</ul>
+<h3>Step 4: Roof Material &amp; Condition</h3>
+<table>
+<thead>
+<tr>
+<th>Material</th>
+<th>Rating</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Concrete/tile</td>
+<td>Excellent</td>
+<td>Strong, durable; use tile hooks for clay tile</td>
+</tr>
+<tr>
+<td>Zinc/metal sheet (Techo de Zinc)</td>
+<td>Good</td>
+<td>Most common in Panama; verify fastener condition</td>
+</tr>
+<tr>
+<td>Corrugated metal (Plycem/Fibraforte)</td>
+<td>Good</td>
+<td>Check for brittleness, age cracks</td>
+</tr>
+<tr>
+<td>Clay tile (Teja)</td>
+<td>Good</td>
+<td>Use specific tile hooks, avoid cracking</td>
+</tr>
+<tr>
+<td>Asbestos cement</td>
+<td>DO NOT INSTALL</td>
+<td>Hazardous; requires licensed abatement</td>
+</tr>
+<tr>
+<td>Membrane/EPDM</td>
+<td>OK</td>
+<td>Ballasted or specialized mounts only</td>
+</tr>
+<tr>
+<td>Wood shingles</td>
+<td>Caution</td>
+<td>Check structural integrity carefully</td>
+</tr>
+</tbody></table>
+<p><strong>Red flags — stop and consult before proceeding:</strong></p>
+<ul>
+<li>Visible rust on metal roof</li>
+<li>Cracked or loose tiles (&gt;5% of area)</li>
+<li>Visible water stains/rot on rafters (if accessible)</li>
+<li>Roof age &gt;25 years without recent inspection</li>
+</ul>
+<h3>Step 5: Structural Capacity</h3>
+<p>Standard residential roofs in Panama support additional load of:</p>
+<ul>
+<li><strong>Metal sheet frame:</strong> check purlin spacing and gauge</li>
+<li><strong>Concrete slab:</strong> typically 150–200 kg/m² capacity — solar adds ~25–30 kg/m²</li>
+<li><strong>Wood frame:</strong> confirm rafter sizing and spacing; older construction may need reinforcement</li>
+</ul>
+<blockquote>
+<p><strong>Panama-specific note:</strong> Many homes in interior Panama have traditional wood or lightweight steel roofs designed to local standards that may not meet the load requirements. When in doubt, require an engineer&#39;s structural assessment before proceeding.</p>
+</blockquote>
+<hr>
+<h2>Shading Analysis</h2>
+<h3>Types of Shading Sources</h3>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Severity</th>
+<th>Solution</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Nearby trees</td>
+<td>High</td>
+<td>Trim, relocate panels, or use optimizers</td>
+</tr>
+<tr>
+<td>Adjacent buildings</td>
+<td>High</td>
+<td>Check shadow projection at winter solstice</td>
+</tr>
+<tr>
+<td>Roof features (vents, AC)</td>
+<td>Medium</td>
+<td>Reroute panel layout</td>
+</tr>
+<tr>
+<td>Satellite dishes / antennas</td>
+<td>Low</td>
+<td>Relocate dish</td>
+</tr>
+<tr>
+<td>Dust / soiling</td>
+<td>Low</td>
+<td>Regular cleaning schedule</td>
+</tr>
+</tbody></table>
+<h3>Shade Analysis Method</h3>
+<ol>
+<li>Use <strong>SunSurveyor app</strong> (iOS/Android) — point at obstruction, app shows sun path and shading hours</li>
+<li>Evaluate at <strong>worst case</strong>: December 21 (solar noon, sun lowest in the sky)</li>
+<li><strong>10% shading</strong> during peak hours = ~5–10% annual production loss</li>
+<li><strong>&gt;30% shading</strong>: redesign layout or use microinverters/optimizers</li>
+</ol>
+<hr>
+<h2>Electrical Assessment</h2>
+<h3>Main Panel (Tablero Principal)</h3>
+<p>Check and document:</p>
+<ul>
+<li><input disabled="" type="checkbox"> Panel brand and rating (e.g., Siemens, Square D, 100A, 200A, 400A)</li>
+<li><input disabled="" type="checkbox"> Available breaker spaces for solar circuit</li>
+<li><input disabled="" type="checkbox"> Single-phase (120/240V) or three-phase (120/208V or 240/415V)</li>
+<li><input disabled="" type="checkbox"> Distance from proposed inverter location to main panel</li>
+<li><input disabled="" type="checkbox"> Age and condition of wiring (aluminum wiring in older homes = concern)</li>
+</ul>
+<p><strong>Minimum requirements for solar connection:</strong></p>
+<ul>
+<li>100A service minimum for residential (200A preferred)</li>
+<li>At least 2 open single-pole breaker spaces (or 1 double-pole)</li>
+<li>Panel capacity check: sum of all breakers must not exceed 120% of main breaker rating after adding solar breaker (NEC 120% rule applies in Panama)</li>
+</ul>
+<h3>Meter Location</h3>
+<ul>
+<li>Note ENSA/Naturgy meter location and accessibility</li>
+<li>Bidirectional meter will be installed here post-ASEP approval</li>
+<li>Confirm meter is on customer&#39;s property boundary (not inside a locked compound)</li>
+</ul>
+<h3>Existing Wiring Concerns</h3>
+<table>
+<thead>
+<tr>
+<th>Issue</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Old aluminum wiring</td>
+<td>Flag to customer — potential hazard, may need remediation</td>
+</tr>
+<tr>
+<td>No grounding/earthing</td>
+<td>Document; add ground rod as part of solar install</td>
+</tr>
+<tr>
+<td>Overloaded circuits</td>
+<td>Advise customer to address separately before solar</td>
+</tr>
+<tr>
+<td>Non-compliant panels</td>
+<td>Flag — may require electrical upgrade before ASEP will approve</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Environmental Assessment</h2>
+<h3>Humidity &amp; Corrosion</h3>
+<p>Panama humidity (80–95% RH) accelerates:</p>
+<ul>
+<li>Metal connector corrosion</li>
+<li>Cable jacket degradation</li>
+<li>Inverter moisture ingress</li>
+</ul>
+<p><strong>Mitigation checklist:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> IP65+ rated inverter; IP67+ for outdoor installations</li>
+<li><input disabled="" type="checkbox"> MC4 IP68 connectors with strain relief</li>
+<li><input disabled="" type="checkbox"> Sealed conduit runs with proper drainage holes</li>
+<li><input disabled="" type="checkbox"> Inverter mounted in shaded, ventilated location (not west-facing wall in afternoon sun)</li>
+</ul>
+<h3>Wind Exposure</h3>
+<table>
+<thead>
+<tr>
+<th>Location</th>
+<th>Wind Design</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Protected inland</td>
+<td>Standard (90 km/h)</td>
+</tr>
+<tr>
+<td>Open hillside / ridge</td>
+<td>Enhanced (110–130 km/h)</td>
+</tr>
+<tr>
+<td>Coastal (Pacific)</td>
+<td>Enhanced (120–140 km/h)</td>
+</tr>
+<tr>
+<td>Caribbean coast</td>
+<td>Hurricane zone (150+ km/h in events)</td>
+</tr>
+</tbody></table>
+<h3>Temperature &amp; Ventilation</h3>
+<ul>
+<li>Inverters operate best at &lt;45°C ambient</li>
+<li>In Panama, direct sunlight on an inverter wall can reach 55–65°C</li>
+<li>Always mount inverter in shade, with at least 30 cm clearance on all sides</li>
+</ul>
+<hr>
+<h2>Site Assessment Checklist Summary</h2>
+<h3>Roof</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Orientation measured</li>
+<li><input disabled="" type="checkbox"> Pitch measured</li>
+<li><input disabled="" type="checkbox"> Usable area calculated</li>
+<li><input disabled="" type="checkbox"> Material and condition rated</li>
+<li><input disabled="" type="checkbox"> Structural concerns noted</li>
+<li><input disabled="" type="checkbox"> Photos taken (all angles)</li>
+</ul>
+<h3>Shading</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Shade analysis completed (app or manual)</li>
+<li><input disabled="" type="checkbox"> Shading sources identified and mapped</li>
+<li><input disabled="" type="checkbox"> Decision: standard string or optimizer/microinverter needed?</li>
+</ul>
+<h3>Electrical</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Main panel amperage and brand noted</li>
+<li><input disabled="" type="checkbox"> Phase (single/three) confirmed</li>
+<li><input disabled="" type="checkbox"> Breaker spaces available?</li>
+<li><input disabled="" type="checkbox"> Distance panel to inverter location measured</li>
+<li><input disabled="" type="checkbox"> Meter location confirmed</li>
+</ul>
+<h3>Environment</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Humidity / coastal exposure noted</li>
+<li><input disabled="" type="checkbox"> Wind exposure level noted</li>
+<li><input disabled="" type="checkbox"> Inverter mounting location identified (shaded, ventilated)</li>
+</ul>
+<hr>
+<h2>Common Assessment Mistakes</h2>
+<ul>
+<li><strong>Not measuring the roof</strong> — estimating from satellite images leads to wrong panel counts</li>
+<li><strong>Missing hidden shading</strong> — a tree that appears low in satellite photos may cast significant shade</li>
+<li><strong>Not checking structural integrity</strong> — a roof collapse is a serious liability</li>
+<li><strong>Ignoring the main panel</strong> — undersized panels or no breaker space can add $500–$2,000 to project cost</li>
+<li><strong>Skipping asbestos check</strong> — older zinc/fiber-cement roofs in Panama may contain asbestos; mandatory check</li>
+</ul>
+<hr>
+<p><em>Next: <a href="10-system-design.md">Module 3.2 — System Design</a></em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

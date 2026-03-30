@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>09 installation guide — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#2196F322;color:#2196F3;border:1px solid #2196F344;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">מחקר שוק</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>09 installation guide</h1>
+<p class="subtitle">סולאריס פנמה — מחקר שוק</p>
+</div></div>
+<div class="content"><h1>מדריך התקנת סולאר בפנמה — שיטות עבודה מומלצות</h1>
+<p><strong>מסמך מחקר — Solaris CRM | שוק פנמה</strong>
+<strong>תאריך:</strong> מרץ 2026
+<strong>סטטוס:</strong> מחקר מקיף (v1.0)</p>
+<hr>
+<h2>תוכן עניינים</h2>
+<ol>
+<li><a href="#1-%D7%A1%D7%91%D7%99%D7%91%D7%AA-%D7%94%D7%94%D7%AA%D7%A7%D7%A0%D7%94-%D7%91%D7%A4%D7%A0%D7%9E%D7%94">סביבת ההתקנה בפנמה</a></li>
+<li><a href="#2-%D7%A1%D7%A7%D7%A8-%D7%90%D7%AA%D7%A8-%D7%9C%D7%A4%D7%A0%D7%99-%D7%94%D7%AA%D7%A7%D7%A0%D7%94">סקר אתר לפני התקנה</a></li>
+<li><a href="#3-%D7%A1%D7%95%D7%92%D7%99-%D7%92%D7%92%D7%95%D7%AA-%D7%95%D7%A9%D7%99%D7%98%D7%95%D7%AA-%D7%A2%D7%99%D7%92%D7%95%D7%9F">סוגי גגות ושיטות עיגון</a></li>
+<li><a href="#4-%D7%93%D7%A8%D7%99%D7%A9%D7%95%D7%AA-%D7%9E%D7%91%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%90%D7%98%D7%99%D7%9E%D7%94">דרישות מבניות ואטימה</a></li>
+<li><a href="#5-%D7%AA%D7%A7%D7%A0%D7%99%D7%9D-%D7%9C%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%97%D7%A9%D7%9E%D7%9C%D7%99">תקנים לביצוע חשמלי</a></li>
+<li><a href="#6-%D7%94%D7%90%D7%A8%D7%A7%D7%94-%D7%95%D7%94%D7%92%D7%A0%D7%94-%D7%9E%D7%91%D7%A8%D7%A7">הארקה והגנה מברק</a></li>
+<li><a href="#7-%D7%A6%D7%9E%D7%A6%D7%95%D7%9D-%D7%9C%D7%97%D7%95%D7%AA-%D7%95%D7%A9%D7%97%D7%99%D7%A7%D7%94">צמצום לחות ושחיקה</a></li>
+<li><a href="#8-%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA-%D7%91%D7%90%D7%AA%D7%A8">בטיחות באתר</a></li>
+<li><a href="#9-%D7%94%D7%A4%D7%A2%D7%9C%D7%94-%D7%95%D7%91%D7%93%D7%99%D7%A7%D7%95%D7%AA">הפעלה ובדיקות</a></li>
+<li><a href="#10-%D7%AA%D7%A4%D7%A2%D7%95%D7%9C-%D7%95%D7%AA%D7%97%D7%96%D7%95%D7%A7%D7%94">תפעול ותחזוקה</a></li>
+</ol>
+<hr>
+<h2>1. סביבת ההתקנה בפנמה</h2>
+<p>התקנת מערכות סולאריות בפנמה מציבה אתגרים סביבתיים ייחודיים בהשוואה לאקלים יבש. מתקיני Solaris חייבים להבין ולתכנן בהתאם לגורמים הבאים:</p>
+<h3>1.1 גורמים סביבתיים מרכזיים</h3>
+<table>
+<thead>
+<tr>
+<th>גורם</th>
+<th>ערך / מצב</th>
+<th>השפעה על ההתקנה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>גשמים שנתיים</td>
+<td>1,500–3,500 מ&quot;מ/שנה (פסיפי) עד 5,500 מ&quot;מ/שנה (קריבי)</td>
+<td>אטימה קריטית</td>
+</tr>
+<tr>
+<td>לחות יחסית</td>
+<td>75–95% (כל השנה)</td>
+<td>האצת קורוזיה</td>
+</tr>
+<tr>
+<td>טמפרטורה (סביבתית)</td>
+<td>ממוצע 26–34°C</td>
+<td>דרייטינג פאנלים; אוורור אינוורטר</td>
+</tr>
+<tr>
+<td>טמפרטורה (מודול)</td>
+<td>50–65°C בתפעול</td>
+<td>נדרשים כבלים עמידי טמפרטורה גבוהה</td>
+</tr>
+<tr>
+<td>מדד UV</td>
+<td>11–12 (קיצוני כל השנה)</td>
+<td>חומרים עמידי UV בלבד</td>
+</tr>
+<tr>
+<td>מהירות רוח (תכן)</td>
+<td>120–140 קמ&quot;ש (לפי אזור)</td>
+<td>עמידות לעומס רוח מבני</td>
+</tr>
+<tr>
+<td>ריסוס מלח</td>
+<td>משמעותי באזורי חוף</td>
+<td>חומרת חומרה דרגת ים</td>
+</tr>
+<tr>
+<td>תדירות סופות רעמים</td>
+<td>גבוהה (מאי–נובמבר)</td>
+<td>הגנה מברק חובה</td>
+</tr>
+<tr>
+<td>פעילות סיסמית</td>
+<td>מתונה (אזורים בצ&#39;יריקי)</td>
+<td>שיקול עיצוב יסודות</td>
+</tr>
+</tbody></table>
+<h3>1.2 תקני ציות</h3>
+<p>כל התקנות Solaris בפנמה חייבות לעמוד בדרישות:</p>
+<ul>
+<li><strong>NFPA 70 (NEC) — סעיפים 690, 705, 250</strong> להתקנה חשמלית</li>
+<li><strong>תקנים טכניים של ASEP לחיבור לרשת (NTC-2024)</strong></li>
+<li><strong>קודי בנייה עירוניים מקומיים</strong> לעמידה מבנית</li>
+<li><strong>תקני עומס רוח ASCE 7</strong> (או מקביל) לתכנון עיגון</li>
+</ul>
+<hr>
+<h2>2. סקר אתר לפני התקנה</h2>
+<h3>2.1 רשימת בדיקות לסקר האתר</h3>
+<p>כל פרויקט מתחיל בסקר אתר מקיף. מסקרי Solaris חייבים לתעד:</p>
+<p><strong>הערכת גג:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> סוג הגג (בטון שטוח, אבץ גלי, אריחי חרס, סיפון מתכת, ממברנה)</li>
+<li><input disabled="" type="checkbox"> מצב הגג (טוב / סביר / דורש תיקון — בדוק דליפות, סדקים, חלודה)</li>
+<li><input disabled="" type="checkbox"> שטח גג שמיש (מ&quot;ר) — סמן מכשולים (יחידות מיזוג, פתחי אוורור, מיכלי מים)</li>
+<li><input disabled="" type="checkbox"> גיל הגג ותוחלת החיים הנותרת (מינימום 10 שנים נותרות מומלץ)</li>
+<li><input disabled="" type="checkbox"> כיוון ועקמומיות הגג</li>
+<li><input disabled="" type="checkbox"> ניתוח הצללה — עצים, מבנים סמוכים, מיכלי מים (ציין זמנים ועונות)</li>
+<li><input disabled="" type="checkbox"> הערכה מבנית (על ידי מהנדס מוסמך עבור מערכות &gt;10 kW)</li>
+</ul>
+<p><strong>הערכה חשמלית:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> אמפר מפסק ראשי (A)</li>
+<li><input disabled="" type="checkbox"> סוג לוח (סוג מפסק: Square D, Eaton, Siemens, גנרי)</li>
+<li><input disabled="" type="checkbox"> מקומות מפסק פנויים לחיבור סולאר</li>
+<li><input disabled="" type="checkbox"> מתח שירות ופאזה (120V/240V מונו-פאזי או 208/120V תלת-פאזי)</li>
+<li><input disabled="" type="checkbox"> מרחק מאזור עיגון הגג ללוח ראשי (מ&#39;)</li>
+<li><input disabled="" type="checkbox"> מצב מערכת הארקה קיימת</li>
+<li><input disabled="" type="checkbox"> סוג מונה ENSA/EDEMET/EDECHI (סטנדרטי או כבר מונה חכם)</li>
+<li><input disabled="" type="checkbox"> זמינות אינטרנט/Wi-Fi לניטור</li>
+</ul>
+<p><strong>אתר וגישה:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> קואורדינטות GPS</li>
+<li><input disabled="" type="checkbox"> גישת רכב לאספקה (נדרש עגורן? רחובות צרים?)</li>
+<li><input disabled="" type="checkbox"> שיטת גישה לגג (סולם קבוע, סולם נשלף, נדרש פיגום)</li>
+<li><input disabled="" type="checkbox"> הסכמת שכנים נדרשת לכל עבודה (נדיר אך בדוק)</li>
+</ul>
+<hr>
+<h2>3. סוגי גגות ושיטות עיגון</h2>
+<h3>3.1 גג אבץ גלי (Techo de Zinc)</h3>
+<p>סוג הגג הנפוץ ביותר בפנמה, בעיקר למבני מגורים ומסחר מחוץ לעיר פנמה.</p>
+<p><strong>מאפיינים:</strong></p>
+<ul>
+<li>פח פלדה, בדרך כלל Zincalume או מגולוון</li>
+<li>פרופיל גלי (סטנדרט: 51 מ&quot;מ מרווח) או טרפזואידי</li>
+<li>לרוב שיפוע 15–25°</li>
+<li>גיל אופייני 10–30 שנה; בדוק חלודה ושלמות מבנית</li>
+</ul>
+<p><strong>שיטת עיגון:</strong> מהדקי טרפז/גלי (ברגים בורגי עצמי לעמודי גג)</p>
+<ul>
+<li>השתמש ב-<strong>S-5! VersaBracket</strong> או מקביל לתפרים זקופים</li>
+<li>השתמש ב-<strong>SeamSafe</strong> או ברגי <strong>CorAnchor</strong> סגנון בורגי עצמי לאבץ גלי</li>
+<li>בורגים תמיד ל<strong>עמודי גג מבניים</strong> (לא לפח בלבד) — אתר עם בדיקה או מוצא מגנטי</li>
+<li>אטום כל חדירה עם <strong>סרט בוטיל + מגן EPDM</strong> + דיקיט אטימה מבני עמיד למים (Sika או מקביל)</li>
+<li>מינימום 4 ברגים לשורת פאנל לתוך עמודי גג</li>
+</ul>
+<p><strong>אזהרה חשובה:</strong> אין להתקין על גגות אבץ בני יותר מ-15 שנה ללא בדיקה מבנית. קורוזיה בעמודי הגג עלולה להיות נסתרת. מומלץ מאוד הערכת מהנדס מבני.</p>
+<h3>3.2 גג בטון שטוח</h3>
+<p>נפוץ במבני מסחר ובמגורים פרמיום בעיר פנמה.</p>
+<p><strong>שיטת עיגון:</strong> מאוזן (ללא חדירה) או מעוגן לרצפת בטון מבנית</p>
+<p><strong>מערכת ממוזנת:</strong></p>
+<ul>
+<li>מסגרת אלומיניום עם משקל נגדי של בלוקי בטון</li>
+<li>חישוב משקל המאזן לפי אזור עומס רוח (בדרך כלל נדרש 20–30 ק&quot;ג/מ&quot;ר)</li>
+<li>שמור מרחק 0.5 מ&#39; מסביב לשפת הגג (אזור הרמת רוח על גדר)</li>
+<li>שיפוע פאנל: 10° מומלץ לביצועים ולניקוי עצמי גשמי</li>
+<li>מינימום שביל הלוך 0.5 מ&#39; בין שורות לתחזוקה</li>
+</ul>
+<p><strong>מערכת מעוגנת (מועדפת במקומות רוחיים):</strong></p>
+<ul>
+<li>קדיחה לתוך לוח בטון מבני</li>
+<li>בורגי עוגן כימיים (Hilti HIT-HY 270 או מקביל)</li>
+<li>מהנדס מבני חייב לאשר עובי לוח וכושר נשיאה</li>
+<li>נדרשים חוליות/צווארונים לאיטום מלא</li>
+</ul>
+<h3>3.3 גג אריחי חרס (Teja Española)</h3>
+<p>נמצא באזורים קולוניאליים ובמגורי פרמיום.</p>
+<p><strong>שיטת עיגון:</strong> מערכת ווים דרך האריחים</p>
+<ul>
+<li>הסר אריחים בודדים והחלף בווים מיוחדים המתחברים לרפסי גג</li>
+<li>החלף אריח סביב הוו באריח עם חריץ חתוך מראש (או פלאשינג ייעודי)</li>
+<li>ווי אריחי K2 Systems או Esdec הנפוצים ביותר</li>
+<li>לעולם אל תקדח אריחים — הם נסדקים; תמיד השתמש במערכת ווים-ורף</li>
+<li>כל נקודת חדירה אטומה בסיליקון ופלאשינג עמיד למים</li>
+<li>זהירות מיוחדת בעונת הגשמים: כסה אזורים חשופים בזמן ההתקנה</li>
+</ul>
+<h3>3.4 סיפון מתכת / תפר זקוף (מסחרי)</h3>
+<p>נפוץ במחסנים תעשייתיים ובמבני מסחר.</p>
+<p><strong>שיטת עיגון:</strong> מהדקי אלומיניום S-5! (ללא חדירות)</p>
+<ul>
+<li>מהדקי S-5! מתחברים לתפר הזקוף ללא קדיחה — ללא חדירה, שומר על אחריות הגג</li>
+<li>התקנה מהירה מאוד (אין צורך בדיקיט למהדקים עצמם)</li>
+<li>לסיפון מתכת גלי ללא תפר זקוף: השתמש ב-VersaBracket עם עיגון חדיר + איטום בוטיל</li>
+<li>לסגנון Insinuator (חיבור נסתר): מהדקי S-5! Insinuator</li>
+</ul>
+<hr>
+<h2>4. דרישות מבניות ואטימה</h2>
+<h3>4.1 חישובי עומס מבני</h3>
+<p>כל תכנוני עיגון חייבים להתחשב ב:</p>
+<table>
+<thead>
+<tr>
+<th>סוג עומס</th>
+<th>תקן חישוב</th>
+<th>ערכי פנמה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>עומס מת (משקל פאנל)</td>
+<td>ASCE 7 / קוד בנייה מקומי</td>
+<td>~11–15 ק&quot;ג/מ&quot;ר פאנלים + חומרה</td>
+</tr>
+<tr>
+<td>הרמת רוח</td>
+<td>ASCE 7 (מהירות נחשול 3 שניות)</td>
+<td>120–140 קמ&quot;ש מהירות רוח בסיסית</td>
+</tr>
+<tr>
+<td>לחץ רוח כלפי מטה</td>
+<td>ASCE 7</td>
+<td>40–60% מערך ההרמה</td>
+</tr>
+<tr>
+<td>סיסמי (צ&#39;יריקי)</td>
+<td>אזור סיסמי IBC</td>
+<td>אזור B; כלול בתכנון עיגון קרקעי</td>
+</tr>
+</tbody></table>
+<p><strong>דירוג מינימלי למערכת עיגון:</strong></p>
+<ul>
+<li>פנים ארץ סטנדרטי (Herrera, Coclé, Veraguas): ≥2,400 Pa הרמה</li>
+<li>מטרופולין עיר פנמה / צ&#39;יריקי: ≥3,000 Pa הרמה</li>
+<li>חוף / Bocas del Toro: ≥3,600 Pa הרמה</li>
+</ul>
+<h3>4.2 פרוטוקול אטימה</h3>
+<p>גשמי פנמה הכבדים הופכים את האטימה לגורם מס&#39; 1 לתלונות לקוחות ותביעות נזקי גג. תקני אטימה של Solaris:</p>
+<p><strong>לכל חדירת גג:</strong></p>
+<ol>
+<li>נקה אזור החדירה ביסודיות; הסר חלודה או חומר רופף</li>
+<li>הדבק <strong>סרט בוטיל</strong> סביב בסיס העיגון</li>
+<li>התקן עיגון; הדק לפי מפרט</li>
+<li>הדבק <strong>Sika Sikaflex 221 או דיקיט פוליאוריתן מקביל</strong> סביב כל קצוות</li>
+<li>התקן <strong>מגן EPDM או ניאופרן</strong> מתחת לכל ברג חדיר</li>
+<li>כסה עם <strong>פלאשינג אלומיניום</strong> היכן שמתאים מבנית</li>
+<li><strong>בדיקה לאחר התקנה:</strong> ביצוע מבחן מים לאחר ההתקנה; בדיקה מהפנים בזמן גשם</li>
+</ol>
+<p><strong>תוספות אטימה לגגות שטוחים:</strong></p>
+<ul>
+<li>מערכות ללא חדירה מועדפות</li>
+<li>אם חדיר: קדיחת ליבה דרך לוח מבני, התקן חולייה עמידת מים, עוגן כימי, מגן EPDM, צווארון דיקיט</li>
+</ul>
+<hr>
+<h2>5. תקנים לביצוע חשמלי</h2>
+<h3>5.1 כבלי DC</h3>
+<table>
+<thead>
+<tr>
+<th>מפרט</th>
+<th>דרישה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>סוג כבל</td>
+<td>PV Wire USE-2 (UL 4703) — מדורג כפול לחיצוניות, קבורה ישירה</td>
+</tr>
+<tr>
+<td>דירוג מתח</td>
+<td>≥1,000V DC (מערכות ≤1,000V DC)</td>
+</tr>
+<tr>
+<td>כשירות אמפר</td>
+<td>מינימום 125% מ-Isc המודול (לפי NEC 690)</td>
+</tr>
+<tr>
+<td>גודל מינימלי</td>
+<td>10 AWG (סטנדרט); 8 AWG להרצות ארוכות &gt;30 מ&#39;</td>
+</tr>
+<tr>
+<td>הגנה</td>
+<td>צינור PV רשום או מגש כבלים; הרצה ישירה עם צינור מגן על פני הגג</td>
+</tr>
+<tr>
+<td>קוד צבע</td>
+<td>חיובי: אדום או שחור (+); שלילי: לבן או שחור (-); סמן בבירור</td>
+</tr>
+<tr>
+<td>מחברים</td>
+<td>תואם MC4; רשום, עמיד מזג אוויר; השתמש בכלי הידוק מתאים</td>
+</tr>
+</tbody></table>
+<h3>5.2 כבלי AC</h3>
+<table>
+<thead>
+<tr>
+<th>מפרט</th>
+<th>דרישה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>סוג כבל</td>
+<td>THWN-2 (רשום למיקומים רטובים); מדורג מינימום 75°C</td>
+</tr>
+<tr>
+<td>צינור</td>
+<td>PVC קשיח או צינור גמיש אטום נוזלים (LFMC) להרצות חיצוניות חשופות</td>
+</tr>
+<tr>
+<td>כשירות אמפר</td>
+<td>מינימום 125% מזרם פלט אינוורטר מדורג</td>
+</tr>
+<tr>
+<td>גודל מינימלי</td>
+<td>10 AWG (עד 30A); 8 AWG (עד 40A); הגדל בהתאם</td>
+</tr>
+<tr>
+<td>מנתקים</td>
+<td>מנתק AC רשום ביציאת אינוורטר ובלוח ראשי (NEC 705.22)</td>
+</tr>
+<tr>
+<td>תיוג</td>
+<td>&quot;אזהרה: מקור חשמל פוטו-וולטאי סולארי&quot; בספרדית; רקע כתום</td>
+</tr>
+</tbody></table>
+<h3>5.3 תצורת לוח חשמלי</h3>
+<p><strong>הנחיות גיוד מחרוזות לפנמה (דוגמה לפאנלים 500W, מערכת 1,000V):</strong></p>
+<ul>
+<li>מתח מחרוזת מקסימלי (STC): פאנלים × Voc × 1.0 (תיקון טמפרטורה) ≤ 1,000V DC</li>
+<li>עבור Huawei SUN2000-10KTL: מתח מחרוזת מקס 1,000V; מחרוזות אופייניות של 14–18 פאנלים</li>
+<li>תמיד אמת מול חלון מתח MPPT של האינוורטר (בדרך כלל 200–800V MPPT)</li>
+<li>השתמש ב-PVsyst או כלי גיוד מחרוזות של היצרן; אל תעריך בערך</li>
+</ul>
+<hr>
+<h2>6. הארקה והגנה מברק</h2>
+<h3>6.1 הארקת מערכת (NEC סעיף 250 + 690)</h3>
+<p>לפנמה יש סופות רעמים תכופות (מאי–נובמבר), מה שהופך הארקה נכונה והגנה מברק לחיוניות.</p>
+<p><strong>הארקת ציוד:</strong></p>
+<ul>
+<li>כל מסגרות מודולים מתכתיות מחוברות בקשר ומוארקות</li>
+<li>חיבור קשר ברמת מודול דרך אוגני הארקה או מגן קשר (Weeb או HelioLug)</li>
+<li>כל מתלים ומסילות חיבור למוליך הארקת ציוד (EGC)</li>
+<li>EGC מחובר למערכת אלקטרודת קרקע של הבניין הקיים</li>
+<li>אם אין אלקטרודת קרקע קיימת: התקן מוט קרקע (2.4 מ&#39; מצופה נחושת) לפי NEC 250.52</li>
+</ul>
+<p><strong>הארקת מערכת (אם רלוונטי):</strong></p>
+<ul>
+<li>מערכות לא מוארקות (אינוורטרים חסרי שנאי): הארקה פונקציונלית דרך GFP</li>
+<li>תמיד אמת תיעוד אינוורטר לדרישות הארקה</li>
+</ul>
+<h3>6.2 הגנה מברק ומעטפי עודף מתח</h3>
+<p><strong>חובה בפנמה (כל הפרויקטים):</strong></p>
+<table>
+<thead>
+<tr>
+<th>רכיב</th>
+<th>דרישה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>DC SPD (התקן הגנה מעודף מתח)</td>
+<td>סוג 2, ≥40 kA, מחלקה II במפצ&#39;ר PV / כניסת DC אינוורטר</td>
+</tr>
+<tr>
+<td>AC SPD</td>
+<td>סוג 2, ≥40 kA בלוח ראשי / יציאת AC אינוורטר</td>
+</tr>
+<tr>
+<td>חיבור שיוויון פוטנציאל</td>
+<td>כל מבני מתכת מחוברים לבסיס ארקת SPD</td>
+</tr>
+</tbody></table>
+<p><strong>מומלץ לאזורי סיכון גבוה (חוף, מבנים גבוהים, צד קריבי):</strong></p>
+<ul>
+<li>הגנה חיצונית סוג 1 מברק עם מוט ברק ומוליך יורד לפי IEC 62305</li>
+<li>ארקת SPD נפרדת מבודדת מהארקת ציוד (התייעץ עם מתכנן LPS)</li>
+</ul>
+<hr>
+<h2>7. צמצום לחות ושחיקה</h2>
+<h3>7.1 מפרטי חומרים לפי אזור</h3>
+<table>
+<thead>
+<tr>
+<th>אזור</th>
+<th>מרחק לחוף</th>
+<th>מפרט חומרה</th>
+<th>חיבורים</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>מחוזות פנים ארץ</td>
+<td>&gt;20 ק&quot;מ</td>
+<td>אלומיניום אנודיז (10 µm) + פלדה מגולוון</td>
+<td>נירוסטה A2 (304)</td>
+</tr>
+<tr>
+<td>מטרופולין עיר פנמה</td>
+<td>5–20 ק&quot;מ</td>
+<td>אלומיניום אנודיז (20 µm) + פלדה מגולוון</td>
+<td>נירוסטה A4 (316)</td>
+</tr>
+<tr>
+<td>אזורי חוף</td>
+<td>&lt;5 ק&quot;מ</td>
+<td>אלומיניום אנודיז (20 µm) + גולוון חם (≥85 µm)</td>
+<td>נירוסטה 316L</td>
+</tr>
+<tr>
+<td>Bocas del Toro / קולון</td>
+<td>חוף</td>
+<td>אלומיניום דרגת ים + גולוון חם</td>
+<td>נירוסטה 316L</td>
+</tr>
+</tbody></table>
+<h3>7.2 הגנת אינוורטר ומארזי חשמל</h3>
+<table>
+<thead>
+<tr>
+<th>מיקום</th>
+<th>דירוג IP נדרש</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>פנים (מוגן)</td>
+<td>IP54 מינימום</td>
+</tr>
+<tr>
+<td>חיצוני מוצל (מתחת לגג)</td>
+<td>IP65 מינימום</td>
+</tr>
+<tr>
+<td>חיצוני חשוף</td>
+<td>IP65 מינימום; IP66 מועדף</td>
+</tr>
+<tr>
+<td>חיצוני חוף</td>
+<td>IP66 או IP67</td>
+</tr>
+<tr>
+<td>גובה קרקע (סיכון הצפה)</td>
+<td>IP67 + הרם ≥60 ס&quot;מ</td>
+</tr>
+</tbody></table>
+<h3>7.3 כבלים וצינורות</h3>
+<ul>
+<li>כל הצינורות חייבים להיות PVC מייצב UV או מתכת (מגולוון/נירוסטה) — לא PVC רגיל</li>
+<li>השתמש בצינור מתכת גמיש אטום נוזלים (LFMC/Sealtite) לכל נקודות חיבור גמישות</li>
+<li>כניסת צינור למארזים: מחברים אטומי נוזלים; אין פתחי נוק-אאוט פתוחים</li>
+<li>מרחק מינימום 5 ס&quot;מ בין קרקע/מים עומדים ולהרצות צינורות</li>
+</ul>
+<hr>
+<h2>8. בטיחות באתר</h2>
+<h3>8.1 עבודה בגובה</h3>
+<p>התקנות גג סולאריות בפנמה דורשות ציות קפדני לבטיחות:</p>
+<table>
+<thead>
+<tr>
+<th>דרישה</th>
+<th>תקן</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>הגנה מנפילה לעבודה בגובה ≥1.8 מ&#39;</td>
+<td>רתמה, חבל, נקודת עוגן (OSHA 29 CFR 1926.502 מקביל)</td>
+</tr>
+<tr>
+<td>הגנת קצה גג</td>
+<td>רשת בטיחות או מעקה לגגות שטוחים</td>
+</tr>
+<tr>
+<td>סולמות</td>
+<td>תואם ANSI/ASC A14.1; ציוני משקל עם כלים</td>
+</tr>
+<tr>
+<td>פיגומים</td>
+<td>הקם לפי הוראות יצרן; אישור מהנדס ל-&gt;3 מ&#39;</td>
+</tr>
+<tr>
+<td>בדיקה</td>
+<td>תדריך בטיחות יומי לפני העבודה; דיווח אירועים</td>
+</tr>
+</tbody></table>
+<h3>8.2 בטיחות חשמלית</h3>
+<ul>
+<li><strong>נעילה / תיוג (LOTO):</strong> חובה בכל עבודה על מערכת מחוברת</li>
+<li><strong>ציוד PPE קשת חשמלית:</strong> קטגוריה 2 מינימום לעבודה על פאנלים/מעגלים פעילים</li>
+<li><strong>אזהרת מתח DC:</strong> מערכי PV מייצרים מתח גם בתנאי עננות — לעולם אל תניח שפאנלים מנותקים ללא מדידה מאושרת</li>
+<li><strong>עבודה עם AC פעיל:</strong> חשמלאי מוסמך בלבד; אין עבודה לבד על מעגלים פעילים</li>
+</ul>
+<h3>8.3 בטיחות מזג אוויר</h3>
+<ul>
+<li><strong>אין עבודת גג בגשם</strong> — סכנת החלקה על כל סוגי הגגות</li>
+<li><strong>אין עבודה מוגבהת בסופת ברקים</strong> — פנה לגובה הקרקע בקול הרעם הראשון</li>
+<li><strong>ניהול עקה חום:</strong> מדד חום פנמה חורג באופן קבוע מ-40°C; תזמן עבודה בבוקר מוקדם (6:00–11:00); הפסקות מים חובה; חלף עובדים מהשמש הישירה</li>
+</ul>
+<h3>8.4 ציוד PPE נדרש</h3>
+<table>
+<thead>
+<tr>
+<th>פריט</th>
+<th>תקן</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>קסדה קשה</td>
+<td>ANSI Z89.1 Class E</td>
+</tr>
+<tr>
+<td>משקפי בטיחות</td>
+<td>ANSI Z87.1</td>
+</tr>
+<tr>
+<td>רתמת בטיחות</td>
+<td>ANSI A10.32</td>
+</tr>
+<tr>
+<td>נעלי פלדת-קצה</td>
+<td>ASTM F2413</td>
+</tr>
+<tr>
+<td>כפפות</td>
+<td>מבדלות לחשמל; עור לעבודה מכנית</td>
+</tr>
+<tr>
+<td>אפוד בעל נראות גבוהה</td>
+<td>ANSI 107 Class 2</td>
+</tr>
+<tr>
+<td>הגנת שמש</td>
+<td>כובע + קרם הגנה SPF50+</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>9. הפעלה ובדיקות</h2>
+<h3>9.1 רשימת בדיקות לפני הפעלת חשמל</h3>
+<ul>
+<li><input disabled="" type="checkbox"> כל ההתקנה המכנית הושלמה והודקה</li>
+<li><input disabled="" type="checkbox"> כל האטימות נאטמו ונבדקו</li>
+<li><input disabled="" type="checkbox"> קוטביות מחרוזת DC אומתה עם מולטימטר לפני חיבור אינוורטר</li>
+<li><input disabled="" type="checkbox"> מתח מעגל פתוח של כל מחרוזת נמדד ובתחום הצפוי ±5%</li>
+<li><input disabled="" type="checkbox"> בדיקת התנגדות בידוד (מחרוזות DC לקרקע): ≥1 MΩ ב-500V DC</li>
+<li><input disabled="" type="checkbox"> כיבול AC הושלם; מנתקים במצב פתוח</li>
+<li><input disabled="" type="checkbox"> כל התיוגים הושלמו (ספרדית) וקריאים</li>
+<li><input disabled="" type="checkbox"> תקשורת ניטור הוגדרה (Wi-Fi, SIM, או Ethernet)</li>
+</ul>
+<h3>9.2 נוהל הפעלת חשמל</h3>
+<ol>
+<li>סגור מנתקי מחרוזת DC מחרוזת אחת בכל פעם</li>
+<li>פקח על תצוגת האינוורטר לקריאת מתח מחרוזת תקינה</li>
+<li>סגור מנתק AC</li>
+<li>בדיקה עצמית של אינוורטר: רצף הפעלה של 2–5 דקות (בדיקת אנטי-איסלנדינג)</li>
+<li>אמת מתח AC ותדירות בתצוגת האינוורטר</li>
+<li>אשר ייצור גלוי בפלטפורמת ניטור תוך 30 דקות</li>
+<li>אמת פעולת מונה דו-כיווני (אם כבר הותקן)</li>
+</ol>
+<h3>9.3 אימות לאחר הפעלת חשמל</h3>
+<table>
+<thead>
+<tr>
+<th>בדיקה</th>
+<th>תוצאה צפויה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>זרם DC תפעולי (כל מחרוזת)</td>
+<td>בתוך ±10% מ-Imp × קרינה/1000</td>
+</tr>
+<tr>
+<td>הספק פלט AC</td>
+<td>בתוך 5% מהצפוי בקרינה הנוכחית</td>
+</tr>
+<tr>
+<td>קריאת יעילות אינוורטר</td>
+<td>≥96%</td>
+</tr>
+<tr>
+<td>יחס ביצועים (בהפעלה)</td>
+<td>≥0.75 (מועם בסדר; מדוד מול קרינה)</td>
+</tr>
+<tr>
+<td>יצוא לרשת (אם צפוי)</td>
+<td>גלוי במונה דו-כיווני</td>
+</tr>
+<tr>
+<td>נתוני ניטור</td>
+<td>גלויים באפליקציה/פורטל תוך 30 דקות</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>10. תפעול ותחזוקה</h2>
+<h3>10.1 לוח זמנים מומלץ לתפעול ותחזוקה</h3>
+<table>
+<thead>
+<tr>
+<th>פעילות</th>
+<th>תדירות</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>סקירת ניטור מרחוק</td>
+<td>שבועי</td>
+<td>בדוק תקלות, התראות ביצועים נמוכים</td>
+</tr>
+<tr>
+<td>בדיקה ויזואלית של פאנלים</td>
+<td>חצי שנתי (או לאחר מזג אוויר קיצוני)</td>
+<td>בדוק שברים, הצללה, לכלוך</td>
+</tr>
+<tr>
+<td>ניקוי פאנלים</td>
+<td>1–2 פעמים בשנה</td>
+<td>סוף עונת יבש (אפריל) + אמצע עונת גשמים</td>
+</tr>
+<tr>
+<td>בדיקת הידוק חומרת עיגון</td>
+<td>שנתי</td>
+<td>בעיקר לאחר עונת גשמים ראשונה</td>
+</tr>
+<tr>
+<td>בדיקת חיבורים חשמליים</td>
+<td>שנתי</td>
+<td>בדוק קורוזיה, מסופים רופפים, סימני חום</td>
+</tr>
+<tr>
+<td>ניקוי מסנן אינוורטר</td>
+<td>לפי יצרן (6–12 חודשים)</td>
+<td>אינוורטרים מרכזיים עם מסנני אוויר</td>
+</tr>
+<tr>
+<td>עדכון קושחת אינוורטר</td>
+<td>שנתי</td>
+<td>דרך OTA או USB</td>
+</tr>
+<tr>
+<td>סריקת תמונה תרמית</td>
+<td>כל 2–3 שנים</td>
+<td>זהה נקודות חמות, תאים כושלים, חיבורים רופפים</td>
+</tr>
+<tr>
+<td>בדיקת SOH סוללה (אם רלוונטי)</td>
+<td>שנתי</td>
+<td>בדיקת קיבולת לפי יצרן</td>
+</tr>
+<tr>
+<td>בדיקת התנגדות בידוד</td>
+<td>כל 3 שנים</td>
+<td>אמת בידוד מחרוזת DC ≥1 MΩ</td>
+</tr>
+</tbody></table>
+<h3>10.2 תמחור שירותי תפעול ותחזוקה ב-Solaris</h3>
+<table>
+<thead>
+<tr>
+<th>שירות</th>
+<th>מחיר שנתי (USD/kW)</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ניטור מרחוק בלבד</td>
+<td>$5–8</td>
+<td>מרחוק בלבד; אין ביקורי אתר</td>
+</tr>
+<tr>
+<td>תפעול ותחזוקה סטנדרטי</td>
+<td>$10–15</td>
+<td>ביקור אתר 1/שנה + ניטור מרחוק</td>
+</tr>
+<tr>
+<td>תפעול ותחזוקה מלא</td>
+<td>$18–25</td>
+<td>2 ביקורי אתר + ניקוי + מענה עדיפות</td>
+</tr>
+<tr>
+<td>הארכת אחריות אינוורטר</td>
+<td>$5–10</td>
+<td>הארכה מקצרנית ל-10 שנים</td>
+</tr>
+</tbody></table>
+<hr>
+<p><em>מקורות: NFPA 70 (NEC) 2023 סעיפים 690/705; ASEP NTC-2024; תקני בטיחות בנייה OSHA; IEC 62305 הגנה מברק; מדריך התקנת Huawei SUN2000; מדריך התקנת LONGi; שיטות עבודה מקובלות בענף הבנייה בפנמה.</em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

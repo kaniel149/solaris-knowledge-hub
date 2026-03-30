@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>crm training — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#E91E6322;color:#E91E63;border:1px solid #E91E6344;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Presentations</span>
+</div>
+<a href="index.html">&larr; Back to Index</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>crm training</h1>
+<p class="subtitle">Solaris Panama — Presentations</p>
+</div></div>
+<div class="content"><h1>Presentation Script: Solaris CRM Training — Internal Team</h1>
+<blockquote>
+<p><strong>Audience:</strong> Sales reps, project managers, O&amp;M technicians, admin staff
+<strong>Duration:</strong> 45–60 minutes (with exercises)
+<strong>Format:</strong> 15 slides
+<strong>Language:</strong> English</p>
+</blockquote>
+<hr>
+<h2>Slide 1 — Cover</h2>
+<p><strong>Visual:</strong> CRM dashboard screenshot with Solaris branding. Clean, professional. Team photo optional.</p>
+<p><strong>On Screen:</strong></p>
+<pre><code>SOLARIS CRM TRAINING
+How to Use the Solaris CRM to Manage
+Projects from Lead to Maintenance
+
+Internal Team Training
+[Date]
+Facilitated by: [Name]
+</code></pre>
+<p><strong>Speaker Notes:</strong>
+&quot;Welcome, team. This training covers everything you need to know to use the Solaris CRM effectively. Whether you&#39;re a sales rep capturing a new lead, a project manager tracking a permit, or a technician updating an installation status — the CRM is your single source of truth. When in doubt, it&#39;s in the CRM. Let&#39;s walk through the full system together.&quot;</p>
+<hr>
+<h2>Slide 2 — Why We Use a CRM</h2>
+<p><strong>Visual:</strong> Split: chaos (sticky notes, WhatsApp screenshots, spreadsheets, lost information) vs. order (clean CRM dashboard, everything in one place).</p>
+<p><strong>On Screen:</strong>
+<strong>Without CRM:</strong></p>
+<ul>
+<li>Leads forgotten</li>
+<li>Follow-ups missed</li>
+<li>No visibility into project status</li>
+<li>Revenue lost</li>
+<li>Customer experience inconsistent</li>
+</ul>
+<p><strong>With CRM:</strong></p>
+<ul>
+<li>Every lead tracked from first contact</li>
+<li>Automated reminders and tasks</li>
+<li>Full project history in one place</li>
+<li>Revenue predictable</li>
+<li>Professional customer experience</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;Let me be direct: if it&#39;s not in the CRM, it doesn&#39;t exist. Your leads, your conversations, your follow-up tasks, your project status, your equipment serial numbers, your permit numbers — all of it lives in the CRM. When a customer calls and says &#39;what&#39;s the status of my project,&#39; you can answer in 30 seconds. When your manager asks for the pipeline value, it takes 10 seconds. When a new team member joins, they can see full project history from day one. The CRM only works if everyone uses it — consistently.&quot;</p>
+<hr>
+<h2>Slide 3 — CRM Overview: The Five Main Modules</h2>
+<p><strong>Visual:</strong> Dashboard overview with five module cards. Icons for each.</p>
+<p><strong>On Screen:</strong></p>
+<pre><code>1. LEADS          — Prospects not yet qualified
+2. PIPELINE       — Qualified leads in active sales stages
+3. PROJECTS       — Signed contracts in delivery
+4. O&amp;M            — Installed systems under maintenance
+5. REPORTS        — Analytics, revenue, team performance
+</code></pre>
+<p><strong>Speaker Notes:</strong>
+&quot;The CRM has five main areas. Leads is where new contacts enter. Pipeline is where qualified prospects live as you move them from proposal to close. Projects is where everything goes after a contract is signed — permits, procurement, installation, commissioning. O&amp;M is the post-commissioning module for maintenance contracts and tickets. Reports shows the numbers. I&#39;ll walk through each module in detail.&quot;</p>
+<hr>
+<h2>Slide 4 — Module 1: Leads</h2>
+<p><strong>Visual:</strong> CRM leads list screenshot with column headers, status badges, and a lead record open on the right.</p>
+<p><strong>On Screen:</strong>
+<strong>How to Create a New Lead:</strong></p>
+<ol>
+<li>Click <code>+ New Lead</code> in the Leads module</li>
+<li>Fill required fields: Name, Phone, Email, Source, Property Type, Municipality</li>
+<li>Set Lead Score: Hot / Warm / Cold</li>
+<li>Add initial notes (minimum 2 sentences)</li>
+<li>Create a follow-up task</li>
+<li>Assign to yourself or appropriate sales rep</li>
+</ol>
+<p><strong>Required Fields (all must be filled):</strong></p>
+<ul>
+<li>Full name, phone (+507), email</li>
+<li>Lead source (dropdown)</li>
+<li>Monthly bill estimate (USD)</li>
+<li>Property type</li>
+<li>Lead score</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;Every customer interaction starts with a Lead record. Enter it within 2 hours of first contact — not at the end of the day. The lead score is your assessment: is this Hot (high bill, owns property, wants to move fast), Warm (interested but not urgent), or Cold (early stage, not ready). Set a follow-up task immediately. If there&#39;s no task, the lead will never be followed up.&quot;</p>
+<p><strong>Exercise:</strong> Create a practice lead using the demo account credentials.</p>
+<hr>
+<h2>Slide 5 — Module 2: Pipeline</h2>
+<p><strong>Visual:</strong> Kanban board view of the pipeline with columns for each stage.</p>
+<p><strong>On Screen:</strong>
+<strong>Pipeline Stages:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>What it means</th>
+<th>Who owns it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>New</td>
+<td>Just entered, not yet qualified</td>
+<td>Sales rep</td>
+</tr>
+<tr>
+<td>Qualified</td>
+<td>BANT criteria confirmed</td>
+<td>Sales rep</td>
+</tr>
+<tr>
+<td>Site Survey Scheduled</td>
+<td>Visit booked</td>
+<td>Sales rep</td>
+</tr>
+<tr>
+<td>Site Survey Done</td>
+<td>Survey complete, designing proposal</td>
+<td>Sales rep / Engineer</td>
+</tr>
+<tr>
+<td>Proposal Sent</td>
+<td>Proposal delivered</td>
+<td>Sales rep</td>
+</tr>
+<tr>
+<td>Negotiation</td>
+<td>Customer reviewing, asking questions</td>
+<td>Sales rep</td>
+</tr>
+<tr>
+<td>Contract Signed</td>
+<td>Won! Contract and Payment 1 received</td>
+<td>Sales rep</td>
+</tr>
+<tr>
+<td>Disqualified</td>
+<td>Does not meet criteria</td>
+<td>Sales rep</td>
+</tr>
+<tr>
+<td>Lost</td>
+<td>Qualified but chose competitor</td>
+<td>Sales rep</td>
+</tr>
+</tbody></table>
+<p><strong>Speaker Notes:</strong>
+&quot;The pipeline shows you where every opportunity is in the sales process. The goal is to always be moving leads forward — or making a clear decision to disqualify. A lead that sits in &#39;Proposal Sent&#39; for 30 days without movement is either a zombie (not going to close) or a missed follow-up. The pipeline should be reviewed by sales reps daily and by the manager weekly.&quot;</p>
+<p><strong>Key Talking Points:</strong></p>
+<ul>
+<li>Drag and drop to move between stages</li>
+<li>Required fields must be complete before advancing</li>
+<li>Add a note every time you have contact with a prospect</li>
+</ul>
+<hr>
+<h2>Slide 6 — Following Up: Tasks and Reminders</h2>
+<p><strong>Visual:</strong> Task list in CRM with due dates, assigned users, and status checkboxes.</p>
+<p><strong>On Screen:</strong>
+<strong>How Tasks Work:</strong></p>
+<ul>
+<li>Tasks are attached to lead, project, or O&amp;M records</li>
+<li>Every task has: due date, assigned person, priority</li>
+<li>Overdue tasks appear in red on your dashboard</li>
+<li>Complete a task only when it&#39;s actually done — not before</li>
+</ul>
+<p><strong>Standard Follow-Up Task Cadence (after proposal sent):</strong></p>
+<ul>
+<li>Day 3: &quot;Did you receive the proposal? Any questions?&quot;</li>
+<li>Day 7: &quot;Would you like to review the proposal together?&quot;</li>
+<li>Day 14: &quot;Proposal is valid for 2 more weeks&quot;</li>
+<li>Day 30: Reassess — archive or continue nurturing</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;Tasks are the heartbeat of the CRM. Every interaction should result in either a closed outcome (deal won, lost, or disqualified) or a next task. If you finish a call and don&#39;t create a next task, the lead is in limbo. Discipline around task creation is what separates consistent closers from people who &#39;drop the ball.&#39; Check your task list every morning before doing anything else.&quot;</p>
+<hr>
+<h2>Slide 7 — Module 3: Projects</h2>
+<p><strong>Visual:</strong> Project record open, showing all phases: Permits, Procurement, Installation, Commissioning — each with a status indicator.</p>
+<p><strong>On Screen:</strong>
+<strong>A Project Record Is Created When:</strong></p>
+<ul>
+<li>Contract is signed ✓</li>
+<li>Payment 1 received ✓</li>
+</ul>
+<p><strong>Project Record Contains:</strong></p>
+<ul>
+<li>All customer and contract details</li>
+<li>Equipment specifications and serial numbers</li>
+<li>ASEP permit tracking (case number, status, approval date)</li>
+<li>Procurement tracking (PO numbers, arrival dates)</li>
+<li>Installation tracking (crew, dates, photos)</li>
+<li>Commissioning data (startup date, monitoring setup)</li>
+<li>Payment tracking (all three milestones)</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;When a deal closes, the CRM automatically creates a Project record. This is the master record for everything that happens until commissioning. Every document upload, every status update, every payment received — it all goes here. Project managers own this record. Sales reps are read-only on projects unless they&#39;re the project manager.&quot;</p>
+<hr>
+<h2>Slide 8 — Project Status Updates</h2>
+<p><strong>Visual:</strong> Status dropdown with all stages. Mobile CRM app screenshot showing quick status update.</p>
+<p><strong>On Screen:</strong>
+<strong>Project Stages and Who Updates Them:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Triggered by</th>
+<th>Updated by</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Contract Signed</td>
+<td>Sales closes deal</td>
+<td>Sales rep</td>
+</tr>
+<tr>
+<td>Permitting In Progress</td>
+<td>Application submitted</td>
+<td>Project manager</td>
+</tr>
+<tr>
+<td>Permitting Approved</td>
+<td>ASEP approval received</td>
+<td>Project manager</td>
+</tr>
+<tr>
+<td>Equipment Ordered</td>
+<td>PO submitted</td>
+<td>Procurement</td>
+</tr>
+<tr>
+<td>Equipment Arrived</td>
+<td>Delivery confirmed</td>
+<td>Procurement</td>
+</tr>
+<tr>
+<td>Installation Scheduled</td>
+<td>Crew booked</td>
+<td>Project manager</td>
+</tr>
+<tr>
+<td>Installation In Progress</td>
+<td>Crew on-site</td>
+<td>Install lead (mobile app)</td>
+</tr>
+<tr>
+<td>Installation Complete</td>
+<td>Crew done</td>
+<td>Install lead</td>
+</tr>
+<tr>
+<td>Commissioning Complete</td>
+<td>System live</td>
+<td>Project manager</td>
+</tr>
+<tr>
+<td>Closed</td>
+<td>All payments received</td>
+<td>Project manager</td>
+</tr>
+</tbody></table>
+<p><strong>Speaker Notes:</strong>
+&quot;Each status change should happen in real time — not the next day. Our install lead updates the CRM from the mobile app at each phase. The project manager can see progress from the office. The customer gets a WhatsApp message from the project manager at each key milestone (permit approved, equipment arrived, installation complete, system live). This proactive communication is part of our professional service delivery.&quot;</p>
+<hr>
+<h2>Slide 9 — Required Fields by Stage</h2>
+<p><strong>Visual:</strong> Table showing required CRM fields at each project stage.</p>
+<p><strong>On Screen:</strong>
+<strong>Before advancing to each stage, these fields must be complete:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Advancing to...</th>
+<th>Fields Required</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Permitting</td>
+<td>Customer legal name, cédula/RUC, contract PDF uploaded</td>
+</tr>
+<tr>
+<td>Equipment Ordered</td>
+<td>ASEP case number, SLD engineer name</td>
+</tr>
+<tr>
+<td>Installation Scheduled</td>
+<td>ASEP approval date, equipment arrival date, serial numbers</td>
+</tr>
+<tr>
+<td>Commissioning</td>
+<td>Installation photos, quality inspection passed</td>
+</tr>
+<tr>
+<td>Closed</td>
+<td>Commissioning date, monitoring active, payment 3 received</td>
+</tr>
+</tbody></table>
+<p><strong>Speaker Notes:</strong>
+&quot;The CRM enforces data quality by requiring fields before you can advance a project stage. This is not bureaucracy — it&#39;s protection. If we try to schedule installation without an ASEP approval date in the system, we might be installing without a permit. If we close a project without payment 3 confirmed, we lose revenue. The required fields exist because every one of them burned us — or a competitor — at some point.&quot;</p>
+<hr>
+<h2>Slide 10 — Uploading Documents</h2>
+<p><strong>Visual:</strong> CRM document upload interface. File organization within a lead/project record.</p>
+<p><strong>On Screen:</strong>
+<strong>Document Naming Convention:</strong></p>
+<pre><code>[CustomerLastName]_[DocumentType]_[Date]
+Examples:
+  Garcia_Contract_Signed_2026-03-15.pdf
+  Garcia_ASEP_Authorization_2026-05-02.pdf
+  Garcia_Installation_Photos.zip
+  Garcia_Invoice_Payment1_2026-03-15.pdf
+</code></pre>
+<p><strong>Required Documents by Stage:</strong></p>
+<ul>
+<li>Contract stage: signed contract PDF, customer ID copy</li>
+<li>Permitting: ASEP application, SLD, datasheets</li>
+<li>Procurement: commercial invoice, packing list</li>
+<li>Installation: installation photos folder</li>
+<li>Commissioning: ASEP operation certificate, commissioning report</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;Documents must be uploaded to the CRM — not stored on personal phones, WhatsApp, or personal Google Drive. The naming convention is strict so any team member can find a document in 10 seconds. If someone is sick and you need to handle their project, you need to find the ASEP authorization in 10 seconds. Consistent naming makes that possible. Audit: if a document exists but isn&#39;t in the CRM, upload it today.&quot;</p>
+<hr>
+<h2>Slide 11 — Module 4: O&amp;M (Operations &amp; Maintenance)</h2>
+<p><strong>Visual:</strong> O&amp;M module screenshot showing active contracts, open tickets, and scheduled tasks.</p>
+<p><strong>On Screen:</strong>
+<strong>O&amp;M Module Contains:</strong></p>
+<ul>
+<li>All active O&amp;M service contracts</li>
+<li>Open and resolved maintenance tickets</li>
+<li>Scheduled maintenance tasks (per system)</li>
+<li>System performance data (linked to monitoring)</li>
+<li>Warranty claim tracking</li>
+</ul>
+<p><strong>Ticket Priority Levels:</strong></p>
+<ul>
+<li>🔴 Critical — 4-hour contact SLA</li>
+<li>🟠 High — 24-hour contact SLA</li>
+<li>🟡 Medium — 48-hour contact SLA</li>
+<li>🟢 Low — 5 business day contact SLA</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;Once a project reaches commissioning, it moves into the O&amp;M module. The technician team and the customer success team own this module. Every maintenance visit, every monitoring alert, every customer complaint becomes a ticket. We track resolution time on every ticket — our target is 100% response within SLA. Tickets left open beyond SLA are escalated to the manager automatically.&quot;</p>
+<hr>
+<h2>Slide 12 — Reports and Analytics</h2>
+<p><strong>Visual:</strong> Reports dashboard with key metrics: pipeline value, monthly new leads, conversion rate, installations this month, MRR.</p>
+<p><strong>On Screen:</strong>
+<strong>Key Reports to Know:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Report</th>
+<th>Frequency</th>
+<th>Who Uses It</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Pipeline Overview</td>
+<td>Daily</td>
+<td>Sales reps, manager</td>
+</tr>
+<tr>
+<td>New Leads by Source</td>
+<td>Weekly</td>
+<td>Marketing, manager</td>
+</tr>
+<tr>
+<td>Conversion Rate (Lead → Close)</td>
+<td>Weekly</td>
+<td>Manager</td>
+</tr>
+<tr>
+<td>Projects in Progress</td>
+<td>Daily</td>
+<td>Project managers</td>
+</tr>
+<tr>
+<td>Overdue Tasks</td>
+<td>Daily</td>
+<td>All users</td>
+</tr>
+<tr>
+<td>MRR (O&amp;M contracts)</td>
+<td>Monthly</td>
+<td>Management</td>
+</tr>
+<tr>
+<td>System Performance Fleet</td>
+<td>Weekly</td>
+<td>O&amp;M team</td>
+</tr>
+</tbody></table>
+<p><strong>Speaker Notes:</strong>
+&quot;Reports tell you the health of the business. The pipeline overview is how the sales manager knows what revenue to expect this month. Lead source reports show which marketing channels are working. Conversion rates show where we lose deals — if 60% of leads die at &#39;Proposal Sent,&#39; we have a proposal quality problem. Every Monday morning, the team manager reviews the pipeline report. Make sure your data is clean before Monday.&quot;</p>
+<hr>
+<h2>Slide 13 — Mobile CRM Access</h2>
+<p><strong>Visual:</strong> Mobile app screenshots — lead capture, project status update, photo upload, task checklist.</p>
+<p><strong>On Screen:</strong>
+<strong>Mobile CRM Is For:</strong></p>
+<ul>
+<li>Technicians updating project status from the field</li>
+<li>Sales reps capturing lead details at a meeting</li>
+<li>Uploading photos directly from phone camera</li>
+<li>Checking task list on the go</li>
+<li>Logging a call or WhatsApp conversation</li>
+</ul>
+<p><strong>How to Access:</strong></p>
+<ul>
+<li>iOS: App Store → Search &quot;[CRM App Name]&quot;</li>
+<li>Android: Play Store → Search &quot;[CRM App Name]&quot;</li>
+<li>Login: same credentials as desktop</li>
+</ul>
+<p><strong>Best Practice:</strong>
+Update CRM on-site, not from memory hours later.</p>
+<p><strong>Speaker Notes:</strong>
+&quot;The mobile app is required for installation teams. When the crew arrives on site, the lead updates the status to &#39;Installation In Progress&#39; from the mobile app — right then, not from the office later. Photos taken on the phone are uploaded directly to the project record from the app. This creates a real-time record without any extra administrative work. Download it today if you haven&#39;t already.&quot;</p>
+<hr>
+<h2>Slide 14 — Common Mistakes to Avoid</h2>
+<p><strong>Visual:</strong> Warning signs graphic. Red X on each bad behavior.</p>
+<p><strong>On Screen:</strong>
+<strong>❌ Do NOT do these things:</strong></p>
+<ol>
+<li>Enter a lead without all required fields</li>
+<li>Keep a conversation in WhatsApp only — log every contact in CRM</li>
+<li>Mark a task complete before it&#39;s actually done</li>
+<li>Advance a project stage without completing required fields</li>
+<li>Store project documents on personal devices only</li>
+<li>Update a status &quot;when I get back to the office&quot; — do it in the field</li>
+<li>Use your personal name instead of &quot;Solaris&quot; for customer communications logged in CRM</li>
+<li>Skip the follow-up task after any customer interaction</li>
+</ol>
+<p><strong>Speaker Notes:</strong>
+&quot;Let me be direct about the top mistakes. The biggest one: keeping conversations on WhatsApp without logging them in CRM. Your phone is not the business record. If you leave the company, that conversation history is gone. If a customer disputes what was agreed, we have nothing to show. Log every significant conversation as a note in the CRM — it takes 30 seconds.&quot;</p>
+<hr>
+<h2>Slide 15 — Getting Help and Staying Current</h2>
+<p><strong>Visual:</strong> Support resource list. Team WhatsApp group logo. Training document links.</p>
+<p><strong>On Screen:</strong>
+<strong>CRM Support Resources:</strong></p>
+<p>📱 <strong>Internal CRM Help Group (WhatsApp):</strong> [Group Name]</p>
+<ul>
+<li>Post questions here — team answers quickly</li>
+</ul>
+<p>📖 <strong>CRM Documentation Folder:</strong> [Link to docs]</p>
+<ul>
+<li>This training deck + written guides + video tutorials</li>
+</ul>
+<p>🙋 <strong>CRM Admin:</strong> [Name] — [Contact]</p>
+<ul>
+<li>Data corrections, user access, report requests</li>
+</ul>
+<p>📅 <strong>Monthly CRM Review:</strong> [Day] at [Time]</p>
+<ul>
+<li>Team reviews pipeline, data quality, and new features</li>
+</ul>
+<p><strong>After This Training:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> Log into CRM and verify your profile is complete</li>
+<li><input disabled="" type="checkbox"> Download the mobile app</li>
+<li><input disabled="" type="checkbox"> Create one practice lead in the demo environment</li>
+<li><input disabled="" type="checkbox"> Review your existing leads and update any stale records</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;The CRM is a living tool — it improves as we learn more about our business. We hold a monthly review session to discuss what&#39;s working, what data we&#39;re missing, and how to improve our process. Your feedback makes the system better. If something doesn&#39;t make sense, ask. If a field is confusing or a workflow is broken, tell the CRM admin. The goal is a system that helps you do your job better, not one that creates extra work. Any questions before we close?&quot;</p>
+<hr>
+<p><em>End of CRM Training Presentation Script</em>
+<em>Last updated: March 2026 | Solaris Energy Panama — Internal Use Only</em></p>
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body></html>

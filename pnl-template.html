@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solaris Panama — Project P&L Template — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#FF980022;color:#FF9800;border:1px solid #FF980044;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Financial</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1><span class="accent">Solaris</span> <span class="accent">Panama</span> — Project P&L Template</h1>
+<p class="subtitle">Solaris Panama — Financial</p>
+</div>
+</div>
+<div class="content">
+<h1>Solaris Panama — Project P&amp;L Template</h1>
+<p><strong>Financial Document — Solaris CRM | Panama Market</strong>
+<strong>Date:</strong> March 2026
+<strong>Version:</strong> 1.0</p>
+<hr>
+<h2>Overview</h2>
+<p>This P&amp;L template is designed for Solaris Panama project-level financial tracking. It covers a single solar project from contract signing through year 1 of operations. Use this template in the Solaris CRM financial module for each project.</p>
+<p><strong>Currency:</strong> USD (Panama is fully dollarized — no currency risk)
+<strong>Tax framework:</strong> Panamanian (ITBMS 7% on services; Law 45/2004 import exemptions apply)</p>
+<hr>
+<h2>Part 1: Project Revenue</h2>
+<h3>1.1 Revenue by Component</h3>
+<table>
+<thead>
+<tr>
+<th>Line Item</th>
+<th>Amount (USD)</th>
+<th>% of Total Revenue</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>A. Equipment supply</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Solar panels</td>
+<td>$_____</td>
+<td>____%</td>
+<td>Qty × price per W</td>
+</tr>
+<tr>
+<td>Inverter(s)</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td>Mounting system</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td>BOS (cables, protection, conduit)</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td>Monitoring equipment</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td>Battery storage (if applicable)</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Equipment subtotal</strong></td>
+<td><strong>$_____</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>B. Installation services</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Labor (installation)</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td>Engineering (design + drawings)</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td>Permitting service</td>
+<td>$_____</td>
+<td>____%</td>
+<td>Fixed fee</td>
+</tr>
+<tr>
+<td>Project management</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Services subtotal</strong></td>
+<td><strong>$_____</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>C. Add-on services</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Roof repair / preparation</td>
+<td>$_____</td>
+<td>____%</td>
+<td>If applicable</td>
+</tr>
+<tr>
+<td>MV electrical upgrade</td>
+<td>$_____</td>
+<td>____%</td>
+<td>If applicable</td>
+</tr>
+<tr>
+<td>Extended warranty</td>
+<td>$_____</td>
+<td>____%</td>
+<td>If sold</td>
+</tr>
+<tr>
+<td>O&amp;M Year 1 (if bundled)</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Add-ons subtotal</strong></td>
+<td><strong>$_____</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>TOTAL PROJECT REVENUE</strong></td>
+<td><strong>$_____</strong></td>
+<td><strong>100%</strong></td>
+<td></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Part 2: Direct Costs (COGS)</h2>
+<h3>2.1 Equipment Costs</h3>
+<table>
+<thead>
+<tr>
+<th>Line Item</th>
+<th>Cost (USD)</th>
+<th>% of Equipment Revenue</th>
+<th>Margin</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Solar panels (purchase price)</td>
+<td>$_____</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Inverter(s) (purchase price)</td>
+<td>$_____</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Mounting system</td>
+<td>$_____</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>BOS components</td>
+<td>$_____</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Monitoring hardware</td>
+<td>$_____</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Battery storage (if applicable)</td>
+<td>$_____</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Freight &amp; logistics</td>
+<td>$_____</td>
+<td></td>
+<td>Sea/air freight</td>
+</tr>
+<tr>
+<td>Customs clearance (broker)</td>
+<td>$_____</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Import duty (if any)</td>
+<td>$_____</td>
+<td></td>
+<td>Target 0% under Law 45</td>
+</tr>
+<tr>
+<td>ITBMS on imports (recoverable?)</td>
+<td>$_____</td>
+<td></td>
+<td>Consult tax advisor</td>
+</tr>
+<tr>
+<td><strong>Equipment COGS total</strong></td>
+<td><strong>$_____</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+<h3>2.2 Installation Labor Costs</h3>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Days</th>
+<th>Day Rate (USD)</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Lead installer / electrician</td>
+<td>___</td>
+<td>$___</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>Installation technician(s)</td>
+<td>___</td>
+<td>$___</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>Helper(s)</td>
+<td>___</td>
+<td>$___</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>Crane rental (if needed)</td>
+<td>___ days</td>
+<td>$___</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>Scaffolding rental (if needed)</td>
+<td>___ days</td>
+<td>$___</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>Safety equipment (PPE, harness)</td>
+<td>—</td>
+<td>—</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td><strong>Labor COGS total</strong></td>
+<td></td>
+<td></td>
+<td><strong>$_____</strong></td>
+</tr>
+</tbody></table>
+<h3>2.3 Engineering &amp; Permits</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Cost (USD)</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Electrical engineer (drawings + stamp)</td>
+<td>$_____</td>
+<td>Per project</td>
+</tr>
+<tr>
+<td>Structural engineer (certification)</td>
+<td>$_____</td>
+<td>Per project</td>
+</tr>
+<tr>
+<td>Municipal permit fees</td>
+<td>$_____</td>
+<td>Paid to Municipio</td>
+</tr>
+<tr>
+<td>ENSA/EDEMET/EDECHI application fee</td>
+<td>$_____</td>
+<td>Paid to distributor</td>
+</tr>
+<tr>
+<td>Bidirectional meter fee</td>
+<td>$_____</td>
+<td>Paid to distributor</td>
+</tr>
+<tr>
+<td>SNE import exemption certificate</td>
+<td>$_____</td>
+<td>If direct import</td>
+</tr>
+<tr>
+<td><strong>Engineering &amp; permits total</strong></td>
+<td><strong>$_____</strong></td>
+<td></td>
+</tr>
+</tbody></table>
+<h3>2.4 Other Direct Costs</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Cost (USD)</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Transportation (crew to site)</td>
+<td>$_____</td>
+<td>Fuel + vehicle</td>
+</tr>
+<tr>
+<td>Accommodation (if out-of-city)</td>
+<td>$_____</td>
+<td>Interior province projects</td>
+</tr>
+<tr>
+<td>Consumables (sealant, hardware, ties)</td>
+<td>$_____</td>
+<td>~$50–200 per project</td>
+</tr>
+<tr>
+<td>Subcontractor (roofing, MV, structural)</td>
+<td>$_____</td>
+<td></td>
+</tr>
+<tr>
+<td>Waste disposal</td>
+<td>$_____</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Other direct costs total</strong></td>
+<td><strong>$_____</strong></td>
+<td></td>
+</tr>
+</tbody></table>
+<h3>2.5 COGS Summary</h3>
+<table>
+<thead>
+<tr>
+<th>COGS Category</th>
+<th>Amount (USD)</th>
+<th>% of Revenue</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Equipment COGS</td>
+<td>$_____</td>
+<td>____%</td>
+</tr>
+<tr>
+<td>Labor COGS</td>
+<td>$_____</td>
+<td>____%</td>
+</tr>
+<tr>
+<td>Engineering &amp; permits</td>
+<td>$_____</td>
+<td>____%</td>
+</tr>
+<tr>
+<td>Other direct costs</td>
+<td>$_____</td>
+<td>____%</td>
+</tr>
+<tr>
+<td><strong>Total COGS</strong></td>
+<td><strong>$_____</strong></td>
+<td><strong>____%</strong></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Part 3: Gross Profit</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Amount (USD)</th>
+<th>% of Revenue</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Total Revenue</td>
+<td>$_____</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Total COGS</td>
+<td>$_____</td>
+<td>____%</td>
+</tr>
+<tr>
+<td><strong>Gross Profit</strong></td>
+<td><strong>$_____</strong></td>
+<td><strong>____%</strong></td>
+</tr>
+</tbody></table>
+<p><strong>Target gross margin benchmarks:</strong></p>
+<ul>
+<li>Residential (5–20 kW): 25–35%</li>
+<li>Commercial (50–200 kW): 20–28%</li>
+<li>Industrial (200–500 kW): 15–22%</li>
+<li>Agricultural: 20–28%</li>
+</ul>
+<hr>
+<h2>Part 4: Project Operating Expenses (Indirect)</h2>
+<p>These are project-allocated overhead costs — the portion of Solaris&#39;s operating costs attributable to this project.</p>
+<h3>4.1 Sales &amp; Marketing (Allocated)</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Monthly Cost (Solaris total)</th>
+<th>Allocation to This Project</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Salesperson commission</td>
+<td>% of project revenue</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>Referral fee (if paid to introducer)</td>
+<td>% of revenue</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>Marketing attribution</td>
+<td>Estimated cost per lead</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td><strong>Sales subtotal</strong></td>
+<td></td>
+<td><strong>$_____</strong></td>
+</tr>
+</tbody></table>
+<h3>4.2 General &amp; Administrative (Allocated)</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Allocation Basis</th>
+<th>Amount (USD)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Project manager time</td>
+<td>Hours × PM rate</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>Admin / office overhead</td>
+<td>% of revenue (e.g., 3–5%)</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>Accounting / legal (allocated)</td>
+<td>Per project flat fee</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>Insurance (liability)</td>
+<td>% of revenue</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>Vehicle/equipment amortization</td>
+<td>Per project estimate</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td><strong>G&amp;A subtotal</strong></td>
+<td></td>
+<td><strong>$_____</strong></td>
+</tr>
+</tbody></table>
+<h3>4.3 Warranty Reserve</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Amount</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Workmanship warranty reserve</td>
+<td>$_____</td>
+<td>2–3% of revenue for 10yr workmanship</td>
+</tr>
+<tr>
+<td>Inverter replacement reserve</td>
+<td>$_____</td>
+<td>$0.03–0.05/Wp for Year 12–15 replacement</td>
+</tr>
+<tr>
+<td><strong>Warranty reserve total</strong></td>
+<td><strong>$_____</strong></td>
+<td></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Part 5: Net Project Profit (EBITDA)</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Amount (USD)</th>
+<th>% of Revenue</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Gross Profit</td>
+<td>$_____</td>
+<td>____%</td>
+</tr>
+<tr>
+<td>Sales commissions</td>
+<td>($____)</td>
+<td>____%</td>
+</tr>
+<tr>
+<td>G&amp;A overhead</td>
+<td>($____)</td>
+<td>____%</td>
+</tr>
+<tr>
+<td>Warranty reserve</td>
+<td>($____)</td>
+<td>____%</td>
+</tr>
+<tr>
+<td><strong>Net Project Profit (EBITDA)</strong></td>
+<td><strong>$_____</strong></td>
+<td><strong>____%</strong></td>
+</tr>
+</tbody></table>
+<p><strong>Target net project margin (EBITDA):</strong> 12–18% depending on segment</p>
+<hr>
+<h2>Part 6: Tax Considerations (Panama)</h2>
+<h3>6.1 ITBMS (Value Added Tax)</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>ITBMS Treatment</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Equipment supply to commercial entity</td>
+<td>7% ITBMS applies; commercial customer can recover</td>
+</tr>
+<tr>
+<td>Equipment supply to residential</td>
+<td>7% ITBMS applies</td>
+</tr>
+<tr>
+<td>Installation labor to commercial</td>
+<td>7% ITBMS on services</td>
+</tr>
+<tr>
+<td>Engineering / permitting fees</td>
+<td>7% ITBMS</td>
+</tr>
+<tr>
+<td>Import of equipment</td>
+<td>7% ITBMS on CIF+duty; recoverable by commercial importer</td>
+</tr>
+</tbody></table>
+<p><strong>Note:</strong> Solaris must be registered as a contribuyente (taxpayer) with the DGI and collect/remit ITBMS monthly.</p>
+<h3>6.2 Income Tax</h3>
+<ul>
+<li>Standard Panama corporate income tax: <strong>25%</strong> of net taxable income</li>
+<li>Renewable energy income tax exemption (Law 45/2004): May apply if Solaris is classified as renewable energy generator — consult local tax attorney</li>
+<li>Accelerated depreciation on solar equipment: Consult DGI on applicable rates</li>
+</ul>
+<h3>6.3 Tax Optimization Checklist</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Obtain Law 45 import exemption certificate for equipment imports</li>
+<li><input disabled="" type="checkbox"> Confirm ITBMS registration and filing calendar</li>
+<li><input disabled="" type="checkbox"> Review applicable income tax exemptions with local tax counsel</li>
+<li><input disabled="" type="checkbox"> Document equipment as renewable energy assets for depreciation</li>
+</ul>
+<hr>
+<h2>Part 7: Project Cash Flow</h2>
+<h3>7.1 Cash Flow Timeline</h3>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Event</th>
+<th>Cash In</th>
+<th>Cash Out</th>
+<th>Net</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Contract signing (Day 0)</td>
+<td>Down payment (40%) received</td>
+<td>$_____</td>
+<td>—</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>Equipment order</td>
+<td>—</td>
+<td>—</td>
+<td>($____)</td>
+<td>($____)</td>
+</tr>
+<tr>
+<td>Equipment delivery</td>
+<td>Second payment (40%) received</td>
+<td>$_____</td>
+<td>—</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>Installation labor</td>
+<td>—</td>
+<td>—</td>
+<td>($____)</td>
+<td>($____)</td>
+</tr>
+<tr>
+<td>Permits &amp; fees</td>
+<td>—</td>
+<td>—</td>
+<td>($____)</td>
+<td>($____)</td>
+</tr>
+<tr>
+<td>Energization</td>
+<td>Final payment (20%) received</td>
+<td>$_____</td>
+<td>—</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td><strong>Total project cash flow</strong></td>
+<td></td>
+<td><strong>$_____</strong></td>
+<td><strong>($____)</strong></td>
+<td><strong>$_____</strong></td>
+</tr>
+</tbody></table>
+<h3>7.2 Working Capital Requirement</h3>
+<p>For a typical $120,000 commercial project (100 kW):</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Amount</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Equipment cost at order (before customer deposit)</td>
+<td>~$65,000</td>
+</tr>
+<tr>
+<td>Customer 40% deposit received</td>
+<td>$48,000</td>
+</tr>
+<tr>
+<td>Net working capital required</td>
+<td>~$17,000</td>
+</tr>
+<tr>
+<td>Labor/permits paid from second payment</td>
+<td>funded</td>
+</tr>
+</tbody></table>
+<p><strong>Observation:</strong> Solaris needs approximately $15,000–30,000 working capital buffer per concurrent project to fund the gap between equipment order and customer payment timing.</p>
+<hr>
+<h2>Part 8: Project P&amp;L Summary Template</h2>
+<pre><code>PROJECT: [Project Name / ID]
+CUSTOMER: [Customer Name]
+DATE: [Month Year]
+SYSTEM SIZE: [kWp]
+LOCATION: [Province]
+DISTRIBUTOR: [ENSA / EDEMET / EDECHI]
+
+REVENUE
+  Equipment supply:              $______
+  Installation services:         $______
+  Add-on services:               $______
+  ───────────────────────────────────────
+  TOTAL REVENUE:                 $______   (100%)
+
+DIRECT COSTS (COGS)
+  Equipment COGS:                $______   (___%)
+  Labor COGS:                    $______   (___%)
+  Engineering &amp; permits:         $______   (___%)
+  Other direct:                  $______   (___%)
+  ───────────────────────────────────────
+  TOTAL COGS:                    $______   (___%)
+
+  GROSS PROFIT:                  $______   (___%)
+
+OPERATING EXPENSES
+  Sales commissions:            ($______)  (___%)
+  G&amp;A overhead:                 ($______)  (___%)
+  Warranty reserve:             ($______)  (___%)
+  ───────────────────────────────────────
+  TOTAL OPEX:                   ($______)  (___%)
+
+  NET PROJECT PROFIT (EBITDA):   $______   (___%)
+
+KPIs
+  Revenue per Wp:                $___/Wp
+  Gross margin %:                ___%
+  EBITDA margin %:               ___%
+  Project duration (weeks):      ___
+  Days sales outstanding (DSO):  ___
+</code></pre>
+<hr>
+<h2>Part 9: Benchmarks &amp; Red Flags</h2>
+<h3>9.1 Healthy Project Metrics</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Residential</th>
+<th>Commercial</th>
+<th>Industrial</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Revenue per Wp (target)</td>
+<td>$1.20–$1.60</td>
+<td>$0.95–$1.30</td>
+<td>$0.85–$1.15</td>
+</tr>
+<tr>
+<td>Gross margin (target)</td>
+<td>28–35%</td>
+<td>22–28%</td>
+<td>16–22%</td>
+</tr>
+<tr>
+<td>EBITDA margin (target)</td>
+<td>16–22%</td>
+<td>14–18%</td>
+<td>12–16%</td>
+</tr>
+<tr>
+<td>Equipment as % of COGS</td>
+<td>60–70%</td>
+<td>65–75%</td>
+<td>68–78%</td>
+</tr>
+<tr>
+<td>Labor as % of revenue</td>
+<td>8–15%</td>
+<td>6–12%</td>
+<td>4–8%</td>
+</tr>
+</tbody></table>
+<h3>9.2 Red Flag Indicators</h3>
+<table>
+<thead>
+<tr>
+<th>Red Flag</th>
+<th>Threshold</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Gross margin below target</td>
+<td>&lt;20% any segment</td>
+<td>Review pricing; check equipment costs</td>
+</tr>
+<tr>
+<td>Equipment cost overrun</td>
+<td>&gt;5% vs. quote</td>
+<td>Review procurement; supplier issue?</td>
+</tr>
+<tr>
+<td>Labor overrun</td>
+<td>&gt;30% vs. estimate</td>
+<td>Review crew efficiency; site complexity</td>
+</tr>
+<tr>
+<td>Permit delay &gt;20 weeks</td>
+<td>Commercial</td>
+<td>Escalate with distribution company; document</td>
+</tr>
+<tr>
+<td>Warranty claim</td>
+<td>Any Year 1</td>
+<td>Root cause analysis; installer training</td>
+</tr>
+</tbody></table>
+<hr>
+<p><em>This template should be completed in the Solaris CRM for every project. Data feeds the company-level P&amp;L, project tracking dashboards, and KPI monitoring.</em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panama Grid Technical Reference — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#2196F322;color:#2196F3;border:1px solid #2196F344;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Market Research</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1><span class="accent">Panama</span> Grid Technical Reference</h1>
+<p class="subtitle">Solaris Panama — Market Research</p>
+</div>
+</div>
+<div class="content">
+<h1>Panama Grid Technical Reference</h1>
+<p><strong>Research Document — Solaris CRM | Panama Market</strong>
+<strong>Date:</strong> March 2026
+<strong>Status:</strong> Comprehensive Research (v1.0)</p>
+<hr>
+<h2>Table of Contents</h2>
+<ol>
+<li><a href="#1-grid-architecture-overview">Grid Architecture Overview</a></li>
+<li><a href="#2-etesa-transmission-system">ETESA Transmission System</a></li>
+<li><a href="#3-distribution-networks">Distribution Networks</a></li>
+<li><a href="#4-voltage--frequency-standards">Voltage &amp; Frequency Standards</a></li>
+<li><a href="#5-grid-zones--coverage-map">Grid Zones &amp; Coverage Map</a></li>
+<li><a href="#6-power-quality-standards">Power Quality Standards</a></li>
+<li><a href="#7-solar-interconnection-points">Solar Interconnection Points</a></li>
+<li><a href="#8-grid-stability--constraints">Grid Stability &amp; Constraints</a></li>
+<li><a href="#9-smart-metering-infrastructure">Smart Metering Infrastructure</a></li>
+<li><a href="#10-technical-checklist-for-solaris-installers">Technical Checklist for Solaris Installers</a></li>
+</ol>
+<hr>
+<h2>1. Grid Architecture Overview</h2>
+<p>Panama operates a vertically organized power system that was restructured in 1997 (Law 6). The physical grid runs from high-voltage transmission at 230 kV through medium-voltage sub-transmission and distribution to the end consumer at utilization voltage (120/240V or 13.2 kV for commercial).</p>
+<h3>1.1 Voltage Hierarchy</h3>
+<pre><code>Generation (various voltages)
+          │
+          ▼
+Transmission: 230 kV (ETESA) — national backbone
+          │
+          ▼
+Sub-transmission: 115 kV / 34.5 kV (ETESA)
+          │
+          ▼
+Distribution primary: 13.2 kV (ENSA / EDEMET / EDECHI)
+          │
+          ▼
+Distribution secondary: 120/240V (residential, small commercial)
+          │
+          ▼
+End consumers: 120V / 240V (1-phase) or 208/120V (3-phase commercial)
+</code></pre>
+<h3>1.2 System Interconnection</h3>
+<p>Panama&#39;s grid is interconnected with neighboring countries through <strong>SIEPAC (Sistema de Interconexión Eléctrica de los Países de América Central)</strong>, the Central American electricity interconnection system. Panama connects via:</p>
+<ul>
+<li>Northern interconnection toward Costa Rica (and onward to Guatemala)</li>
+<li>This allows cross-border energy trading, and Panama is both an importer and exporter depending on hydrological conditions</li>
+</ul>
+<hr>
+<h2>2. ETESA Transmission System</h2>
+<h3>2.1 Overview</h3>
+<p><strong>ETESA (Empresa de Transmisión Eléctrica, S.A.)</strong> is the state-owned transmission company, 100% owned by the Panamanian government. ETESA:</p>
+<ul>
+<li>Owns and operates the <strong>230 kV and 115 kV transmission grid</strong></li>
+<li>Operates the <strong>CND (Centro Nacional de Despacho)</strong> — the national dispatch and system control center</li>
+<li>Conducts grid expansion planning</li>
+<li>Manages regional interconnection (SIEPAC)</li>
+</ul>
+<h3>2.2 Transmission Grid Statistics (2024)</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Total transmission lines (km)</td>
+<td>~4,200 km</td>
+</tr>
+<tr>
+<td>230 kV lines (km)</td>
+<td>~1,800 km</td>
+</tr>
+<tr>
+<td>115 kV lines (km)</td>
+<td>~2,400 km</td>
+</tr>
+<tr>
+<td>Number of substations</td>
+<td>~65</td>
+</tr>
+<tr>
+<td>System availability factor</td>
+<td>~99.2%</td>
+</tr>
+<tr>
+<td>Annual transmission losses</td>
+<td>~3.5%</td>
+</tr>
+</tbody></table>
+<h3>2.3 CND — Centro Nacional de Despacho</h3>
+<p>CND performs real-time dispatch optimization across all generators (merit-order dispatch). For solar developers:</p>
+<ul>
+<li>Utility-scale solar projects must register with CND for dispatch scheduling</li>
+<li>CND publishes hourly spot market prices (POOL prices)</li>
+<li>Distributed solar under net metering does NOT interface directly with CND</li>
+</ul>
+<h3>2.4 Transmission Access for Large Projects</h3>
+<p>For solar projects requiring transmission-level connection (&gt;1 MW typically):</p>
+<ol>
+<li>Submit <strong>Grid Connection Study Request</strong> to ETESA</li>
+<li>ETESA performs power flow and fault level studies (~3–6 months)</li>
+<li>Connection cost estimate provided (may include substation upgrades)</li>
+<li>Connection agreement signed with ETESA</li>
+<li>Physical works coordinated with ETESA engineering team</li>
+</ol>
+<hr>
+<h2>3. Distribution Networks</h2>
+<h3>3.1 ENSA (Elektra Noreste S.A.)</h3>
+<p><strong>Owner:</strong> Naturgy (Spain), operating under concession
+<strong>Coverage:</strong> Panama City, Colón Province, Darién, eastern provinces</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Customers served</td>
+<td>~550,000</td>
+</tr>
+<tr>
+<td>Distribution lines (km)</td>
+<td>~14,000 km</td>
+</tr>
+<tr>
+<td>Installed transformer capacity</td>
+<td>~1,200 MVA</td>
+</tr>
+<tr>
+<td>Medium voltage network</td>
+<td>13.2 kV primary</td>
+</tr>
+<tr>
+<td>Low voltage network</td>
+<td>120/240V secondary</td>
+</tr>
+<tr>
+<td>Annual distributed energy</td>
+<td>~7,500 GWh</td>
+</tr>
+<tr>
+<td>Technical losses</td>
+<td>~8–10%</td>
+</tr>
+</tbody></table>
+<p><strong>For Solaris:</strong> ENSA is the primary counterparty for net metering applications in the Panama City metro area. ENSA has an online portal for net metering pre-applications.</p>
+<h3>3.2 EDEMET (Empresa de Distribución Eléctrica Metro-Oeste)</h3>
+<p><strong>Owner:</strong> Naturgy group
+<strong>Coverage:</strong> Panama Oeste province (La Chorrera, Arraiján), western Panama City suburbs</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Customers served</td>
+<td>~200,000</td>
+</tr>
+<tr>
+<td>Coverage area</td>
+<td>Panama Oeste</td>
+</tr>
+<tr>
+<td>Medium voltage</td>
+<td>13.2 kV</td>
+</tr>
+<tr>
+<td>Low voltage</td>
+<td>120/240V</td>
+</tr>
+</tbody></table>
+<p><strong>For Solaris:</strong> Important for residential solar in rapidly growing Panama Oeste bedroom communities.</p>
+<h3>3.3 EDECHI (Empresa de Distribución Eléctrica Chiriquí)</h3>
+<p><strong>Owner:</strong> Naturgy group
+<strong>Coverage:</strong> Chiriquí Province, Bocas del Toro, Ngäbe-Buglé, Veraguas (partial)</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Main commercial city</td>
+<td>David, Chiriquí</td>
+</tr>
+<tr>
+<td>Customers served</td>
+<td>~180,000</td>
+</tr>
+<tr>
+<td>Coverage area</td>
+<td>Western Panama</td>
+</tr>
+<tr>
+<td>Key agricultural demand</td>
+<td>Chiriquí agricultural belt</td>
+</tr>
+</tbody></table>
+<p><strong>For Solaris:</strong> Key distribution company for the Chiriquí and interior market. David is the commercial capital of western Panama with significant agro-industrial solar opportunities.</p>
+<hr>
+<h2>4. Voltage &amp; Frequency Standards</h2>
+<h3>4.1 Utilization Voltage</h3>
+<p>Panama uses the <strong>North American voltage standard</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Application</th>
+<th>Voltage</th>
+<th>Phases</th>
+<th>Frequency</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Residential (standard)</td>
+<td>120/240V</td>
+<td>Single-phase (3-wire)</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>Small commercial</td>
+<td>120/240V</td>
+<td>Single-phase or 3-phase 4-wire</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>Medium commercial</td>
+<td>208/120V</td>
+<td>3-phase 4-wire (wye)</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>Large commercial/industrial</td>
+<td>480/277V</td>
+<td>3-phase 4-wire</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>Primary distribution</td>
+<td>13.2 kV</td>
+<td>3-phase</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>Sub-transmission</td>
+<td>34.5 kV</td>
+<td>3-phase</td>
+<td>60 Hz</td>
+</tr>
+</tbody></table>
+<p><strong>Critical for equipment procurement:</strong> Panama uses <strong>60 Hz</strong>, <strong>North American wiring standards (NEC/NFPA 70)</strong>, and <strong>NEMA connectors</strong>. This is important for inverter selection and BOS (balance of system) components.</p>
+<h3>4.2 Voltage Tolerance</h3>
+<p>Per ASEP standards:</p>
+<ul>
+<li><strong>Steady-state voltage:</strong> ±5% of nominal for continuous operation; ±10% for short-term</li>
+<li><strong>Frequency:</strong> 60 Hz ± 0.5 Hz (normal); 60 Hz ± 2 Hz (emergency)</li>
+<li><strong>Voltage unbalance:</strong> ≤3% at point of common coupling</li>
+</ul>
+<h3>4.3 Wiring Code</h3>
+<p>Panama&#39;s electrical installations follow <strong>NFPA 70 (National Electrical Code — NEC)</strong>, the US standard. All solar installations must comply with:</p>
+<ul>
+<li>NEC Article 690 (Solar Photovoltaic Systems)</li>
+<li>NEC Article 705 (Interconnected Electric Power Production Sources)</li>
+<li>ASEP local amendments and technical standards</li>
+</ul>
+<hr>
+<h2>5. Grid Zones &amp; Coverage Map</h2>
+<h3>5.1 Distribution Zone Map</h3>
+<table>
+<thead>
+<tr>
+<th>Province</th>
+<th>Distribution Company</th>
+<th>Primary City</th>
+<th>Key Characteristics</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Panama (east)</td>
+<td>ENSA</td>
+<td>Panama City</td>
+<td>Dense urban; high commercial load</td>
+</tr>
+<tr>
+<td>Colón</td>
+<td>ENSA</td>
+<td>Colón</td>
+<td>Port logistics; Free Trade Zone</td>
+</tr>
+<tr>
+<td>Panama Oeste</td>
+<td>EDEMET</td>
+<td>La Chorrera, Arraiján</td>
+<td>Rapidly growing residential</td>
+</tr>
+<tr>
+<td>Chiriquí</td>
+<td>EDECHI</td>
+<td>David</td>
+<td>Agriculture; agro-industrial</td>
+</tr>
+<tr>
+<td>Veraguas</td>
+<td>EDECHI (partial) / ENSA</td>
+<td>Santiago</td>
+<td>Interior; good solar resource</td>
+</tr>
+<tr>
+<td>Herrera</td>
+<td>EDECHI / cooperative</td>
+<td>Chitré</td>
+<td>Dry arc; highest solar irradiance</td>
+</tr>
+<tr>
+<td>Los Santos</td>
+<td>EDECHI / cooperative</td>
+<td>Las Tablas</td>
+<td>Highest GHI in Panama</td>
+</tr>
+<tr>
+<td>Coclé</td>
+<td>EDECHI</td>
+<td>Penonomé</td>
+<td>Agricultural; cattle</td>
+</tr>
+<tr>
+<td>Bocas del Toro</td>
+<td>EDECHI</td>
+<td>Bocas del Toro</td>
+<td>Remote; high humidity; island grid</td>
+</tr>
+<tr>
+<td>Darién</td>
+<td>ENSA</td>
+<td>La Palma</td>
+<td>Remote; weak grid; diesel generation</td>
+</tr>
+<tr>
+<td>Comarca Ngäbe-Buglé</td>
+<td>EDECHI</td>
+<td>Llano Tugrí</td>
+<td>Partially electrified; microgrid potential</td>
+</tr>
+</tbody></table>
+<h3>5.2 Grid Strength Assessment for Solar</h3>
+<table>
+<thead>
+<tr>
+<th>Zone</th>
+<th>Grid Strength</th>
+<th>Net Metering Ease</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Panama City metro</td>
+<td>Strong</td>
+<td>Easy</td>
+<td>Well-developed grid; ENSA experienced with solar</td>
+</tr>
+<tr>
+<td>Colón</td>
+<td>Moderate</td>
+<td>Moderate</td>
+<td>Some congestion; industrial load</td>
+</tr>
+<tr>
+<td>David, Chiriquí</td>
+<td>Moderate</td>
+<td>Moderate</td>
+<td>EDECHI growing experience</td>
+</tr>
+<tr>
+<td>Interior (Herrera, Los Santos)</td>
+<td>Weaker</td>
+<td>More complex</td>
+<td>Best solar resource; grid may have capacity constraints</td>
+</tr>
+<tr>
+<td>Remote areas (Darién, islands)</td>
+<td>Weak/Isolated</td>
+<td>N/A</td>
+<td>Off-grid/microgrid applications</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>6. Power Quality Standards</h2>
+<h3>6.1 Inverter Requirements</h3>
+<p>Solar inverters connected to Panama&#39;s grid must comply with:</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Anti-islanding</td>
+<td>IEEE 1547 or IEC 62116 compliant</td>
+</tr>
+<tr>
+<td>Voltage ride-through (LVRT/HVRT)</td>
+<td>Per ASEP NTC-2024</td>
+</tr>
+<tr>
+<td>Frequency ride-through (LFRT)</td>
+<td>59–61 Hz continuous; 57–63 Hz for 10 seconds</td>
+</tr>
+<tr>
+<td>Power factor</td>
+<td>≥0.90 at inverter output</td>
+</tr>
+<tr>
+<td>THD (current)</td>
+<td>≤5% at rated power</td>
+</tr>
+<tr>
+<td>DC injection</td>
+<td>≤0.5% of rated AC current</td>
+</tr>
+<tr>
+<td>Ground fault protection</td>
+<td>Required</td>
+</tr>
+</tbody></table>
+<h3>6.2 Harmonic Limits</h3>
+<p>Per ASEP interconnection standards, solar inverters must not inject excessive harmonics:</p>
+<table>
+<thead>
+<tr>
+<th>Harmonic Order</th>
+<th>Limit (% of fundamental)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Odd harmonics 3–9</td>
+<td>≤4%</td>
+</tr>
+<tr>
+<td>Odd harmonics 11–15</td>
+<td>≤2%</td>
+</tr>
+<tr>
+<td>Odd harmonics 17–21</td>
+<td>≤1.5%</td>
+</tr>
+<tr>
+<td>Even harmonics 2–8</td>
+<td>≤1%</td>
+</tr>
+<tr>
+<td>THD</td>
+<td>≤5%</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>7. Solar Interconnection Points</h2>
+<h3>7.1 Low Voltage (≤100 kW residential/small commercial)</h3>
+<ul>
+<li>Connect at existing load center (panel de distribución)</li>
+<li>Dedicated circuit breaker for solar production</li>
+<li>AC disconnect at inverter and at main panel</li>
+<li>Bidirectional meter replaces existing meter</li>
+</ul>
+<p><strong>Typical connection diagram:</strong></p>
+<pre><code>[Solar Array] → [DC combiner] → [Inverter] → [AC disconnect] → [Main panel] → [Bidirectional meter] → [Grid]
+</code></pre>
+<h3>7.2 Medium Voltage (100 kW–500 kW commercial)</h3>
+<ul>
+<li>Connect at premises medium-voltage transformer</li>
+<li>Dedicated MV switch/fuse and disconnect</li>
+<li>Protection relay (overcurrent, under/overvoltage, frequency)</li>
+<li>Bidirectional MV meter at point of common coupling</li>
+<li>Requires ENSA/EDEMET/EDECHI dedicated technical review</li>
+</ul>
+<h3>7.3 Point of Common Coupling (PCC)</h3>
+<p>The PCC is the electrical point where the solar system and the utility grid meet. All protection, metering, and disconnection equipment must be installed at or near the PCC. ASEP requires:</p>
+<ul>
+<li>Clearly marked and accessible disconnect</li>
+<li>Visible indication of solar system status</li>
+<li>Protection settings coordinated with distribution company</li>
+</ul>
+<hr>
+<h2>8. Grid Stability &amp; Constraints</h2>
+<h3>8.1 Solar Hosting Capacity</h3>
+<p>Panama&#39;s distribution grid was not originally designed for significant distributed generation. Grid hosting capacity varies:</p>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Estimated Solar Hosting Capacity</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Panama City feeders</td>
+<td>2–5 MW per feeder</td>
+<td>Urban feeders; relatively strong</td>
+</tr>
+<tr>
+<td>Suburban feeders</td>
+<td>1–3 MW per feeder</td>
+<td>Variable; some constrained</td>
+</tr>
+<tr>
+<td>Rural/agricultural feeders</td>
+<td>500 kW–2 MW per feeder</td>
+<td>Long feeder lengths; voltage issues</td>
+</tr>
+</tbody></table>
+<p>For projects &gt;200 kW, request a <strong>pre-feasibility grid study</strong> from the distribution company before committing to a specific connection point.</p>
+<h3>8.2 Voltage Rise Issue</h3>
+<p>Distributed solar injection on lightly loaded rural feeders can cause <strong>voltage rise</strong> beyond the ±5% tolerance. Solutions:</p>
+<ul>
+<li>Use inverters with reactive power capability (VAR support)</li>
+<li>Size system to avoid net export at peak generation</li>
+<li>Coordinate with distribution company for voltage regulator settings</li>
+</ul>
+<h3>8.3 Dry Season vs. Wet Season Grid Behavior</h3>
+<table>
+<thead>
+<tr>
+<th>Season</th>
+<th>Grid Condition</th>
+<th>Solar Impact</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Dry season (Dec–Apr)</td>
+<td>Low hydro; thermal units running; potential congestion</td>
+<td>High solar generation; spot prices elevated; good for self-consumption ROI</td>
+</tr>
+<tr>
+<td>Wet season (May–Nov)</td>
+<td>High hydro generation; spot prices lower</td>
+<td>Reduced solar generation (clouds); grid has excess capacity</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>9. Smart Metering Infrastructure</h2>
+<h3>9.1 Bidirectional Meter Requirement</h3>
+<p>All net metering customers require a <strong>bidirectional meter</strong> (medidor bidireccional). ENSA and EDEMET have been progressively deploying smart AMI (Advanced Metering Infrastructure) meters. Key points:</p>
+<ul>
+<li>ENSA deploys Landis+Gyr and Itron smart meters in Panama City</li>
+<li>Bidirectional meter is provisioned by the distribution company</li>
+<li>Customer pays for meter upgrade (~$80–150 USD, included in connection fee)</li>
+<li>Data accessible via distribution company portal (some limitations)</li>
+</ul>
+<h3>9.2 Monitoring Integration</h3>
+<p>For Solaris&#39;s CRM and monitoring platform:</p>
+<ul>
+<li>Solar inverter monitoring (Huawei FusionSolar, SMA Sunny Portal, Fronius Solar.web) provides generation data</li>
+<li>Grid consumption data must currently be read from smart meter or utility bill</li>
+<li><strong>Future:</strong> ASEP and distributors are working on API-based meter data access (MDMS integration) — track developments for Solaris platform integration</li>
+</ul>
+<hr>
+<h2>10. Technical Checklist for Solaris Installers</h2>
+<h3>Pre-Installation</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Confirm distribution company zone (ENSA / EDEMET / EDECHI)</li>
+<li><input disabled="" type="checkbox"> Verify service voltage and phase (120/240V single-phase vs. 208/120V three-phase)</li>
+<li><input disabled="" type="checkbox"> Check main breaker amperage and available panel space</li>
+<li><input disabled="" type="checkbox"> Confirm internet/communication for inverter monitoring</li>
+<li><input disabled="" type="checkbox"> Request hosting capacity confirmation for systems &gt;100 kW</li>
+</ul>
+<h3>Equipment Selection</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Inverter certified to UL 1741 or IEC 62109+IEC 62116</li>
+<li><input disabled="" type="checkbox"> Anti-islanding function confirmed enabled</li>
+<li><input disabled="" type="checkbox"> Power factor capability ≥0.90 (ideally adjustable to ±0.95)</li>
+<li><input disabled="" type="checkbox"> Operating frequency range 57–63 Hz</li>
+<li><input disabled="" type="checkbox"> Voltage operating range 108–126V (120V systems) or 216–252V (240V systems)</li>
+</ul>
+<h3>Installation</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Dedicated AC disconnect installed and labeled (Spanish)</li>
+<li><input disabled="" type="checkbox"> All conduit and wiring per NEC Article 690</li>
+<li><input disabled="" type="checkbox"> Grounding and bonding per NEC Article 250</li>
+<li><input disabled="" type="checkbox"> DC and AC surge protection devices installed</li>
+<li><input disabled="" type="checkbox"> System labeled with Spanish-language warning signs</li>
+<li><input disabled="" type="checkbox"> Structural engineer sign-off on roof loading</li>
+</ul>
+<h3>Documentation</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Single-line electrical diagram (Spanish)</li>
+<li><input disabled="" type="checkbox"> Three-line diagram for systems &gt;100 kW</li>
+<li><input disabled="" type="checkbox"> Equipment spec sheets (panels, inverter, mounting)</li>
+<li><input disabled="" type="checkbox"> Structural assessment letter</li>
+<li><input disabled="" type="checkbox"> Photos of installation</li>
+<li><input disabled="" type="checkbox"> Electrical contractor license copy</li>
+</ul>
+<hr>
+<p><em>Sources: ETESA Annual Reports 2024; ASEP Technical Standards NTC-2024; ENSA Technical Requirements for Renewable Energy Interconnection; IEEE 1547-2018; NEC/NFPA 70 Article 690.</em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

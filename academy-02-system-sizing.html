@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 1.2 — System Sizing — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academy</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Module 1.2 — System Sizing</h1>
+<p class="subtitle">Solaris Panama — Academy</p>
+</div>
+</div>
+<div class="content">
+<h1>Module 1.2 — System Sizing</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Module 1: Solar Fundamentals</p>
+</blockquote>
+<hr>
+<h2>Overview</h2>
+<p>Correct system sizing is the foundation of every successful solar project. Oversize and you waste the customer&#39;s money. Undersize and they won&#39;t see the savings they expect. This module walks through the full sizing process for Panama.</p>
+<hr>
+<h2>Step 1: Load Analysis</h2>
+<p>Start with the customer&#39;s electricity bill (ENSA or Naturgy). You need:</p>
+<ul>
+<li><strong>Average monthly consumption (kWh)</strong> — use last 12 months if available</li>
+<li><strong>Billing demand (kW)</strong> — for commercial tariffs</li>
+<li><strong>Tariff category</strong> — residential, commercial, industrial</li>
+</ul>
+<p><strong>Typical Panama consumption benchmarks:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Customer Type</th>
+<th>Monthly kWh</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Small apartment</td>
+<td>200–400 kWh</td>
+<td>A/C is main driver</td>
+</tr>
+<tr>
+<td>3BR house with A/C</td>
+<td>500–900 kWh</td>
+<td></td>
+</tr>
+<tr>
+<td>Small business</td>
+<td>800–2,000 kWh</td>
+<td></td>
+</tr>
+<tr>
+<td>Restaurant/hotel</td>
+<td>2,000–8,000 kWh</td>
+<td></td>
+</tr>
+<tr>
+<td>Industrial</td>
+<td>10,000–100,000+ kWh</td>
+<td></td>
+</tr>
+</tbody></table>
+<p><strong>Rule of thumb:</strong> A/C units account for 40–60% of residential consumption in Panama.</p>
+<hr>
+<h2>Step 2: Target Offset</h2>
+<p>Decide what percentage of the bill to offset:</p>
+<ul>
+<li><strong>80–100% offset:</strong> maximum savings, requires larger system</li>
+<li><strong>50–70% offset:</strong> lower upfront cost, faster ROI</li>
+<li><strong>ASEP limit:</strong> residential net metering capped at 10 kW (simplified)</li>
+</ul>
+<p>Most Solaris residential proposals target <strong>90–100% offset</strong> for maximum customer appeal.</p>
+<hr>
+<h2>Step 3: Calculate Required System Size</h2>
+<p><strong>Formula:</strong></p>
+<pre><code>System size (kWp) = Monthly kWh ÷ (PSH × 30 days × PR)
+</code></pre>
+<p><strong>Panama values to use:</strong></p>
+<ul>
+<li>PSH: <strong>4.8 hours/day</strong> (conservative national average)</li>
+<li>PR (Performance Ratio): <strong>0.78</strong> (accounting for heat, dust, inverter losses)</li>
+</ul>
+<p><strong>Example:</strong></p>
+<ul>
+<li>Customer uses 800 kWh/month</li>
+<li><code>800 ÷ (4.8 × 30 × 0.78)</code> = <code>800 ÷ 112.3</code> = <strong>7.1 kWp</strong></li>
+<li>Round up to next standard size: <strong>7.5 or 8 kWp</strong></li>
+</ul>
+<hr>
+<h2>Step 4: Panel Count</h2>
+<pre><code>Number of panels = System size (Wp) ÷ Panel wattage (Wp)
+</code></pre>
+<p><strong>Example with 450W panels:</strong></p>
+<ul>
+<li><code>7,500 Wp ÷ 450 Wp</code> = <strong>16.7 panels → round to 17 panels</strong></li>
+</ul>
+<p><strong>Standard panel sizes in Panama market (2025):</strong></p>
+<ul>
+<li>400W–450W — most common residential</li>
+<li>500W–580W — large residential / commercial</li>
+<li>600W–700W — commercial / ground mount</li>
+</ul>
+<hr>
+<h2>Step 5: Inverter Sizing</h2>
+<p>The inverter AC rating is typically <strong>90–100% of DC array size</strong>.</p>
+<ul>
+<li>For a 7.65 kWp array (17 × 450W): use a <strong>6–8 kW inverter</strong></li>
+<li>String inverters allow up to <strong>120% DC:AC ratio</strong> (clipping is acceptable)</li>
+<li>For Panama&#39;s high irradiation, a 1.1–1.2 oversizing ratio is common and recommended</li>
+</ul>
+<p><strong>String configuration:</strong></p>
+<ul>
+<li>Calculate Voc string voltage: must stay below inverter max input voltage at minimum temperature</li>
+<li>Panama minimum temp: ~15°C (highland) to 20°C (coast)</li>
+<li>Typical string: 8–12 panels in series for string inverters</li>
+</ul>
+<p><strong>Quick check:</strong></p>
+<pre><code>String Voc = Panel Voc × Temperature correction × Number of panels
+Must be &lt; Inverter max DC input voltage
+</code></pre>
+<hr>
+<h2>Step 6: Battery Sizing (Hybrid Systems)</h2>
+<p>If the customer wants backup or off-grid:</p>
+<pre><code>Battery capacity (kWh) = Daily backup load (kWh) × Autonomy days ÷ DoD
+</code></pre>
+<ul>
+<li><strong>DoD (Depth of Discharge):</strong> 80–90% for lithium (LiFePO4), 50% for lead-acid</li>
+<li><strong>Autonomy:</strong> typically 1 day for backup, 2–3 days for off-grid</li>
+<li>For most Panama hybrid installs: 10–20 kWh battery sufficient for overnight backup</li>
+</ul>
+<hr>
+<h2>Step 7: Roof Space Check</h2>
+<p><strong>Approximate space per panel:</strong></p>
+<ul>
+<li>Standard 60/66-cell panel: ~1.7 m² (1.7m × 1.0m)</li>
+<li>Standard 72-cell panel: ~2.0 m²</li>
+</ul>
+<p><strong>Example:</strong></p>
+<ul>
+<li>17 panels × 1.7 m² = <strong>28.9 m²</strong> minimum usable roof area</li>
+<li>Add 15–20% buffer for racking, clearances, walkways</li>
+</ul>
+<p><strong>Roof types common in Panama:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Roof Type</th>
+<th>Typical Tilt</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Zinc/metal sheet</td>
+<td>10–25°</td>
+<td>Easy mounting, verify structure</td>
+</tr>
+<tr>
+<td>Concrete flat</td>
+<td>0–5° (add tilt racking)</td>
+<td>Add 5–10° with brackets for self-cleaning</td>
+</tr>
+<tr>
+<td>Clay tile</td>
+<td>15–30°</td>
+<td>Use tile hooks, avoid cracking</td>
+</tr>
+<tr>
+<td>PVC/membrane</td>
+<td>0–5°</td>
+<td>Ballasted or penetrating mounts</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Panama PSH by Region</h2>
+<table>
+<thead>
+<tr>
+<th>Region</th>
+<th>PSH (Annual Avg)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Panama City / Pacific</td>
+<td>5.0–5.5</td>
+</tr>
+<tr>
+<td>Chiriquí (David)</td>
+<td>4.8–5.2</td>
+</tr>
+<tr>
+<td>Coclé (Penonomé)</td>
+<td>4.5–5.0</td>
+</tr>
+<tr>
+<td>Atlantic (Colón)</td>
+<td>3.8–4.5</td>
+</tr>
+<tr>
+<td>Bocas del Toro</td>
+<td>3.5–4.2</td>
+</tr>
+<tr>
+<td>Azuero Peninsula</td>
+<td>5.0–5.5</td>
+</tr>
+</tbody></table>
+<p>Use <a href="https://re.jrc.ec.europa.eu/pvg_tools/">PVGIS</a> to get site-specific data — input GPS coordinates.</p>
+<hr>
+<h2>Sizing Checklist</h2>
+<ul>
+<li><input disabled="" type="checkbox"> Obtained last 12 months of electricity bills</li>
+<li><input disabled="" type="checkbox"> Calculated average monthly kWh</li>
+<li><input disabled="" type="checkbox"> Chosen target offset percentage</li>
+<li><input disabled="" type="checkbox"> Applied correct PSH for project location</li>
+<li><input disabled="" type="checkbox"> Applied 0.78 PR factor</li>
+<li><input disabled="" type="checkbox"> Calculated panel count and verified roof space</li>
+<li><input disabled="" type="checkbox"> Confirmed inverter sizing (90–120% DC:AC ratio)</li>
+<li><input disabled="" type="checkbox"> Verified string voltage within inverter limits</li>
+<li><input disabled="" type="checkbox"> Confirmed system is within ASEP net metering limits (≤10kW residential simplified)</li>
+</ul>
+<hr>
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Using dry season PSH</strong> — inflates production estimates, leads to disappointed customers</li>
+<li><strong>Forgetting PR factor</strong> — raw kWh ÷ PSH will overestimate by 20–25%</li>
+<li><strong>Not checking roof capacity</strong> — structurally weak roofs or asbestos sheets need remediation first</li>
+<li><strong>Single-phase vs three-phase</strong> — verify customer&#39;s service before specifying inverter</li>
+<li><strong>Ignoring shading</strong> — even partial shade on one panel can drop string output significantly</li>
+</ul>
+<hr>
+<p><em>Next: <a href="03-equipment-guide.md">Module 1.3 — Equipment Guide</a></em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

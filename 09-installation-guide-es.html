@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mejores Prácticas de Instalación Solar en Panamá — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#2196F322;color:#2196F3;border:1px solid #2196F344;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Investigación</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Mejores Prácticas de Instalación <span class="accent">Solar</span> en Panamá</h1>
+<p class="subtitle">Solaris Panamá — Investigación</p>
+</div>
+</div>
+<div class="content">
+<h1>Mejores Prácticas de Instalación Solar en Panamá</h1>
+<p><strong>Documento de Investigación — Solaris CRM | Mercado de Panamá</strong>
+<strong>Fecha:</strong> Marzo 2026
+<strong>Estado:</strong> Investigación Integral (v1.0)</p>
+<hr>
+<h2>Tabla de Contenidos</h2>
+<ol>
+<li><a href="#1-entorno-de-instalaci%C3%B3n-en-panam%C3%A1">Entorno de Instalación en Panamá</a></li>
+<li><a href="#2-evaluaci%C3%B3n-del-sitio-antes-de-la-instalaci%C3%B3n">Evaluación del Sitio Antes de la Instalación</a></li>
+<li><a href="#3-tipos-de-techo-y-m%C3%A9todos-de-montaje">Tipos de Techo y Métodos de Montaje</a></li>
+<li><a href="#4-requisitos-estructurales-e-impermeabilizaci%C3%B3n">Requisitos Estructurales e Impermeabilización</a></li>
+<li><a href="#5-normas-de-instalaci%C3%B3n-el%C3%A9ctrica">Normas de Instalación Eléctrica</a></li>
+<li><a href="#6-puesta-a-tierra-y-protecci%C3%B3n-contra-rayos">Puesta a Tierra y Protección contra Rayos</a></li>
+<li><a href="#7-mitigaci%C3%B3n-de-humedad-y-corrosi%C3%B3n">Mitigación de Humedad y Corrosión</a></li>
+<li><a href="#8-seguridad-en-el-sitio-de-trabajo">Seguridad en el Sitio de Trabajo</a></li>
+<li><a href="#9-puesta-en-marcha-y-pruebas">Puesta en Marcha y Pruebas</a></li>
+<li><a href="#10-operaciones-y-mantenimiento">Operaciones y Mantenimiento</a></li>
+</ol>
+<hr>
+<h2>1. Entorno de Instalación en Panamá</h2>
+<p>La instalación solar en Panamá presenta un conjunto particular de desafíos ambientales en comparación con climas secos. Los instaladores de Solaris deben comprender y diseñar para lo siguiente:</p>
+<h3>1.1 Factores Ambientales Clave</h3>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Valor / Condición</th>
+<th>Impacto en la Instalación</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Precipitación anual</td>
+<td>1,500–3,500 mm/año (Pacífico) hasta 5,500 mm/año (Caribe)</td>
+<td>Impermeabilización crítica</td>
+</tr>
+<tr>
+<td>Humedad relativa</td>
+<td>75–95% (todo el año)</td>
+<td>Aceleración de la corrosión</td>
+</tr>
+<tr>
+<td>Temperatura (ambiente)</td>
+<td>26–34°C promedio</td>
+<td>Reducción de rendimiento del panel; ventilación del inversor</td>
+</tr>
+<tr>
+<td>Temperatura (módulo)</td>
+<td>50–65°C en operación</td>
+<td>Cables con clasificación para altas temperaturas requeridos</td>
+</tr>
+<tr>
+<td>Índice UV</td>
+<td>11–12 (extremo durante todo el año)</td>
+<td>Solo materiales estabilizados frente a UV</td>
+</tr>
+<tr>
+<td>Velocidad del viento (diseño)</td>
+<td>120–140 km/h (varía por zona)</td>
+<td>Cumplimiento de carga estructural por viento</td>
+</tr>
+<tr>
+<td>Salpicadura de sal</td>
+<td>Significativa en zonas costeras</td>
+<td>Herraje marino requerido</td>
+</tr>
+<tr>
+<td>Frecuencia de tormentas eléctricas</td>
+<td>Alta (mayo–noviembre)</td>
+<td>Protección contra rayos obligatoria</td>
+</tr>
+<tr>
+<td>Actividad sísmica</td>
+<td>Moderada (zonas en Chiriquí)</td>
+<td>Consideración en diseño de cimentación</td>
+</tr>
+</tbody></table>
+<h3>1.2 Normas de Cumplimiento</h3>
+<p>Todas las instalaciones de Solaris en Panamá deben cumplir con:</p>
+<ul>
+<li><strong>NFPA 70 (NEC) — Artículos 690, 705, 250</strong> para instalación eléctrica</li>
+<li><strong>Normas técnicas de interconexión de ASEP (NTC-2024)</strong></li>
+<li><strong>Códigos de construcción municipales locales</strong> para cumplimiento estructural</li>
+<li><strong>Normas de carga de viento ASCE 7</strong> (o equivalente) para diseño de montaje</li>
+</ul>
+<hr>
+<h2>2. Evaluación del Sitio Antes de la Instalación</h2>
+<h3>2.1 Lista de Verificación de Inspección del Sitio</h3>
+<p>Cada proyecto comienza con una inspección minuciosa del sitio. Los técnicos de Solaris deben documentar:</p>
+<p><strong>Evaluación del Techo:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> Tipo de techo (losa plana de concreto, zinc corrugado, teja española, cubierta metálica, membrana)</li>
+<li><input disabled="" type="checkbox"> Condición del techo (bueno / regular / requiere reparación — evaluar goteras, grietas, óxido)</li>
+<li><input disabled="" type="checkbox"> Área útil del techo (m²) — marcar obstáculos (equipos de A/C, extractores, tanques de agua)</li>
+<li><input disabled="" type="checkbox"> Antigüedad del techo y vida útil restante esperada (mínimo 10 años recomendado)</li>
+<li><input disabled="" type="checkbox"> Orientación e inclinación del techo</li>
+<li><input disabled="" type="checkbox"> Análisis de sombreado — árboles, edificios adyacentes, tanques de agua (registrar horas y estaciones)</li>
+<li><input disabled="" type="checkbox"> Evaluación estructural (por ingeniero licenciado para sistemas &gt;10 kW)</li>
+</ul>
+<p><strong>Evaluación Eléctrica:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> Amperaje del breaker principal (A)</li>
+<li><input disabled="" type="checkbox"> Tipo de tablero (tipo de breaker: Square D, Eaton, Siemens, genérico)</li>
+<li><input disabled="" type="checkbox"> Espacios de breaker disponibles para la acometida solar</li>
+<li><input disabled="" type="checkbox"> Tensión y fase del servicio (120V/240V monofásico o 208/120V trifásico)</li>
+<li><input disabled="" type="checkbox"> Distancia desde el área de montaje en techo hasta el tablero principal (m)</li>
+<li><input disabled="" type="checkbox"> Condición del sistema de puesta a tierra existente</li>
+<li><input disabled="" type="checkbox"> Tipo de medidor ENSA/EDEMET/EDECHI (estándar o ya es medidor inteligente)</li>
+<li><input disabled="" type="checkbox"> Disponibilidad de internet/Wi-Fi para monitoreo</li>
+</ul>
+<p><strong>Sitio y Acceso:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> Coordenadas GPS</li>
+<li><input disabled="" type="checkbox"> Acceso vehicular para entrega (¿se necesita grúa? ¿Calles estrechas?)</li>
+<li><input disabled="" type="checkbox"> Método de acceso al techo (escalera fija, escalera retráctil, andamio requerido)</li>
+<li><input disabled="" type="checkbox"> Consentimiento de vecinos para algún trabajo (raro pero verificar)</li>
+</ul>
+<hr>
+<h2>3. Tipos de Techo y Métodos de Montaje</h2>
+<h3>3.1 Techo de Zinc Corrugado (Techo de Zinc)</h3>
+<p>El tipo de techo más común en Panamá, especialmente para edificios residenciales y comerciales fuera de Ciudad de Panamá.</p>
+<p><strong>Características:</strong></p>
+<ul>
+<li>Lámina de acero, típicamente Zincalume o galvanizado</li>
+<li>Perfil corrugado (estándar: paso de 51 mm) o trapezoidal</li>
+<li>Inclinación frecuente de 15–25°</li>
+<li>Antigüedad típica de 10–30 años; evaluar óxido e integridad estructural</li>
+</ul>
+<p><strong>Método de montaje:</strong> Abrazaderas trapezoidales/corrugadas (tornillos autorroscantes en las correas del techo)</p>
+<ul>
+<li>Use <strong>S-5! VersaBracket</strong> o equivalente para costura alzada</li>
+<li>Use tornillos autorroscantes estilo <strong>SeamSafe</strong> o <strong>CorAnchor</strong> para zinc corrugado</li>
+<li>Siempre atornílle en las <strong>correas estructurales</strong> (no solo en la lámina) — ubíquelas con sonda o detector magnético de montantes</li>
+<li>Selle cada penetración con <strong>cinta butílica + arandela de EPDM</strong> + sellante estructural impermeable (Sika o equivalente)</li>
+<li>Mínimo 4 tornillos por hilera de panel en las correas</li>
+</ul>
+<p><strong>Advertencia crítica:</strong> No instale en techos de zinc con más de 15 años sin revisión estructural. La corrosión en las correas puede estar oculta. Se recomienda fuertemente una evaluación de ingeniero estructural.</p>
+<h3>3.2 Losa Plana de Concreto</h3>
+<p>Común en edificios comerciales y residenciales premium en Ciudad de Panamá.</p>
+<p><strong>Método de montaje:</strong> Con lastre (sin penetraciones) o anclado a la losa estructural</p>
+<p><strong>Sistema con lastre:</strong></p>
+<ul>
+<li>Marco de aluminio con lastre de bloques de concreto</li>
+<li>Calcular el peso del lastre según la zona de carga de viento (típicamente se necesitan 20–30 kg/m² de lastre)</li>
+<li>Mantener 0.5 m libre alrededor del perímetro del techo (zona de levantamiento por parapeto)</li>
+<li>Inclinación del panel: 10° recomendado para rendimiento y autolimpieza por lluvia</li>
+<li>Pasillo mínimo de 0.5 m entre filas para mantenimiento</li>
+</ul>
+<p><strong>Sistema anclado (preferido para ubicaciones con viento):</strong></p>
+<ul>
+<li>Perforar la losa de concreto estructural</li>
+<li>Pernos de anclaje químico (Hilti HIT-HY 270 o equivalente)</li>
+<li>El ingeniero estructural debe confirmar el espesor de la losa y la capacidad de carga</li>
+<li>Se requieren mangas/collares de anclaje completamente impermeabilizados</li>
+</ul>
+<h3>3.3 Techo de Teja Española (Teja Española)</h3>
+<p>Se encuentra en zonas de estilo colonial y áreas residenciales premium.</p>
+<p><strong>Método de montaje:</strong> Sistema de ganchos a través de las tejas</p>
+<ul>
+<li>Retire las tejas individuales y reemplácelas con ganchos especializados que se fijan a los rastreles del techo</li>
+<li>Reemplace la teja alrededor del gancho con una teja con ranura precortada (o flashing diseñado para el propósito)</li>
+<li>Los ganchos K2 Systems o Esdec son los más comunes</li>
+<li>Nunca perfore las tejas — se rompen; use siempre el sistema de gancho y rastreles</li>
+<li>Cada punto de penetración sellado con silicona y flashing impermeable</li>
+<li>Cuidado especial durante la temporada lluviosa: cubra las áreas expuestas durante la instalación</li>
+</ul>
+<h3>3.4 Cubierta Metálica / Costura Alzada (Comercial)</h3>
+<p>Común en bodegas industriales y edificios comerciales.</p>
+<p><strong>Método de montaje:</strong> Abrazaderas de aluminio S-5! (sin penetraciones)</p>
+<ul>
+<li>Las abrazaderas S-5! se fijan a la costura alzada sin perforar — sin penetración, preserva la garantía del techo</li>
+<li>Instalación extremadamente rápida (no se necesita sellante para las propias abrazaderas)</li>
+<li>Para cubierta metálica corrugada sin costura alzada: use VersaBracket con montaje penetrante + sello butílico</li>
+<li>Para tipo Insinuator (sujetador oculto): abrazaderas S-5! Insinuator</li>
+</ul>
+<hr>
+<h2>4. Requisitos Estructurales e Impermeabilización</h2>
+<h3>4.1 Cálculos de Carga Estructural</h3>
+<p>Todos los diseños de montaje deben considerar:</p>
+<table>
+<thead>
+<tr>
+<th>Tipo de carga</th>
+<th>Norma de cálculo</th>
+<th>Valores para Panamá</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Carga muerta (peso del panel)</td>
+<td>ASCE 7 / código de construcción local</td>
+<td>~11–15 kg/m² paneles + herraje</td>
+</tr>
+<tr>
+<td>Levantamiento por viento</td>
+<td>ASCE 7 (velocidad de ráfaga de 3 segundos)</td>
+<td>120–140 km/h velocidad básica del viento</td>
+</tr>
+<tr>
+<td>Presión descendente por viento</td>
+<td>ASCE 7</td>
+<td>40–60% del valor de levantamiento</td>
+</tr>
+<tr>
+<td>Sísmico (Chiriquí)</td>
+<td>Zona sísmica IBC</td>
+<td>Zona B; incluir en diseño de montaje en suelo</td>
+</tr>
+</tbody></table>
+<p><strong>Clasificación mínima del sistema de montaje:</strong></p>
+<ul>
+<li>Interior estándar (Herrera, Coclé, Veraguas): ≥2,400 Pa de levantamiento</li>
+<li>Área metropolitana de Ciudad de Panamá / Chiriquí: ≥3,000 Pa de levantamiento</li>
+<li>Costero / Bocas del Toro: ≥3,600 Pa de levantamiento</li>
+</ul>
+<h3>4.2 Protocolo de Impermeabilización</h3>
+<p>Las lluvias intensas de Panamá hacen que la impermeabilización sea la principal causa de quejas de clientes y reclamaciones por daños al techo. Estándares de impermeabilización de Solaris:</p>
+<p><strong>Para cualquier penetración en el techo:</strong></p>
+<ol>
+<li>Limpiar el área de penetración a fondo; eliminar óxido o material suelto</li>
+<li>Aplicar <strong>cinta butílica</strong> alrededor de la base del soporte</li>
+<li>Instalar el soporte; apretar según especificación</li>
+<li>Aplicar <strong>Sika Sikaflex 221 o sellante de poliuretano equivalente</strong> alrededor de todos los bordes</li>
+<li>Aplicar <strong>junta de EPDM o neopreno</strong> bajo cualquier sujetador pasante</li>
+<li>Cubrir con <strong>flashing de aluminio</strong> donde sea estructuralmente apropiado</li>
+<li><strong>Verificación posterior a la instalación:</strong> Prueba de agua después de la instalación; inspección desde el interior durante la lluvia</li>
+</ol>
+<p><strong>Complementos de impermeabilización en techo plano:</strong></p>
+<ul>
+<li>Se prefieren sistemas sin penetración</li>
+<li>Si se perfora: taladrar la losa estructural, instalar manga impermeable, anclaje químico, junta de EPDM, collar de sellante</li>
+</ul>
+<hr>
+<h2>5. Normas de Instalación Eléctrica</h2>
+<h3>5.1 Cableado DC</h3>
+<table>
+<thead>
+<tr>
+<th>Especificación</th>
+<th>Requisito</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Tipo de cable</td>
+<td>Cable FV USE-2 (UL 4703) — clasificado para exterior y entierro directo</td>
+</tr>
+<tr>
+<td>Clasificación de tensión</td>
+<td>≥1,000V DC (sistemas ≤1,000V DC)</td>
+</tr>
+<tr>
+<td>Capacidad de corriente</td>
+<td>Mínimo 125% de Icc del módulo (según NEC 690)</td>
+</tr>
+<tr>
+<td>Tamaño mínimo</td>
+<td>Calibre 10 AWG (estándar); calibre 8 AWG para tramos largos &gt;30 m</td>
+</tr>
+<tr>
+<td>Protección</td>
+<td>Conduit FV certificado o bandeja de cables; tendido directo con conduit protector en superficie del techo</td>
+</tr>
+<tr>
+<td>Código de colores</td>
+<td>Positivo: Rojo o Negro (+); Negativo: Blanco o Negro (-); marcar claramente</td>
+</tr>
+<tr>
+<td>Conectores</td>
+<td>Compatible con MC4; certificado, a prueba de intemperie; usar herramienta de crimpado adecuada</td>
+</tr>
+</tbody></table>
+<h3>5.2 Cableado AC</h3>
+<table>
+<thead>
+<tr>
+<th>Especificación</th>
+<th>Requisito</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Tipo de cable</td>
+<td>THWN-2 (certificado para lugares húmedos); clasificación mínima de 75°C</td>
+</tr>
+<tr>
+<td>Conduit</td>
+<td>PVC rígido o conduit flexible hermético a líquidos (LFMC) para tendidos exteriores expuestos</td>
+</tr>
+<tr>
+<td>Capacidad de corriente</td>
+<td>Mínimo 125% de la corriente de salida nominal del inversor</td>
+</tr>
+<tr>
+<td>Tamaño mínimo</td>
+<td>Calibre 10 AWG (hasta 30A); calibre 8 AWG (hasta 40A); escalar según corresponda</td>
+</tr>
+<tr>
+<td>Desconectores</td>
+<td>Desconector AC certificado a la salida del inversor Y en el tablero principal (NEC 705.22)</td>
+</tr>
+<tr>
+<td>Etiquetado</td>
+<td>&quot;ADVERTENCIA: FUENTE DE ENERGÍA FOTOVOLTAICA SOLAR&quot; en español; fondo naranja</td>
+</tr>
+</tbody></table>
+<h3>5.3 Configuración del Tablero</h3>
+<p><strong>Guías de dimensionamiento de cadenas para Panamá (ejemplo para paneles de 500W, sistema de 1,000V):</strong></p>
+<ul>
+<li>Tensión máxima de cadena (CTE): Paneles × Vca × 1.0 (corrección de temperatura) ≤ 1,000V DC</li>
+<li>Para Huawei SUN2000-10KTL: Tensión máxima de cadena 1,000V; cadenas típicas de 14–18 paneles</li>
+<li>Siempre verificar contra la ventana de tensión MPPT del inversor (típicamente 200–800V MPPT)</li>
+<li>Usar PVsyst o la herramienta de dimensionamiento de cadenas del fabricante; no aproximar</li>
+</ul>
+<hr>
+<h2>6. Puesta a Tierra y Protección contra Rayos</h2>
+<h3>6.1 Puesta a Tierra del Sistema (NEC Artículo 250 + 690)</h3>
+<p>Panamá tiene frecuentes tormentas eléctricas (mayo–noviembre), lo que hace que la puesta a tierra correcta y la protección contra rayos sean esenciales.</p>
+<p><strong>Puesta a tierra del equipo:</strong></p>
+<ul>
+<li>Todos los marcos metálicos de los módulos conectados a tierra y a la puesta a tierra</li>
+<li>Conexión a tierra a nivel de módulo mediante terminales de tierra o arandelas de unión (Weeb o HelioLug)</li>
+<li>Todos los bastidores y rieles de montaje conectados al conductor de puesta a tierra del equipo (EGC)</li>
+<li>EGC conectado al sistema de electrodos de tierra del edificio existente</li>
+<li>Si no existe electrodo de tierra: instalar varilla de tierra (2.4 m con recubrimiento de cobre) según NEC 250.52</li>
+</ul>
+<p><strong>Puesta a tierra del sistema (si aplica):</strong></p>
+<ul>
+<li>Sistemas sin puesta a tierra (inversores sin transformador): tierra funcional vía GFP</li>
+<li>Verificar siempre la documentación del inversor para los requisitos de puesta a tierra</li>
+</ul>
+<h3>6.2 Protección contra Rayos y Sobretensiones</h3>
+<p><strong>Obligatorio para Panamá (todos los proyectos):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Componente</th>
+<th>Requisito</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>DPS DC (Dispositivo de Protección contra Sobretensiones)</td>
+<td>Tipo 2, ≥40 kA, Clase II en el combinador FV / entrada DC del inversor</td>
+</tr>
+<tr>
+<td>DPS AC</td>
+<td>Tipo 2, ≥40 kA en el tablero principal / salida AC del inversor</td>
+</tr>
+<tr>
+<td>Unión equipotencial</td>
+<td>Todas las estructuras metálicas unidas al bus de tierra de referencia del DPS</td>
+</tr>
+</tbody></table>
+<p><strong>Recomendado para zonas de alto riesgo (costeras, estructuras altas, vertiente Caribe):</strong></p>
+<ul>
+<li>Protección contra rayos Tipo 1 (externo) con pararrayos y conductor de bajada según IEC 62305</li>
+<li>Bus de tierra del DPS separado, aislado de la puesta a tierra del equipo (consultar con diseñador de sistema de protección contra rayos)</li>
+</ul>
+<hr>
+<h2>7. Mitigación de Humedad y Corrosión</h2>
+<h3>7.1 Especificaciones de Materiales por Zona</h3>
+<table>
+<thead>
+<tr>
+<th>Zona</th>
+<th>Distancia a la costa</th>
+<th>Especificación de herraje</th>
+<th>Tornillería</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Provincias interiores</td>
+<td>&gt;20 km</td>
+<td>Aluminio anodizado (10 µm) + acero galvanizado</td>
+<td>Inoxidable A2 (304)</td>
+</tr>
+<tr>
+<td>Área metropolitana de Ciudad de Panamá</td>
+<td>5–20 km</td>
+<td>Aluminio anodizado (20 µm) + acero galvanizado</td>
+<td>Inoxidable A4 (316)</td>
+</tr>
+<tr>
+<td>Zonas costeras</td>
+<td>&lt;5 km</td>
+<td>Aluminio anodizado (20 µm) + galvanizado en caliente (≥85 µm)</td>
+<td>Inoxidable 316L</td>
+</tr>
+<tr>
+<td>Bocas del Toro / Colón</td>
+<td>Costero</td>
+<td>Aluminio marino + galvanizado en caliente</td>
+<td>Inoxidable 316L</td>
+</tr>
+</tbody></table>
+<h3>7.2 Protección de Inversores y Cajas Eléctricas</h3>
+<table>
+<thead>
+<tr>
+<th>Ubicación</th>
+<th>Clasificación IP requerida</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Interior (protegido)</td>
+<td>IP54 mínimo</td>
+</tr>
+<tr>
+<td>Exterior con sombra (bajo alero)</td>
+<td>IP65 mínimo</td>
+</tr>
+<tr>
+<td>Exterior expuesto</td>
+<td>IP65 mínimo; IP66 preferido</td>
+</tr>
+<tr>
+<td>Exterior costero</td>
+<td>IP66 o IP67</td>
+</tr>
+<tr>
+<td>Nivel del suelo (riesgo de inundación)</td>
+<td>IP67 + elevar ≥60 cm</td>
+</tr>
+</tbody></table>
+<h3>7.3 Cable y Conduit</h3>
+<ul>
+<li>Todo el conduit debe ser PVC estabilizado frente a UV o metal (galvanizado/inoxidable) — no PVC estándar</li>
+<li>Use conduit flexible metálico hermético a líquidos (LFMC/Sealtite) para todos los puntos de conexión flexible</li>
+<li>Entrada de conduit en gabinetes: conectores herméticos a líquidos; sin aberturas sin sellar</li>
+<li>Separación mínima de 5 cm entre el suelo/agua estancada y los tendidos de conduit</li>
+</ul>
+<hr>
+<h2>8. Seguridad en el Sitio de Trabajo</h2>
+<h3>8.1 Trabajo en Alturas</h3>
+<p>Las instalaciones solares en techos en Panamá requieren cumplimiento estricto de las normas de seguridad:</p>
+<table>
+<thead>
+<tr>
+<th>Requisito</th>
+<th>Norma</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Protección contra caídas para trabajo a ≥1.8 m de altura</td>
+<td>Arnés, cuerda de seguridad, punto de anclaje (equivalente OSHA 29 CFR 1926.502)</td>
+</tr>
+<tr>
+<td>Protección del borde del techo</td>
+<td>Red de seguridad o barandilla para techos planos</td>
+</tr>
+<tr>
+<td>Escaleras</td>
+<td>Conformes con ANSI/ASC A14.1; clasificación de peso con herramientas</td>
+</tr>
+<tr>
+<td>Andamiaje</td>
+<td>Montar según instrucciones del fabricante; certificación de ingeniero para &gt;3 m</td>
+</tr>
+<tr>
+<td>Inspección</td>
+<td>Briefing de seguridad diario antes del trabajo; reporte de incidentes</td>
+</tr>
+</tbody></table>
+<h3>8.2 Seguridad Eléctrica</h3>
+<ul>
+<li><strong>Bloqueo / Etiquetado (LOTO):</strong> Obligatorio durante cualquier trabajo en un sistema conectado</li>
+<li><strong>EPP contra arco eléctrico:</strong> Categoría 2 como mínimo para trabajo en paneles/circuitos energizados</li>
+<li><strong>Advertencia de tensión DC:</strong> Los arreglos FV generan tensión incluso en condiciones nubladas — nunca asuma que los paneles están desenergizados sin una medición confirmada</li>
+<li><strong>Trabajo con AC en vivo:</strong> Solo electricista calificado; no trabajar solo en circuitos en vivo</li>
+</ul>
+<h3>8.3 Seguridad Meteorológica</h3>
+<ul>
+<li><strong>Sin trabajo en techo durante la lluvia</strong> — riesgo de resbalamiento en todos los tipos de techo</li>
+<li><strong>Sin trabajo en altura durante tormentas eléctricas</strong> — evacuar al nivel del suelo ante el primer trueno</li>
+<li><strong>Gestión del estrés por calor:</strong> El índice de calor en Panamá supera regularmente los 40°C; programar trabajo en las primeras horas de la mañana (6–11 AM); pausas de agua obligatorias; rotar trabajadores fuera del sol directo</li>
+</ul>
+<h3>8.4 EPP Requerido</h3>
+<table>
+<thead>
+<tr>
+<th>Artículo</th>
+<th>Norma</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Casco de seguridad</td>
+<td>ANSI Z89.1 Clase E</td>
+</tr>
+<tr>
+<td>Lentes de seguridad</td>
+<td>ANSI Z87.1</td>
+</tr>
+<tr>
+<td>Arnés de seguridad</td>
+<td>ANSI A10.32</td>
+</tr>
+<tr>
+<td>Botas con punta de acero</td>
+<td>ASTM F2413</td>
+</tr>
+<tr>
+<td>Guantes</td>
+<td>Aislantes para trabajo eléctrico; de cuero para mecánico</td>
+</tr>
+<tr>
+<td>Chaleco de alta visibilidad</td>
+<td>ANSI 107 Clase 2</td>
+</tr>
+<tr>
+<td>Protección solar</td>
+<td>Sombrero + bloqueador solar FPS 50+</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>9. Puesta en Marcha y Pruebas</h2>
+<h3>9.1 Lista de Verificación Pre-Energización</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Toda la instalación mecánica completa y apretada según especificación</li>
+<li><input disabled="" type="checkbox"> Toda la impermeabilización sellada e inspeccionada</li>
+<li><input disabled="" type="checkbox"> Polaridad de cada cadena DC verificada con multímetro antes de conectar al inversor</li>
+<li><input disabled="" type="checkbox"> Tensión de circuito abierto de cada cadena medida y dentro del rango esperado ±5%</li>
+<li><input disabled="" type="checkbox"> Prueba de resistencia de aislamiento (cadenas DC a tierra): ≥1 MΩ a 500V DC</li>
+<li><input disabled="" type="checkbox"> Cableado AC completado; desconectores en posición abierta</li>
+<li><input disabled="" type="checkbox"> Todo el etiquetado completo (en español) y legible</li>
+<li><input disabled="" type="checkbox"> Comunicación de monitoreo configurada (Wi-Fi, SIM o Ethernet)</li>
+</ul>
+<h3>9.2 Procedimiento de Energización</h3>
+<ol>
+<li>Cerrar los desconectores de cadena DC uno a la vez</li>
+<li>Verificar en la pantalla del inversor la lectura correcta de la tensión de cada cadena</li>
+<li>Cerrar el desconector AC</li>
+<li>Prueba automática del inversor: secuencia de inicio de 2–5 minutos (verificación antiisla)</li>
+<li>Verificar la tensión y frecuencia AC en la pantalla del inversor</li>
+<li>Confirmar generación visible en la plataforma de monitoreo dentro de 30 minutos</li>
+<li>Verificar la operación del medidor bidireccional (si ya está instalado)</li>
+</ol>
+<h3>9.3 Verificación Post-Energización</h3>
+<table>
+<thead>
+<tr>
+<th>Prueba</th>
+<th>Resultado esperado</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Corriente de operación DC (cada cadena)</td>
+<td>Dentro de ±10% de Imp × irradiancia/1000</td>
+</tr>
+<tr>
+<td>Potencia de salida AC</td>
+<td>Dentro del 5% de lo esperado con la irradiancia actual</td>
+</tr>
+<tr>
+<td>Lectura de eficiencia del inversor</td>
+<td>≥96%</td>
+</tr>
+<tr>
+<td>Tasa de Rendimiento (durante la puesta en marcha)</td>
+<td>≥0.75 (nublado aceptable; medir vs. irradiancia)</td>
+</tr>
+<tr>
+<td>Exportación a la red (si se espera)</td>
+<td>Visible en el medidor bidireccional</td>
+</tr>
+<tr>
+<td>Datos de monitoreo</td>
+<td>Visibles en app/portal en 30 min</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>10. Operaciones y Mantenimiento</h2>
+<h3>10.1 Programa de O&amp;M Recomendado</h3>
+<table>
+<thead>
+<tr>
+<th>Actividad</th>
+<th>Frecuencia</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Revisión de monitoreo remoto</td>
+<td>Semanal</td>
+<td>Verificar fallas y alertas de bajo rendimiento</td>
+</tr>
+<tr>
+<td>Inspección visual de paneles</td>
+<td>Semestral (o tras eventos meteorológicos severos)</td>
+<td>Verificar roturas, sombreado, suciedad</td>
+</tr>
+<tr>
+<td>Limpieza de paneles</td>
+<td>1–2 veces por año</td>
+<td>Final de temporada seca (abril) + mitad de temporada lluviosa</td>
+</tr>
+<tr>
+<td>Verificación de torque del herraje de montaje</td>
+<td>Anual</td>
+<td>Especialmente tras la primera temporada lluviosa</td>
+</tr>
+<tr>
+<td>Inspección de conexiones eléctricas</td>
+<td>Anual</td>
+<td>Verificar corrosión, terminales sueltos, marcas de calor</td>
+</tr>
+<tr>
+<td>Limpieza del filtro del inversor</td>
+<td>Según fabricante (6–12 meses)</td>
+<td>Inversores centrales con filtros de aire</td>
+</tr>
+<tr>
+<td>Actualización de firmware del inversor</td>
+<td>Anual</td>
+<td>Vía OTA o USB</td>
+</tr>
+<tr>
+<td>Termografía infrarroja</td>
+<td>Cada 2–3 años</td>
+<td>Detectar puntos calientes, celdas fallidas, conexiones sueltas</td>
+</tr>
+<tr>
+<td>Verificación del SoH de la batería (si aplica)</td>
+<td>Anual</td>
+<td>Prueba de capacidad según fabricante</td>
+</tr>
+<tr>
+<td>Prueba de resistencia de aislamiento</td>
+<td>Cada 3 años</td>
+<td>Verificar aislamiento de cadena DC ≥1 MΩ</td>
+</tr>
+</tbody></table>
+<h3>10.2 Precios de O&amp;M para Solaris</h3>
+<table>
+<thead>
+<tr>
+<th>Servicio</th>
+<th>Precio anual (USD/kW)</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Solo monitoreo básico</td>
+<td>$5–8</td>
+<td>Solo remoto; sin visitas al sitio</td>
+</tr>
+<tr>
+<td>O&amp;M estándar</td>
+<td>$10–15</td>
+<td>1 visita al sitio/año + monitoreo remoto</td>
+</tr>
+<tr>
+<td>O&amp;M completo</td>
+<td>$18–25</td>
+<td>2 visitas al sitio + limpieza + respuesta prioritaria</td>
+</tr>
+<tr>
+<td>Extensión de garantía del inversor</td>
+<td>$5–10</td>
+<td>Extensión de fábrica a 10 años</td>
+</tr>
+</tbody></table>
+<hr>
+<p><em>Fuentes: NFPA 70 (NEC) 2023 Artículos 690/705; ASEP NTC-2024; Normas de seguridad en construcción OSHA; IEC 62305 Protección contra Rayos; Manual de instalación Huawei SUN2000; Guía de instalación LONGi; Mejores prácticas de la industria de la construcción en Panamá.</em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

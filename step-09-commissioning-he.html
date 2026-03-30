@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>step 09 commissioning — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#00BCD422;color:#00BCD4;border:1px solid #00BCD444;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">מדריך CRM</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>step 09 commissioning</h1>
+<p class="subtitle">סולאריס פנמה — מדריך CRM</p>
+</div></div>
+<div class="content"><h1>שלב 09 — הפעלה</h1>
+<blockquote>
+<p><strong>מדריך Solaris CRM</strong> | שוק פנמה | שלב 9 מתוך 10</p>
+</blockquote>
+<hr>
+<h2>סקירה כללית</h2>
+<p>הפעלה היא תהליך ההפעלה, הבדיקה ומסירת המערכת הסולארית המוגמרת ללקוח. היא כוללת את ההפעלה הטכנית של הממיר ומערכת המעקב, בדיקת ASEP הרשמית, תיאום עם ENSA או Naturgy לשינוי מונה מדידה נטו, ומפגש הדרכת לקוח מלא.</p>
+<p>ההפעלה אינה שלמה עד שהמערכת פועלת, מייצרת חשמל, מופיעה בלוח מחוונים המעקב, והלקוח הוכשר לקרוא את נתוני הייצור שלו.</p>
+<p><strong>שלב זה מפעיל את התשלום הסופי (תשלום 3 — 20%).</strong></p>
+<hr>
+<h2>רשימת בדיקה טרום-הפעלה</h2>
+<p>לפני הפעלת המערכת:</p>
+<ul>
+<li><input disabled="" type="checkbox"> אישור ASEP קיים (מועלה ל-CRM)</li>
+<li><input disabled="" type="checkbox"> כל בדיקות איכות ההתקנה עברו (ראו שלב 08)</li>
+<li><input disabled="" type="checkbox"> כל חיבורי החשמל אומתו כנכונים ומהודקים</li>
+<li><input disabled="" type="checkbox"> מתחי מחרוזת DC נמדדו ובטווח הצפוי</li>
+<li><input disabled="" type="checkbox"> חיבורי צד AC שלמים ומפסק במצב כבוי</li>
+<li><input disabled="" type="checkbox"> שער מעקב או מכשיר מותקן ומחובר ל-WiFi</li>
+<li><input disabled="" type="checkbox"> גרסת קושחת ממיר צוינה (עדכנו אם לא הגרסה האחרונה)</li>
+<li><input disabled="" type="checkbox"> לקוח נוכח או ניתן להגיע אליו טלפונית להפעלה</li>
+</ul>
+<hr>
+<h2>נוהל הפעלת מערכת</h2>
+<h3>שלב 1: צד DC ראשון</h3>
+<ol>
+<li>סגרו מפסק ניתוק DC</li>
+<li>מדדו מתח DC בכניסת ממיר (צריך להתאים לחישוב מתח Voc × מחרוזת)</li>
+<li>אמתו שקוטביות נכונה (חיובי לחיובי, שלילי לשלילי)</li>
+<li>אם המתח בלתי צפוי, עצרו ואבחנו לפני המשך</li>
+</ol>
+<h3>שלב 2: הפעלת ממיר</h3>
+<ol>
+<li>הפעילו את המפסק AC הראשי של מעגל הממיר</li>
+<li>סגרו מפסק ניתוק AC</li>
+<li>הפעילו את הממיר לפי נוהל ההפעלה שלו (ראו מדריך יצרן)</li>
+<li>הממיר יכנס למצב &quot;מאתחל&quot; — המתינו 1–5 דקות</li>
+<li>הממיר צריך להציג סטטוס &quot;רגיל&quot; או &quot;מזין&quot;</li>
+<li>אמתו ייצור כוח פעיל על תצוגת ממיר (קריאת kW)</li>
+</ol>
+<h3>שלב 3: הגדרת מעקב</h3>
+<ol>
+<li>חברו ממיר או שער מעקב לרשת WiFi</li>
+<li>רשמו את המערכת בפלטפורמת המעקב (SolarEdge, Sungrow iSolarCloud, Fronius Solar.web, וכד&#39;)</li>
+<li>הקצו את המערכת לחשבון הלקוח (או צרו אחד)</li>
+<li>אמתו שנתונים מופיעים חי: כוח (kW), אנרגיה היום (kWh), סטטוס מערכת</li>
+<li>הגדירו גישת אפליקציה ממוקדת-לקוח</li>
+<li>הגדירו התראות ייצור (דוא&quot;ל/SMS אם הייצור יורד &gt;20%)</li>
+</ol>
+<h3>שלב 4: אימות ייצור</h3>
+<ol>
+<li>ציינו את קריאת הייצור הראשונית (מד kWh מוגדר ל-0 בהפעלה)</li>
+<li>אשרו שהייצור תואם ביצועים צפויים בתוך ±10% לתנאים נוכחיים</li>
+<li>אם הייצור נמוך משמעותית, בדקו: הצללה, כשל מחרוזת חלקי, הגדרות ממיר</li>
+<li>תעדו ייצור השעה הראשונה בדוח הפעלה CRM</li>
+</ol>
+<hr>
+<h2>בדיקת ASEP</h2>
+<p>למערכות הדורשות בדיקת ASEP באתר (משתנה לפי גודל מערכת ומיקום):</p>
+<ul>
+<li>צרו קשר עם מפקח ASEP שהוקצה למספר התיק לתזמון הבדיקה</li>
+<li>דרישות בדיקה: המערכת חייבת להיות מותקנת ופועלת בעת הבדיקה</li>
+<li>החזיקו בהישג יד: החלטת הרשאת ASEP, SLD, גיליוני נתונים פאנל/ממיר, תמונות התקנה</li>
+<li>מפקח ASEP יאמת: המערכת תואמת לתכנון המאושר, פונקציית אנטי-איסלאנדינג עובדת, הארקה נכונה, מפסקי ניתוק נגישים ומתויגים</li>
+<li>אם הבדיקה עוברת: ASEP מוציאה &quot;Certificado de Operación&quot; (תעודת תפעול)</li>
+<li>אם נמצאו בעיות: ASEP מוציאה הודעת תיקון — טפלו בתוך 10 ימי עסקים ובקשו בדיקה מחדש</li>
+</ul>
+<hr>
+<h2>שינוי מונה ENSA / Naturgy</h2>
+<p>מדידה נטו דורשת מחברת החשמל להחליף את המונה הסטנדרטי במונה דו-כיווני:</p>
+<h3>תהליך</h3>
+<ol>
+<li>הגישו &quot;Solicitud de Medición Neta&quot; (בקשת מדידה נטו) ל-ENSA או Naturgy</li>
+<li>מסמכים נדרשים: עותק הרשאת ASEP, עותק תעודת תפעול ASEP, מספר חשבון לקוח, תוכנית אתר</li>
+<li>ENSA/Naturgy מתזמנות שינוי מונה — בדרך כלל 15–30 ימי עסקים</li>
+<li>טכנאי חברת חשמל מבקר להתקנת מונה דו-כיווני</li>
+<li>מתאריך זה, הלקוח מתחיל לצבור זיכויי מדידה נטו</li>
+</ol>
+<h3>מעקב</h3>
+<ul>
+<li>תעדו תאריך הגשת בקשת מדידה נטו ב-CRM</li>
+<li>הגדירו משימת מעקב ל-20 ימי עסקים לבדיקת סטטוס</li>
+<li>תעדו את מספר המונה הדו-כיווני החדש ב-CRM כשמותקן</li>
+<li>אשרו עם הלקוח שהחשבון הבא שלהם מציג מדידה נכונה</li>
+</ul>
+<hr>
+<h2>הדרכת לקוח</h2>
+<p>לפני עזיבת האתר ביום ההפעלה, הדריכו את הלקוח על:</p>
+<h3>מה להציג</h3>
+<ol>
+<li><strong>אפליקציית/לוח מחוונים מעקב</strong> — כיצד לצפות בייצור היום, אנרגיה כוללת וסטטוס מערכת</li>
+<li><strong>תצוגת ממיר</strong> — מה אומרות נוריות הסטטוס (רגיל = ירוק; תקלה = אדום)</li>
+<li><strong>מפסקי ניתוק</strong> — מיקום DC ו-AC; מתי ולמה הם עשויים להשתמש בהם (כיבוי חירום)</li>
+<li><strong>מפסק לוח ראשי</strong> — איזה מפסק מיועד למערכת הסולארית</li>
+<li><strong>קריאת חשבון ENSA/Naturgy</strong> — כיצד החשבון שלהם ישתנה לאחר הפעלת מדידה נטו</li>
+</ol>
+<h3>מה להסביר</h3>
+<ul>
+<li>&quot;המערכת שלכם תייצר יותר בקיץ (עונת יבש) ומעט פחות בעת כיסוי עננים כבד בעונת גשמים — זה נורמלי.&quot;</li>
+<li>&quot;אם תראו שהממיר מציג תקלה ליותר מ-24 שעות, התקשרו אלינו — השיחה הראשונה תמיד חינם.&quot;</li>
+<li>&quot;אפליקציית המעקב שלכם תציג ייצור יומי, חודשי ולכל החיים. תוכלו לבדוק בכל עת.&quot;</li>
+<li>&quot;החשבון הראשון לאחר ההפעלה עלול עדיין לא להציג זיכויי מדידה נטו — זה לוקח מחזור חיוב אחד לאחר החלפת המונה.&quot;</li>
+</ul>
+<h3>רשימת בדיקת הדרכה</h3>
+<ul>
+<li><input disabled="" type="checkbox"> אפליקציית מעקב מותקנת על טלפון הלקוח</li>
+<li><input disabled="" type="checkbox"> לקוח מחובר לחשבון המעקב שלו</li>
+<li><input disabled="" type="checkbox"> לקוח רואה נתוני ייצור חי</li>
+<li><input disabled="" type="checkbox"> לקוח מבין מיקומי מפסק הניתוק</li>
+<li><input disabled="" type="checkbox"> לקוח קיבל מספר קשר חירום (תמיכת Solaris)</li>
+<li><input disabled="" type="checkbox"> מדרכת הדרכת לקוח מתועדת (ציינו שאלות שנשאלו)</li>
+</ul>
+<hr>
+<h2>תיעוד מסירה</h2>
+<p>ספקו ללקוח חבילת מסירת הפעלה פיזית או דיגיטלית:</p>
+<ol>
+<li><strong>גיליון סיכום מערכת</strong> — גודל, ציוד, אומדן ייצור, סיכום אחריות</li>
+<li><strong>החלטת הרשאת ASEP</strong> (עותק)</li>
+<li><strong>גיליוני נתונים פאנל וממיר</strong> עם מידע על כרטיס האחריות</li>
+<li><strong>אישורי כניסה לאפליקציית מעקב</strong></li>
+<li><strong>כרטיס קשר חירום Solaris</strong></li>
+<li><strong>תזכורת לוח O&amp;M</strong> — ניקוי ראשון מומלץ ב-6 חודשים</li>
+</ol>
+<hr>
+<h2>שדות CRM למילוי</h2>
+<table>
+<thead>
+<tr>
+<th>שדה</th>
+<th>נדרש</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>commissioning_status</code></td>
+<td>כן</td>
+<td>בהמתנה / בתהליך / הושלם</td>
+</tr>
+<tr>
+<td><code>commissioning_date</code></td>
+<td>כן</td>
+<td>תאריך הפעלת המערכת</td>
+</tr>
+<tr>
+<td><code>initial_production_kwh</code></td>
+<td>כן</td>
+<td>קריאת kWh בהפעלה</td>
+</tr>
+<tr>
+<td><code>monitoring_platform</code></td>
+<td>כן</td>
+<td>שם מערכת המעקב</td>
+</tr>
+<tr>
+<td><code>customer_app_setup</code></td>
+<td>כן</td>
+<td>כן / לא</td>
+</tr>
+<tr>
+<td><code>asep_inspection_date</code></td>
+<td>אם נדרש</td>
+<td>תאריך בדיקת ASEP</td>
+</tr>
+<tr>
+<td><code>asep_operation_cert_number</code></td>
+<td>אם הוצאה</td>
+<td>מספר תעודה</td>
+</tr>
+<tr>
+<td><code>net_metering_applied_date</code></td>
+<td>כן</td>
+<td>תאריך הגשת בקשת NM</td>
+</tr>
+<tr>
+<td><code>bidirectional_meter_installed</code></td>
+<td>כן</td>
+<td>כן / לא + תאריך כשכן</td>
+</tr>
+<tr>
+<td><code>payment_3_invoiced_date</code></td>
+<td>כן</td>
+<td>תאריך שליחת חשבונית תשלום סופי</td>
+</tr>
+<tr>
+<td><code>payment_3_received_date</code></td>
+<td>כן</td>
+<td>תאריך קבלת תשלום סופי</td>
+</tr>
+<tr>
+<td><code>commissioning_report_url</code></td>
+<td>כן</td>
+<td>קישור לדוח הפעלה מלא ב-CRM</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>טעויות נפוצות</h2>
+<ol>
+<li><p><strong>הפעלה לפני בדיקת ASEP.</strong> למערכות הדורשות בדיקת ASEP באתר, הפעלת המערכת לפני שהמפקח חותם עלולה לגרום לכישלון הבדיקה. אשרו האם דרושה בדיקה לפני ההפעלה.</p>
+</li>
+<li><p><strong>אי-הגדרת מעקב בהפעלה.</strong> הגדרת מעקב צריכה לקרות באותו יום שהמערכת מופעלת. לקוחות שלא רואים את האפליקציה שלהם עובדת ביום 1 מתקשרים לתמיכה שוב ושוב. הגדירו לפני שאתם עוזבים.</p>
+</li>
+<li><p><strong>שכחת בקשת מדידה נטו.</strong> בקשת מדידה נטו ל-ENSA/Naturgy נשכחת לעיתים קרובות בהתרגשות יום ההפעלה. הגישו אותה באותו יום או למחרת בבוקר. כל יום עיכוב הוא יום שהלקוח לא צובר זיכויים.</p>
+</li>
+<li><p><strong>אי-גביית תשלום 3.</strong> הפעלה היא הגורם המפעיל לתשלום הסופי של 20%. הוציאו את החשבונית מיד עם הפעלת המערכת. אל תתנו לפרויקט להיסגר ללא גביית כל ההכנסות.</p>
+</li>
+<li><p><strong>דילוג על הדרכת לקוח.</strong> לקוח שלא יודע להשתמש באפליקציית המעקב יולד שיחות תמיכה למשך חודשים. 30 דקות של הדרכה בהפעלה חוסכות שעות של זמן תמיכה מאוחר יותר.</p>
+</li>
+</ol>
+<hr>
+<h2>טיפים</h2>
+<ul>
+<li><strong>הפעילו ביום שמשי.</strong> אם יש ענן כבד, הייצור יהיה נמוך והלקוח לא יתרשם. אם תחזית מזג האוויר מציגה עננים, קבעו מחדש 1–2 ימים לבוקר בהיר. הרושם הראשון של המערכת חשוב.</li>
+<li><strong>צלמו תמונת הפעלה עם הלקוח.</strong> לקוח מחייך לפני המערכת הסולארית החדשה שלו הוא נכס השיווק הטוב ביותר שלכם. בקשו אישור ופרסמו ברשתות החברתיות של Solaris (עם אישורם).</li>
+<li><strong>התחילו את שיחת O&amp;M בהפעלה.</strong> &quot;עכשיו שהמערכת שלכם פועלת, אנחנו מציעים תוכנית תחזוקה לשמור עליה בביצועים שיא. אשלח לכם את הפרטים.&quot; המרת לקוחות הפעלה לחוזי O&amp;M קלה הרבה יותר מפנייה קרה.</li>
+<li><strong>שלחו הודעת WhatsApp המסכמת את המסירה.</strong> &quot;המערכת הסולארית שלכם פועלת! כבר חסכתם [X kWh] היום. בקשת שינוי המונה ל-ENSA/Naturgy הוגשה. אם יש לכם שאלות, אני כאן. ברוכים הבאים למשפחת Solaris!&quot;</li>
+</ul>
+<hr>
+<h2>הצעד הבא</h2>
+<p>המערכת פועלת. התחילו שירות מתמשך:</p>
+<p><strong><a href="./step-10-operations-maintenance.md">שלב 10 — תפעול ותחזוקה ←</a></strong></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

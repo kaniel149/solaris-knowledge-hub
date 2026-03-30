@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>step 04 proposal — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#00BCD422;color:#00BCD4;border:1px solid #00BCD444;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">מדריך CRM</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>step 04 proposal</h1>
+<p class="subtitle">סולאריס פנמה — מדריך CRM</p>
+</div></div>
+<div class="content"><h1>שלב 04 — הצעת מחיר</h1>
+<blockquote>
+<p><strong>מדריך Solaris CRM</strong> | שוק פנמה | שלב 4 מתוך 10</p>
+</blockquote>
+<hr>
+<h2>סקירה כללית</h2>
+<p>הצעת המחיר היא הרגע שבו נתונים טכניים מסיור האתר הופכים להחלטה פיננסית עבור הלקוח. הצעת מחיר מצוינת מציגה בבירור: איזו מערכת מותקנת, כמה היא תייצר, כמה כסף היא תחסוך, כמה זמן ייקח ההחזר, ומה הלקוח מקבל תמורת השקעתו.</p>
+<p>בפנמה, לקוחות הופכים לבקיאים יותר ויותר בכלכלת הסולארי. הצעת מחיר רשלנית עם מספרים מעוגלים או אחריות מעורפלת תפסיד לעומת מתחרה. דיוק ומקצועיות סוגרים עסקאות.</p>
+<p><strong>יעד:</strong> הצעת מחיר תועבר תוך 48 שעות מסיום סיור האתר.</p>
+<hr>
+<h2>תהליך קביעת גודל המערכת</h2>
+<h3>שלב 1: חשבו גודל מערכת יעד</h3>
+<ol>
+<li>קבלו צריכה שנתית כוללת ב-kWh מחשבון החשמל (מועדף 12 חודשים אחרונים, או 3 חודשים × 4)</li>
+<li>חלקו בשעות השמש השיאיות הממוצעות של פנמה (4.5–5.0 שעות שמש שיאיות/יום, לפי מיקום)</li>
+<li>החילו גורם הפסדי מערכת (~0.80 למערכת מתוכננת היטב)</li>
+<li><strong>נוסחה:</strong> <code>גודל מערכת kWp = צריכה שנתית kWh / (PSH × 365 × 0.80)</code></li>
+</ol>
+<p><strong>דוגמה:</strong> 24,000 kWh/שנה ÷ (4.8 × 365 × 0.80) = <strong>מערכת 17.1 kWp</strong></p>
+<h3>שלב 2: בדקו התאמה לגג</h3>
+<ul>
+<li>אמתו שה-kWp המחושב מתאים לשטח הגג השמיש הנטו מסיור האתר</li>
+<li>פאנל 400W סטנדרטי: ~2.0m² לפאנל</li>
+<li>17.1 kWp ÷ 0.4 kW = 43 פאנלים × 2.0m² = <strong>נדרשים 86m²</strong></li>
+<li>אם הגג קטן מדי, הוציאו גודל קטן יותר והסבירו ללקוח את אחוז הפיצוי המצומצם</li>
+</ul>
+<h3>שלב 3: בחירת ציוד</h3>
+<ul>
+<li>בחרו מותג וסוג ממיר (מועדפי Solaris: SolarEdge, Fronius, Sungrow)</li>
+<li>בחרו מותג וסוג פאנל (רק Tier 1: JinkoSolar, Canadian Solar, LONGi)</li>
+<li>קבעו מערכת מסגרת (גג שטוח: מסגרות הטיה משתקלות; משופע: מסגרות רכובות על גג)</li>
+<li>אחסון סוללות: כללו אם הלקוח חושש מגנרטור או רוצה גיבוי (תוספת)</li>
+</ul>
+<hr>
+<h2>אמות מידה תמחור פנמה (2026)</h2>
+<table>
+<thead>
+<tr>
+<th>גודל מערכת</th>
+<th>טווח מחיר טיפוסי</th>
+<th>מחיר לוואט</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3–5 kWp (מגורים קטן)</td>
+<td>$4,500 – $7,500</td>
+<td>$1.40 – $1.60/W</td>
+</tr>
+<tr>
+<td>6–10 kWp (מגורים בינוני)</td>
+<td>$8,000 – $14,000</td>
+<td>$1.30 – $1.50/W</td>
+</tr>
+<tr>
+<td>11–20 kWp (מגורים גדול)</td>
+<td>$14,000 – $26,000</td>
+<td>$1.25 – $1.45/W</td>
+</tr>
+<tr>
+<td>21–50 kWp (מסחרי קטן)</td>
+<td>$25,000 – $60,000</td>
+<td>$1.10 – $1.30/W</td>
+</tr>
+<tr>
+<td>51–100 kWp (מסחרי)</td>
+<td>$55,000 – $100,000</td>
+<td>$1.00 – $1.20/W</td>
+</tr>
+<tr>
+<td>100+ kWp (תעשייתי)</td>
+<td>במשא ומתן</td>
+<td>$0.90 – $1.10/W</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>הערה: מחירים כוללים ציוד, התקנה, היתרים ומעקב בסיסי. אחסון סוללות מצוטט בנפרד.</p>
+</blockquote>
+<hr>
+<h2>הקרנות פיננסיות לכלול</h2>
+<h3>חישובים נדרשים</h3>
+<ol>
+<li><strong>עלות חשמל שנתית נוכחית</strong> (מחשבון × 12)</li>
+<li><strong>ייצור סולארי שנתי משוער</strong> (kWp × PSH × 365 × 0.80)</li>
+<li><strong>חיסכון שנתי</strong> (kWh שיוצר × תעריף נוכחי)</li>
+<li><strong>תקופת החזר פשוטה</strong> (עלות מערכת ÷ חיסכון שנתי)</li>
+<li><strong>חיסכון כולל לאורך 25 שנים</strong> (תוך התחשבות ב-3% עליית מחיר חשמל שנתית)</li>
+<li><strong>ערך נוכחי נקי (NPV)</strong> בשיעור היוון של 8%</li>
+<li><strong>שיעור תשואה פנימי (IRR)</strong></li>
+</ol>
+<h3>תעריפי חשמל בפנמה (עזר 2026)</h3>
+<ul>
+<li>ENSA מגורים: ~$0.14–0.18/kWh (תעריף Baja Tensión)</li>
+<li>Naturgy מגורים: ~$0.15–0.19/kWh</li>
+<li>ENSA מסחרי: ~$0.12–0.16/kWh (תעריף MT)</li>
+<li>שיעור זיכוי מדידה נטו: בדרך כלל ~$0.07–0.10/kWh (בדקו החלטת ASEP הנוכחית)</li>
+</ul>
+<blockquote>
+<p>אמתו תמיד את התעריפים הנוכחיים — הם משתנים. השתמשו בחשבון האחרון של הלקוח.</p>
+</blockquote>
+<hr>
+<h2>רשימת משימות</h2>
+<ul>
+<li><input disabled="" type="checkbox"> צריכת kWh שנתית חושבה מחשבון/ות</li>
+<li><input disabled="" type="checkbox"> גודל מערכת (kWp) חושב באמצעות PSH ספציפי לאתר</li>
+<li><input disabled="" type="checkbox"> מספר פאנלים והתאמת גג אומתו</li>
+<li><input disabled="" type="checkbox"> ציוד נבחר: פאנלים, ממיר, מסגרת, מעקב</li>
+<li><input disabled="" type="checkbox"> מחיר מערכת חושב (USD, כולל כל העלויות)</li>
+<li><input disabled="" type="checkbox"> הקרנות פיננסיות הושלמו: החזר, חיסכון, NPV, IRR</li>
+<li><input disabled="" type="checkbox"> זכאות למדידה נטו אושרה (קיבולת ≤ מגבלת ASEP למדידה נטו)</li>
+<li><input disabled="" type="checkbox"> לוח תשלומים כלול: אבני דרך 40% / 40% / 20%</li>
+<li><input disabled="" type="checkbox"> גיליון מפרטי ציוד מצורף (גיליונות נתונים לפאנלים + ממיר)</li>
+<li><input disabled="" type="checkbox"> סיכום אחריות כלול: פאנלים / ממיר / עבודה / ביצועים</li>
+<li><input disabled="" type="checkbox"> לוח זמנים פרויקט כלול (שבועות מחתימת חוזה ועד הפעלה)</li>
+<li><input disabled="" type="checkbox"> PDF הצעת מחיר נוצר ב-CRM</li>
+<li><input disabled="" type="checkbox"> הצעת מחיר נבדקה על ידי מהנדס בכיר או מנהל מכירות</li>
+<li><input disabled="" type="checkbox"> הצעת מחיר נשלחה ב-WhatsApp בתוך 48 שעות מסיור האתר</li>
+<li><input disabled="" type="checkbox"> משימת מעקב נוצרה (בדיקה ביום 3)</li>
+</ul>
+<hr>
+<h2>שדות CRM למילוי</h2>
+<table>
+<thead>
+<tr>
+<th>שדה</th>
+<th>נדרש</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>system_size_kwp</code></td>
+<td>כן</td>
+<td>מערכת בגודל סופי</td>
+</tr>
+<tr>
+<td><code>panel_count</code></td>
+<td>כן</td>
+<td>מספר פאנלים</td>
+</tr>
+<tr>
+<td><code>panel_model</code></td>
+<td>כן</td>
+<td>מותג + סוג + וואטאז&#39;</td>
+</tr>
+<tr>
+<td><code>inverter_model</code></td>
+<td>כן</td>
+<td>מותג + סוג + kW</td>
+</tr>
+<tr>
+<td><code>system_price_usd</code></td>
+<td>כן</td>
+<td>מחיר כולל כולל מס</td>
+</tr>
+<tr>
+<td><code>annual_production_kwh</code></td>
+<td>כן</td>
+<td>ייצור שנה ראשונה משוער</td>
+</tr>
+<tr>
+<td><code>annual_savings_usd</code></td>
+<td>כן</td>
+<td>חיסכון שנה ראשונה משוער</td>
+</tr>
+<tr>
+<td><code>payback_years</code></td>
+<td>כן</td>
+<td>החזר פשוט</td>
+</tr>
+<tr>
+<td><code>irr_pct</code></td>
+<td>כן</td>
+<td>IRR ל-25 שנה</td>
+</tr>
+<tr>
+<td><code>proposal_sent_date</code></td>
+<td>כן</td>
+<td>תאריך מסירת הצעת מחיר</td>
+</tr>
+<tr>
+<td><code>proposal_version</code></td>
+<td>כן</td>
+<td>v1, v2, v3 (לגרסאות)</td>
+</tr>
+<tr>
+<td><code>proposal_status</code></td>
+<td>כן</td>
+<td>נשלחה / נצפתה / התקבלה / נדחתה / עודכנה</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>מבנה הצעת מחיר (חלקי PDF)</h2>
+<ol>
+<li><strong>עמוד שער</strong> — שם לקוח, כתובת נכס, לוגו Solaris, תאריך</li>
+<li><strong>תקציר מנהלים</strong> — גודל מערכת, מחיר כולל, תקופת החזר (עמוד אחד)</li>
+<li><strong>המערכת הסולארית שלכם</strong> — רשימת ציוד עם תמונות, אומדן ייצור, תמונת פריסת גג</li>
+<li><strong>ניתוח פיננסי</strong> — טבלת חיסכון (שנה 1–25), תרשים החזר, NPV/IRR</li>
+<li><strong>יתרונות מדידה נטו</strong> — כיצד עובדת מדידה נטו בפנמה, הסבר זיכוי</li>
+<li><strong>התהליך שלנו</strong> — לוח זמנים מחוזה ועד הפעלה (גרפיקה)</li>
+<li><strong>למה Solaris</strong> — תנאי אחריות, הסמכות, צוות מקומי, מקרי בוחן</li>
+<li><strong>צעדים הבאים</strong> — לוח תשלומים, תהליך חוזה, פרטי קשר</li>
+</ol>
+<hr>
+<h2>טעויות נפוצות</h2>
+<ol>
+<li><p><strong>שימוש ב-PSH גנרי במקום ספציפי למיקום.</strong> PSH עיר פנמה שונה מ-PSH צ&#39;יריקי (גבוה יותר) ובוקאס דל טורו (נמוך יותר בשל כיסוי עננים). השתמשו ב-PVGIS או PVWatts עם הקואורדינטות המדויקות מסיור האתר.</p>
+</li>
+<li><p><strong>אי-כלול מדידת נטו בניתוח הפיננסי.</strong> מדיניות מדידת הנטו של פנמה (Ley 37 de 2013) מאפשרת זיכויי ייצוא. הצעות מחיר שמתעלמות ממדידת נטו מצטיירות חיסכון נמוך מהמציאות ומציגות תקופות החזר ארוכות יותר.</p>
+</li>
+<li><p><strong>עיגול המחיר.</strong> לקוחות מבחינים אם הצעת $14,000 שלכם ללא פירוט. הציגו פאנלים, ממיר, מסגרת, עבודת התקנה והיתרים כפריטים נפרדים. שקיפות בונה אמון.</p>
+</li>
+<li><p><strong>הבטחת ציוד שאולי אין במלאי.</strong> אמתו תמיד מלאי נוכחי או זמני אספקה מאושרים לפני ציון מודל פאנל/ממיר בהצעת מחיר.</p>
+</li>
+<li><p><strong>שליחת הצעות מחיר כקובץ PDF מצורף.</strong> קבצי PDF נקברים. שלחו קישור ניתן למעקב ב-WhatsApp. דעו מתי הלקוח פתח אותו ועשו מעקב חכם.</p>
+</li>
+</ol>
+<hr>
+<h2>טיפים</h2>
+<ul>
+<li><strong>צרו שתי אפשרויות כשאפשר.</strong> הציעו אפשרות &quot;סטנדרט&quot; ו&quot;פרמיום&quot; (מותגי ממיר שונים, עם/בלי סוללה). מתן בחירות מגביר ערך נתפס ולעיתים קרובות מוביל למכירה גבוהה יותר.</li>
+<li><strong>התקשרו לפני שליחת הצעת המחיר.</strong> &quot;אני עומד לשלוח את הצעת המחיר — האם עכשיו זמן טוב לעבור עליה יחד?&quot; סקירה משותפת מכפילה את שיעור הסגירה לעומת שליחה קרה.</li>
+<li><strong>הדגישו את החיסכון בחשבון החשמל בשנה הראשונה בבולטות.</strong> המספר הזה — &quot;תחסכו בערך $X ב-12 החודשים הראשונים&quot; — הוא מה שלקוחות זוכרים ומשתפים עם בן/בת זוגם או שותף עסקי.</li>
+<li><strong>הציגו השוואה למתחרים רק אם נשאלתם.</strong> אל תעלו מתחרים בצורה יזומה. אם נשאלתם, הדגישו יתרונות Solaris (צוות מקומי, אחריות, מעקב) מבלי לגנות אחרים.</li>
+</ul>
+<hr>
+<h2>הצעד הבא</h2>
+<p>ברגע שהלקוח מקבל את הצעת המחיר בעל פה או בכתב:</p>
+<p><strong><a href="./step-05-contract.md">שלב 05 — חוזה ←</a></strong></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

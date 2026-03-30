@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Módulo 3.2 — Diseño del Sistema — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academia</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Módulo 3.2 — Diseño del Sistema</h1>
+<p class="subtitle">Solaris Panamá — Academia</p>
+</div>
+</div>
+<div class="content">
+<h1>Módulo 3.2 — Diseño del Sistema</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Módulo 3: Operaciones Técnicas</p>
+</blockquote>
+<hr>
+<h2>Descripción General</h2>
+<p>El diseño del sistema traduce la evaluación del sitio en un sistema solar construible, conforme y optimizado. Un sistema bien diseñado maximiza la producción, supera la inspección de ASEP y evita problemas en campo durante la instalación.</p>
+<hr>
+<h2>Datos de Entrada para el Diseño</h2>
+<p>Antes de diseñar, necesitas:</p>
+<table>
+<thead>
+<tr>
+<th>Dato de Entrada</th>
+<th>Fuente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Consumo mensual de energía (kWh)</td>
+<td>Factura del cliente</td>
+</tr>
+<tr>
+<td>Tamaño objetivo del sistema (kWp)</td>
+<td>Del cálculo de dimensionamiento (Módulo 1.2)</td>
+</tr>
+<tr>
+<td>Área del techo, orientación, inclinación</td>
+<td>Evaluación del sitio</td>
+</tr>
+<tr>
+<td>Resultados del análisis de sombras</td>
+<td>Evaluación del sitio</td>
+</tr>
+<tr>
+<td>Especificaciones del tablero principal (fase, amperaje)</td>
+<td>Evaluación del sitio</td>
+</tr>
+<tr>
+<td>Selección del inversor</td>
+<td>Catálogo de equipos</td>
+</tr>
+<tr>
+<td>Selección de paneles</td>
+<td>Catálogo de equipos</td>
+</tr>
+<tr>
+<td>PSH local y datos climáticos</td>
+<td>Datos de PVGIS o ETESA</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Paso 1: Distribución de Paneles</h2>
+<h3>Reglas de Diseño</h3>
+<ol>
+<li><strong>Orientar paneles hacia el sur</strong> siempre que sea posible (óptimo para la latitud de Panamá ~8°N)</li>
+<li><strong>Evitar sombras de fila a fila</strong> — calcular el espaciado mínimo entre filas:</li>
+</ol>
+<pre><code>Espaciado entre filas (m) = Alto del panel × cos(inclinación) + Alto del panel × sin(inclinación) / tan(elevación_solar)
+</code></pre>
+<p>Para Panamá (latitud 8°N), el ángulo mínimo de elevación solar en el solsticio de invierno ≈ 58° (casi ecuatorial).
+Espaciado típico entre filas para inclinación de 10°: 1.0–1.2× el alto del panel es suficiente (el alto ángulo solar de Panamá es una ventaja).</p>
+<ol start="3">
+<li><strong>Agrupación en strings:</strong> los paneles en el mismo string deben tener orientación idéntica; no mezclar paneles sombreados y sin sombra</li>
+<li><strong>Distancias mínimas de seguridad:</strong><ul>
+<li>Borde del techo: mínimo 50 cm</li>
+<li>Caballete: mínimo 20 cm</li>
+<li>Perímetro alrededor de ventilaciones, tragaluces: 30 cm</li>
+</ul>
+</li>
+</ol>
+<h3>Herramientas de Diseño</h3>
+<table>
+<thead>
+<tr>
+<th>Herramienta</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aurora Solar</td>
+<td>Diseño profesional, simulación de irradiancia</td>
+</tr>
+<tr>
+<td>PVsyst</td>
+<td>Modelado detallado de producción, estándar para comercial</td>
+</tr>
+<tr>
+<td>Helioscope</td>
+<td>Diseño rápido de strings, análisis de sombras</td>
+</tr>
+<tr>
+<td>SketchUp + Plugin</td>
+<td>Modelado 3D manual</td>
+</tr>
+<tr>
+<td>Solaris CRM (integrado)</td>
+<td>Diseño de propuesta simplificado</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Paso 2: Configuración de Strings</h2>
+<h3>Dimensionamiento de Strings para Inversores de String</h3>
+<p><strong>Paso A: Máximo de paneles por string (verificación de voltaje)</strong></p>
+<pre><code>Máx. paneles en string = Voltaje máx. DC del inversor ÷ (Voc del panel × corrección de temperatura)
+</code></pre>
+<p>Corrección de temperatura en Panamá a temperatura mínima (~18°C):</p>
+<pre><code>Corrección de temp. = 1 + |coeficiente de temp.| × (18°C – 25°C)
+</code></pre>
+<p>Ejemplo: Voc del panel = 41.5V, coeficiente de temperatura = -0.28%/°C</p>
+<pre><code>Corrección = 1 + 0.0028 × (18 – 25) = 1 + 0.0028 × (-7) = 0.980
+Voc corregido = 41.5 × 0.980 = 40.7V
+</code></pre>
+<p>Si el voltaje máx. DC del inversor = 1,000V:</p>
+<pre><code>Máx. paneles = 1,000 ÷ 40.7 = 24.6 → máx. 24 paneles por string
+</code></pre>
+<p><strong>Paso B: Mínimo de paneles por string (verificación de voltaje)</strong></p>
+<pre><code>Mín. paneles en string = Voltaje de arranque MPPT del inversor ÷ (Vmp del panel × corrección de temp. a temp. máxima)
+</code></pre>
+<p>Temperatura máxima en Panamá: ~38°C</p>
+<pre><code>Corrección = 1 + 0.0028 × (38 – 25) = 1 + 0.0028 × 13 = 1.036
+</code></pre>
+<p>Si el arranque MPPT = 200V, Vmp del panel = 34.0V:</p>
+<pre><code>Mín. paneles = 200 ÷ (34.0 × 1.036) = 200 ÷ 35.2 = 5.7 → mín. 6 paneles
+</code></pre>
+<p><strong>Tamaños de string típicos para residencial en Panamá:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Tamaño del Inversor</th>
+<th>Tamaño Típico de String</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3–5 kW monofásico</td>
+<td>6–12 paneles</td>
+</tr>
+<tr>
+<td>6–10 kW monofásico</td>
+<td>10–18 paneles</td>
+</tr>
+<tr>
+<td>15–30 kW trifásico</td>
+<td>16–24 paneles por string</td>
+</tr>
+</tbody></table>
+<h3>Strings Múltiples y Canales MPPT</h3>
+<p>La mayoría de los inversores de string tienen 1–4 canales MPPT. Cada canal puede manejar 1–2 strings.</p>
+<ul>
+<li>Usar canales MPPT separados para strings con diferentes orientaciones (división este/oeste)</li>
+<li>Los strings en el mismo canal MPPT deben coincidir en longitud y orientación</li>
+<li>Para techos con orientación dividida, considerar un inversor de dos MPPT o inversores separados</li>
+</ul>
+<hr>
+<h2>Paso 3: Selección y Dimensionamiento del Inversor</h2>
+<h3>Relación DC:AC</h3>
+<pre><code>Relación DC:AC = Wp total de paneles ÷ Capacidad AC del inversor (W)
+</code></pre>
+<p>Rango recomendado: <strong>1.0 – 1.25</strong></p>
+<p>Ejemplo: 17 paneles × 450Wp = 7,650 Wp DC</p>
+<ul>
+<li>A relación 1.0: necesita inversor AC de 7.65 kW → usar 8 kW</li>
+<li>A relación 1.15: 7,650 / 1.15 = 6.65 kW → usar inversor de 6 o 7 kW</li>
+</ul>
+<p><strong>En Panamá:</strong> Una relación de 1.1–1.2 es común y aceptable. La alta irradiancia significa que el recorte ocurre raramente; sobredimensionar ligeramente el DC reduce el costo del inversor sacrificando producción mínima.</p>
+<h3>Trifásico vs. Monofásico</h3>
+<table>
+<thead>
+<tr>
+<th>Servicio del Cliente</th>
+<th>Tipo de Inversor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Monofásico 120/240V</td>
+<td>Inversor monofásico</td>
+</tr>
+<tr>
+<td>Trifásico 120/208V</td>
+<td>Inversor trifásico</td>
+</tr>
+<tr>
+<td>Trifásico 240/415V</td>
+<td>Inversor trifásico (verificar rango de voltaje)</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Importante:</strong> Siempre verificar el voltaje del servicio de la distribuidora del cliente antes de ordenar el inversor. Naturgy y ENSA monofásico residencial: 120/240V (fase dividida). Trifásico comercial: confirmar con la distribuidora.</p>
+</blockquote>
+<hr>
+<h2>Paso 4: Dimensionamiento de Cables</h2>
+<h3>Cables DC</h3>
+<pre><code>Corriente del cable DC (A) = Isc (panel) × Número de paneles en paralelo × 1.25 (factor de seguridad)
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Corriente (A)</th>
+<th>Cable Mínimo (mm²)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Hasta 8A</td>
+<td>4 mm²</td>
+</tr>
+<tr>
+<td>8–15A</td>
+<td>6 mm²</td>
+</tr>
+<tr>
+<td>15–25A</td>
+<td>10 mm²</td>
+</tr>
+<tr>
+<td>25–40A</td>
+<td>16 mm²</td>
+</tr>
+</tbody></table>
+<h3>Cables AC</h3>
+<p>Dimensionar el cable AC basado en la corriente nominal de salida del inversor:</p>
+<pre><code>Tamaño del cable AC → seguir el código eléctrico NEC / REP de Panamá
+</code></pre>
+<p>Ejemplo: Inversor de 8 kW, monofásico 240V:</p>
+<ul>
+<li>Corriente AC = 8,000 ÷ 240 = 33.3A</li>
+<li>Cable: 33.3 × 1.25 = 41.7A → usar cobre THWN de 10 mm² (bueno para 45A en conduit)</li>
+</ul>
+<hr>
+<h2>Paso 5: Dispositivos de Protección</h2>
+<h3>Protección Requerida (requisitos de ASEP)</h3>
+<table>
+<thead>
+<tr>
+<th>Dispositivo</th>
+<th>Especificación</th>
+<th>Ubicación</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Fusible DC o MCB por string</td>
+<td>1.25 × Isc por string</td>
+<td>Combinador de strings o inversor</td>
+</tr>
+<tr>
+<td>Desconexión principal DC</td>
+<td>Después del combinador, antes del inversor</td>
+<td>Accesible, con candado</td>
+</tr>
+<tr>
+<td>Interruptor de circuito AC</td>
+<td>1.25 × capacidad AC del inversor</td>
+<td>Caja de desconexión AC</td>
+</tr>
+<tr>
+<td>SPD Tipo II — lado DC</td>
+<td>Por IEC 61643-31</td>
+<td>Lado DC, cerca del inversor</td>
+</tr>
+<tr>
+<td>SPD Tipo II — lado AC</td>
+<td>Por IEC 61643-11</td>
+<td>Tablero AC</td>
+</tr>
+<tr>
+<td>RCD/GFCI 30mA</td>
+<td>Lado AC</td>
+<td>Entre inversor y tablero</td>
+</tr>
+<tr>
+<td>Relé antiislamiento</td>
+<td>Integrado en el inversor</td>
+<td>Requerido para conexión a red</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Paso 6: Diagrama Unifilar (DU)</h2>
+<p>Toda presentación a ASEP requiere un <strong>Diagrama Unifilar</strong> dibujado y firmado por un <strong>Licenciado en Ingeniería Eléctrica</strong> (ingeniero eléctrico con licencia registrado en Panamá).</p>
+<h3>El DU Debe Incluir</h3>
+<ul>
+<li>Arreglo fotovoltaico: cantidad de paneles, Wp por panel, Voc, Isc</li>
+<li>Configuración de strings: paneles en serie × paralelo</li>
+<li>Combinador DC (si se usa): calibres de fusibles</li>
+<li>Inversor: marca, modelo, capacidad en kW, especificaciones de entrada/salida</li>
+<li>Desconexión AC</li>
+<li>Dispositivos de protección: calibres de SPD, calibres de breakers, RCD</li>
+<li>Medidor bidireccional (ENSA/Naturgy)</li>
+<li>Conexión a la red</li>
+<li>Sistema de puesta a tierra: varilla de tierra, conexiones equipotenciales</li>
+</ul>
+<h3>Símbolos a Usar en el DU</h3>
+<p>Usar <strong>símbolos estándar ANSI/IEEE</strong> — estos son los que los inspectores de ASEP esperan:</p>
+<ul>
+<li>Rectángulo = interruptor/desconexión</li>
+<li>Círculo con cruz = medidor</li>
+<li>Zigzag = resistencia/fusible</li>
+<li>Triángulo con círculo = símbolo del inversor</li>
+<li>Rayo = SPD</li>
+</ul>
+<hr>
+<h2>Paso 7: Estimación de Producción</h2>
+<p>Usar PVsyst o PVGIS para modelar la producción anual esperada:</p>
+<p><strong>Datos de entrada:</strong></p>
+<ul>
+<li>Ubicación del sistema (GPS)</li>
+<li>Tamaño del sistema (kWp)</li>
+<li>Inclinación y azimut del panel</li>
+<li>Pérdidas por sombras (del análisis)</li>
+<li>Modelo del panel (para datos de temperatura y degradación)</li>
+</ul>
+<p><strong>Resultados:</strong></p>
+<ul>
+<li>Producción anual (kWh/año)</li>
+<li>Perfil de producción mensual</li>
+<li>Rendimiento del sistema (PR)</li>
+</ul>
+<p><strong>Estimación manual (si no hay software):</strong></p>
+<pre><code>Producción anual (kWh) = kWp × PSH × 365 × PR
+</code></pre>
+<p>Ejemplo: 8 kWp, Ciudad de Panamá (PSH = 5.1), PR = 0.78</p>
+<pre><code>Anual = 8 × 5.1 × 365 × 0.78 = 11,622 kWh/año
+Promedio mensual = 968 kWh/mes
+</code></pre>
+<hr>
+<h2>Lista de Verificación de Revisión del Diseño</h2>
+<ul>
+<li><input disabled="" type="checkbox"> El diseño de paneles muestra la orientación correcta y evita sombras</li>
+<li><input disabled="" type="checkbox"> Espaciado entre filas calculado y verificado</li>
+<li><input disabled="" type="checkbox"> Voc del string a temperatura mínima ≤ voltaje DC máximo del inversor</li>
+<li><input disabled="" type="checkbox"> Vmp del string a temperatura máxima ≥ voltaje de arranque MPPT del inversor</li>
+<li><input disabled="" type="checkbox"> Relación DC:AC entre 1.0 y 1.25</li>
+<li><input disabled="" type="checkbox"> Voltaje del inversor coincide con el servicio del cliente (120/240V o trifásico)</li>
+<li><input disabled="" type="checkbox"> Todos los cables dimensionados según código</li>
+<li><input disabled="" type="checkbox"> Todos los dispositivos de protección especificados</li>
+<li><input disabled="" type="checkbox"> DU redactado y enviado al ingeniero con licencia para firma</li>
+<li><input disabled="" type="checkbox"> Estimación de producción completada con PR conservador</li>
+</ul>
+<hr>
+<h2>Errores Comunes de Diseño</h2>
+<ul>
+<li><strong>No verificar límites de voltaje</strong> — sobretensión desconecta el inversor y puede dañarlo; subtensión impide el arranque MPPT</li>
+<li><strong>Mezclar paneles de diferentes lotes</strong> — diferencias menores de Voc pueden causar pérdidas por desajuste; pedir del mismo lote</li>
+<li><strong>Ignorar el balance trifásico</strong> — para sistemas trifásicos, balancear strings entre fases</li>
+<li><strong>No considerar la caída de voltaje en cables</strong> — tramos largos (&gt;30m) necesitan cable de mayor calibre; &gt;3% de caída es señal de alerta</li>
+<li><strong>DU firmado por ingeniero no registrado</strong> — ASEP rechazará la solicitud; verificar la inscripción del ingeniero en MTPE</li>
+</ul>
+<hr>
+<p><em>Siguiente: <a href="11-installation-process.md">Módulo 3.3 — Proceso de Instalación</a></em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

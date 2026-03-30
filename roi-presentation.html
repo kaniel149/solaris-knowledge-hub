@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>roi presentation — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#E91E6322;color:#E91E63;border:1px solid #E91E6344;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Presentations</span>
+</div>
+<a href="index.html">&larr; Back to Index</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>roi presentation</h1>
+<p class="subtitle">Solaris Panama — Presentations</p>
+</div></div>
+<div class="content"><h1>Presentation Script: ROI &amp; Financial Analysis</h1>
+<blockquote>
+<p><strong>Audience:</strong> Financially-oriented prospects (commercial, residential decision-makers)
+<strong>Duration:</strong> 15–20 minutes
+<strong>Format:</strong> 10 slides
+<strong>Language:</strong> English</p>
+</blockquote>
+<hr>
+<h2>Slide 1 — Cover</h2>
+<p><strong>Visual:</strong> Clean financial chart aesthetic. Green energy meets finance. Solaris logo.</p>
+<p><strong>On Screen:</strong></p>
+<pre><code>THE FINANCIAL CASE FOR SOLAR
+Your Custom ROI Analysis
+
+Prepared for: [Customer Name]
+Property: [Address]
+Proposed System: [X] kWp
+Date: [Date]
+
+Solaris Energy Panama
+</code></pre>
+<p><strong>Speaker Notes:</strong>
+&quot;Thank you for your time today. I&#39;ve prepared a financial analysis specific to your property and your electricity consumption. My goal in this presentation is to show you the real numbers — not optimistic projections, not marketing copy. I want you to see the exact financial case for solar at your location, including payback period, return on investment, and what happens if you wait.&quot;</p>
+<hr>
+<h2>Slide 2 — Your Current Electricity Situation</h2>
+<p><strong>Visual:</strong> Bar chart of last 12 months of electricity bills (from the bills provided or estimated). Annual total prominent.</p>
+<p><strong>On Screen:</strong>
+<strong>Based on Your Electricity Bills:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Your Numbers</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Average monthly bill</td>
+<td>$[X] / month</td>
+</tr>
+<tr>
+<td>Annual electricity spend</td>
+<td>$[X] / year</td>
+</tr>
+<tr>
+<td>Annual consumption</td>
+<td>~[X] kWh / year</td>
+</tr>
+<tr>
+<td>Current utility</td>
+<td>ENSA / Naturgy</td>
+</tr>
+<tr>
+<td>Current tariff rate</td>
+<td>~$[X]/kWh</td>
+</tr>
+<tr>
+<td>5-year cumulative spend (no solar)</td>
+<td>$[X]</td>
+</tr>
+<tr>
+<td>10-year cumulative spend (no solar)</td>
+<td>$[X]</td>
+</tr>
+</tbody></table>
+<p><strong>Speaker Notes:</strong>
+&quot;This is your current situation. You are spending [amount] per year on electricity. Over 5 years — assuming a conservative 5% annual rate increase — that grows to [5-year total]. Over 10 years, it&#39;s [10-year total]. These are dollars going to the utility with zero return to you. Solar converts that ongoing expense into a one-time investment that pays you back for 25 years.&quot;</p>
+<p><strong>Key Talking Points:</strong></p>
+<ul>
+<li>Use actual bill data — precision builds credibility</li>
+<li>Show 3%, 5%, and 8% escalation scenarios</li>
+<li>The 8% escalation scenario is what has actually happened historically in Panama</li>
+</ul>
+<hr>
+<h2>Slide 3 — Proposed Solar System</h2>
+<p><strong>Visual:</strong> System summary card with roof image (if available from site survey). Clean spec sheet layout.</p>
+<p><strong>On Screen:</strong>
+<strong>Your Custom Solar Design:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Spec</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System size</td>
+<td>[X] kWp</td>
+</tr>
+<tr>
+<td>Number of panels</td>
+<td>[X] panels × [X]W</td>
+</tr>
+<tr>
+<td>Inverter</td>
+<td>[Brand + Model]</td>
+</tr>
+<tr>
+<td>Estimated annual production</td>
+<td>[X] kWh</td>
+</tr>
+<tr>
+<td>% of your consumption offset</td>
+<td>[X]%</td>
+</tr>
+<tr>
+<td>Roof area used</td>
+<td>[X] m²</td>
+</tr>
+<tr>
+<td>Net metering: Yes</td>
+<td>Credits earned on export</td>
+</tr>
+</tbody></table>
+<p><strong>Total System Investment:</strong> <strong>$[X,XXX]</strong></p>
+<p><strong>Speaker Notes:</strong>
+&quot;Here&#39;s what we&#39;re proposing for your property. A [X] kWp system will produce approximately [X] kWh per year. Based on your annual consumption of [X] kWh, this offsets approximately [X]% of your electricity consumption. The remaining [X]% you&#39;ll continue to draw from the grid — but at a much lower monthly bill. The total fixed investment is $[X], which includes design, equipment, installation, permits, and commissioning.&quot;</p>
+<hr>
+<h2>Slide 4 — Financial Overview (The Key Numbers)</h2>
+<p><strong>Visual:</strong> Four large metric cards — the most important numbers at a glance. Color: green for positive, neutral gray for neutral.</p>
+<p><strong>On Screen:</strong></p>
+<pre><code>┌─────────────────┐  ┌─────────────────┐
+│  SIMPLE PAYBACK │  │   YEAR 1 SAVINGS│
+│    [X.X] years  │  │   $[X,XXX]/year │
+└─────────────────┘  └─────────────────┘
+
+┌─────────────────┐  ┌─────────────────┐
+│  25-YEAR RETURN │  │      IRR        │
+│   $[XX,XXX]     │  │     [XX]%       │
+│  (total savings)│  │ (25-year return)│
+└─────────────────┘  └─────────────────┘
+</code></pre>
+<p><strong>Speaker Notes:</strong>
+&quot;Let me give you the four numbers that matter most. First: simple payback — [X] years. That means in [X] years, the system has paid for itself entirely. From that point on, all savings are pure return. Second: year one savings — $[X]. That&#39;s real money back in your pocket starting next year. Third: 25-year total savings — $[XX,XXX]. That&#39;s the total financial benefit of the system over its warranted lifespan. Fourth: IRR — [XX]%. That&#39;s your annual return on investment.&quot;</p>
+<p><strong>Key Talking Points:</strong></p>
+<ul>
+<li>Compare IRR to bank savings rates (~3%), stock market average (~8%), and solar (~15–22%)</li>
+<li>The 25-year savings calculation uses conservative 3% annual electricity price escalation</li>
+</ul>
+<hr>
+<h2>Slide 5 — Year-by-Year Savings Table</h2>
+<p><strong>Visual:</strong> Table (years 1–25) or area chart showing cumulative savings growing vs. the flat initial investment line.</p>
+<p><strong>On Screen:</strong>
+<strong>Cumulative Savings vs. Investment:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Annual Savings</th>
+<th>Cumulative Savings</th>
+<th>Cumulative Net</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>$[X]</td>
+<td>$[X]</td>
+<td>$([X])</td>
+</tr>
+<tr>
+<td>3</td>
+<td>$[X]</td>
+<td>$[X]</td>
+<td>$([X])</td>
+</tr>
+<tr>
+<td>[X]</td>
+<td><strong>PAYBACK</strong></td>
+<td><strong>=$Investment</strong></td>
+<td><strong>$0</strong></td>
+</tr>
+<tr>
+<td>10</td>
+<td>$[X]</td>
+<td>$[X]</td>
+<td><strong>+$[X]</strong></td>
+</tr>
+<tr>
+<td>15</td>
+<td>$[X]</td>
+<td>$[X]</td>
+<td><strong>+$[X]</strong></td>
+</tr>
+<tr>
+<td>20</td>
+<td>$[X]</td>
+<td>$[X]</td>
+<td><strong>+$[X]</strong></td>
+</tr>
+<tr>
+<td>25</td>
+<td>$[X]</td>
+<td><strong>$[XX,XXX]</strong></td>
+<td><strong>+$[XX,XXX]</strong></td>
+</tr>
+</tbody></table>
+<p><em>Assumes [X]% annual electricity price escalation. Conservative estimate.</em></p>
+<p><strong>Speaker Notes:</strong>
+&quot;This table shows the year-by-year story. The investment is made in Year 0. Savings begin in Month 1. By Year [X], you&#39;ve recouped the full investment. Everything after that crossover line is profit — money you&#39;re keeping instead of sending to ENSA. By Year 25, the cumulative net benefit is $[XX,XXX]. And the system continues producing beyond 25 years — just with declining annual performance.&quot;</p>
+<hr>
+<h2>Slide 6 — Electricity Price Escalation Scenarios</h2>
+<p><strong>Visual:</strong> Three-line chart showing 25-year cumulative savings under 3%, 5%, and 8% annual electricity price increase scenarios.</p>
+<p><strong>On Screen:</strong>
+<strong>Three Scenarios for Electricity Price Increases:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>Annual Rate Increase</th>
+<th>25-Year Savings</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Conservative</td>
+<td>3% / year</td>
+<td>$[XX,XXX]</td>
+</tr>
+<tr>
+<td>Moderate</td>
+<td>5% / year</td>
+<td>$[XX,XXX]</td>
+</tr>
+<tr>
+<td>Historical (last 10 years)</td>
+<td>8% / year</td>
+<td>$[XX,XXX]</td>
+</tr>
+</tbody></table>
+<p><strong>Speaker Notes:</strong>
+&quot;I want to stress that our base case uses only 3% annual electricity price escalation — the most conservative scenario. Panama&#39;s actual average over the last 10 years has been closer to 8%. If that continues, your 25-year return is significantly higher. We never promise the historical rate will continue — that&#39;s why we show you the conservative case. The story is compelling even with 3%.&quot;</p>
+<hr>
+<h2>Slide 7 — Financing Comparison</h2>
+<p><strong>Visual:</strong> Side-by-side comparison: Cash purchase vs. Bank financing. Monthly cash flow comparison.</p>
+<p><strong>On Screen:</strong>
+<strong>Option A: Cash Purchase</strong></p>
+<ul>
+<li>Upfront: $[X,XXX]</li>
+<li>Year 1 net savings: $[X,XXX]</li>
+<li>Payback: [X] years</li>
+<li>25-year net return: $[XX,XXX]</li>
+</ul>
+<p><strong>Option B: Bank Financing (10 years @ [X]%)</strong></p>
+<ul>
+<li>Upfront: 20% = $[X,XXX]</li>
+<li>Monthly loan payment: $[XXX]</li>
+<li>Monthly electricity bill reduction: $[XXX]</li>
+<li><strong>Net monthly cash flow: +$[XX] from Month 1</strong></li>
+<li>25-year net return: $[XX,XXX]</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;Here&#39;s the key insight about financing: in many cases, the monthly loan payment is less than the electricity bill reduction. That means you have positive cash flow from the first month of the loan. You&#39;re not spending money on solar — the electricity savings are paying for the loan, and you pocket the difference. For commercial clients especially, this is a powerful cash flow story.&quot;</p>
+<p><strong>Key Talking Points:</strong></p>
+<ul>
+<li>Banco General and BAC Credomatic have green loan products for solar</li>
+<li>Commercial solar can be expensed/depreciated for income tax purposes</li>
+<li>Confirm current bank rates — they change</li>
+</ul>
+<hr>
+<h2>Slide 8 — Net Present Value Analysis</h2>
+<p><strong>Visual:</strong> NPV bar chart. Single large positive bar with label. Comparison to leaving money in a savings account.</p>
+<p><strong>On Screen:</strong>
+<strong>Net Present Value at 8% Discount Rate:</strong></p>
+<p><strong>NPV of the solar investment: +$[XX,XXX]</strong></p>
+<p><strong>What this means:</strong></p>
+<ul>
+<li>If you could earn 8% annually on your money (a high benchmark)</li>
+<li>The solar investment still produces $[XX,XXX] MORE than that alternative</li>
+<li>A positive NPV means: solar outperforms your cost of capital</li>
+</ul>
+<p><strong>Comparison:</strong></p>
+<ul>
+<li>Banco savings account (3% annual): equivalent 25-year return = $[X]</li>
+<li>Solar investment (this proposal): equivalent 25-year return = $[XX,XXX]</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;For the financially-minded, here is the NPV analysis. At an 8% discount rate — which is higher than most Panama bank loan rates and higher than typical passive investment returns — the solar investment has a positive NPV of $[XX,XXX]. That means even accounting for the time value of money, solar still wins. It&#39;s not a close call at these numbers.&quot;</p>
+<hr>
+<h2>Slide 9 — What Happens If You Wait?</h2>
+<p><strong>Visual:</strong> Cost-of-delay calculator. Each month of delay = additional money paid to the utility.</p>
+<p><strong>On Screen:</strong>
+<strong>The Cost of Waiting:</strong></p>
+<table>
+<thead>
+<tr>
+<th>If you delay by...</th>
+<th>Additional electricity bills paid</th>
+<th>Total extra cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 month</td>
+<td>$[X]</td>
+<td>$[X]</td>
+</tr>
+<tr>
+<td>6 months</td>
+<td>$[X]</td>
+<td>$[X]</td>
+</tr>
+<tr>
+<td>12 months</td>
+<td>$[X]</td>
+<td>$[X]</td>
+</tr>
+<tr>
+<td>24 months</td>
+<td>$[X]</td>
+<td>$[X]</td>
+</tr>
+</tbody></table>
+<p><strong>Additionally:</strong></p>
+<ul>
+<li>Equipment prices can change (tariffs, supply chain)</li>
+<li>ASEP policy changes could affect net metering terms</li>
+<li>Electricity rates continue to increase while you wait</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;Every month you delay is a month of electricity bills that solar would have offset. If your current bill is $[X]/month, waiting 12 months costs you $[X × 12] in bills that solar would have reduced to near zero. The decision to install solar is not a financial risk — not installing solar is the financial risk. The numbers on this slide should make the decision obvious.&quot;</p>
+<hr>
+<h2>Slide 10 — Your Path Forward</h2>
+<p><strong>Visual:</strong> Clean timeline from today to commissioning. Three payment milestones marked. Final &quot;First Solar Day&quot; highlighted.</p>
+<p><strong>On Screen:</strong></p>
+<pre><code>TODAY               WEEK 2              WEEK 6–8           WEEK 10–14
+  │                   │                    │                    │
+Contract            Permits           Equipment arrives    LIVE SYSTEM
+Signed +          Submitted           + Payment 2        + Payment 3
+Payment 1          to ASEP
+
+Payment Schedule:
+• Payment 1 (40% = $[X,XXX]): Today
+• Payment 2 (40% = $[X,XXX]): Equipment delivery
+• Payment 3 (20% = $[X,XXX]): Commissioning
+
+Month 1 savings begin: Day 1 after commissioning
+</code></pre>
+<p><strong>Speaker Notes:</strong>
+&quot;Here&#39;s what the path to your first solar day looks like. From contract signing to a live system is typically 10–14 weeks. Your investment is spread across three payments — no single large outlay. And your savings start the moment the system is commissioned. Any questions about the financial analysis? I have the Excel model here and can adjust any assumption to show you alternative scenarios. What matters most to you — shortest payback, highest total return, or lowest upfront cost?&quot;</p>
+<hr>
+<p><em>End of ROI Presentation Script</em>
+<em>Last updated: March 2026 | Solaris Energy Panama</em></p>
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body></html>

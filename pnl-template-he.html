@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>pnl template — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#FF980022;color:#FF9800;border:1px solid #FF980044;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">פיננסי</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>pnl template</h1>
+<p class="subtitle">סולאריס פנמה — פיננסי</p>
+</div></div>
+<div class="content"><h1>Solaris פנמה — תבנית רווח והפסד לפרויקט</h1>
+<p><strong>מסמך פיננסי — Solaris CRM | שוק פנמה</strong>
+<strong>תאריך:</strong> מרץ 2026
+<strong>גרסה:</strong> 1.0</p>
+<hr>
+<h2>סקירה</h2>
+<p>תבנית רווח והפסד זו מיועדת למעקב פיננסי ברמת פרויקט עבור Solaris פנמה. היא מכסה פרויקט סולארי בודד מחתימת חוזה ועד שנה 1 של תפעול. השתמש בתבנית זו במודול הפיננסי של Solaris CRM לכל פרויקט.</p>
+<p><strong>מטבע:</strong> USD (פנמה מאמצת דולר מלא — אין סיכון מטבע)
+<strong>מסגרת מס:</strong> פנמאית (ITBMS 7% על שירותים; פטורי ייבוא חוק 45/2004 חלים)</p>
+<hr>
+<h2>חלק 1: הכנסת פרויקט</h2>
+<h3>1.1 הכנסה לפי מרכיב</h3>
+<table>
+<thead>
+<tr>
+<th>סעיף</th>
+<th>סכום (USD)</th>
+<th>% מהכנסה כוללת</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>א. אספקת ציוד</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>פאנלים סולאריים</td>
+<td>$_____</td>
+<td>____%</td>
+<td>כמות × מחיר לW</td>
+</tr>
+<tr>
+<td>אינוורטר/ים</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td>מערכת עיגון</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td>BOS (כבלים, הגנה, צינורות)</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td>ציוד ניטור</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td>אחסון סוללות (אם רלוונטי)</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>סה&quot;כ ציוד</strong></td>
+<td><strong>$_____</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>ב. שירותי התקנה</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>עבודה (התקנה)</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td>הנדסה (עיצוב + שרטוטים)</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td>שירות רישוי</td>
+<td>$_____</td>
+<td>____%</td>
+<td>עמלה קבועה</td>
+</tr>
+<tr>
+<td>ניהול פרויקט</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>סה&quot;כ שירותים</strong></td>
+<td><strong>$_____</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>ג. שירותים נוספים</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>תיקון / הכנת גג</td>
+<td>$_____</td>
+<td>____%</td>
+<td>אם רלוונטי</td>
+</tr>
+<tr>
+<td>שדרוג חשמלי MV</td>
+<td>$_____</td>
+<td>____%</td>
+<td>אם רלוונטי</td>
+</tr>
+<tr>
+<td>אחריות מורחבת</td>
+<td>$_____</td>
+<td>____%</td>
+<td>אם נמכר</td>
+</tr>
+<tr>
+<td>תפעול ותחזוקה שנה 1 (אם מצורף)</td>
+<td>$_____</td>
+<td>____%</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>סה&quot;כ תוספות</strong></td>
+<td><strong>$_____</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>סה&quot;כ הכנסת פרויקט</strong></td>
+<td><strong>$_____</strong></td>
+<td><strong>100%</strong></td>
+<td></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>חלק 2: עלויות ישירות (COGS)</h2>
+<h3>2.1 עלויות ציוד</h3>
+<table>
+<thead>
+<tr>
+<th>סעיף</th>
+<th>עלות (USD)</th>
+<th>% מהכנסת ציוד</th>
+<th>מרווח</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>פאנלים סולאריים (מחיר רכישה)</td>
+<td>$_____</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>אינוורטר/ים (מחיר רכישה)</td>
+<td>$_____</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>מערכת עיגון</td>
+<td>$_____</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>רכיבי BOS</td>
+<td>$_____</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>חומרת ניטור</td>
+<td>$_____</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>אחסון סוללות (אם רלוונטי)</td>
+<td>$_____</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>משלוח ולוגיסטיקה</td>
+<td>$_____</td>
+<td></td>
+<td>משלוח ים/אוויר</td>
+</tr>
+<tr>
+<td>שחרור מכס (מתווך)</td>
+<td>$_____</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>מכס ייבוא (אם יש)</td>
+<td>$_____</td>
+<td></td>
+<td>יעד 0% לפי חוק 45</td>
+</tr>
+<tr>
+<td>ITBMS על ייבוא (ניתן לקיזוז?)</td>
+<td>$_____</td>
+<td></td>
+<td>התייעץ עם יועץ מס</td>
+</tr>
+<tr>
+<td><strong>סה&quot;כ COGS ציוד</strong></td>
+<td><strong>$_____</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+<h3>2.2 עלויות עבודת התקנה</h3>
+<table>
+<thead>
+<tr>
+<th>תפקיד</th>
+<th>ימים</th>
+<th>שכר יומי (USD)</th>
+<th>עלות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>מוביל התקנה / חשמלאי</td>
+<td>___</td>
+<td>$___</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>טכנאי התקנה</td>
+<td>___</td>
+<td>$___</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>עוזר/ים</td>
+<td>___</td>
+<td>$___</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>השכרת עגורן (אם נדרש)</td>
+<td>___ ימים</td>
+<td>$___</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>השכרת פיגום (אם נדרש)</td>
+<td>___ ימים</td>
+<td>$___</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>ציוד בטיחות (PPE, רתמה)</td>
+<td>—</td>
+<td>—</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td><strong>סה&quot;כ COGS עבודה</strong></td>
+<td></td>
+<td></td>
+<td><strong>$_____</strong></td>
+</tr>
+</tbody></table>
+<h3>2.3 הנדסה והיתרים</h3>
+<table>
+<thead>
+<tr>
+<th>פריט</th>
+<th>עלות (USD)</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>מהנדס חשמל (שרטוטים + חתימה)</td>
+<td>$_____</td>
+<td>לפי פרויקט</td>
+</tr>
+<tr>
+<td>מהנדס מבני (אישור)</td>
+<td>$_____</td>
+<td>לפי פרויקט</td>
+</tr>
+<tr>
+<td>אגרות היתר עירוני</td>
+<td>$_____</td>
+<td>משולם ל-Municipio</td>
+</tr>
+<tr>
+<td>אגרת בקשת ENSA/EDEMET/EDECHI</td>
+<td>$_____</td>
+<td>משולם למפיץ</td>
+</tr>
+<tr>
+<td>אגרת מונה דו-כיווני</td>
+<td>$_____</td>
+<td>משולם למפיץ</td>
+</tr>
+<tr>
+<td>תעודת פטור ייבוא SNE</td>
+<td>$_____</td>
+<td>אם ייבוא ישיר</td>
+</tr>
+<tr>
+<td><strong>סה&quot;כ הנדסה והיתרים</strong></td>
+<td><strong>$_____</strong></td>
+<td></td>
+</tr>
+</tbody></table>
+<h3>2.4 עלויות ישירות אחרות</h3>
+<table>
+<thead>
+<tr>
+<th>פריט</th>
+<th>עלות (USD)</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>תחבורה (צוות לאתר)</td>
+<td>$_____</td>
+<td>דלק + רכב</td>
+</tr>
+<tr>
+<td>לינה (אם מחוץ לעיר)</td>
+<td>$_____</td>
+<td>פרויקטי מחוזות פנים ארץ</td>
+</tr>
+<tr>
+<td>חומרים מתכלים (דיקיט, חומרה, קשרים)</td>
+<td>$_____</td>
+<td>~$50–200 לפרויקט</td>
+</tr>
+<tr>
+<td>קבלן משנה (גג, MV, מבני)</td>
+<td>$_____</td>
+<td></td>
+</tr>
+<tr>
+<td>סילוק פסולת</td>
+<td>$_____</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>סה&quot;כ עלויות ישירות אחרות</strong></td>
+<td><strong>$_____</strong></td>
+<td></td>
+</tr>
+</tbody></table>
+<h3>2.5 סיכום COGS</h3>
+<table>
+<thead>
+<tr>
+<th>קטגוריית COGS</th>
+<th>סכום (USD)</th>
+<th>% מהכנסה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>COGS ציוד</td>
+<td>$_____</td>
+<td>____%</td>
+</tr>
+<tr>
+<td>COGS עבודה</td>
+<td>$_____</td>
+<td>____%</td>
+</tr>
+<tr>
+<td>הנדסה והיתרים</td>
+<td>$_____</td>
+<td>____%</td>
+</tr>
+<tr>
+<td>עלויות ישירות אחרות</td>
+<td>$_____</td>
+<td>____%</td>
+</tr>
+<tr>
+<td><strong>סה&quot;כ COGS</strong></td>
+<td><strong>$_____</strong></td>
+<td><strong>____%</strong></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>חלק 3: רווח גולמי</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>סכום (USD)</th>
+<th>% מהכנסה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>הכנסה כוללת</td>
+<td>$_____</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>סה&quot;כ COGS</td>
+<td>$_____</td>
+<td>____%</td>
+</tr>
+<tr>
+<td><strong>רווח גולמי</strong></td>
+<td><strong>$_____</strong></td>
+<td><strong>____%</strong></td>
+</tr>
+</tbody></table>
+<p><strong>יעדי מרווח גולמי:</strong></p>
+<ul>
+<li>מגורים (5–20 kW): 25–35%</li>
+<li>מסחרי (50–200 kW): 20–28%</li>
+<li>תעשייתי (200–500 kW): 15–22%</li>
+<li>חקלאי: 20–28%</li>
+</ul>
+<hr>
+<h2>חלק 4: הוצאות תפעוליות פרויקט (עקיפות)</h2>
+<p>אלו הן עלויות תקורה מוקצות לפרויקט — החלק מעלויות התפעול של Solaris הניתן לייחוס לפרויקט זה.</p>
+<h3>4.1 מכירות ושיווק (מוקצה)</h3>
+<table>
+<thead>
+<tr>
+<th>פריט</th>
+<th>עלות חודשית (סה&quot;כ Solaris)</th>
+<th>הקצאה לפרויקט זה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>עמלת איש מכירות</td>
+<td>% מהכנסת פרויקט</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>אגרת הפניה (אם שולמה למציג)</td>
+<td>% מהכנסה</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>ייחוס שיווק</td>
+<td>עלות משוערת לליד</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td><strong>סה&quot;כ מכירות</strong></td>
+<td></td>
+<td><strong>$_____</strong></td>
+</tr>
+</tbody></table>
+<h3>4.2 כללי ומינהלי (מוקצה)</h3>
+<table>
+<thead>
+<tr>
+<th>פריט</th>
+<th>בסיס הקצאה</th>
+<th>סכום (USD)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>זמן מנהל פרויקט</td>
+<td>שעות × שכר PM</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>תקורת מינהל / משרד</td>
+<td>% מהכנסה (למשל, 3–5%)</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>חשבונאות / משפטי (מוקצה)</td>
+<td>עמלה קבועה לפרויקט</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>ביטוח (אחריות)</td>
+<td>% מהכנסה</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>פחת רכב/ציוד</td>
+<td>אומדן לפרויקט</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td><strong>סה&quot;כ G&amp;A</strong></td>
+<td></td>
+<td><strong>$_____</strong></td>
+</tr>
+</tbody></table>
+<h3>4.3 עתודת אחריות</h3>
+<table>
+<thead>
+<tr>
+<th>פריט</th>
+<th>סכום</th>
+<th>בסיס</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>עתודת אחריות עבודה</td>
+<td>$_____</td>
+<td>2–3% מהכנסה לאחריות 10 שנה</td>
+</tr>
+<tr>
+<td>עתודת החלפת אינוורטר</td>
+<td>$_____</td>
+<td>$0.03–0.05/Wp להחלפה בשנה 12–15</td>
+</tr>
+<tr>
+<td><strong>סה&quot;כ עתודת אחריות</strong></td>
+<td><strong>$_____</strong></td>
+<td></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>חלק 5: רווח נקי פרויקט (EBITDA)</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>סכום (USD)</th>
+<th>% מהכנסה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>רווח גולמי</td>
+<td>$_____</td>
+<td>____%</td>
+</tr>
+<tr>
+<td>עמלות מכירות</td>
+<td>($____)</td>
+<td>____%</td>
+</tr>
+<tr>
+<td>תקורת G&amp;A</td>
+<td>($____)</td>
+<td>____%</td>
+</tr>
+<tr>
+<td>עתודת אחריות</td>
+<td>($____)</td>
+<td>____%</td>
+</tr>
+<tr>
+<td><strong>רווח נקי פרויקט (EBITDA)</strong></td>
+<td><strong>$_____</strong></td>
+<td><strong>____%</strong></td>
+</tr>
+</tbody></table>
+<p><strong>מרווח נקי פרויקט (EBITDA) יעד:</strong> 12–18% לפי מגזר</p>
+<hr>
+<h2>חלק 6: שיקולי מס (פנמה)</h2>
+<h3>6.1 ITBMS (מס ערך מוסף)</h3>
+<table>
+<thead>
+<tr>
+<th>פריט</th>
+<th>טיפול ITBMS</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>אספקת ציוד לישות מסחרית</td>
+<td>7% ITBMS חל; לקוח מסחרי יכול לקזז</td>
+</tr>
+<tr>
+<td>אספקת ציוד למגורים</td>
+<td>7% ITBMS חל</td>
+</tr>
+<tr>
+<td>עבודת התקנה למסחרי</td>
+<td>7% ITBMS על שירותים</td>
+</tr>
+<tr>
+<td>אגרות הנדסה / רישוי</td>
+<td>7% ITBMS</td>
+</tr>
+<tr>
+<td>ייבוא ציוד</td>
+<td>7% ITBMS על CIF+מכס; ניתן לקיזוז על ידי יבואן מסחרי</td>
+</tr>
+</tbody></table>
+<p><strong>הערה:</strong> Solaris חייבת להיות רשומה כ-contribuyente (נישום) ב-DGI ולגבות/להעביר ITBMS מדי חודש.</p>
+<h3>6.2 מס הכנסה</h3>
+<ul>
+<li>מס חברות סטנדרטי בפנמה: <strong>25%</strong> מהכנסה חייבת במס</li>
+<li>פטור ממס הכנסה לאנרגיה מתחדשת (חוק 45/2004): עשוי לחול אם Solaris מסווגת כמייצרת אנרגיה מתחדשת — התייעץ עם עורך דין מס מקומי</li>
+<li>פחת מואץ על ציוד סולארי: התייעץ עם DGI על שיעורים חלים</li>
+</ul>
+<h3>6.3 רשימת בדיקה לאופטימיזציית מס</h3>
+<ul>
+<li><input disabled="" type="checkbox"> קבל תעודת פטור ייבוא חוק 45 לייבוא ציוד</li>
+<li><input disabled="" type="checkbox"> אשר רישום ITBMS ולוח הגשה</li>
+<li><input disabled="" type="checkbox"> בדוק פטורי מס הכנסה חלים עם יועץ מס מקומי</li>
+<li><input disabled="" type="checkbox"> תעד ציוד כנכסי אנרגיה מתחדשת לצורך פחת</li>
+</ul>
+<hr>
+<h2>חלק 7: תזרים מזומנים פרויקט</h2>
+<h3>7.1 ציר זמן תזרים מזומנים</h3>
+<table>
+<thead>
+<tr>
+<th>שלב</th>
+<th>אירוע</th>
+<th>כניסת מזומן</th>
+<th>יציאת מזומן</th>
+<th>נטו</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>חתימת חוזה (יום 0)</td>
+<td>מקדמה (40%) התקבלה</td>
+<td>$_____</td>
+<td>—</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>הזמנת ציוד</td>
+<td>—</td>
+<td>—</td>
+<td>($____)</td>
+<td>($____)</td>
+</tr>
+<tr>
+<td>אספקת ציוד</td>
+<td>תשלום שני (40%) התקבל</td>
+<td>$_____</td>
+<td>—</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td>עבודת התקנה</td>
+<td>—</td>
+<td>—</td>
+<td>($____)</td>
+<td>($____)</td>
+</tr>
+<tr>
+<td>היתרים ואגרות</td>
+<td>—</td>
+<td>—</td>
+<td>($____)</td>
+<td>($____)</td>
+</tr>
+<tr>
+<td>הפעלה</td>
+<td>תשלום אחרון (20%) התקבל</td>
+<td>$_____</td>
+<td>—</td>
+<td>$_____</td>
+</tr>
+<tr>
+<td><strong>סה&quot;כ תזרים מזומנים פרויקט</strong></td>
+<td></td>
+<td><strong>$_____</strong></td>
+<td><strong>($____)</strong></td>
+<td><strong>$_____</strong></td>
+</tr>
+</tbody></table>
+<h3>7.2 דרישת הון חוזר</h3>
+<p>לפרויקט מסחרי אופייני של $120,000 (100 kW):</p>
+<table>
+<thead>
+<tr>
+<th>פריט</th>
+<th>סכום</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>עלות ציוד בהזמנה (לפני פיקדון לקוח)</td>
+<td>~$65,000</td>
+</tr>
+<tr>
+<td>פיקדון לקוח 40% שהתקבל</td>
+<td>$48,000</td>
+</tr>
+<tr>
+<td>הון חוזר נטו נדרש</td>
+<td>~$17,000</td>
+</tr>
+<tr>
+<td>עבודה/היתרים משולמים מתשלום שני</td>
+<td>ממומן</td>
+</tr>
+</tbody></table>
+<p><strong>תצפית:</strong> Solaris זקוקה לכ-$15,000–30,000 כרית הון חוזר לפרויקט מקביל כדי לממן את הפער בין הזמנת ציוד לתזמון תשלום לקוח.</p>
+<hr>
+<h2>חלק 8: תבנית סיכום רווח והפסד פרויקט</h2>
+<pre><code>PROJECT: [שם פרויקט / מזהה]
+CUSTOMER: [שם לקוח]
+DATE: [חודש שנה]
+SYSTEM SIZE: [kWp]
+LOCATION: [מחוז]
+DISTRIBUTOR: [ENSA / EDEMET / EDECHI]
+
+REVENUE
+  Equipment supply:              $______
+  Installation services:         $______
+  Add-on services:               $______
+  ───────────────────────────────────────
+  TOTAL REVENUE:                 $______   (100%)
+
+DIRECT COSTS (COGS)
+  Equipment COGS:                $______   (___%)
+  Labor COGS:                    $______   (___%)
+  Engineering &amp; permits:         $______   (___%)
+  Other direct:                  $______   (___%)
+  ───────────────────────────────────────
+  TOTAL COGS:                    $______   (___%)
+
+  GROSS PROFIT:                  $______   (___%)
+
+OPERATING EXPENSES
+  Sales commissions:            ($______)  (___%)
+  G&amp;A overhead:                 ($______)  (___%)
+  Warranty reserve:             ($______)  (___%)
+  ───────────────────────────────────────
+  TOTAL OPEX:                   ($______)  (___%)
+
+  NET PROJECT PROFIT (EBITDA):   $______   (___%)
+
+KPIs
+  Revenue per Wp:                $___/Wp
+  Gross margin %:                ___%
+  EBITDA margin %:               ___%
+  Project duration (weeks):      ___
+  Days sales outstanding (DSO):  ___
+</code></pre>
+<hr>
+<h2>חלק 9: אמות מידה ודגלים אדומים</h2>
+<h3>9.1 מדדי פרויקט בריא</h3>
+<table>
+<thead>
+<tr>
+<th>מדד</th>
+<th>מגורים</th>
+<th>מסחרי</th>
+<th>תעשייתי</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>הכנסה לWp (יעד)</td>
+<td>$1.20–$1.60</td>
+<td>$0.95–$1.30</td>
+<td>$0.85–$1.15</td>
+</tr>
+<tr>
+<td>מרווח גולמי (יעד)</td>
+<td>28–35%</td>
+<td>22–28%</td>
+<td>16–22%</td>
+</tr>
+<tr>
+<td>מרווח EBITDA (יעד)</td>
+<td>16–22%</td>
+<td>14–18%</td>
+<td>12–16%</td>
+</tr>
+<tr>
+<td>ציוד כ-% מ-COGS</td>
+<td>60–70%</td>
+<td>65–75%</td>
+<td>68–78%</td>
+</tr>
+<tr>
+<td>עבודה כ-% מהכנסה</td>
+<td>8–15%</td>
+<td>6–12%</td>
+<td>4–8%</td>
+</tr>
+</tbody></table>
+<h3>9.2 מחוונים לדגל אדום</h3>
+<table>
+<thead>
+<tr>
+<th>דגל אדום</th>
+<th>סף</th>
+<th>פעולה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>מרווח גולמי מתחת ליעד</td>
+<td>&lt;20% כל מגזר</td>
+<td>בדוק תמחור; בדוק עלויות ציוד</td>
+</tr>
+<tr>
+<td>חריגת עלות ציוד</td>
+<td>&gt;5% לעומת הצעה</td>
+<td>בדוק רכש; בעיית ספק?</td>
+</tr>
+<tr>
+<td>חריגת עבודה</td>
+<td>&gt;30% לעומת אומדן</td>
+<td>בדוק יעילות צוות; מורכבות אתר</td>
+</tr>
+<tr>
+<td>עיכוב היתר &gt;20 שבועות</td>
+<td>מסחרי</td>
+<td>הסלם עם חברת חלוקה; תעד</td>
+</tr>
+<tr>
+<td>תביעת אחריות</td>
+<td>כל שנה 1</td>
+<td>ניתוח גורם שורש; הדרכת מתקינים</td>
+</tr>
+</tbody></table>
+<hr>
+<p><em>תבנית זו צריכה להיות מושלמת ב-Solaris CRM לכל פרויקט. נתונים מזינים את רווח והפסד ברמת החברה, לוחות מעקב פרויקטים ומעקב KPI.</em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

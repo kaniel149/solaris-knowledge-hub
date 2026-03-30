@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solaris Academy — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academia</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1><span class="accent">Solaris</span> Academy</h1>
+<p class="subtitle">Solaris Panamá — Academia</p>
+</div>
+</div>
+<div class="content">
+<h1>Solaris Academy</h1>
+<p><strong>Educación Solar Profesional para el Mercado Panameño</strong></p>
+<hr>
+<p>Solaris Academy es el currículo oficial de capacitación para agentes de ventas, técnicos de instalación, coordinadores de proyectos y propietarios de negocios de Solaris que operan en Panamá. Todo el contenido es práctico, específico para Panamá y diseñado para su aplicación inmediata.</p>
+<hr>
+<h2>Módulos</h2>
+<h3>Módulo 1: Fundamentos de la Energía Solar</h3>
+<p>Construye una base técnica sólida antes de vender o instalar.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Título</th>
+<th>Lo Que Aprenderás</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1.1</td>
+<td><a href="01-how-solar-works.md">Cómo Funciona la Energía Solar</a></td>
+<td>Tecnología FV, componentes del sistema, conectado a la red / fuera de red / híbrido, medición neta en Panamá</td>
+</tr>
+<tr>
+<td>1.2</td>
+<td><a href="02-system-sizing.md">Dimensionamiento del Sistema</a></td>
+<td>Análisis de carga, cálculos de paneles, emparejamiento del inversor, PSH de Panamá por región</td>
+</tr>
+<tr>
+<td>1.3</td>
+<td><a href="03-equipment-guide.md">Guía de Equipos</a></td>
+<td>Paneles, inversores, montaje, cables, dispositivos de protección — marcas disponibles en Panamá</td>
+</tr>
+<tr>
+<td>1.4</td>
+<td><a href="04-reading-electricity-bills.md">Lectura de Facturas de Electricidad</a></td>
+<td>Cómo leer facturas de ENSA y Naturgy, categorías de tarifa, cálculo de la tarifa efectiva</td>
+</tr>
+</tbody></table>
+<hr>
+<h3>Módulo 2: Negocio Solar en Panamá</h3>
+<p>Comprende el mercado y domina el proceso de ventas.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Título</th>
+<th>Lo Que Aprenderás</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2.1</td>
+<td><a href="05-panama-solar-market.md">Mercado Solar de Panamá</a></td>
+<td>Tamaño del mercado, apoyo gubernamental, ASEP, panorama competitivo, segmentos objetivo</td>
+</tr>
+<tr>
+<td>2.2</td>
+<td><a href="06-sales-process.md">Proceso de Ventas</a></td>
+<td>De prospecto a cierre, redacción de propuestas, manejo de objeciones, disciplina en el CRM</td>
+</tr>
+<tr>
+<td>2.3</td>
+<td><a href="07-pricing-strategy.md">Estrategia de Precios</a></td>
+<td>Cómo fijar precios de proyectos, márgenes, precios competitivos, presentación de opciones</td>
+</tr>
+<tr>
+<td>2.4</td>
+<td><a href="08-financing-options.md">Opciones de Financiamiento</a></td>
+<td>Efectivo, préstamos bancarios, hipoteca verde, arrendamiento, modelos PPA en Panamá</td>
+</tr>
+</tbody></table>
+<hr>
+<h3>Módulo 3: Operaciones Técnicas</h3>
+<p>Habilidades técnicas para evaluación del sitio, diseño, instalación y puesta en servicio.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Título</th>
+<th>Lo Que Aprenderás</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3.1</td>
+<td><a href="09-site-assessment.md">Evaluación del Sitio</a></td>
+<td>Evaluación del techo, análisis de sombras, evaluación eléctrica, humedad/viento en Panamá</td>
+</tr>
+<tr>
+<td>3.2</td>
+<td><a href="10-system-design.md">Diseño del Sistema</a></td>
+<td>Distribución de paneles, dimensionamiento de strings, selección del inversor, DU, estimaciones de producción</td>
+</tr>
+<tr>
+<td>3.3</td>
+<td><a href="11-installation-process.md">Proceso de Instalación</a></td>
+<td>Instalación paso a paso — montaje, cableado, impermeabilización para el clima panameño</td>
+</tr>
+<tr>
+<td>3.4</td>
+<td><a href="12-commissioning.md">Puesta en Servicio</a></td>
+<td>Pruebas, proceso de conexión a la red de ASEP, trámites ENSA/Naturgy, entrega al cliente</td>
+</tr>
+</tbody></table>
+<hr>
+<h3>Módulo 4: Operaciones y Crecimiento</h3>
+<p>Construye un negocio duradero, no solo un flujo de proyectos.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Título</th>
+<th>Lo Que Aprenderás</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4.1</td>
+<td><a href="13-monitoring-maintenance.md">Monitoreo y Mantenimiento</a></td>
+<td>Monitoreo remoto, programa de mantenimiento preventivo, contratos de O&amp;M, resolución de problemas</td>
+</tr>
+<tr>
+<td>4.2</td>
+<td><a href="14-customer-management.md">Gestión de Clientes</a></td>
+<td>Mejores prácticas del CRM, cadencia de comunicación, referencias, ventas adicionales, manejo de quejas</td>
+</tr>
+<tr>
+<td>4.3</td>
+<td><a href="15-scaling-operations.md">Escalando las Operaciones</a></td>
+<td>Crecer de 1 a 100 proyectos/mes, formación de equipos, procesos, flujo de caja</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Rutas de Aprendizaje</h2>
+<h3>Para Agentes de Ventas (Nuevos)</h3>
+<p>Empieza aquí si te unes al equipo de ventas de Solaris:</p>
+<ol>
+<li><a href="01-how-solar-works.md">Cómo Funciona la Energía Solar</a> — entiende lo que vendes</li>
+<li><a href="04-reading-electricity-bills.md">Lectura de Facturas de Electricidad</a> — domina la primera conversación con el cliente</li>
+<li><a href="05-panama-solar-market.md">Mercado Solar de Panamá</a> — conoce tu mercado</li>
+<li><a href="06-sales-process.md">Proceso de Ventas</a> — el ciclo de ventas completo</li>
+<li><a href="07-pricing-strategy.md">Estrategia de Precios</a> — cómo fijar precios y presentar</li>
+<li><a href="08-financing-options.md">Opciones de Financiamiento</a> — cierra más negocios con financiamiento</li>
+<li><a href="14-customer-management.md">Gestión de Clientes</a> — construye tu cartera de clientes</li>
+</ol>
+<p><strong>Tiempo para completar:</strong> 3–5 días de lectura enfocada + 2 semanas de acompañamiento</p>
+<hr>
+<h3>Para Técnicos de Instalación</h3>
+<p>Empieza aquí si te unes al equipo de instalación de Solaris:</p>
+<ol>
+<li><a href="01-how-solar-works.md">Cómo Funciona la Energía Solar</a> — base técnica</li>
+<li><a href="03-equipment-guide.md">Guía de Equipos</a> — conoce tus materiales</li>
+<li><a href="02-system-sizing.md">Dimensionamiento del Sistema</a> — entiende lo que vas a construir</li>
+<li><a href="09-site-assessment.md">Evaluación del Sitio</a> — qué buscar en el sitio</li>
+<li><a href="10-system-design.md">Diseño del Sistema</a> — entiende los planos desde los que trabajarás</li>
+<li><a href="11-installation-process.md">Proceso de Instalación</a> — la guía completa de instalación</li>
+<li><a href="12-commissioning.md">Puesta en Servicio</a> — pruebas y entrega</li>
+</ol>
+<p><strong>Tiempo para completar:</strong> 4–6 días de lectura + capacitación supervisada en campo</p>
+<hr>
+<h3>Para Coordinadores de Proyectos</h3>
+<p>Empieza aquí si gestionas proyectos y trámites de ASEP:</p>
+<ol>
+<li><a href="06-sales-process.md">Proceso de Ventas</a> — entiende el pipeline que apoyas</li>
+<li><a href="12-commissioning.md">Puesta en Servicio</a> — el proceso de ASEP es tu principal responsabilidad</li>
+<li><a href="04-reading-electricity-bills.md">Lectura de Facturas de Electricidad</a> — ayudar a los clientes a entender sus facturas</li>
+<li><a href="14-customer-management.md">Gestión de Clientes</a> — eres el punto de contacto del cliente</li>
+<li><a href="13-monitoring-maintenance.md">Monitoreo y Mantenimiento</a> — gestión de contratos de O&amp;M</li>
+</ol>
+<p><strong>Tiempo para completar:</strong> 2–3 días de lectura enfocada</p>
+<hr>
+<h3>Para Dueños de Negocios / Gerentes</h3>
+<p>Lee todo, luego enfócate en:</p>
+<ol>
+<li><a href="05-panama-solar-market.md">Mercado Solar de Panamá</a> — visión estratégica</li>
+<li><a href="07-pricing-strategy.md">Estrategia de Precios</a> — establecer tu modelo de precios</li>
+<li><a href="08-financing-options.md">Opciones de Financiamiento</a> — construir alianzas bancarias</li>
+<li><a href="15-scaling-operations.md">Escalando las Operaciones</a> — modelo de crecimiento</li>
+<li><a href="14-customer-management.md">Gestión de Clientes</a> — cultura y estándares</li>
+<li><a href="13-monitoring-maintenance.md">Monitoreo y Mantenimiento</a> — O&amp;M como MRR</li>
+</ol>
+<hr>
+<h2>Referencias Clave de Panamá</h2>
+<table>
+<thead>
+<tr>
+<th>Tema</th>
+<th>Referencia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Regulaciones de medición neta</td>
+<td>ASEP — Ley 37 de 2013, actualizada 2019</td>
+</tr>
+<tr>
+<td>Normas técnicas de interconexión</td>
+<td>Resolución AN No. 8866-Elec</td>
+</tr>
+<tr>
+<td>Operador de red de Panamá</td>
+<td>ETESA (etesa.com.pa)</td>
+</tr>
+<tr>
+<td>ENSA (distribuidora del este de Panamá)</td>
+<td>ensa.com.pa</td>
+</tr>
+<tr>
+<td>Naturgy (distribuidora del oeste/Ciudad de Panamá)</td>
+<td>naturgy.com.pa</td>
+</tr>
+<tr>
+<td>Datos de irradiación solar</td>
+<td>PVGIS (re.jrc.ec.europa.eu/pvg_tools)</td>
+</tr>
+<tr>
+<td>Asociación del sector</td>
+<td>APROSOLAR Panamá</td>
+</tr>
+<tr>
+<td>Licenciamiento de ingeniería</td>
+<td>MTPE — Ministerio de Trabajo</td>
+</tr>
+<tr>
+<td>Permisos de construcción</td>
+<td>SIACAP / Oficinas Municipales</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Normas Utilizadas en Esta Academia</h2>
+<table>
+<thead>
+<tr>
+<th>Norma</th>
+<th>Aplicación</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>IEC 61215</td>
+<td>Pruebas de calificación de módulos FV</td>
+</tr>
+<tr>
+<td>IEC 61730</td>
+<td>Seguridad de módulos FV</td>
+</tr>
+<tr>
+<td>IEC 62109</td>
+<td>Seguridad de inversores solares</td>
+</tr>
+<tr>
+<td>IEC 61643</td>
+<td>Dispositivos de protección contra sobretensiones</td>
+</tr>
+<tr>
+<td>IEEE 1547</td>
+<td>Interconexión de recursos distribuidos</td>
+</tr>
+<tr>
+<td>NEC (NFPA 70)</td>
+<td>Código de instalación eléctrica (ampliamente utilizado en Panamá)</td>
+</tr>
+<tr>
+<td>Panama REP</td>
+<td>Reglamento Eléctrico de Panamá</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Acerca de Solaris</h2>
+<p>Solaris es el socio de energía solar de Panamá — ofreciendo instalación solar residencial y comercial, contratos de O&amp;M y capacitación profesional. Nuestra misión es acelerar la transición a energía limpia en Panamá con un servicio de nivel profesional.</p>
+<ul>
+<li><strong>Mercado:</strong> Panamá (todas las provincias)</li>
+<li><strong>Moneda:</strong> USD (Balboa panameño)</li>
+<li><strong>Estándar de red:</strong> 120/240V, 60 Hz</li>
+<li><strong>Regulador:</strong> ASEP</li>
+<li><strong>Distribuidoras:</strong> ENSA, Naturgy</li>
+</ul>
+<hr>
+<p><em>Solaris Academy — Educación Solar Profesional para Panamá</em>
+<em>Última actualización: 2025</em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>03 grid technical — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#2196F322;color:#2196F3;border:1px solid #2196F344;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">מחקר שוק</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>03 grid technical</h1>
+<p class="subtitle">סולאריס פנמה — מחקר שוק</p>
+</div></div>
+<div class="content"><h1>עיון טכני ברשת החשמל בפנמה</h1>
+<p><strong>מסמך מחקר — Solaris CRM | שוק פנמה</strong>
+<strong>תאריך:</strong> מרץ 2026
+<strong>סטטוס:</strong> מחקר מקיף (v1.0)</p>
+<hr>
+<h2>תוכן עניינים</h2>
+<ol>
+<li><a href="#1-%D7%A1%D7%A7%D7%99%D7%A8%D7%AA-%D7%90%D7%A8%D7%9B%D7%99%D7%98%D7%A7%D7%98%D7%95%D7%A8%D7%AA-%D7%94%D7%A8%D7%A9%D7%AA">סקירת ארכיטקטורת הרשת</a></li>
+<li><a href="#2-%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-%D7%94%D7%94%D7%A2%D7%91%D7%A8%D7%94-%D7%A9%D7%9C-etesa">מערכת ההעברה של ETESA</a></li>
+<li><a href="#3-%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%94%D7%A4%D7%A6%D7%94">רשתות הפצה</a></li>
+<li><a href="#4-%D7%AA%D7%A7%D7%A0%D7%99-%D7%9E%D7%AA%D7%97-%D7%95%D7%AA%D7%93%D7%99%D7%A8%D7%95%D7%AA">תקני מתח ותדירות</a></li>
+<li><a href="#5-%D7%90%D7%96%D7%95%D7%A8%D7%99-%D7%A8%D7%A9%D7%AA-%D7%95%D7%9E%D7%A4%D7%AA-%D7%9B%D7%99%D7%A1%D7%95%D7%99">אזורי רשת ומפת כיסוי</a></li>
+<li><a href="#6-%D7%AA%D7%A7%D7%A0%D7%99-%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%97%D7%A9%D7%9E%D7%9C">תקני איכות חשמל</a></li>
+<li><a href="#7-%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA-%D7%97%D7%99%D7%91%D7%95%D7%A8-%D7%A1%D7%95%D7%9C%D7%90%D7%A8-%D7%9C%D7%A8%D7%A9%D7%AA">נקודות חיבור סולאר לרשת</a></li>
+<li><a href="#8-%D7%99%D7%A6%D7%99%D7%91%D7%95%D7%AA-%D7%94%D7%A8%D7%A9%D7%AA-%D7%95%D7%90%D7%99%D7%9C%D7%95%D7%A6%D7%99%D7%94">יציבות הרשת ואילוציה</a></li>
+<li><a href="#9-%D7%AA%D7%A9%D7%AA%D7%99%D7%AA-%D7%9E%D7%93%D7%99%D7%93%D7%94-%D7%97%D7%9B%D7%9E%D7%94">תשתית מדידה חכמה</a></li>
+<li><a href="#10-%D7%A8%D7%A9%D7%99%D7%9E%D7%AA-%D7%91%D7%93%D7%99%D7%A7%D7%94-%D7%98%D7%9B%D7%A0%D7%99%D7%AA-%D7%9C%D7%9E%D7%AA%D7%A7%D7%99%D7%A0%D7%99-solaris">רשימת בדיקה טכנית למתקיני Solaris</a></li>
+</ol>
+<hr>
+<h2>1. סקירת ארכיטקטורת הרשת</h2>
+<p>פנמה מפעילה מערכת חשמל מאורגנת אנכית שעברה ארגון מחדש ב-1997 (חוק 6). הרשת הפיזית מתחילה בהעברה במתח גבוה של 230 kV, עוברת דרך תת-העברה ורשת הפצה במתח בינוני, ומגיעה לצרכן הקצה במתח שימוש (120/240V או 13.2 kV למסחרי).</p>
+<h3>1.1 היררכיית מתח</h3>
+<pre><code>ייצור (מתחים שונים)
+          │
+          ▼
+העברה: 230 kV (ETESA) — עמוד שדרה לאומי
+          │
+          ▼
+תת-העברה: 115 kV / 34.5 kV (ETESA)
+          │
+          ▼
+הפצה ראשית: 13.2 kV (ENSA / EDEMET / EDECHI)
+          │
+          ▼
+הפצה משנית: 120/240V (מגורים, מסחרי קטן)
+          │
+          ▼
+צרכני קצה: 120V / 240V (פאזה אחת) או 208/120V (מסחרי תלת-פאזי)
+</code></pre>
+<h3>1.2 חיבור מערכות</h3>
+<p>רשת פנמה מחוברת למדינות שכנות דרך <strong>SIEPAC (Sistema de Interconexión Eléctrica de los Países de América Central)</strong>, מערכת החיבור לחשמל של אמריקה המרכזית. פנמה מתחברת דרך:</p>
+<ul>
+<li>חיבור צפוני לכיוון קוסטה ריקה (וממנה לגואטמלה)</li>
+<li>זה מאפשר סחר אנרגיה חוצה גבולות, ופנמה היא גם יבואנית וגם יצואנית בהתאם לתנאים הידרולוגיים</li>
+</ul>
+<hr>
+<h2>2. מערכת ההעברה של ETESA</h2>
+<h3>2.1 סקירה</h3>
+<p><strong>ETESA (Empresa de Transmisión Eléctrica, S.A.)</strong> היא חברת ההעברה בבעלות המדינה, 100% בבעלות ממשלת פנמה. ETESA:</p>
+<ul>
+<li>מחזיקה ומפעילה את <strong>רשת ההעברה ב-230 kV ו-115 kV</strong></li>
+<li>מפעילה את <strong>CND (Centro Nacional de Despacho)</strong> — מרכז השליחה ובקרת המערכת הלאומי</li>
+<li>מבצעת תכנון הרחבת רשת</li>
+<li>מנהלת חיבור אזורי (SIEPAC)</li>
+</ul>
+<h3>2.2 סטטיסטיקות רשת ההעברה (2024)</h3>
+<table>
+<thead>
+<tr>
+<th>מדד</th>
+<th>ערך</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>סך קווי העברה (ק&quot;מ)</td>
+<td>~4,200 ק&quot;מ</td>
+</tr>
+<tr>
+<td>קווי 230 kV (ק&quot;מ)</td>
+<td>~1,800 ק&quot;מ</td>
+</tr>
+<tr>
+<td>קווי 115 kV (ק&quot;מ)</td>
+<td>~2,400 ק&quot;מ</td>
+</tr>
+<tr>
+<td>מספר תחנות משנה</td>
+<td>~65</td>
+</tr>
+<tr>
+<td>גורם זמינות מערכת</td>
+<td>~99.2%</td>
+</tr>
+<tr>
+<td>הפסדי העברה שנתיים</td>
+<td>~3.5%</td>
+</tr>
+</tbody></table>
+<h3>2.3 CND — Centro Nacional de Despacho</h3>
+<p>CND מבצע אופטימיזציית שליחה בזמן אמת על פני כל היצרנים (שליחה לפי סדר כדאיות). עבור מפתחי סולאר:</p>
+<ul>
+<li>פרויקטי סולאר בסדר גודל שירות חייבים להירשם ב-CND לתזמון שליחה</li>
+<li>CND מפרסם מחירי שוק ספוט שעתיים (מחירי POOL)</li>
+<li>סולאר מבוזר במסגרת מונה דו-כיווני <strong>אינו</strong> מתממשק ישירות עם CND</li>
+</ul>
+<h3>2.4 גישה להעברה לפרויקטים גדולים</h3>
+<p>לפרויקטי סולאר הדורשים חיבור ברמת ההעברה (&gt;1 MW בדרך כלל):</p>
+<ol>
+<li>הגשת <strong>בקשת חקר חיבור לרשת</strong> ל-ETESA</li>
+<li>ETESA מבצעת חקר זרימת הספק ורמות תקלה (~3–6 חודשים)</li>
+<li>הצעת מחיר לעלות חיבור (עשויה לכלול שדרוגי תחנת משנה)</li>
+<li>חתימת הסכם חיבור עם ETESA</li>
+<li>עבודות פיזיות מתואמות עם צוות ההנדסה של ETESA</li>
+</ol>
+<hr>
+<h2>3. רשתות הפצה</h2>
+<h3>3.1 ENSA (Elektra Noreste S.A.)</h3>
+<p><strong>בעלים:</strong> Naturgy (ספרד), פועלת תחת זיכיון
+<strong>כיסוי:</strong> עיר פנמה, מחוז קולון, דריאן, מחוזות מזרחיים</p>
+<table>
+<thead>
+<tr>
+<th>מדד</th>
+<th>ערך</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>לקוחות משרתים</td>
+<td>~550,000</td>
+</tr>
+<tr>
+<td>קווי הפצה (ק&quot;מ)</td>
+<td>~14,000 ק&quot;מ</td>
+</tr>
+<tr>
+<td>קיבולת שנאים מותקנת</td>
+<td>~1,200 MVA</td>
+</tr>
+<tr>
+<td>רשת מתח בינוני</td>
+<td>13.2 kV ראשי</td>
+</tr>
+<tr>
+<td>רשת מתח נמוך</td>
+<td>120/240V משני</td>
+</tr>
+<tr>
+<td>אנרגיה מופצת שנתית</td>
+<td>~7,500 GWh</td>
+</tr>
+<tr>
+<td>הפסדים טכניים</td>
+<td>~8–10%</td>
+</tr>
+</tbody></table>
+<p><strong>עבור Solaris:</strong> ENSA היא הצד המרכזי לבקשות מונה דו-כיווני באזור מטרופולין עיר פנמה. ל-ENSA יש פורטל מקוון לבקשות מונה דו-כיווני מוקדמות.</p>
+<h3>3.2 EDEMET (Empresa de Distribución Eléctrica Metro-Oeste)</h3>
+<p><strong>בעלים:</strong> קבוצת Naturgy
+<strong>כיסוי:</strong> מחוז פנמה אואסטה (La Chorrera, Arraiján), פרברי מערב עיר פנמה</p>
+<table>
+<thead>
+<tr>
+<th>מדד</th>
+<th>ערך</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>לקוחות משרתים</td>
+<td>~200,000</td>
+</tr>
+<tr>
+<td>אזור כיסוי</td>
+<td>פנמה אואסטה</td>
+</tr>
+<tr>
+<td>מתח בינוני</td>
+<td>13.2 kV</td>
+</tr>
+<tr>
+<td>מתח נמוך</td>
+<td>120/240V</td>
+</tr>
+</tbody></table>
+<p><strong>עבור Solaris:</strong> חשוב לסולאר מגורים בקהילות שינה הצומחות במהירות בפנמה אואסטה.</p>
+<h3>3.3 EDECHI (Empresa de Distribución Eléctrica Chiriquí)</h3>
+<p><strong>בעלים:</strong> קבוצת Naturgy
+<strong>כיסוי:</strong> מחוז צ&#39;יריקי, בוקס דל טורו, Ngäbe-Buglé, ורגואס (חלקי)</p>
+<table>
+<thead>
+<tr>
+<th>מדד</th>
+<th>ערך</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>עיר מסחרית ראשית</td>
+<td>דויד, צ&#39;יריקי</td>
+</tr>
+<tr>
+<td>לקוחות משרתים</td>
+<td>~180,000</td>
+</tr>
+<tr>
+<td>אזור כיסוי</td>
+<td>מערב פנמה</td>
+</tr>
+<tr>
+<td>ביקוש חקלאי מרכזי</td>
+<td>חגורת החקלאות בצ&#39;יריקי</td>
+</tr>
+</tbody></table>
+<p><strong>עבור Solaris:</strong> חברת הפצה מרכזית לשוק צ&#39;יריקי ופנים הארץ. דויד היא הבירה המסחרית של מערב פנמה עם הזדמנויות סולאר אגרו-תעשייתיות משמעותיות.</p>
+<hr>
+<h2>4. תקני מתח ותדירות</h2>
+<h3>4.1 מתח שימוש</h3>
+<p>פנמה משתמשת ב<strong>תקן מתח צפון אמריקאי</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>יישום</th>
+<th>מתח</th>
+<th>פאזות</th>
+<th>תדירות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>מגורים (רגיל)</td>
+<td>120/240V</td>
+<td>פאזה אחת (3-חוט)</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>מסחרי קטן</td>
+<td>120/240V</td>
+<td>פאזה אחת או 3-פאזי 4-חוט</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>מסחרי בינוני</td>
+<td>208/120V</td>
+<td>3-פאזי 4-חוט (Y)</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>מסחרי/תעשייתי גדול</td>
+<td>480/277V</td>
+<td>3-פאזי 4-חוט</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>הפצה ראשית</td>
+<td>13.2 kV</td>
+<td>3-פאזי</td>
+<td>60 Hz</td>
+</tr>
+<tr>
+<td>תת-העברה</td>
+<td>34.5 kV</td>
+<td>3-פאזי</td>
+<td>60 Hz</td>
+</tr>
+</tbody></table>
+<p><strong>קריטי לרכישת ציוד:</strong> פנמה משתמשת ב<strong>60 Hz</strong>, <strong>תקני חיווט צפון אמריקאיים (NEC/NFPA 70)</strong> ו<strong>מחברי NEMA</strong>. זה חשוב לבחירת אינוורטר ורכיבי BOS (יתרת המערכת).</p>
+<h3>4.2 סבילות מתח</h3>
+<p>לפי תקני ASEP:</p>
+<ul>
+<li><strong>מתח מצב קבוע:</strong> ±5% מהנומינלי להפעלה רציפה; ±10% לטווח קצר</li>
+<li><strong>תדירות:</strong> 60 Hz ± 0.5 Hz (נורמלי); 60 Hz ± 2 Hz (חירום)</li>
+<li><strong>אי-איזון מתח:</strong> ≤3% בנקודת צימוד משותף</li>
+</ul>
+<h3>4.3 קוד חיווט</h3>
+<p>ההתקנות החשמליות בפנמה עוקבות אחר <strong>NFPA 70 (National Electrical Code — NEC)</strong>, תקן ארה&quot;ב. כל התקנות סולאריות חייבות לעמוד ב:</p>
+<ul>
+<li>NEC Article 690 (מערכות סולאר פוטווולטאיות)</li>
+<li>NEC Article 705 (מקורות ייצור חשמל מחוברים)</li>
+<li>תיקונים מקומיים ותקנים טכניים של ASEP</li>
+</ul>
+<hr>
+<h2>5. אזורי רשת ומפת כיסוי</h2>
+<h3>5.1 מפת אזורי הפצה</h3>
+<table>
+<thead>
+<tr>
+<th>מחוז</th>
+<th>חברת הפצה</th>
+<th>עיר ראשית</th>
+<th>מאפיינים מרכזיים</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>פנמה (מזרח)</td>
+<td>ENSA</td>
+<td>עיר פנמה</td>
+<td>עירוני צפוף; עומס מסחרי גבוה</td>
+</tr>
+<tr>
+<td>קולון</td>
+<td>ENSA</td>
+<td>קולון</td>
+<td>לוגיסטיקת נמל; אזור סחר חופשי</td>
+</tr>
+<tr>
+<td>פנמה אואסטה</td>
+<td>EDEMET</td>
+<td>La Chorrera, Arraiján</td>
+<td>מגורים צומחים במהירות</td>
+</tr>
+<tr>
+<td>צ&#39;יריקי</td>
+<td>EDECHI</td>
+<td>דויד</td>
+<td>חקלאות; אגרו-תעשייה</td>
+</tr>
+<tr>
+<td>ורגואס</td>
+<td>EDECHI (חלקי) / ENSA</td>
+<td>סנטיאגו</td>
+<td>פנים הארץ; משאב סולארי טוב</td>
+</tr>
+<tr>
+<td>הררה</td>
+<td>EDECHI / קואופרטיב</td>
+<td>Chitré</td>
+<td>קשת יובש; קרינה סולארית גבוהה ביותר</td>
+</tr>
+<tr>
+<td>לוס סנטוס</td>
+<td>EDECHI / קואופרטיב</td>
+<td>Las Tablas</td>
+<td>GHI הגבוה ביותר בפנמה</td>
+</tr>
+<tr>
+<td>קוקלה</td>
+<td>EDECHI</td>
+<td>Penonomé</td>
+<td>חקלאות; בקר</td>
+</tr>
+<tr>
+<td>בוקס דל טורו</td>
+<td>EDECHI</td>
+<td>בוקס דל טורו</td>
+<td>מרוחק; לחות גבוהה; רשת אי</td>
+</tr>
+<tr>
+<td>דריאן</td>
+<td>ENSA</td>
+<td>La Palma</td>
+<td>מרוחק; רשת חלשה; ייצור סולר</td>
+</tr>
+<tr>
+<td>Comarca Ngäbe-Buglé</td>
+<td>EDECHI</td>
+<td>Llano Tugrí</td>
+<td>חיבור חלקי; פוטנציאל מיקרוגריד</td>
+</tr>
+</tbody></table>
+<h3>5.2 הערכת חוזק רשת לסולאר</h3>
+<table>
+<thead>
+<tr>
+<th>אזור</th>
+<th>חוזק רשת</th>
+<th>קלות מונה דו-כיווני</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>מטרו עיר פנמה</td>
+<td>חזק</td>
+<td>קל</td>
+<td>רשת מפותחת היטב; ENSA מנוסה בסולאר</td>
+</tr>
+<tr>
+<td>קולון</td>
+<td>בינוני</td>
+<td>בינוני</td>
+<td>עומס תעשייתי מסוים</td>
+</tr>
+<tr>
+<td>דויד, צ&#39;יריקי</td>
+<td>בינוני</td>
+<td>בינוני</td>
+<td>EDECHI מגדילה ניסיון</td>
+</tr>
+<tr>
+<td>פנים הארץ (הררה, לוס סנטוס)</td>
+<td>חלש יותר</td>
+<td>מורכב יותר</td>
+<td>משאב סולארי הטוב ביותר; ייתכן אילוצי קיבולת רשת</td>
+</tr>
+<tr>
+<td>אזורים מרוחקים (דריאן, איים)</td>
+<td>חלש/מבודד</td>
+<td>N/A</td>
+<td>יישומי off-grid/מיקרוגריד</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>6. תקני איכות חשמל</h2>
+<h3>6.1 דרישות אינוורטר</h3>
+<p>אינוורטרי סולאר המחוברים לרשת פנמה חייבים לעמוד ב:</p>
+<table>
+<thead>
+<tr>
+<th>פרמטר</th>
+<th>דרישה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>נגד-איים</td>
+<td>תואם IEEE 1547 או IEC 62116</td>
+</tr>
+<tr>
+<td>רייד-תרו מתח (LVRT/HVRT)</td>
+<td>לפי ASEP NTC-2024</td>
+</tr>
+<tr>
+<td>רייד-תרו תדירות (LFRT)</td>
+<td>59–61 Hz רציף; 57–63 Hz ל-10 שניות</td>
+</tr>
+<tr>
+<td>גורם הספק</td>
+<td>≥0.90 ביציאת אינוורטר</td>
+</tr>
+<tr>
+<td>THD (זרם)</td>
+<td>≤5% בהספק מדורג</td>
+</tr>
+<tr>
+<td>הזרקת DC</td>
+<td>≤0.5% מזרם AC מדורג</td>
+</tr>
+<tr>
+<td>הגנת תקלת אדמה</td>
+<td>נדרשת</td>
+</tr>
+</tbody></table>
+<h3>6.2 מגבלות הרמוניות</h3>
+<p>לפי תקני חיבור ASEP לרשת, אינוורטרי סולאר לא יזריקו הרמוניות מוגזמות:</p>
+<table>
+<thead>
+<tr>
+<th>סדר הרמוני</th>
+<th>מגבלה (% מהיסודי)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>הרמוניות אי-זוגיות 3–9</td>
+<td>≤4%</td>
+</tr>
+<tr>
+<td>הרמוניות אי-זוגיות 11–15</td>
+<td>≤2%</td>
+</tr>
+<tr>
+<td>הרמוניות אי-זוגיות 17–21</td>
+<td>≤1.5%</td>
+</tr>
+<tr>
+<td>הרמוניות זוגיות 2–8</td>
+<td>≤1%</td>
+</tr>
+<tr>
+<td>THD</td>
+<td>≤5%</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>7. נקודות חיבור סולאר לרשת</h2>
+<h3>7.1 מתח נמוך (≤100 kW מגורים/מסחרי קטן)</h3>
+<ul>
+<li>חיבור בלוח החשמל הקיים (panel de distribución)</li>
+<li>מפסק מעגל ייעודי לייצור סולארי</li>
+<li>מנתק AC באינוורטר ובלוח ראשי</li>
+<li>מונה דו-כיווני מחליף את המונה הקיים</li>
+</ul>
+<p><strong>תרשים חיבור טיפוסי:</strong></p>
+<pre><code>[מערך סולארי] → [DC combiner] → [אינוורטר] → [מנתק AC] → [לוח ראשי] → [מונה דו-כיווני] → [רשת]
+</code></pre>
+<h3>7.2 מתח בינוני (100 kW–500 kW מסחרי)</h3>
+<ul>
+<li>חיבור לשנאי מתח בינוני של המבנה</li>
+<li>מפסק/נתיך MV ייעודי ומנתק</li>
+<li>ממסר הגנה (יתר-זרם, מתח חסר/יתר, תדירות)</li>
+<li>מונה MV דו-כיווני בנקודת צימוד משותף</li>
+<li>דורש בחינה טכנית ייעודית של ENSA/EDEMET/EDECHI</li>
+</ul>
+<h3>7.3 נקודת צימוד משותף (PCC)</h3>
+<p>ה-PCC היא הנקודה החשמלית שבה מתחברות מערכת הסולאר ורשת חברת השירות. כל ציוד ההגנה, המדידה והניתוק חייב להיות מותקן ב-PCC או בסמוך אליה. ASEP דורשת:</p>
+<ul>
+<li>מנתק מסומן ונגיש בבירור</li>
+<li>אינדיקציה גלויה של מצב מערכת הסולאר</li>
+<li>הגדרות הגנה מתואמות עם חברת ההפצה</li>
+</ul>
+<hr>
+<h2>8. יציבות הרשת ואילוציה</h2>
+<h3>8.1 קיבולת אחסון סולאר ברשת</h3>
+<p>רשת ההפצה בפנמה לא תוכננה במקור לייצור מבוזר משמעותי. קיבולת אחסון הרשת משתנה:</p>
+<table>
+<thead>
+<tr>
+<th>אזור</th>
+<th>קיבולת אחסון סולאר משוערת</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>מזינים בעיר פנמה</td>
+<td>2–5 MW למזין</td>
+<td>מזינים עירוניים; חזקים יחסית</td>
+</tr>
+<tr>
+<td>מזינים פרבריים</td>
+<td>1–3 MW למזין</td>
+<td>משתנה; מסוימים מוגבלים</td>
+</tr>
+<tr>
+<td>מזינים כפריים/חקלאיים</td>
+<td>500 kW–2 MW למזין</td>
+<td>אורכי מזין ארוכים; בעיות מתח</td>
+</tr>
+</tbody></table>
+<p>לפרויקטים &gt;200 kW, בקשו <strong>חקר קדם-כדאיות רשת</strong> מחברת ההפצה לפני התחייבות לנקודת חיבור ספציפית.</p>
+<h3>8.2 בעיית עליית מתח</h3>
+<p>הזרקת סולאר מבוזר על מזינים כפריים עמוסים קלות עלולה לגרום <strong>עליית מתח</strong> מעבר לסבילות ±5%. פתרונות:</p>
+<ul>
+<li>שימוש באינוורטרים עם יכולת הספק ריאקטיבי (תמיכת VAR)</li>
+<li>גודל מערכת להימנע מייצוא נטו בשיא הייצור</li>
+<li>תיאום עם חברת ההפצה להגדרות רגולטור מתח</li>
+</ul>
+<h3>8.3 התנהגות רשת בעונת יובש לעומת עונת גשמים</h3>
+<table>
+<thead>
+<tr>
+<th>עונה</th>
+<th>מצב רשת</th>
+<th>השפעת סולאר</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>עונת יובש (דצ&#39;–אפר&#39;)</td>
+<td>הידרו נמוך; יחידות תרמיות פועלות; עומס אפשרי</td>
+<td>ייצור סולאר גבוה; מחירי ספוט מוגבהים; ROI טוב לצריכה עצמית</td>
+</tr>
+<tr>
+<td>עונת גשמים (מאי–נוב&#39;)</td>
+<td>ייצור הידרו גבוה; מחירי ספוט נמוכים</td>
+<td>ייצור סולאר מופחת (עננים); לרשת קיבולת עודפת</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>9. תשתית מדידה חכמה</h2>
+<h3>9.1 דרישת מונה דו-כיווני</h3>
+<p>כל לקוחות המונה הדו-כיווני דורשים <strong>מונה דו-כיווני</strong> (medidor bidireccional). ENSA ו-EDEMET פרסו בהדרגה מוני AMI חכמים (Advanced Metering Infrastructure). נקודות מרכזיות:</p>
+<ul>
+<li>ENSA פורסת מוני חכמים של Landis+Gyr ו-Itron בעיר פנמה</li>
+<li>המונה הדו-כיווני מסופק על ידי חברת ההפצה</li>
+<li>הלקוח משלם עבור שדרוג המונה (~$80–150 USD, כלול בדמי חיבור)</li>
+<li>נתונים נגישים דרך פורטל חברת ההפצה (עם מגבלות מסוימות)</li>
+</ul>
+<h3>9.2 שילוב מעקב</h3>
+<p>עבור פלטפורמת ה-CRM והמעקב של Solaris:</p>
+<ul>
+<li>מעקב אינוורטר סולארי (Huawei FusionSolar, SMA Sunny Portal, Fronius Solar.web) מספק נתוני ייצור</li>
+<li>נתוני צריכת רשת חייבים כרגע להיקרא מהמונה החכם או מחשבון החשמל</li>
+<li><strong>עתיד:</strong> ASEP וחברות ההפצה עובדות על גישת נתוני מונה מבוססת API (שילוב MDMS) — עקבו אחרי ההתפתחויות לשילוב פלטפורמת Solaris</li>
+</ul>
+<hr>
+<h2>10. רשימת בדיקה טכנית למתקיני Solaris</h2>
+<h3>לפני ההתקנה</h3>
+<ul>
+<li><input disabled="" type="checkbox"> אשרו את אזור חברת ההפצה (ENSA / EDEMET / EDECHI)</li>
+<li><input disabled="" type="checkbox"> אמתו מתח שירות ופאזות (120/240V פאזה אחת לעומת 208/120V תלת-פאזי)</li>
+<li><input disabled="" type="checkbox"> בדקו אמפר מפסק ראשי ומקום פנוי בלוח</li>
+<li><input disabled="" type="checkbox"> אשרו חיבור אינטרנט/תקשורת למעקב אינוורטר</li>
+<li><input disabled="" type="checkbox"> בקשו אישור קיבולת אחסון למערכות &gt;100 kW</li>
+</ul>
+<h3>בחירת ציוד</h3>
+<ul>
+<li><input disabled="" type="checkbox"> אינוורטר מוסמך UL 1741 או IEC 62109+IEC 62116</li>
+<li><input disabled="" type="checkbox"> פונקציה נגד-איים אושרה כמופעלת</li>
+<li><input disabled="" type="checkbox"> יכולת גורם הספק ≥0.90 (רצוי ניתן לכוונון ל-±0.95)</li>
+<li><input disabled="" type="checkbox"> טווח תדירות הפעלה 57–63 Hz</li>
+<li><input disabled="" type="checkbox"> טווח מתח הפעלה 108–126V (מערכות 120V) או 216–252V (מערכות 240V)</li>
+</ul>
+<h3>התקנה</h3>
+<ul>
+<li><input disabled="" type="checkbox"> מנתק AC ייעודי מותקן ומתויג (בספרדית)</li>
+<li><input disabled="" type="checkbox"> כל הצינורות והחיווט לפי NEC Article 690</li>
+<li><input disabled="" type="checkbox"> הארקה וקישור לפי NEC Article 250</li>
+<li><input disabled="" type="checkbox"> מכשירי הגנה מפני עוצמת מתח DC ו-AC מותקנים</li>
+<li><input disabled="" type="checkbox"> מערכת מתויגת בשלטי אזהרה בספרדית</li>
+<li><input disabled="" type="checkbox"> אישור מהנדס מבנה לעומס גג</li>
+</ul>
+<h3>תיעוד</h3>
+<ul>
+<li><input disabled="" type="checkbox"> תרשים חשמלי חד-קוי (ספרדית)</li>
+<li><input disabled="" type="checkbox"> תרשים תלת-קוי למערכות &gt;100 kW</li>
+<li><input disabled="" type="checkbox"> גיליונות מפרט ציוד (פאנלים, אינוורטר, הרכבה)</li>
+<li><input disabled="" type="checkbox"> מכתב הערכה מבנית</li>
+<li><input disabled="" type="checkbox"> תצלומי ההתקנה</li>
+<li><input disabled="" type="checkbox"> עותק רישיון קבלן חשמל</li>
+</ul>
+<hr>
+<p><em>מקורות: דוחות שנתיים של ETESA 2024; ASEP Technical Standards NTC-2024; דרישות ENSA לחיבור אנרגיה מתחדשת לרשת; IEEE 1547-2018; NEC/NFPA 70 Article 690.</em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panama Solar Installation Best Practices — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#2196F322;color:#2196F3;border:1px solid #2196F344;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Market Research</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1><span class="accent">Panama</span> <span class="accent">Solar</span> Installation Best Practices</h1>
+<p class="subtitle">Solaris Panama — Market Research</p>
+</div>
+</div>
+<div class="content">
+<h1>Panama Solar Installation Best Practices</h1>
+<p><strong>Research Document — Solaris CRM | Panama Market</strong>
+<strong>Date:</strong> March 2026
+<strong>Status:</strong> Comprehensive Research (v1.0)</p>
+<hr>
+<h2>Table of Contents</h2>
+<ol>
+<li><a href="#1-panama-installation-environment">Panama Installation Environment</a></li>
+<li><a href="#2-pre-installation-site-assessment">Pre-Installation Site Assessment</a></li>
+<li><a href="#3-roof-types--mounting-methods">Roof Types &amp; Mounting Methods</a></li>
+<li><a href="#4-structural--waterproofing-requirements">Structural &amp; Waterproofing Requirements</a></li>
+<li><a href="#5-electrical-installation-standards">Electrical Installation Standards</a></li>
+<li><a href="#6-grounding--lightning-protection">Grounding &amp; Lightning Protection</a></li>
+<li><a href="#7-humidity--corrosion-mitigation">Humidity &amp; Corrosion Mitigation</a></li>
+<li><a href="#8-safety-on-site">Safety on Site</a></li>
+<li><a href="#9-commissioning--testing">Commissioning &amp; Testing</a></li>
+<li><a href="#10-operations--maintenance">Operations &amp; Maintenance</a></li>
+</ol>
+<hr>
+<h2>1. Panama Installation Environment</h2>
+<p>Installing solar in Panama presents a distinct set of environmental challenges compared to dry climates. Solaris installers must understand and design for:</p>
+<h3>1.1 Key Environmental Factors</h3>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Value / Condition</th>
+<th>Impact on Installation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Annual rainfall</td>
+<td>1,500–3,500 mm/yr (Pacific) up to 5,500 mm/yr (Caribbean)</td>
+<td>Waterproofing critical</td>
+</tr>
+<tr>
+<td>Relative humidity</td>
+<td>75–95% (year-round)</td>
+<td>Corrosion acceleration</td>
+</tr>
+<tr>
+<td>Temperature (ambient)</td>
+<td>26–34°C average</td>
+<td>Panel derating; inverter ventilation</td>
+</tr>
+<tr>
+<td>Temperature (module)</td>
+<td>50–65°C operating</td>
+<td>High-temp rated cables required</td>
+</tr>
+<tr>
+<td>UV Index</td>
+<td>11–12 (extreme year-round)</td>
+<td>UV-stabilized materials only</td>
+</tr>
+<tr>
+<td>Wind speed (design)</td>
+<td>120–140 km/h (varies by zone)</td>
+<td>Structural wind load compliance</td>
+</tr>
+<tr>
+<td>Salt spray</td>
+<td>Significant in coastal areas</td>
+<td>Marine-grade hardware</td>
+</tr>
+<tr>
+<td>Thunderstorm frequency</td>
+<td>High (May–November)</td>
+<td>Lightning protection mandatory</td>
+</tr>
+<tr>
+<td>Seismic activity</td>
+<td>Moderate (zones in Chiriquí)</td>
+<td>Foundation design consideration</td>
+</tr>
+</tbody></table>
+<h3>1.2 Compliance Standards</h3>
+<p>All Solaris installations in Panama must comply with:</p>
+<ul>
+<li><strong>NFPA 70 (NEC) — Articles 690, 705, 250</strong> for electrical installation</li>
+<li><strong>ASEP interconnection technical standards (NTC-2024)</strong></li>
+<li><strong>Local municipal building codes</strong> for structural compliance</li>
+<li><strong>ASCE 7 wind load standards</strong> (or equivalent) for mounting design</li>
+</ul>
+<hr>
+<h2>2. Pre-Installation Site Assessment</h2>
+<h3>2.1 Site Survey Checklist</h3>
+<p>Every project begins with a thorough site survey. Solaris surveyors must document:</p>
+<p><strong>Roof Assessment:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> Roof type (concrete flat, zinc corrugated, clay tile, metal deck, membrane)</li>
+<li><input disabled="" type="checkbox"> Roof condition (good / fair / requires repair — assess leaks, cracks, rust)</li>
+<li><input disabled="" type="checkbox"> Usable roof area (m²) — mark obstructions (AC units, vents, water tanks)</li>
+<li><input disabled="" type="checkbox"> Roof age and expected remaining life (minimum 10 years remaining recommended)</li>
+<li><input disabled="" type="checkbox"> Roof orientation and tilt angle</li>
+<li><input disabled="" type="checkbox"> Shading analysis — trees, adjacent buildings, water tanks (note times and seasons)</li>
+<li><input disabled="" type="checkbox"> Structural assessment (by licensed engineer for systems &gt;10 kW)</li>
+</ul>
+<p><strong>Electrical Assessment:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> Main breaker amperage (A)</li>
+<li><input disabled="" type="checkbox"> Panel type (circuit breaker type: Square D, Eaton, Siemens, generic)</li>
+<li><input disabled="" type="checkbox"> Available breaker slots for solar feed</li>
+<li><input disabled="" type="checkbox"> Service voltage and phase (120V/240V single-phase or 208/120V three-phase)</li>
+<li><input disabled="" type="checkbox"> Distance from roof mounting area to main panel (m)</li>
+<li><input disabled="" type="checkbox"> Existing grounding system condition</li>
+<li><input disabled="" type="checkbox"> ENSA/EDEMET/EDECHI meter type (standard or already smart meter)</li>
+<li><input disabled="" type="checkbox"> Internet/Wi-Fi availability for monitoring</li>
+</ul>
+<p><strong>Site &amp; Access:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> GPS coordinates</li>
+<li><input disabled="" type="checkbox"> Vehicle access for delivery (crane needed? Tight streets?)</li>
+<li><input disabled="" type="checkbox"> Roof access method (fixed ladder, retractable ladder, scaffolding needed)</li>
+<li><input disabled="" type="checkbox"> Neighbor consent needed for any work (rare but check)</li>
+</ul>
+<hr>
+<h2>3. Roof Types &amp; Mounting Methods</h2>
+<h3>3.1 Zinc Corrugated Roof (Techo de Zinc)</h3>
+<p>The most common roof type in Panama, especially for residential and commercial buildings outside Panama City.</p>
+<p><strong>Characteristics:</strong></p>
+<ul>
+<li>Steel sheet, typically Zincalume or galvanized</li>
+<li>Corrugated profile (standard: 51 mm pitch) or trapezoidal</li>
+<li>Often 15–25° pitch</li>
+<li>Age typically 10–30 years; assess rust and structural integrity</li>
+</ul>
+<p><strong>Mounting method:</strong> Trapezoidal/corrugated clamps (self-tapping screws into roof purlins)</p>
+<ul>
+<li>Use <strong>S-5! VersaBracket</strong> or equivalent for standing seam</li>
+<li>Use <strong>SeamSafe</strong> or <strong>CorAnchor</strong> style self-tapping screws for corrugated zinc</li>
+<li>Always screw into <strong>structural purlins</strong> (not just sheet) — locate with probe or magnetic stud finder</li>
+<li>Seal every penetration with <strong>butyl tape + EPDM washer</strong> + structural waterproof sealant (Sika or equivalent)</li>
+<li>Minimum 4 screws per panel row into purlins</li>
+</ul>
+<p><strong>Critical warning:</strong> Do not install on zinc roofs older than 15 years without structural review. Corrosion in the purlins may be hidden. A structural engineer&#39;s assessment is strongly recommended.</p>
+<h3>3.2 Concrete Flat Roof</h3>
+<p>Common for commercial buildings and premium residential in Panama City.</p>
+<p><strong>Mounting method:</strong> Ballasted (non-penetrating) or anchored to structural slab</p>
+<p><strong>Ballasted system:</strong></p>
+<ul>
+<li>Aluminum frame with concrete block ballast</li>
+<li>Calculate ballast weight per wind load zone (typically 20–30 kg/m² ballast needed)</li>
+<li>Keep 0.5 m clear around roof perimeter (parapet wind uplift zone)</li>
+<li>Panel tilt: 10° recommended for performance and rainwater self-cleaning</li>
+<li>0.5 m minimum walkway between rows for maintenance</li>
+</ul>
+<p><strong>Anchored system (preferred for windy locations):</strong></p>
+<ul>
+<li>Drill into structural concrete slab</li>
+<li>Chemical anchor bolts (Hilti HIT-HY 270 or equivalent)</li>
+<li>Structural engineer must confirm slab thickness and load capacity</li>
+<li>Fully waterproof anchoring sleeves/collars required</li>
+</ul>
+<h3>3.3 Clay Tile Roof (Teja Española)</h3>
+<p>Found in colonial-style and premium residential areas.</p>
+<p><strong>Mounting method:</strong> Hook system through tiles</p>
+<ul>
+<li>Remove individual tiles and replace with specialized hooks that attach to roof battens</li>
+<li>Replace tile around hook with tile with pre-cut slot (or purpose-designed flashing)</li>
+<li>K2 Systems or Esdec tile hooks most common</li>
+<li>Never drill tiles — they crack; always use hook-and-batten system</li>
+<li>Each penetration point sealed with silicone and waterproof flashing</li>
+<li>Extra care during rainy season: cover exposed areas during installation</li>
+</ul>
+<h3>3.4 Metal Deck / Standing Seam (Commercial)</h3>
+<p>Common for industrial warehouses and commercial buildings.</p>
+<p><strong>Mounting method:</strong> S-5! aluminum clamps (no penetrations)</p>
+<ul>
+<li>S-5! clamps attach to standing seam without drilling — non-penetrating, preserves roof warranty</li>
+<li>Extremely fast installation (no sealant needed for clamps themselves)</li>
+<li>For corrugated metal deck without standing seam: use VersaBracket with penetrating mount + butyl seal</li>
+<li>For Insinuator-style (concealed fastener): S-5! Insinuator clamps</li>
+</ul>
+<hr>
+<h2>4. Structural &amp; Waterproofing Requirements</h2>
+<h3>4.1 Structural Load Calculations</h3>
+<p>All mounting designs must account for:</p>
+<table>
+<thead>
+<tr>
+<th>Load Type</th>
+<th>Calculation Standard</th>
+<th>Panama Values</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Dead load (panel weight)</td>
+<td>ASCE 7 / local building code</td>
+<td>~11–15 kg/m² panels + hardware</td>
+</tr>
+<tr>
+<td>Wind uplift</td>
+<td>ASCE 7 (3-second gust speed)</td>
+<td>120–140 km/h basic wind speed</td>
+</tr>
+<tr>
+<td>Wind downforce</td>
+<td>ASCE 7</td>
+<td>40–60% of uplift value</td>
+</tr>
+<tr>
+<td>Seismic (Chiriquí)</td>
+<td>IBC seismic zone</td>
+<td>Zone B; include in ground mount design</td>
+</tr>
+</tbody></table>
+<p><strong>Minimum mounting system rating:</strong></p>
+<ul>
+<li>Standard inland (Herrera, Coclé, Veraguas): ≥2,400 Pa uplift</li>
+<li>Panama City metro / Chiriquí: ≥3,000 Pa uplift</li>
+<li>Coastal / Bocas del Toro: ≥3,600 Pa uplift</li>
+</ul>
+<h3>4.2 Waterproofing Protocol</h3>
+<p>Panama&#39;s heavy rainfall makes waterproofing the #1 cause of customer complaints and roof damage claims. Solaris waterproofing standards:</p>
+<p><strong>For any roof penetration:</strong></p>
+<ol>
+<li>Clean penetration area thoroughly; remove rust or loose material</li>
+<li>Apply <strong>butyl tape</strong> around base of mount</li>
+<li>Install mount; torque to specification</li>
+<li>Apply <strong>Sika Sikaflex 221 or equivalent polyurethane sealant</strong> around all edges</li>
+<li>Apply <strong>EPDM or neoprene gasket</strong> under any through-fastener</li>
+<li>Cover with <strong>aluminum flashing</strong> where structurally appropriate</li>
+<li><strong>Post-installation check:</strong> Pour water test after installation; inspect from interior during rain</li>
+</ol>
+<p><strong>Flat roof waterproofing add-ons:</strong></p>
+<ul>
+<li>Non-penetrating systems preferred</li>
+<li>If penetrating: Core drill through structural slab, install waterproof sleeve, chemical anchor, EPDM gasket, sealant collar</li>
+</ul>
+<hr>
+<h2>5. Electrical Installation Standards</h2>
+<h3>5.1 DC Wiring</h3>
+<table>
+<thead>
+<tr>
+<th>Specification</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cable type</td>
+<td>PV Wire USE-2 (UL 4703) — dual-rated for outdoor, direct burial</td>
+</tr>
+<tr>
+<td>Voltage rating</td>
+<td>≥1,000V DC (systems ≤1,000V DC)</td>
+</tr>
+<tr>
+<td>Ampacity</td>
+<td>Minimum 125% of module Isc (per NEC 690)</td>
+</tr>
+<tr>
+<td>Minimum size</td>
+<td>10 AWG (standard); 8 AWG for long runs &gt;30 m</td>
+</tr>
+<tr>
+<td>Protection</td>
+<td>Listed PV conduit or cable tray; direct run with protective conduit on roof surface</td>
+</tr>
+<tr>
+<td>Color code</td>
+<td>Positive: Red or Black (+); Negative: White or Black (-); mark clearly</td>
+</tr>
+<tr>
+<td>Connectors</td>
+<td>MC4 compatible; listed, weatherproof; use proper crimp tool</td>
+</tr>
+</tbody></table>
+<h3>5.2 AC Wiring</h3>
+<table>
+<thead>
+<tr>
+<th>Specification</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cable type</td>
+<td>THWN-2 (listed for wet locations); minimum 75°C rated</td>
+</tr>
+<tr>
+<td>Conduit</td>
+<td>Rigid PVC or liquid-tight flexible conduit (LFMC) for exposed outdoor runs</td>
+</tr>
+<tr>
+<td>Ampacity</td>
+<td>Minimum 125% of inverter rated output current</td>
+</tr>
+<tr>
+<td>Minimum size</td>
+<td>10 AWG (up to 30A); 8 AWG (up to 40A); scale up accordingly</td>
+</tr>
+<tr>
+<td>Disconnects</td>
+<td>Listed AC disconnect at inverter output AND at main panel (NEC 705.22)</td>
+</tr>
+<tr>
+<td>Labeling</td>
+<td>&quot;WARNING: SOLAR PHOTOVOLTAIC POWER SOURCE&quot; in Spanish; orange background</td>
+</tr>
+</tbody></table>
+<h3>5.3 Panel Configuration</h3>
+<p><strong>String sizing guidelines for Panama (example for 500W panels, 1,000V system):</strong></p>
+<ul>
+<li>Max string voltage (STC): Panels × Voc × 1.0 (temperature correction) ≤ 1,000V DC</li>
+<li>For Huawei SUN2000-10KTL: Max string voltage 1,000V; typical strings of 14–18 panels</li>
+<li>Always verify against inverter MPPT voltage window (typically 200–800V MPPT)</li>
+<li>Use PVsyst or manufacturer string sizing tool; don&#39;t approximate</li>
+</ul>
+<hr>
+<h2>6. Grounding &amp; Lightning Protection</h2>
+<h3>6.1 System Grounding (NEC Article 250 + 690)</h3>
+<p>Panama has frequent thunderstorms (May–November), making proper grounding and lightning protection essential.</p>
+<p><strong>Equipment grounding:</strong></p>
+<ul>
+<li>All metal module frames bonded and grounded</li>
+<li>Module-level bonding via grounding lugs or bonding washer (Weeb or HelioLug)</li>
+<li>All mounting racks and rails connected to equipment grounding conductor (EGC)</li>
+<li>EGC connected to existing building ground electrode system</li>
+<li>If no existing ground electrode: install ground rod (2.4 m copper-bonded) per NEC 250.52</li>
+</ul>
+<p><strong>System grounding (if applicable):</strong></p>
+<ul>
+<li>Ungrounded systems (transformer-less inverters): functional ground via GFP</li>
+<li>Always verify inverter documentation for grounding requirements</li>
+</ul>
+<h3>6.2 Lightning &amp; Surge Protection</h3>
+<p><strong>Mandatory for Panama (all projects):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>DC SPD (Surge Protection Device)</td>
+<td>Type 2, ≥40 kA, Class II at PV combiner / inverter DC input</td>
+</tr>
+<tr>
+<td>AC SPD</td>
+<td>Type 2, ≥40 kA at main panel / inverter AC output</td>
+</tr>
+<tr>
+<td>Equipotential bonding</td>
+<td>All metal structures bonded to SPD ground reference</td>
+</tr>
+</tbody></table>
+<p><strong>Recommended for high-risk areas (coastal, tall structures, Caribbean side):</strong></p>
+<ul>
+<li>Type 1 (External) lightning protection with lightning rod and down conductor per IEC 62305</li>
+<li>Separate SPD ground bus isolated from equipment grounding (consult LPS designer)</li>
+</ul>
+<hr>
+<h2>7. Humidity &amp; Corrosion Mitigation</h2>
+<h3>7.1 Material Specifications by Zone</h3>
+<table>
+<thead>
+<tr>
+<th>Zone</th>
+<th>Distance to Coast</th>
+<th>Hardware Spec</th>
+<th>Fasteners</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Interior provinces</td>
+<td>&gt;20 km</td>
+<td>Anodized aluminum (10 µm) + galvanized steel</td>
+<td>Stainless A2 (304)</td>
+</tr>
+<tr>
+<td>Panama City metro</td>
+<td>5–20 km</td>
+<td>Anodized aluminum (20 µm) + galvanized steel</td>
+<td>Stainless A4 (316)</td>
+</tr>
+<tr>
+<td>Coastal areas</td>
+<td>&lt;5 km</td>
+<td>Anodized aluminum (20 µm) + hot-dip galvanized (≥85 µm)</td>
+<td>Stainless 316L</td>
+</tr>
+<tr>
+<td>Bocas del Toro / Colón</td>
+<td>Coastal</td>
+<td>Marine-grade aluminum + hot-dip galvanized</td>
+<td>Stainless 316L</td>
+</tr>
+</tbody></table>
+<h3>7.2 Inverter &amp; Electrical Enclosure Protection</h3>
+<table>
+<thead>
+<tr>
+<th>Location</th>
+<th>IP Rating Required</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Indoor (sheltered)</td>
+<td>IP54 minimum</td>
+</tr>
+<tr>
+<td>Outdoor shaded (under eave)</td>
+<td>IP65 minimum</td>
+</tr>
+<tr>
+<td>Outdoor exposed</td>
+<td>IP65 minimum; IP66 preferred</td>
+</tr>
+<tr>
+<td>Coastal outdoor</td>
+<td>IP66 or IP67</td>
+</tr>
+<tr>
+<td>Ground level (flood risk)</td>
+<td>IP67 + elevate ≥60 cm</td>
+</tr>
+</tbody></table>
+<h3>7.3 Cable &amp; Conduit</h3>
+<ul>
+<li>All conduit must be UV-stabilized PVC or metal (galvanized/stainless) — not standard PVC</li>
+<li>Use liquid-tight flexible metal conduit (LFMC/Sealtite) for all flexible connection points</li>
+<li>Conduit entry into enclosures: liquid-tight connectors; no open knockouts</li>
+<li>Minimum 5 cm clearance between ground/standing water and conduit runs</li>
+</ul>
+<hr>
+<h2>8. Safety on Site</h2>
+<h3>8.1 Working at Heights</h3>
+<p>Panama&#39;s rooftop solar installations require strict safety compliance:</p>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Standard</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Fall protection for work at ≥1.8 m elevation</td>
+<td>Harness, lanyard, anchor point (OSHA 29 CFR 1926.502 equivalent)</td>
+</tr>
+<tr>
+<td>Roof edge protection</td>
+<td>Safety netting or guard rail for flat roofs</td>
+</tr>
+<tr>
+<td>Ladders</td>
+<td>ANSI/ASC A14.1 compliant; rated weight with tools</td>
+</tr>
+<tr>
+<td>Scaffolding</td>
+<td>Erect per manufacturer instructions; engineer cert for &gt;3 m</td>
+</tr>
+<tr>
+<td>Inspection</td>
+<td>Daily pre-work safety briefing; incident reporting</td>
+</tr>
+</tbody></table>
+<h3>8.2 Electrical Safety</h3>
+<ul>
+<li><strong>Lock Out / Tag Out (LOTO):</strong> Mandatory during any work on connected system</li>
+<li><strong>Arc flash PPE:</strong> Category 2 minimum for work on energized panels/circuits</li>
+<li><strong>DC voltage warning:</strong> PV arrays generate voltage even in overcast conditions — never assume panels are de-energized without confirmed measurement</li>
+<li><strong>Working with live AC:</strong> Qualified electrician only; no solo work on live circuits</li>
+</ul>
+<h3>8.3 Weather Safety</h3>
+<ul>
+<li><strong>No roof work during rain</strong> — slip hazard on all roof types</li>
+<li><strong>No elevated work during lightning storm</strong> — evacuate to ground level at first thunder</li>
+<li><strong>Heat stress management:</strong> Panama heat index regularly exceeds 40°C; schedule work in early morning (6–11 AM); mandatory water breaks; rotate workers out of direct sun</li>
+</ul>
+<h3>8.4 Required PPE</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Standard</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Hard hat</td>
+<td>ANSI Z89.1 Class E</td>
+</tr>
+<tr>
+<td>Safety glasses</td>
+<td>ANSI Z87.1</td>
+</tr>
+<tr>
+<td>Safety harness</td>
+<td>ANSI A10.32</td>
+</tr>
+<tr>
+<td>Steel-toe boots</td>
+<td>ASTM F2413</td>
+</tr>
+<tr>
+<td>Gloves</td>
+<td>Insulating for electrical; leather for mechanical</td>
+</tr>
+<tr>
+<td>High-vis vest</td>
+<td>ANSI 107 Class 2</td>
+</tr>
+<tr>
+<td>Sun protection</td>
+<td>Hat + sunscreen SPF50+</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>9. Commissioning &amp; Testing</h2>
+<h3>9.1 Pre-Energization Checklist</h3>
+<ul>
+<li><input disabled="" type="checkbox"> All mechanical installation complete and torqued</li>
+<li><input disabled="" type="checkbox"> All waterproofing sealed and inspected</li>
+<li><input disabled="" type="checkbox"> DC string polarity verified with multimeter before inverter connection</li>
+<li><input disabled="" type="checkbox"> Open-circuit voltage of each string measured and within expected range ±5%</li>
+<li><input disabled="" type="checkbox"> Insulation resistance test (DC strings to ground): ≥1 MΩ at 500V DC</li>
+<li><input disabled="" type="checkbox"> AC wiring completed; disconnects in open position</li>
+<li><input disabled="" type="checkbox"> All labeling complete (Spanish) and legible</li>
+<li><input disabled="" type="checkbox"> Monitoring communication configured (Wi-Fi, SIM, or Ethernet)</li>
+</ul>
+<h3>9.2 Energization Procedure</h3>
+<ol>
+<li>Close DC string disconnects one string at a time</li>
+<li>Monitor inverter display for proper string voltage reading</li>
+<li>Close AC disconnect</li>
+<li>Inverter self-test: 2–5 minute startup sequence (anti-islanding check)</li>
+<li>Verify AC voltage and frequency on inverter display</li>
+<li>Confirm generation visible on monitoring platform within 30 minutes</li>
+<li>Verify bidirectional meter operation (if already installed)</li>
+</ol>
+<h3>9.3 Post-Energization Verification</h3>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Expected Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>DC operating current (each string)</td>
+<td>Within ±10% of Imp × irradiance/1000</td>
+</tr>
+<tr>
+<td>AC output power</td>
+<td>Within 5% of expected at current irradiance</td>
+</tr>
+<tr>
+<td>Inverter efficiency reading</td>
+<td>≥96%</td>
+</tr>
+<tr>
+<td>Performance Ratio (during commissioning)</td>
+<td>≥0.75 (cloudy OK; measure vs. irradiance)</td>
+</tr>
+<tr>
+<td>Export to grid (if expected)</td>
+<td>Visible on bidirectional meter</td>
+</tr>
+<tr>
+<td>Monitoring data</td>
+<td>Visible in app/portal within 30 min</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>10. Operations &amp; Maintenance</h2>
+<h3>10.1 Recommended O&amp;M Schedule</h3>
+<table>
+<thead>
+<tr>
+<th>Activity</th>
+<th>Frequency</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Remote monitoring review</td>
+<td>Weekly</td>
+<td>Check for faults, underperformance alerts</td>
+</tr>
+<tr>
+<td>Panel visual inspection</td>
+<td>Semi-annual (or after severe weather)</td>
+<td>Check for breakage, shading, soiling</td>
+</tr>
+<tr>
+<td>Panel cleaning</td>
+<td>1–2× per year</td>
+<td>Dry season end (April) + mid wet season</td>
+</tr>
+<tr>
+<td>Mounting hardware torque check</td>
+<td>Annual</td>
+<td>Especially after first wet season</td>
+</tr>
+<tr>
+<td>Electrical connection inspection</td>
+<td>Annual</td>
+<td>Check for corrosion, loose terminals, heat marks</td>
+</tr>
+<tr>
+<td>Inverter filter cleaning</td>
+<td>Per manufacturer (6–12 months)</td>
+<td>Central inverters with air filters</td>
+</tr>
+<tr>
+<td>Inverter firmware update</td>
+<td>Annual</td>
+<td>Via OTA or USB</td>
+</tr>
+<tr>
+<td>Thermal imaging scan</td>
+<td>Every 2–3 years</td>
+<td>Detect hot spots, failed cells, loose connections</td>
+</tr>
+<tr>
+<td>Battery SOH check (if applicable)</td>
+<td>Annual</td>
+<td>Capacity test per manufacturer</td>
+</tr>
+<tr>
+<td>Insulation resistance test</td>
+<td>Every 3 years</td>
+<td>Verify DC string isolation ≥1 MΩ</td>
+</tr>
+</tbody></table>
+<h3>10.2 O&amp;M Pricing for Solaris</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Annual Price (USD/kW)</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Basic monitoring only</td>
+<td>$5–8</td>
+<td>Remote only; no site visits</td>
+</tr>
+<tr>
+<td>Standard O&amp;M</td>
+<td>$10–15</td>
+<td>1 site visit/yr + remote monitoring</td>
+</tr>
+<tr>
+<td>Full O&amp;M</td>
+<td>$18–25</td>
+<td>2 site visits + cleaning + priority response</td>
+</tr>
+<tr>
+<td>Inverter warranty extension</td>
+<td>$5–10</td>
+<td>Factory extension to 10 years</td>
+</tr>
+</tbody></table>
+<hr>
+<p><em>Sources: NFPA 70 (NEC) 2023 Articles 690/705; ASEP NTC-2024; OSHA construction safety standards; IEC 62305 Lightning Protection; Huawei SUN2000 installation manual; LONGi installation guide; Panama construction industry best practices.</em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

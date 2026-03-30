@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>step 06 permitting — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#00BCD422;color:#00BCD4;border:1px solid #00BCD444;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">CRM Guide</span>
+</div>
+<a href="index.html">&larr; Back to Index</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>step 06 permitting</h1>
+<p class="subtitle">Solaris Panama — CRM Guide</p>
+</div></div>
+<div class="content"><h1>Step 06 — Permitting (ASEP)</h1>
+<blockquote>
+<p><strong>Solaris CRM Guide</strong> | Panama Market | Step 6 of 10</p>
+</blockquote>
+<hr>
+<h2>Overview</h2>
+<p>In Panama, all grid-connected solar systems require approval from <strong>ASEP</strong> (Autoridad Nacional de los Servicios Públicos — the public utility regulator) before installation begins. This is a non-negotiable regulatory step. Installing without ASEP approval risks fines, forced disconnection, and inability to obtain net metering credits.</p>
+<p>The permitting process runs in parallel with procurement (Step 07). A well-prepared permit application, submitted on the first day of the contract stage, minimizes delays and keeps the project on schedule.</p>
+<p><strong>Typical ASEP processing time:</strong> 30–60 business days for residential; 45–90 days for commercial.</p>
+<hr>
+<h2>Regulatory Framework</h2>
+<table>
+<thead>
+<tr>
+<th>Regulation</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ley 37 de 2013</td>
+<td>Establishes net metering (net billing) rights for small-scale renewable energy</td>
+</tr>
+<tr>
+<td>Decreto Ejecutivo 177 de 2014</td>
+<td>Regulates connection of distributed generation to the national grid</td>
+</tr>
+<tr>
+<td>Resolución AN No. JD-7159</td>
+<td>ASEP procedures for generation permits and interconnection</td>
+</tr>
+<tr>
+<td>Normas de ETESA</td>
+<td>Grid interconnection technical standards</td>
+</tr>
+</tbody></table>
+<p>Key limits:</p>
+<ul>
+<li>Residential net metering: systems up to <strong>100 kWp</strong></li>
+<li>Commercial net metering: systems up to <strong>500 kWp</strong></li>
+<li>Systems above 500 kWp require a full generation concession — different process</li>
+</ul>
+<hr>
+<h2>Required Documents for ASEP Application</h2>
+<h3>All Systems (Residential + Commercial)</h3>
+<ul>
+<li><input disabled="" type="checkbox"> ASEP Form F-001 (Application for Connection of Distributed Generation) — completed and signed</li>
+<li><input disabled="" type="checkbox"> Copy of customer&#39;s cédula (national ID) or RUC (business tax ID)</li>
+<li><input disabled="" type="checkbox"> Proof of property ownership (Escritura Pública / título de propiedad) or lease agreement</li>
+<li><input disabled="" type="checkbox"> Most recent electricity bill (shows meter number and account number)</li>
+<li><input disabled="" type="checkbox"> Single-Line Diagram (SLD) signed and stamped by a licensed Panamanian electrical engineer</li>
+<li><input disabled="" type="checkbox"> Technical specifications of panels (datasheet)</li>
+<li><input disabled="" type="checkbox"> Technical specifications of inverter (datasheet — must be grid-tied with anti-islanding function)</li>
+<li><input disabled="" type="checkbox"> Site plan showing panel location on roof (dimensioned drawing)</li>
+<li><input disabled="" type="checkbox"> Photo of main electrical panel</li>
+<li><input disabled="" type="checkbox"> Photo of property exterior</li>
+</ul>
+<h3>Additional for Commercial Systems (&gt;10 kWp)</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Electrical study / load analysis signed by licensed engineer</li>
+<li><input disabled="" type="checkbox"> Structural calculation for roof loading signed by licensed structural engineer</li>
+<li><input disabled="" type="checkbox"> Business registration (Aviso de Operación)</li>
+<li><input disabled="" type="checkbox"> Corporate resolution authorizing the project (if company-owned property)</li>
+</ul>
+<hr>
+<h2>ASEP Application Submission Process</h2>
+<h3>Step 1: Prepare the SLD (Single-Line Diagram)</h3>
+<ul>
+<li>The SLD is the most technically demanding document</li>
+<li>Must be drawn by a licensed Ingeniero Eléctrico registered with the Colegio de Ingenieros de Panamá</li>
+<li>Shows: utility connection → main breaker → AC disconnect → inverter → DC disconnect → panels</li>
+<li>Must include: system ratings, wire sizes, overcurrent protection, grounding details</li>
+</ul>
+<h3>Step 2: Compile and Review the Package</h3>
+<ul>
+<li>Review all documents against ASEP&#39;s current checklist (download from asep.gob.pa)</li>
+<li>Missing any single document will result in rejection — do a complete review before submission</li>
+<li>File all PDFs clearly labeled: &quot;Nombre_Cliente_Tipo_Documento&quot;</li>
+</ul>
+<h3>Step 3: Submit to ASEP</h3>
+<ul>
+<li><strong>Online portal:</strong> ASEP has an electronic submission portal (Ventanilla Digital)</li>
+<li><strong>In-person:</strong> ASEP offices in Panama City (Marbella) or David (Chiriquí)</li>
+<li>Retain the submission receipt with the case number — enter in CRM immediately</li>
+<li>Pay the application fee (varies by system size — typically $50–$150)</li>
+</ul>
+<h3>Step 4: Track the Application</h3>
+<ul>
+<li>Check the ASEP portal every 5 business days</li>
+<li>ASEP may issue &quot;Requerimientos&quot; (information requests) — respond within the deadline or the application is cancelled</li>
+<li>Log all correspondence in CRM under the permit record</li>
+</ul>
+<h3>Step 5: Receive Approval</h3>
+<ul>
+<li>ASEP issues a &quot;Resolución de Autorización&quot; (authorization resolution)</li>
+<li>Upload the resolution to CRM immediately</li>
+<li>Share a copy with the electricity distributor (ENSA or Naturgy) — required for meter change</li>
+</ul>
+<hr>
+<h2>Checklist</h2>
+<ul>
+<li><input disabled="" type="checkbox"> Contract signed and first payment received (prerequisite)</li>
+<li><input disabled="" type="checkbox"> ASEP Form F-001 completed</li>
+<li><input disabled="" type="checkbox"> SLD commissioned from licensed electrical engineer</li>
+<li><input disabled="" type="checkbox"> All required documents collected (see list above)</li>
+<li><input disabled="" type="checkbox"> Document package reviewed for completeness</li>
+<li><input disabled="" type="checkbox"> Application submitted (online or in-person)</li>
+<li><input disabled="" type="checkbox"> Submission receipt with case number saved in CRM</li>
+<li><input disabled="" type="checkbox"> Application fee paid and receipt saved</li>
+<li><input disabled="" type="checkbox"> ASEP case number entered in CRM</li>
+<li><input disabled="" type="checkbox"> Tracking task created: check portal every 5 business days</li>
+<li><input disabled="" type="checkbox"> Any ASEP requerimientos responded to within deadline</li>
+<li><input disabled="" type="checkbox"> ASEP resolution received and uploaded to CRM</li>
+<li><input disabled="" type="checkbox"> Resolution number recorded in CRM</li>
+<li><input disabled="" type="checkbox"> Copy sent to ENSA/Naturgy for meter change coordination</li>
+</ul>
+<hr>
+<h2>CRM Fields to Fill</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Required</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>permit_status</code></td>
+<td>Yes</td>
+<td>Not Started / In Progress / Approved / Rejected / Resubmitted</td>
+</tr>
+<tr>
+<td><code>asep_case_number</code></td>
+<td>Yes</td>
+<td>From submission receipt</td>
+</tr>
+<tr>
+<td><code>permit_submission_date</code></td>
+<td>Yes</td>
+<td>Date of ASEP submission</td>
+</tr>
+<tr>
+<td><code>permit_target_date</code></td>
+<td>Yes</td>
+<td>Expected approval date (+45 business days)</td>
+</tr>
+<tr>
+<td><code>permit_approved_date</code></td>
+<td>When approved</td>
+<td>Actual approval date</td>
+</tr>
+<tr>
+<td><code>asep_resolution_number</code></td>
+<td>When approved</td>
+<td>Resolution reference number</td>
+</tr>
+<tr>
+<td><code>sld_engineer_name</code></td>
+<td>Yes</td>
+<td>Name of electrical engineer who signed SLD</td>
+</tr>
+<tr>
+<td><code>permit_fee_paid_usd</code></td>
+<td>Yes</td>
+<td>Amount paid to ASEP</td>
+</tr>
+<tr>
+<td><code>permit_notes</code></td>
+<td>Yes</td>
+<td>Log of any requerimientos or correspondence</td>
+</tr>
+<tr>
+<td><code>permit_document_url</code></td>
+<td>Yes</td>
+<td>Link to approval document in CRM</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Common Rejection Reasons</h2>
+<ol>
+<li><p><strong>Incomplete SLD.</strong> Missing wire gauges, overcurrent ratings, or engineer&#39;s stamp. The SLD must meet ETESA technical standards exactly.</p>
+</li>
+<li><p><strong>Inverter not on ASEP&#39;s approved equipment list.</strong> ASEP maintains a list of approved inverter models. Confirm the inverter is on the list before ordering. The list is updated periodically — check asep.gob.pa.</p>
+</li>
+<li><p><strong>Proof of ownership mismatch.</strong> The name on the electricity bill must match the property owner on the escritura. If the property owner and the account holder are different people, provide an authorization letter.</p>
+</li>
+<li><p><strong>Missing or expired business documents.</strong> For commercial applications, ensure the Aviso de Operación is current and the RUC is active.</p>
+</li>
+<li><p><strong>Application submitted to wrong jurisdiction.</strong> Projects in David, Chiriquí must be submitted to ASEP&#39;s regional office, not Panama City. Verify the correct office before submission.</p>
+</li>
+</ol>
+<hr>
+<h2>Tips</h2>
+<ul>
+<li><strong>Submit on Day 1 of the contract.</strong> The permit clock starts when you submit. Every day you delay is a day the customer waits. Submit the same day the contract is signed, or the next morning at the latest.</li>
+<li><strong>Build a relationship with ASEP staff.</strong> Regular submitters who are professional and responsive get faster turnarounds. Know the names of the staff who handle your region.</li>
+<li><strong>Create a standard SLD template.</strong> Work with your licensed engineer to create a reusable SLD template for standard residential and commercial configurations. This cuts SLD preparation time from days to hours.</li>
+<li><strong>Track expiry.</strong> ASEP approvals are valid for a limited time (typically 12–18 months). If installation is delayed, ensure the approval doesn&#39;t expire.</li>
+<li><strong>Maintain a requerimiento tracker.</strong> Create a shared spreadsheet or CRM task for every open permit. ASEP requerimientos have tight deadlines — missing them cancels the application and you start over.</li>
+</ul>
+<hr>
+<h2>Next Step</h2>
+<p>Once ASEP approval is received (or while the application is processing):</p>
+<p><strong><a href="./step-07-procurement.md">Step 07 — Procurement →</a></strong></p>
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body></html>

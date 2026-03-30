@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solaris Panamá — Cadena de Valor — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#9C27B022;color:#9C27B0;border:1px solid #9C27B044;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Operaciones</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1><span class="accent">Solaris</span> Panamá — Cadena de Valor</h1>
+<p class="subtitle">Solaris Panamá — Operaciones</p>
+</div>
+</div>
+<div class="content">
+<h1>Solaris Panamá — Cadena de Valor</h1>
+<h2>El Proceso Solar Completo: Del Contacto al O&amp;M</h2>
+<blockquote>
+<p>Cada paso = un módulo dentro del CRM de Solaris
+Cada módulo = pantallas, formularios, automatizaciones, informes</p>
+</blockquote>
+<hr>
+<h2>Panorama General — 12 Pasos</h2>
+<pre><code>CONTACTO → INSPECCIÓN → ANÁLISIS → DISEÑO → PROPUESTA → CONTRATO → ADQUISICIÓN → INSTALACIÓN → CONEXIÓN → PUESTA EN MARCHA → ENTREGA → O&amp;M
+    1           2            3          4          5           6             7               8            9              10              11      12
+</code></pre>
+<hr>
+<h2>Paso 1: 📥 Captura de Clientes Potenciales</h2>
+<h3>Qué Ocurre</h3>
+<ul>
+<li>El cliente potencial entra desde: WhatsApp, Instagram, Facebook, sitio web, referido o contacto en campo</li>
+<li>Se registra automáticamente en el CRM con fuente, fecha y estado</li>
+<li>Se asigna a un representante de ventas en 30 minutos (horario laboral) / 2 horas (fuera de horario)</li>
+</ul>
+<h3>Requisitos del CRM</h3>
+<ul>
+<li><strong>Formulario de cliente potencial:</strong> Nombre, teléfono, correo electrónico, tipo de negocio/propiedad, dirección, fuente</li>
+<li><strong>Automatización:</strong> Webhook de WhatsApp → nuevo cliente potencial creado</li>
+<li><strong>Alerta:</strong> Si no hay respuesta en 2 horas → escalado al gerente de ventas</li>
+<li><strong>Estados:</strong> Nuevo → Contactado → Inspección Programada → Calificado → Perdido</li>
+</ul>
+<h3>Campos Clave Específicos de Panamá</h3>
+<ul>
+<li>Provincia (Ciudad de Panamá / Chiriquí / Herrera / Veraguas / Otra)</li>
+<li>Distribuidora (ENSA / EDEMET / EDECHI)</li>
+<li>Factura mensual de electricidad (USD) — calificador crítico</li>
+<li>Tipo de propiedad (propia / arrendada — solo los propietarios pueden solicitar medición neta)</li>
+<li>Sector del negocio (retail / industrial / agrícola / residencial)</li>
+</ul>
+<h3>Campos de Base de Datos</h3>
+<pre><code class="language-sql">leads: id, name, phone, email, business_type, property_type,
+       address, province, distributor (ENSA/EDEMET/EDECHI),
+       monthly_bill_usd, source (whatsapp/instagram/facebook/website/referral/field),
+       status, assigned_to, notes, created_at, updated_at
+</code></pre>
+<hr>
+<h2>Paso 2: 📸 Inspección del Sitio</h2>
+<h3>Qué Ocurre</h3>
+<ul>
+<li>Visita física al sitio</li>
+<li>Fotos: techo (drone + manual), tablero eléctrico, medidor, entorno</li>
+<li>Mediciones: área útil, inclinación, orientación, sombreado, obstáculos</li>
+<li>Verificación de distancia: techo → tablero eléctrico → medidor ENSA/EDEMET/EDECHI</li>
+<li>Verificaciones específicas de Panamá: antigüedad del techo, corrosión, proximidad a la costa, riesgo de inundación</li>
+</ul>
+<h3>Requisitos del CRM</h3>
+<ul>
+<li><strong>Módulo de inspección</strong> con formulario estructurado:<ul>
+<li><input disabled="" type="checkbox"> Foto del techo (aérea — drone si está disponible)</li>
+<li><input disabled="" type="checkbox"> Foto del techo (primer plano — material y condición)</li>
+<li><input disabled="" type="checkbox"> Tablero eléctrico (interior + exterior)</li>
+<li><input disabled="" type="checkbox"> Medidor de electricidad (número + lectura + tipo)</li>
+<li><input disabled="" type="checkbox"> Entorno (árboles, edificios adyacentes, fuentes de sombreado)</li>
+<li><input disabled="" type="checkbox"> Medidas del techo (largo × ancho × ángulo de inclinación)</li>
+<li><input disabled="" type="checkbox"> Orientación del techo (azimut)</li>
+<li><input disabled="" type="checkbox"> Distancia: techo → tablero (m)</li>
+<li><input disabled="" type="checkbox"> Distancia: tablero → medidor (m)</li>
+<li><input disabled="" type="checkbox"> Tipo de techo (losa plana de concreto / zinc corrugado / teja española / cubierta metálica / otro)</li>
+<li><input disabled="" type="checkbox"> Condición del techo (bueno / regular / requiere reparación)</li>
+<li><input disabled="" type="checkbox"> Antigüedad del techo (años estimados)</li>
+<li><input disabled="" type="checkbox"> Proximidad a la costa (km desde el mar)</li>
+<li><input disabled="" type="checkbox"> Fase del tablero: monofásico 120/240V / trifásico 208/120V</li>
+<li><input disabled="" type="checkbox"> Amperaje del breaker principal</li>
+<li><input disabled="" type="checkbox"> Disponibilidad de internet/Wi-Fi (para monitoreo)</li>
+<li><input disabled="" type="checkbox"> Evaluación de riesgo de inundación</li>
+</ul>
+</li>
+<li><strong>Mapa:</strong> Marcador GPS de la ubicación de instalación</li>
+<li><strong>Galería de fotos:</strong> Todas las fotos vinculadas al cliente potencial/proyecto</li>
+<li><strong>Lista de verificación:</strong> Todos los elementos deben estar completos antes de avanzar al análisis</li>
+</ul>
+<h3>Campos de Base de Datos</h3>
+<pre><code class="language-sql">site_surveys: id, lead_id, project_id, survey_date, surveyor_id,
+  -- Techo
+  roof_type (concrete_flat/zinc_corrugated/clay_tile/metal_deck/membrane/other),
+  roof_condition (good/fair/repair_needed),
+  roof_age_years, roof_length_m, roof_width_m,
+  roof_usable_area_m2, roof_angle_deg, roof_azimuth_deg,
+  -- Sombreado
+  shading_hours_peak, shading_sources, shading_direction,
+  -- Eléctrico
+  panel_type, panel_phase (single/three), main_breaker_amps,
+  panel_distance_m, meter_number, meter_type (standard/smart/bidirectional),
+  meter_distance_m, distributor (ENSA/EDEMET/EDECHI),
+  -- Entorno
+  coastal_km, flood_risk (none/low/medium/high),
+  wifi_available bool, monitoring_plan,
+  -- Acceso
+  roof_access (ladder/stairs/scaffolding/crane), drone_possible bool,
+  -- Ubicación
+  lat, lng, province, address,
+  -- Estado
+  status (draft/complete/approved), notes,
+  created_at, updated_at
+
+site_survey_photos: id, survey_id, photo_url, photo_type
+  (roof_aerial/roof_close/panel_exterior/panel_interior/meter/
+   surroundings/shading/access/other), caption, created_at
+</code></pre>
+<hr>
+<h2>Paso 3: ⚡ Análisis de Electricidad</h2>
+<h3>Qué Ocurre</h3>
+<ul>
+<li>Recopilar 6–12 meses de facturas de electricidad de ENSA/EDEMET/EDECHI</li>
+<li>Calcular: consumo promedio mensual, mes pico, división temporada seca/lluviosa</li>
+<li>Identificar estructura de tarifa (residencial nivel 1–4 / comercial / industrial media tensión)</li>
+<li>Calcular costo anual y potencial ahorro solar</li>
+<li>Determinar el tamaño óptimo del sistema según el perfil de consumo y la razón de autoconsumo</li>
+</ul>
+<h3>Requisitos del CRM</h3>
+<ul>
+<li><strong>Módulo de ingreso de facturas:</strong> Ingresar 12 meses de facturas (kWh + $)</li>
+<li><strong>Análisis automatizado:</strong> Detectar nivel tarifario; calcular promedios; marcar anomalías</li>
+<li><strong>Motor de dimensionamiento del sistema:</strong> Recomendar tamaño del sistema (kW) = consumo anual × % de cobertura objetivo / (HPS × 365 × TR)</li>
+<li><strong>Verificación antisobredimensionamiento:</strong> Verificar que la generación anual del sistema ≤ 150% del consumo anual (norma ASEP)</li>
+</ul>
+<h3>Niveles Tarifarios Clave de Panamá (referencia ENSA)</h3>
+<ul>
+<li>Nivel 1: 0–100 kWh/mes → $0.09/kWh</li>
+<li>Nivel 2: 101–300 kWh/mes → $0.15/kWh</li>
+<li>Nivel 3: 301–500 kWh/mes → $0.18/kWh</li>
+<li>Nivel 4: &gt;500 kWh/mes → $0.22/kWh</li>
+<li>Comercial BT: $0.18–0.20/kWh + posible cargo por demanda</li>
+</ul>
+<h3>Campos de Base de Datos</h3>
+<pre><code class="language-sql">electricity_analysis: id, lead_id, project_id,
+  bill_months_count, avg_monthly_kwh, max_monthly_kwh, min_monthly_kwh,
+  annual_kwh, avg_monthly_usd, annual_usd,
+  tariff_type (residential_tier1/2/3/4/commercial_lv/commercial_mv/industrial),
+  weighted_avg_rate_usd, demand_charge_usd_kw,
+  recommended_system_kw, coverage_pct,
+  antioversize_check bool, notes, created_at
+
+bill_months: id, analysis_id, month, kwh, usd_total, tariff_tier
+</code></pre>
+<hr>
+<h2>Paso 4: 🏗️ Diseño del Sistema</h2>
+<h3>Qué Ocurre</h3>
+<ul>
+<li>Diseño técnico completo usando PVGIS / PVsyst o herramienta equivalente</li>
+<li>Selección de equipos: paneles, inversor, montaje, cables, protecciones</li>
+<li>Configuración de cadenas y diagrama de distribución</li>
+<li>Cálculo de producción anual con datos meteorológicos de Panamá</li>
+<li>Verificación de carga estructural</li>
+<li>Diagrama unifilar eléctrico (por ingeniero licenciado)</li>
+</ul>
+<h3>Requisitos del CRM</h3>
+<ul>
+<li><strong>Módulo de diseño</strong> con:<ul>
+<li>Selección de panel solar (marca, modelo, Wp, cantidad)</li>
+<li>Selección de inversor (marca, modelo, kW)</li>
+<li>Tipo de sistema de montaje</li>
+<li>Generación anual esperada (kWh/año)</li>
+<li>Tasa de rendimiento (%)</li>
+<li>Diagrama de distribución de cadenas (subir PDF/imagen)</li>
+<li>Diagrama unifilar (subir)</li>
+</ul>
+</li>
+<li><strong>Biblioteca de equipos:</strong> Especificaciones precargadas para la lista de equipos estándar de Solaris</li>
+<li><strong>Calculadora de producción:</strong> Integrada con tabla de consulta de HPS por provincia</li>
+</ul>
+<h3>Documentos de Salida del Diseño</h3>
+<ol>
+<li>Lista de equipos (BOM — lista de materiales)</li>
+<li>Diagrama unifilar (para solicitud ante ENSA/EDEMET/EDECHI)</li>
+<li>Plano de distribución de paneles (para permiso municipal)</li>
+<li>Informe de rendimiento (proyección de kWh/año por mes)</li>
+<li>Resumen de carga estructural (para carta de ingeniería)</li>
+</ol>
+<hr>
+<h2>Paso 5: 📋 Propuesta</h2>
+<h3>Qué Ocurre</h3>
+<ul>
+<li>Generar propuesta orientada al cliente desde los datos del CRM</li>
+<li>Incluir: especificaciones del sistema, marcas de equipo, generación anual, proyecciones financieras (ahorros, período de recuperación, TIR)</li>
+<li>PDF profesional con marca de Solaris</li>
+<li>Presentar al cliente (en persona o digital)</li>
+<li>El cliente firma o solicita revisiones</li>
+</ul>
+<h3>Requisitos del CRM</h3>
+<ul>
+<li><strong>Generador de propuestas:</strong> Autocompletar desde los pasos 1–4</li>
+<li><strong>Modelo financiero:</strong> Modelo preconfigurado (tarifa × generación → ahorros → recuperación → TIR)</li>
+<li><strong>Opciones de financiamiento:</strong> Calculadora de préstamo bancario / pago en efectivo integrada</li>
+<li><strong>PDF de propuesta:</strong> Con marca Solaris; el cliente puede recibirla por correo electrónico o WhatsApp</li>
+<li><strong>Seguimiento de versiones:</strong> Registrar versiones de propuesta si el cliente solicita cambios</li>
+<li><strong>Firma electrónica:</strong> Aceptación digital opcional</li>
+</ul>
+<h3>Contenido de la Propuesta</h3>
+<ol>
+<li>Introducción de la empresa Solaris</li>
+<li>Resumen del consumo del cliente</li>
+<li>Sistema propuesto: equipo + especificaciones</li>
+<li>Proyección de generación anual (gráfico mensual)</li>
+<li>Resumen financiero: inversión, ahorros, recuperación, TIR</li>
+<li>Opciones de financiamiento (cuota mensual vs. factura de electricidad)</li>
+<li>Explicación de la medición neta de ASEP</li>
+<li>Resumen de garantía</li>
+<li>Oferta de servicio O&amp;M de Solaris</li>
+<li>Próximos pasos + cronograma</li>
+<li>Bloque de firma</li>
+</ol>
+<hr>
+<h2>Paso 6: 📝 Contrato</h2>
+<h3>Qué Ocurre</h3>
+<ul>
+<li>El cliente acepta la propuesta → se emite el contrato</li>
+<li>El contrato incluye: especificaciones del sistema, precio, condiciones de pago, cronograma, garantías, alcance del proceso ASEP</li>
+<li>Se recibe el pago inicial (típicamente 30–50% del valor del contrato)</li>
+<li>El proyecto se inicia en el CRM</li>
+</ul>
+<h3>Cláusulas Clave del Contrato (específicas de Panamá)</h3>
+<ul>
+<li><strong>Cláusula de cronograma ASEP:</strong> &quot;Los plazos de aprobación de ENSA/EDECHI están fuera del control de Solaris; tiempo estimado 8–20 semanas&quot;</li>
+<li><strong>Sustitución de equipo:</strong> Derecho a sustituir equipo equivalente si el producto especificado no está disponible (con notificación al cliente)</li>
+<li><strong>Arancel de importación:</strong> El precio es neto de la exoneración de la Ley 45/2004; el riesgo de cambio en aranceles se traslada al cliente</li>
+<li><strong>Fuerza mayor:</strong> Incluye clima adverso (temporada lluviosa) que afecta el cronograma de instalación</li>
+<li><strong>Riesgo de aprobación de medición neta:</strong> Si ASEP/distribuidora rechaza la interconexión, Solaris trabajará para resolver pero no puede garantizar el plazo de aprobación</li>
+</ul>
+<h3>Condiciones de Pago (típicas)</h3>
+<ul>
+<li>40% de anticipo al firmar el contrato</li>
+<li>40% al entregar el equipo en el sitio</li>
+<li>20% al energizar el sistema (pago final)</li>
+</ul>
+<hr>
+<h2>Paso 7: 📦 Adquisición</h2>
+<h3>Qué Ocurre</h3>
+<ul>
+<li>El equipo de adquisiciones ordena el equipo según la lista de materiales (BOM)</li>
+<li>Equipo pedido a: Proviento, PowerMundo o importación directa (China/Miami)</li>
+<li>Certificado de exoneración de aranceles obtenido del SNE (si es importación directa)</li>
+<li>Logística rastreada en el CRM</li>
+<li>Equipo recibido en bodega de Solaris; inspección de control de calidad al momento de la recepción</li>
+</ul>
+<h3>Requisitos del CRM</h3>
+<ul>
+<li><strong>Módulo de adquisiciones:</strong> Gestión de órdenes de compra; seguimiento de proveedores; estado de entrega</li>
+<li><strong>Módulo de inventario:</strong> Rastrear stock en bodega de Solaris</li>
+<li><strong>Lista de verificación de control de calidad:</strong> Verificar cantidad de paneles, modelo, condición; modelo del inversor; herraje</li>
+</ul>
+<h3>Cronograma de Adquisición por Fuente</h3>
+<ul>
+<li>Distribuidor local (en stock): 3–7 días</li>
+<li>Miami / EE. UU.: 7–14 días</li>
+<li>China (marítimo): 30–45 días</li>
+</ul>
+<hr>
+<h2>Paso 8: 🔧 Instalación</h2>
+<h3>Qué Ocurre</h3>
+<ul>
+<li>Se moviliza el equipo de instalación; se confirma la inspección del techo antes del día de instalación</li>
+<li>Día 1: Estructura de montaje e instalación de paneles</li>
+<li>Días 1–2: Cableado (DC + AC); cajas combinadoras; conduit</li>
+<li>Día 2: Instalación del inversor; desconector AC; puesta a tierra</li>
+<li>Post-instalación: Etiquetado (en español); fotos; lista de verificación</li>
+<li>El sistema NO se energiza hasta recibir la aprobación de ASEP/distribuidora</li>
+</ul>
+<h3>Requisitos del CRM</h3>
+<ul>
+<li><strong>Agenda de instalación:</strong> Vista de calendario; asignación de cuadrilla; sitio del proyecto</li>
+<li><strong>Lista de verificación de instalación:</strong> Según protocolo de control de calidad de Solaris (ver Sección 9 de la guía de instalación)</li>
+<li><strong>Carga de fotos:</strong> Fotos obligatorias en cada etapa</li>
+<li><strong>Registro de tiempo:</strong> Horas por función (para análisis de costos)</li>
+</ul>
+<h3>Puerta de Calidad de Instalación</h3>
+<p>Antes de presentar la solicitud de inspección post-instalación:</p>
+<ul>
+<li><input disabled="" type="checkbox"> Todo el montaje apretado según especificación</li>
+<li><input disabled="" type="checkbox"> Toda la impermeabilización sellada (inspección visual + prueba de agua)</li>
+<li><input disabled="" type="checkbox"> Todo el cableado en conduit; etiquetado</li>
+<li><input disabled="" type="checkbox"> Todas las conexiones ajustadas</li>
+<li><input disabled="" type="checkbox"> Puesta a tierra completa</li>
+<li><input disabled="" type="checkbox"> Etiquetado completo (en español)</li>
+<li><input disabled="" type="checkbox"> Fotos: 15+ cubriendo todos los ángulos requeridos</li>
+<li><input disabled="" type="checkbox"> Aprobación del ingeniero de control de calidad</li>
+</ul>
+<hr>
+<h2>Paso 9: 🔌 Conexión a la Red (Aprobación de ASEP / Distribuidora)</h2>
+<h3>Qué Ocurre</h3>
+<ul>
+<li>Presentar solicitud de medición neta a la distribuidora (ENSA / EDEMET / EDECHI)</li>
+<li>Dar seguimiento semanal al estado de la solicitud</li>
+<li>Responder con prontitud a cualquier solicitud de corrección</li>
+<li>Programar inspección post-instalación con la distribuidora</li>
+<li>Coordinar la instalación del medidor bidireccional</li>
+</ul>
+<h3>Requisitos del CRM</h3>
+<ul>
+<li><strong>Rastreador de permisos:</strong> Número de referencia de la solicitud; fecha de presentación; fecha esperada de respuesta</li>
+<li><strong>Repositorio de documentos:</strong> Almacenar todos los documentos de la solicitud; rastrear versiones</li>
+<li><strong>Recordatorios de seguimiento:</strong> Notificación semanal si no hay actualización de la distribuidora</li>
+<li><strong>Etapas de estado:</strong> Presentado → En Revisión → Correcciones Solicitadas → Aprobado → Inspección Programada → Inspección Completada → Medidor Ordenado → Medidor Instalado → Aprobado</li>
+</ul>
+<h3>Cronograma ASEP / Distribuidora (Panamá, 2026)</h3>
+<ul>
+<li>Residencial ≤10 kW (Ley 37): 4–8 semanas aprobación técnica + 2–4 semanas medidor</li>
+<li>Comercial 10–100 kW: 8–16 semanas aprobación + 2–4 semanas medidor</li>
+<li>Comercial 100–500 kW: 16–24 semanas aprobación + 2–6 semanas medidor</li>
+</ul>
+<hr>
+<h2>Paso 10: ⚡ Puesta en Marcha</h2>
+<h3>Qué Ocurre</h3>
+<ul>
+<li>Todas las aprobaciones recibidas; medidor bidireccional instalado</li>
+<li>Procedimiento de puesta en marcha según protocolo de Solaris (ver guía de instalación)</li>
+<li>Sistema energizado; generación confirmada en la plataforma de monitoreo</li>
+<li>Verificación de rendimiento: comparar generación con lo esperado a la irradiancia actual</li>
+</ul>
+<h3>Requisitos del CRM</h3>
+<ul>
+<li><strong>Informe de puesta en marcha:</strong> Generado automáticamente; captura fecha, lecturas iniciales, resultados de pruebas de rendimiento</li>
+<li><strong>Configuración de monitoreo:</strong> Confirmar monitoreo del inversor conectado; cliente tiene acceso a la app</li>
+<li><strong>Documentación conforme a obra:</strong> Diagrama unifilar final si se realizaron cambios en campo</li>
+</ul>
+<hr>
+<h2>Paso 11: 🎓 Entrega al Cliente</h2>
+<h3>Qué Ocurre</h3>
+<ul>
+<li>Reunión de entrega en el sitio con el cliente</li>
+<li>Recorrido: cómo funciona el solar; cómo leer la app de monitoreo; qué hacer si hay una alarma</li>
+<li>Entrega de: manuales de usuario, tarjetas de garantía, copia del acuerdo de interconexión ASEP</li>
+<li>Explicar el proceso de facturación de la medición neta (crédito mensual; liquidación anual)</li>
+<li>Factura final y cobro del pago</li>
+</ul>
+<h3>Paquete de Entrega</h3>
+<ol>
+<li>Certificado de finalización del proyecto (firmado por el cliente)</li>
+<li>Toda la documentación de garantía (paneles, inversor, montaje)</li>
+<li>Configuración de la app de monitoreo (correo + contraseña del cliente)</li>
+<li>Explicación de la facturación de medición neta (guía de 1 página)</li>
+<li>Copia del acuerdo de interconexión ASEP</li>
+<li>Folleto de servicio O&amp;M de Solaris + información de contacto</li>
+<li>Tarjeta de contacto de emergencia</li>
+</ol>
+<hr>
+<h2>Paso 12: 🔄 O&amp;M (Operaciones y Mantenimiento)</h2>
+<h3>Qué Ocurre</h3>
+<ul>
+<li>El sistema se monitorea de forma remota a través de la plataforma de Solaris (FusionSolar / SolarEdge / nube)</li>
+<li>Visitas anuales (o semestrales) al sitio según el plan de O&amp;M contratado</li>
+<li>Limpieza, inspección, mantenimiento preventivo</li>
+<li>Respuesta a alertas: bajo rendimiento, fallas del inversor, pérdida de comunicación</li>
+<li>Informe anual de rendimiento entregado al cliente</li>
+</ul>
+<h3>Requisitos del CRM</h3>
+<ul>
+<li><strong>Módulo de O&amp;M:</strong> Calendario de visitas programadas; gestión de alertas; panel de rendimiento</li>
+<li><strong>Portal para clientes:</strong> El cliente ve la generación en tiempo real + ahorros + CO2 evitado</li>
+<li><strong>Gestión de alertas:</strong> Alerta automatizada → ticket → asignado al técnico → resuelto → cerrado</li>
+<li><strong>Generador de informe anual:</strong> Resumen de rendimiento de 12 meses (kWh generados, kWh ahorrados, USD ahorrados, CO2 evitado)</li>
+</ul>
+<h3>Niveles de Servicio O&amp;M</h3>
+<table>
+<thead>
+<tr>
+<th>Nivel</th>
+<th>Costo anual</th>
+<th>Incluye</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Básico</td>
+<td>$8/kWp/año</td>
+<td>Solo monitoreo remoto; sin visitas al sitio</td>
+</tr>
+<tr>
+<td>Estándar</td>
+<td>$14/kWp/año</td>
+<td>1 visita al sitio/año + limpieza + monitoreo remoto</td>
+</tr>
+<tr>
+<td>Premium</td>
+<td>$22/kWp/año</td>
+<td>2 visitas al sitio/año + limpieza + SLA prioritario 48 hrs + informe anual</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Resumen de la Cadena de Valor</h2>
+<table>
+<thead>
+<tr>
+<th>Paso</th>
+<th>Responsable</th>
+<th>Duración</th>
+<th>Módulo CRM</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. Contacto</td>
+<td>Ventas</td>
+<td>Día 1</td>
+<td>Gestión de Clientes Potenciales</td>
+</tr>
+<tr>
+<td>2. Inspección</td>
+<td>Ventas Técnicas</td>
+<td>Días 2–5</td>
+<td>Inspección del Sitio</td>
+</tr>
+<tr>
+<td>3. Análisis</td>
+<td>Ventas Técnicas</td>
+<td>Días 3–7</td>
+<td>Análisis de Electricidad</td>
+</tr>
+<tr>
+<td>4. Diseño</td>
+<td>Ingeniería</td>
+<td>Días 5–10</td>
+<td>Diseño del Sistema</td>
+</tr>
+<tr>
+<td>5. Propuesta</td>
+<td>Ventas</td>
+<td>Días 8–12</td>
+<td>Generador de Propuestas</td>
+</tr>
+<tr>
+<td>6. Contrato</td>
+<td>Ventas + Legal</td>
+<td>Días 10–20</td>
+<td>Gestión de Contratos</td>
+</tr>
+<tr>
+<td>7. Adquisición</td>
+<td>Operaciones</td>
+<td>Días 15–45</td>
+<td>Adquisición + Inventario</td>
+</tr>
+<tr>
+<td>8. Instalación</td>
+<td>Técnico</td>
+<td>Días 30–50</td>
+<td>Agenda de Instalación</td>
+</tr>
+<tr>
+<td>9. ASEP/Red</td>
+<td>Permisos</td>
+<td>Semanas 2–20</td>
+<td>Rastreador de Permisos</td>
+</tr>
+<tr>
+<td>10. Puesta en marcha</td>
+<td>Técnico</td>
+<td>Día de energización</td>
+<td>Informe de Puesta en Marcha</td>
+</tr>
+<tr>
+<td>11. Entrega</td>
+<td>Técnico + Ventas</td>
+<td>Día de energización</td>
+<td>Lista de Verificación de Entrega</td>
+</tr>
+<tr>
+<td>12. O&amp;M</td>
+<td>Operaciones</td>
+<td>Continuo (25 años)</td>
+<td>Plataforma O&amp;M</td>
+</tr>
+</tbody></table>
+<hr>
+<p><em>Esta cadena de valor es el núcleo operativo de Solaris Panamá. Cada paso se corresponde con un módulo del CRM, garantizando consistencia, calidad y satisfacción del cliente en cada proyecto.</em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

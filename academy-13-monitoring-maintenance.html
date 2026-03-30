@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 4.1 — Monitoring & Maintenance — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academy</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Module 4.1 — Monitoring & Maintenance</h1>
+<p class="subtitle">Solaris Panama — Academy</p>
+</div>
+</div>
+<div class="content">
+<h1>Module 4.1 — Monitoring &amp; Maintenance</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Module 4: Operations &amp; Growth</p>
+</blockquote>
+<hr>
+<h2>Overview</h2>
+<p>A solar system that runs quietly for 25 years doesn&#39;t happen by accident. Monitoring detects underperformance before customers notice it. Preventive maintenance prevents small issues from becoming expensive failures. In Panama&#39;s climate, maintenance is more important — and more frequent — than in drier environments.</p>
+<p>This module is the foundation of Solaris&#39;s <strong>O&amp;M (Operations &amp; Maintenance) contract business</strong> — recurring monthly revenue.</p>
+<hr>
+<h2>Remote Monitoring</h2>
+<h3>What to Monitor</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Normal Range</th>
+<th>Alarm Threshold</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Daily production (kWh)</td>
+<td>Per baseline</td>
+<td>&lt;70% of expected</td>
+</tr>
+<tr>
+<td>Peak power (kW)</td>
+<td>Up to rated kWp</td>
+<td>&lt;60% on clear day</td>
+</tr>
+<tr>
+<td>Inverter temperature</td>
+<td>20–55°C</td>
+<td>&gt;65°C</td>
+</tr>
+<tr>
+<td>String voltage</td>
+<td>Per design</td>
+<td>&gt;5% deviation from string average</td>
+</tr>
+<tr>
+<td>Grid voltage</td>
+<td>114–126V (single-phase)</td>
+<td>Outside 110–130V</td>
+</tr>
+<tr>
+<td>Grid frequency</td>
+<td>59.7–60.3 Hz</td>
+<td>Outside 59.5–60.5 Hz</td>
+</tr>
+</tbody></table>
+<h3>Monitoring Platforms</h3>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Inverter Brand</th>
+<th>Features</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Huawei FusionSolar</td>
+<td>Huawei</td>
+<td>AI fault detection, string-level data</td>
+</tr>
+<tr>
+<td>mySolarEdge</td>
+<td>SolarEdge</td>
+<td>Panel-level monitoring (with optimizers)</td>
+</tr>
+<tr>
+<td>Fronius Solar.web</td>
+<td>Fronius</td>
+<td>Excellent multi-site management</td>
+</tr>
+<tr>
+<td>ShinePhone / ShineServer</td>
+<td>Growatt</td>
+<td>Basic to intermediate</td>
+</tr>
+<tr>
+<td>Solar-Log</td>
+<td>Multi-brand</td>
+<td>Professional fleet management</td>
+</tr>
+<tr>
+<td>Sungrow iSolarCloud</td>
+<td>Sungrow</td>
+<td>Solid mobile app</td>
+</tr>
+</tbody></table>
+<p><strong>Solaris CRM integration:</strong> Connect all customer systems to a central monitoring dashboard. Set automated alerts for underperformance.</p>
+<h3>Baseline Production</h3>
+<p>For each installed system, calculate and record the <strong>expected monthly production profile</strong>:</p>
+<pre><code>Expected kWh (month M) = kWp × PSH(M) × Days(M) × PR
+</code></pre>
+<p>Use site-specific monthly PSH from PVGIS. Store in CRM. Use as the baseline for anomaly detection.</p>
+<p><strong>Example — Panama City 8 kWp system:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Month</th>
+<th>PSH</th>
+<th>Days</th>
+<th>Expected kWh</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>January</td>
+<td>5.6</td>
+<td>31</td>
+<td>1,084</td>
+</tr>
+<tr>
+<td>February</td>
+<td>5.8</td>
+<td>28</td>
+<td>1,013</td>
+</tr>
+<tr>
+<td>March</td>
+<td>6.0</td>
+<td>31</td>
+<td>1,161</td>
+</tr>
+<tr>
+<td>April</td>
+<td>5.2</td>
+<td>30</td>
+<td>972</td>
+</tr>
+<tr>
+<td>May</td>
+<td>4.0</td>
+<td>31</td>
+<td>774</td>
+</tr>
+<tr>
+<td>June</td>
+<td>3.6</td>
+<td>30</td>
+<td>673</td>
+</tr>
+<tr>
+<td>July</td>
+<td>3.8</td>
+<td>31</td>
+<td>736</td>
+</tr>
+<tr>
+<td>August</td>
+<td>3.7</td>
+<td>31</td>
+<td>717</td>
+</tr>
+<tr>
+<td>September</td>
+<td>3.5</td>
+<td>30</td>
+<td>655</td>
+</tr>
+<tr>
+<td>October</td>
+<td>3.6</td>
+<td>31</td>
+<td>697</td>
+</tr>
+<tr>
+<td>November</td>
+<td>4.2</td>
+<td>30</td>
+<td>786</td>
+</tr>
+<tr>
+<td>December</td>
+<td>5.3</td>
+<td>31</td>
+<td>1,027</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Preventive Maintenance Schedule (Panama)</h2>
+<p>Panama&#39;s tropical climate requires more frequent maintenance than temperate climates. Develop O&amp;M contracts around this schedule.</p>
+<h3>Every 3 Months — Panel Cleaning</h3>
+<p>Panama-specific soiling sources:</p>
+<ul>
+<li>Red clay dust from unpaved roads (dry season — December to April)</li>
+<li>Mango/palm leaves and bird droppings (year-round)</li>
+<li>Pollen (dry season peak)</li>
+<li>Sea spray residue (coastal locations)</li>
+</ul>
+<p><strong>Cleaning procedure:</strong></p>
+<ol>
+<li>Schedule cleaning in morning (avoid thermal shock with cold water on hot panels)</li>
+<li>Use soft brush + lukewarm water with mild non-abrasive soap (or plain water)</li>
+<li>Rinse thoroughly — no soap residue</li>
+<li>Do NOT use high-pressure washer — damages cell encapsulant over time</li>
+<li>Never scrub with abrasive materials</li>
+<li>Check for visible cracks, delamination, or discoloration while cleaning</li>
+<li>Take photos; log in CRM</li>
+</ol>
+<p><strong>Production impact of dirty panels:</strong> 5–15% loss in dry season; less during rainy season (natural rain cleaning).</p>
+<h3>Every 6 Months — Electrical Inspection</h3>
+<p>Perform:</p>
+<ul>
+<li><input disabled="" type="checkbox"> Check all MC4 connectors: seated, no corrosion, no discoloration (thermal signs)</li>
+<li><input disabled="" type="checkbox"> Inspect cable runs: no UV cracking, no chafing on metal edges</li>
+<li><input disabled="" type="checkbox"> Check cable ties and conduit clamps: replace any that have failed</li>
+<li><input disabled="" type="checkbox"> Verify inverter ventilation slots: free of insects, debris</li>
+<li><input disabled="" type="checkbox"> Check inverter error log: any recurring faults?</li>
+<li><input disabled="" type="checkbox"> Test AC disconnect switch: operates freely</li>
+<li><input disabled="" type="checkbox"> Visual check on roof: no panels shifted, no mounting hardware loosened</li>
+<li><input disabled="" type="checkbox"> Inspect roof penetration seals: no cracking or separation</li>
+</ul>
+<h3>Annually — Full System Inspection</h3>
+<p>Perform all 3-month and 6-month tasks plus:</p>
+<ul>
+<li><input disabled="" type="checkbox"> Thermal (infrared) scan of panel strings if camera available — detects hotspots</li>
+<li><input disabled="" type="checkbox"> Torque check on mounting hardware (10% sample)</li>
+<li><input disabled="" type="checkbox"> Grounding continuity test: &lt;1 Ω from panel frame to earth</li>
+<li><input disabled="" type="checkbox"> Insulation resistance test (Megger): &gt;1 MΩ on all string circuits</li>
+<li><input disabled="" type="checkbox"> Inverter air filter cleaning (if fan-cooled model)</li>
+<li><input disabled="" type="checkbox"> Review year&#39;s production vs. expected — calculate actual PR</li>
+<li><input disabled="" type="checkbox"> Update customer&#39;s monitoring baseline if panel degradation is noted</li>
+<li><input disabled="" type="checkbox"> Review warranty status and upcoming expirations</li>
+</ul>
+<h3>After Storms / Emergency Inspection</h3>
+<p>Panama&#39;s rainy season brings afternoon thunderstorms. After any major storm (heavy wind, lightning):</p>
+<ul>
+<li><input disabled="" type="checkbox"> Visual inspection of all panels — cracks, displacement</li>
+<li><input disabled="" type="checkbox"> Check all mounting hardware — bolts, rail splices, roof anchors</li>
+<li><input disabled="" type="checkbox"> Check inverter for error codes (lightning can trip protection devices)</li>
+<li><input disabled="" type="checkbox"> Verify grounding is intact</li>
+<li><input disabled="" type="checkbox"> Check all roof penetration seals — storm may have loosened them</li>
+<li><input disabled="" type="checkbox"> SPD test: SPD devices may trigger and need replacement after a direct lightning event</li>
+</ul>
+<hr>
+<h2>Troubleshooting Common Issues</h2>
+<h3>System Not Producing</h3>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Likely Cause</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Inverter off, no display</td>
+<td>Grid outage or AC breaker tripped</td>
+<td>Check utility power; reset breaker</td>
+</tr>
+<tr>
+<td>Inverter shows &quot;grid fault&quot;</td>
+<td>Grid voltage/frequency out of range</td>
+<td>Check utility; reset after grid stabilizes</td>
+</tr>
+<tr>
+<td>Production very low (10–30% of expected)</td>
+<td>Partial shading, dirty panels, or string fault</td>
+<td>Check shade, clean panels, check string voltage</td>
+</tr>
+<tr>
+<td>Production at ~50% of expected</td>
+<td>One MPPT channel/string failed</td>
+<td>Check string fuses, MC4 connections</td>
+</tr>
+<tr>
+<td>Inverter overheating alert</td>
+<td>Blocked ventilation or excessive ambient heat</td>
+<td>Clear ventilation; add shade for inverter</td>
+</tr>
+</tbody></table>
+<h3>One String Underperforming</h3>
+<ol>
+<li>Measure Voc of each string at inverter input (with inverter off)</li>
+<li>Compare strings — if one is 10%+ lower, that string has an issue</li>
+<li>Work along string: measure voltage at each panel in sequence to isolate fault</li>
+<li>Common culprits: failed MC4 connector, one cracked/bypassed panel, micro-cracked cell</li>
+</ol>
+<h3>Inverter Fault Codes</h3>
+<p>Most inverter manufacturers publish fault code reference guides. Common codes:</p>
+<table>
+<thead>
+<tr>
+<th>Code Type</th>
+<th>Typical Cause</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Grid over/under voltage</td>
+<td>Utility fluctuation — auto-recovers</td>
+</tr>
+<tr>
+<td>Isolation fault (GFCI)</td>
+<td>Ground fault in DC circuit; check cables</td>
+</tr>
+<tr>
+<td>Over temperature</td>
+<td>Ventilation blocked</td>
+</tr>
+<tr>
+<td>String reverse polarity</td>
+<td>Wiring error; power down and correct</td>
+</tr>
+<tr>
+<td>Communication lost</td>
+<td>Wi-Fi disconnected; check router</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>O&amp;M Contract Structure</h2>
+<p>O&amp;M contracts create <strong>Monthly Recurring Revenue (MRR)</strong> for Solaris.</p>
+<h3>Typical O&amp;M Packages</h3>
+<table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Includes</th>
+<th>Monthly Price</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Basic</td>
+<td>Remote monitoring + annual inspection</td>
+<td>$25–40/month</td>
+</tr>
+<tr>
+<td>Standard</td>
+<td>Remote monitoring + semi-annual inspection + panel cleaning</td>
+<td>$45–70/month</td>
+</tr>
+<tr>
+<td>Premium</td>
+<td>Remote monitoring + quarterly cleaning + full annual inspection + 24-hr response</td>
+<td>$80–120/month</td>
+</tr>
+</tbody></table>
+<h3>O&amp;M Contract Terms</h3>
+<ul>
+<li><strong>Duration:</strong> 1, 2, or 3 years (offer discount for 2–3 year commitment)</li>
+<li><strong>Response time:</strong> 48 hours for non-critical; 24 hours for Critical (system down)</li>
+<li><strong>What&#39;s included:</strong> Labor for scheduled maintenance; note that parts are additional</li>
+<li><strong>Exclusions:</strong> Damage from vandalism, floods, hurricanes, acts of God</li>
+<li><strong>Price escalation:</strong> Include a 3–5% annual price adjustment clause</li>
+</ul>
+<h3>O&amp;M MRR Target</h3>
+<table>
+<thead>
+<tr>
+<th>Systems Under O&amp;M</th>
+<th>Monthly Price Avg</th>
+<th>Monthly O&amp;M Revenue</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>20 systems</td>
+<td>$50</td>
+<td>$1,000</td>
+</tr>
+<tr>
+<td>50 systems</td>
+<td>$55</td>
+<td>$2,750</td>
+</tr>
+<tr>
+<td>100 systems</td>
+<td>$60</td>
+<td>$6,000</td>
+</tr>
+<tr>
+<td>200 systems</td>
+<td>$60</td>
+<td>$12,000</td>
+</tr>
+</tbody></table>
+<p><strong>O&amp;M is the most profitable part of a solar business</strong> — low marginal cost after the first inspection, and it builds a relationship that generates referrals and upsell opportunities.</p>
+<hr>
+<h2>CRM Maintenance Tracking</h2>
+<p>Log in Solaris CRM after every maintenance visit:</p>
+<ul>
+<li>Date and technician</li>
+<li>Tasks performed</li>
+<li>Panel condition notes</li>
+<li>Production data reviewed (actual vs. expected)</li>
+<li>Any issues found and action taken</li>
+<li>Next scheduled visit date</li>
+<li>Customer feedback/comments</li>
+<li>Photos attached</li>
+</ul>
+<hr>
+<h2>Common Maintenance Mistakes</h2>
+<ul>
+<li><strong>Only cleaning when the customer calls</strong> — proactive cleaning schedule is more professional and prevents production losses</li>
+<li><strong>Not logging maintenance visits</strong> — creates liability issues and makes it impossible to track recurring problems</li>
+<li><strong>Ignoring low-severity inverter faults</strong> — a &quot;minor&quot; fault logged repeatedly often precedes a major failure</li>
+<li><strong>Using harsh cleaning chemicals</strong> — Tilex, bleach, or abrasives can degrade panel coatings and void warranties</li>
+<li><strong>Not replacing tripped SPD devices</strong> — a tripped SPD provides no protection; replace after any significant lightning event</li>
+</ul>
+<hr>
+<p><em>Next: <a href="14-customer-management.md">Module 4.2 — Customer Management</a></em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

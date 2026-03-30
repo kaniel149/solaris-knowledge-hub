@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>solar 101 — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#E91E6322;color:#E91E63;border:1px solid #E91E6344;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Presentations</span>
+</div>
+<a href="index.html">&larr; Back to Index</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>solar 101</h1>
+<p class="subtitle">Solaris Panama — Presentations</p>
+</div></div>
+<div class="content"><h1>Presentation Script: Solar 101 — Understanding Solar Energy</h1>
+<blockquote>
+<p><strong>Audience:</strong> Residential and commercial customers with little to no solar knowledge
+<strong>Duration:</strong> 20–25 minutes + Q&amp;A
+<strong>Format:</strong> 12 slides
+<strong>Language:</strong> English</p>
+</blockquote>
+<hr>
+<h2>Slide 1 — Cover</h2>
+<p><strong>Visual:</strong> Clean, friendly image of sunlight on panels. Bright, approachable design. Solaris logo.</p>
+<p><strong>On Screen:</strong></p>
+<pre><code>SOLAR 101
+Everything You Need to Know About
+Solar Energy in Panama
+
+Solaris Energy Panama
+</code></pre>
+<p><strong>Speaker Notes:</strong>
+&quot;Welcome, everyone. Thank you for being here. Today we&#39;re going to cover the basics of solar energy — how it works, what you can realistically expect in Panama, how net metering affects your electricity bill, and whether the financial math makes sense for your specific situation. No technical jargon, I promise. Let&#39;s start from the very beginning.&quot;</p>
+<hr>
+<h2>Slide 2 — How Solar Works (The Simple Version)</h2>
+<p><strong>Visual:</strong> Simple animated diagram: sun → panels → inverter → home/business → grid. Arrows showing energy flow direction.</p>
+<p><strong>On Screen:</strong></p>
+<pre><code>1. Sunlight hits your solar panels
+2. Panels convert light to DC electricity
+3. Inverter converts DC to AC electricity (the kind your home uses)
+4. You use the electricity live
+5. Excess electricity goes to the grid
+6. You earn credits for what you export
+</code></pre>
+<p><strong>Speaker Notes:</strong>
+&quot;Solar panels use the photovoltaic effect — which sounds complicated, but it&#39;s really just: sunlight hits the silicon cells in the panel, and that knocks electrons loose, creating electricity. Your inverter converts that to the same kind of power your appliances use. When you produce more than you consume — like when you&#39;re at work during the day — the excess goes to the grid and your meter runs backward. That&#39;s net metering.&quot;</p>
+<p><strong>Key Data Points:</strong></p>
+<ul>
+<li>A typical 400W solar panel in Panama produces ~1.7–2.0 kWh per day</li>
+<li>A 10 kWp system produces ~45–50 kWh per day on average</li>
+</ul>
+<hr>
+<h2>Slide 3 — What Can Solar Power?</h2>
+<p><strong>Visual:</strong> Icons of household/commercial appliances with kWh consumption labels. Color-coded: green = easily covered by solar, yellow = partial, red = large consumer.</p>
+<p><strong>On Screen:</strong>
+<strong>Residential:</strong></p>
+<ul>
+<li>Air conditioning (the big one): 1,500–3,000W per unit</li>
+<li>Refrigerator: 150–400W</li>
+<li>Water heater: 1,500–3,000W</li>
+<li>Lights (LED): 10–60W each</li>
+<li>TV, electronics: 100–500W</li>
+</ul>
+<p><strong>Commercial:</strong></p>
+<ul>
+<li>Industrial AC: 5,000–20,000W</li>
+<li>Commercial refrigeration: 500–5,000W</li>
+<li>Manufacturing equipment: varies</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;In Panama, air conditioning is the number one electricity consumer — especially in the dry season when it&#39;s running constantly. A single 2-ton AC unit running 10 hours a day uses about 20 kWh. If you have 3 or 4 units, that&#39;s 60–80 kWh per day just from cooling. A well-sized solar system can offset most or all of that — which is why air conditioning households have the best solar economics.&quot;</p>
+<hr>
+<h2>Slide 4 — Panama&#39;s Solar Resource</h2>
+<p><strong>Visual:</strong> Panama map with solar irradiance overlay. Compare to Germany (famous for solar adoption).</p>
+<p><strong>On Screen:</strong>
+<strong>Panama Peak Sun Hours by Region:</strong></p>
+<ul>
+<li>Panama City: 4.5–5.0 hours/day</li>
+<li>Chiriquí (David): 5.0–5.5 hours/day</li>
+<li>Colón: 4.2–4.8 hours/day</li>
+<li>Bocas del Toro: 4.0–4.5 hours/day</li>
+<li>Herrera/Los Santos: 5.0–5.8 hours/day</li>
+</ul>
+<p><strong>For comparison:</strong> Germany = 3.0–3.5 hours/day (and Germany has 1 million+ solar installations)</p>
+<p><strong>Speaker Notes:</strong>
+&quot;Panama is one of the best places in the world for solar. We receive almost twice the solar resource of Germany — and Germany has installed over 60 GW of solar. When people say &#39;Panama is too cloudy&#39; or &#39;it rains too much&#39; — the data says otherwise. Yes, it rains in the rainy season, but Panama still averages 4.5+ peak sun hours per day year-round. That&#39;s exceptional.&quot;</p>
+<p><strong>Key Talking Points:</strong></p>
+<ul>
+<li>Cloud cover reduces production but doesn&#39;t eliminate it (panels work on diffuse light)</li>
+<li>The dry season (January–April) is when production peaks</li>
+<li>Rain actually cleans panels — reducing the maintenance need</li>
+</ul>
+<hr>
+<h2>Slide 5 — Net Metering in Panama</h2>
+<p><strong>Visual:</strong> Diagram of the grid connection showing the bidirectional meter. Bill comparison: without solar vs. with solar and net metering credits.</p>
+<p><strong>On Screen:</strong>
+<strong>What is Net Metering?</strong></p>
+<ul>
+<li>Law: Ley 37 de 2013 (Panama)</li>
+<li>You export excess solar electricity to the grid</li>
+<li>The utility credits you for what you export</li>
+<li>Your monthly bill = electricity consumed − credits earned</li>
+</ul>
+<p><strong>Panama&#39;s Net Metering Limits:</strong></p>
+<ul>
+<li>Residential: up to 100 kWp</li>
+<li>Commercial: up to 500 kWp</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;Panama passed the net metering law in 2013 — this gives you the legal right to connect a solar system to the grid and earn credits for excess production. The utility — ENSA or Naturgy, depending on where you are — installs a bidirectional meter that measures both what you consume from the grid and what you export. Your bill reflects the net difference. In Panama, the credit rate is set by ASEP resolution and is typically around $0.07–0.10/kWh.&quot;</p>
+<p><strong>Key Talking Points:</strong></p>
+<ul>
+<li>Net metering is a legal right, not a favor from the utility</li>
+<li>Excess credits roll over month-to-month (confirm current ASEP policy)</li>
+<li>The utility cannot refuse connection for systems within the size limits</li>
+</ul>
+<hr>
+<h2>Slide 6 — Understanding Your Electricity Bill</h2>
+<p><strong>Visual:</strong> Annotated copy of an ENSA or Naturgy electricity bill (sample, not real customer data). Key line items circled and labeled.</p>
+<p><strong>On Screen:</strong>
+<strong>Key Bill Items to Understand:</strong></p>
+<ul>
+<li><code>Energía activa</code> — Units consumed (kWh) — <strong>this is what solar reduces</strong></li>
+<li><code>Cargos fijos</code> — Fixed distribution charges — solar does NOT reduce this (~$15–25/month)</li>
+<li><code>Alumbrado público</code> — Public lighting surcharge</li>
+<li><code>Subtotal</code> before tax</li>
+<li><code>ITBMS</code> — Panama&#39;s 7% VAT on electricity</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;Look at your electricity bill. The biggest number — the energy charge — is what solar directly offsets. Solar cannot eliminate the fixed charges or the public lighting surcharge, which are flat fees regardless of consumption. This is why even with a 100% solar offset, you&#39;ll still have a small monthly bill of $15–30. That&#39;s normal. The energy charge is where you save.&quot;</p>
+<hr>
+<h2>Slide 7 — Seasonal Variation in Panama</h2>
+<p><strong>Visual:</strong> Monthly production bar chart for a typical Panama City system (12 months). Dry season bars taller; rainy season shorter but still significant.</p>
+<p><strong>On Screen:</strong>
+<strong>Typical Production Profile (10 kWp, Panama City):</strong></p>
+<ul>
+<li>January–April (Dry Season): <strong>1,500–1,700 kWh/month</strong> (peak production)</li>
+<li>May–July (Early Rainy): <strong>1,200–1,400 kWh/month</strong></li>
+<li>August–October (Peak Rainy): <strong>1,000–1,200 kWh/month</strong></li>
+<li>November–December (Transition): <strong>1,100–1,300 kWh/month</strong></li>
+</ul>
+<p><strong>Annual Total:</strong> ~15,000–17,000 kWh</p>
+<p><strong>Speaker Notes:</strong>
+&quot;Your system will produce more in the dry season and less in the rainy season — but it will always produce. Even in August at peak rainy season, a 10 kWp system in Panama City produces over 1,000 kWh. The key is to size the system based on annual average production, not just the best month. Your proposal will include month-by-month production estimates based on your exact location and roof orientation.&quot;</p>
+<hr>
+<h2>Slide 8 — Equipment Basics</h2>
+<p><strong>Visual:</strong> Three product photos side by side: panel, inverter, monitoring app screenshot.</p>
+<p><strong>On Screen:</strong>
+<strong>Solar Panels:</strong></p>
+<ul>
+<li>25-year performance warranty (≥80% output)</li>
+<li>12-year product warranty</li>
+<li>400–580W per panel</li>
+<li>Size: ~2m² per panel</li>
+</ul>
+<p><strong>Inverter:</strong></p>
+<ul>
+<li>Converts DC → AC</li>
+<li>10–12 year warranty</li>
+<li>String inverter (central) or microinverters (per panel)</li>
+<li>Includes real-time monitoring</li>
+</ul>
+<p><strong>Monitoring:</strong></p>
+<ul>
+<li>Mobile app + web dashboard</li>
+<li>See production in real-time</li>
+<li>Alerts for any issues</li>
+</ul>
+<p><strong>Speaker Notes:</strong>
+&quot;There are two main components: the panels and the inverter. The panels are passive — no moving parts, very low maintenance. The inverter is the electronic brain that converts the power and connects to the grid. Both come with long warranties. The monitoring system is what lets you — and us — see exactly how much your system is producing at any moment.&quot;</p>
+<hr>
+<h2>Slide 9 — Maintenance: What to Expect</h2>
+<p><strong>Visual:</strong> Technician cleaning panels with soft brush. Clean, professional image.</p>
+<p><strong>On Screen:</strong>
+<strong>Solar panels are low-maintenance, not zero-maintenance:</strong></p>
+<p><strong>Every 6 months:</strong> Panel cleaning (~2 hours per visit)
+<strong>Annual:</strong> Electrical connection inspection
+<strong>Annual:</strong> Inverter check and firmware update
+<strong>When needed:</strong> Monitoring alert response (we handle this)</p>
+<p><strong>What you do:</strong> Nothing. Solaris handles everything with our O&amp;M plan.</p>
+<p><strong>Speaker Notes:</strong>
+&quot;One of the most common questions is: how much maintenance does solar require? The honest answer is: very little. Panels have no moving parts. Rain in Panama&#39;s wet season does a decent job of washing them. Our recommendation is a professional cleaning twice per year — dry season dust and rainy season organic growth are the main issues in Panama. With our maintenance plan, we schedule everything and you don&#39;t have to think about it.&quot;</p>
+<hr>
+<h2>Slide 10 — Solar Myths vs. Reality</h2>
+<p><strong>Visual:</strong> Two-column layout. Myth on left (strikethrough), Reality on right (checkmark). Friendly, not condescending tone.</p>
+<p><strong>On Screen:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Myth</th>
+<th>Reality</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Solar doesn&#39;t work when it&#39;s cloudy</td>
+<td>Panels work on diffuse light — less output, not zero</td>
+</tr>
+<tr>
+<td>I need to store energy in batteries</td>
+<td>Grid-tied with net metering is better economics for most</td>
+</tr>
+<tr>
+<td>Solar damages my roof</td>
+<td>Properly installed solar protects the roof from UV and rain</td>
+</tr>
+<tr>
+<td>It&#39;s too expensive</td>
+<td>ROI is 4–6 years with free energy for 20+ more years</td>
+</tr>
+<tr>
+<td>The technology will be outdated</td>
+<td>Solar panels from 1995 still produce power today</td>
+</tr>
+<tr>
+<td>I need to own the panel to benefit</td>
+<td>Financing available — start saving from month 1</td>
+</tr>
+</tbody></table>
+<p><strong>Speaker Notes:</strong>
+&quot;Let me address the most common objections we hear. [Go through each row.] The &#39;it&#39;s too expensive&#39; myth is the most important to address. Yes, there&#39;s an upfront cost. But think of it as paying 5–6 years of electricity bills in advance, then having free electricity for the next 19 years. Every month after payback is pure savings.&quot;</p>
+<hr>
+<h2>Slide 11 — Frequently Asked Questions</h2>
+<p><strong>Visual:</strong> Speech bubble icons with Q&amp;A pairs. Clean layout.</p>
+<p><strong>On Screen:</strong>
+<strong>Q: What happens at night?</strong>
+A: Your system uses grid power at night. Net metering credits from daytime production offset this cost.</p>
+<p><strong>Q: What if the grid goes down?</strong>
+A: Standard grid-tied systems turn off for safety. Battery backup keeps power on during outages.</p>
+<p><strong>Q: Does my system need permits?</strong>
+A: Yes — Solaris handles the ASEP permit completely. You don&#39;t do anything.</p>
+<p><strong>Q: Will this increase my property value?</strong>
+A: Studies consistently show solar increases property value by 3–5% in markets where it&#39;s understood.</p>
+<p><strong>Q: What if I sell my house?</strong>
+A: The system transfers with the property or can be transferred to the buyer&#39;s name.</p>
+<p><strong>Speaker Notes:</strong>
+&quot;Let me walk through the most common questions we get. [Address each Q&amp;A.] The battery question comes up a lot. In Panama, with a reliable grid and net metering, adding batteries is rarely cost-effective unless you have frequent outages — common in some interior provinces and the Pacific coast. If you&#39;re in a blackout-prone area, we can factor that into the design.&quot;</p>
+<hr>
+<h2>Slide 12 — Your Next Step</h2>
+<p><strong>Visual:</strong> Warm closing image. Simple CTA. Solaris contact details.</p>
+<p><strong>On Screen:</strong></p>
+<pre><code>Start with a free site survey.
+
+In 60 minutes, we&#39;ll assess your roof,
+review your electricity bill, and tell you
+exactly what solar can do for you —
+with no obligation.
+
+📱 WhatsApp: +507 [number]
+📧 [email]
+🌐 [website]
+
+Questions? Ask me anything — now or later.
+</code></pre>
+<p><strong>Speaker Notes:</strong>
+&quot;The best thing you can do right now is get a site survey. It costs nothing, takes about an hour, and gives you real numbers — not estimates. Within 48 hours of the survey, you&#39;ll have a custom proposal showing your exact roof, your exact bill, and your exact savings projection. Then you decide. No pressure. We&#39;ll be in contact by WhatsApp. Who&#39;d like to schedule theirs today?&quot;</p>
+<hr>
+<p><em>End of Solar 101 Presentation Script</em>
+<em>Last updated: March 2026 | Solaris Energy Panama</em></p>
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body></html>

@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evaluación del Recurso Solar en Panamá — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#2196F322;color:#2196F3;border:1px solid #2196F344;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Investigación</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Evaluación del Recurso <span class="accent">Solar</span> en Panamá</h1>
+<p class="subtitle">Solaris Panamá — Investigación</p>
+</div>
+</div>
+<div class="content">
+<h1>Evaluación del Recurso Solar en Panamá</h1>
+<p><strong>Documento de Investigación — Solaris CRM | Mercado de Panamá</strong>
+<strong>Fecha:</strong> Marzo 2026
+<strong>Estado:</strong> Investigación Integral (v1.0)</p>
+<hr>
+<h2>Tabla de Contenidos</h2>
+<ol>
+<li><a href="#1-panorama-del-recurso-solar-en-panam%C3%A1">Panorama del Recurso Solar en Panamá</a></li>
+<li><a href="#2-irradiancia-horizontal-global-ghi-por-provincia">Irradiancia Horizontal Global (GHI) por Provincia</a></li>
+<li><a href="#3-horas-pico-de-sol">Horas Pico de Sol</a></li>
+<li><a href="#4-variaci%C3%B3n-estacional-e-impacto-de-la-temporada-de-lluvias">Variación Estacional e Impacto de la Temporada de Lluvias</a></li>
+<li><a href="#5-temperatura-y-reducci%C3%B3n-de-rendimiento">Temperatura y Reducción de Rendimiento</a></li>
+<li><a href="#6-mejores-provincias-para-la-energ%C3%ADa-solar">Mejores Provincias para la Energía Solar</a></li>
+<li><a href="#7-modelado-del-rendimiento-del-sistema">Modelado del Rendimiento del Sistema</a></li>
+<li><a href="#8-fuentes-de-datos-meteorol%C3%B3gicos-y-herramientas">Fuentes de Datos Meteorológicos y Herramientas</a></li>
+<li><a href="#9-riesgos-clim%C3%A1ticos-y-mitigaci%C3%B3n">Riesgos Climáticos y Mitigación</a></li>
+<li><a href="#10-tabla-resumen-del-recurso-solar">Tabla Resumen del Recurso Solar</a></li>
+</ol>
+<hr>
+<h2>1. Panorama del Recurso Solar en Panamá</h2>
+<h3>1.1 Posición Geográfica</h3>
+<p>Panamá se ubica entre los <strong>7°N y 9.5°N de latitud</strong>, lo que le otorga un recurso solar casi ecuatorial caracterizado por:</p>
+<ul>
+<li>Acceso solar durante todo el año (sin variación estacional extrema en la duración del día)</li>
+<li>Ángulos solares elevados a lo largo del año (altitud solar máxima ~80–83° en el solsticio de verano)</li>
+<li>Niveles de irradiancia consistentes con variación moderada en la nubosidad estacional</li>
+</ul>
+<h3>1.2 Perfil del Recurso Solar de Panamá</h3>
+<table>
+<thead>
+<tr>
+<th>Parámetro</th>
+<th>Rango</th>
+<th>Promedio</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>GHI Anual (Irradiancia Horizontal Global)</td>
+<td>1,500–1,950 kWh/m²/año</td>
+<td>~1,700 kWh/m²/año</td>
+</tr>
+<tr>
+<td>Promedio diario de GHI</td>
+<td>4.1–5.3 kWh/m²/día</td>
+<td>~4.7 kWh/m²/día</td>
+</tr>
+<tr>
+<td>Horas Pico de Sol (HPS)</td>
+<td>4.0–5.2 horas/día</td>
+<td>~4.5 HPS</td>
+</tr>
+<tr>
+<td>Irradiancia Normal Directa (DNI)</td>
+<td>1,200–1,700 kWh/m²/año</td>
+<td>~1,400 kWh/m²/año</td>
+</tr>
+<tr>
+<td>Irradiancia Horizontal Difusa (DHI)</td>
+<td>600–900 kWh/m²/año</td>
+<td>~720 kWh/m²/año</td>
+</tr>
+<tr>
+<td>Temperatura ambiente promedio</td>
+<td>26–30°C</td>
+<td>~28°C</td>
+</tr>
+<tr>
+<td>Humedad relativa</td>
+<td>70–95%</td>
+<td>~82%</td>
+</tr>
+</tbody></table>
+<h3>1.3 Comparación con Países Vecinos</h3>
+<table>
+<thead>
+<tr>
+<th>País</th>
+<th>GHI Promedio (kWh/m²/año)</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Panamá (promedio nacional)</td>
+<td>~1,700</td>
+<td>Moderado; excelente en el arco seco</td>
+</tr>
+<tr>
+<td>Panamá (arco seco — Herrera/Los Santos)</td>
+<td>~1,900</td>
+<td>Entre los mejores de Centroamérica</td>
+</tr>
+<tr>
+<td>Costa Rica</td>
+<td>~1,600</td>
+<td>Similar al Pacífico panameño</td>
+</tr>
+<tr>
+<td>Colombia (costa Caribe)</td>
+<td>~1,800</td>
+<td>Comparable</td>
+</tr>
+<tr>
+<td>México (norte)</td>
+<td>~2,000–2,200</td>
+<td>Muy superior</td>
+</tr>
+<tr>
+<td>Tailandia (referencia)</td>
+<td>~1,750</td>
+<td>Similar al promedio de Panamá</td>
+</tr>
+</tbody></table>
+<p><strong>El recurso solar de Panamá es competitivo con los principales mercados solares del mundo</strong>, particularmente en las provincias del Pacífico y el interior del arco seco.</p>
+<hr>
+<h2>2. Irradiancia Horizontal Global (GHI) por Provincia</h2>
+<h3>2.1 Datos de GHI por Provincia</h3>
+<table>
+<thead>
+<tr>
+<th>Provincia</th>
+<th>Región</th>
+<th>GHI Anual (kWh/m²/año)</th>
+<th>Carácter Estacional</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Los Santos</td>
+<td>Pacífico interior</td>
+<td>1,900–1,960</td>
+<td>Arco seco; nubosidad limitada en temporada lluviosa</td>
+</tr>
+<tr>
+<td>Herrera</td>
+<td>Pacífico interior</td>
+<td>1,870–1,940</td>
+<td>Mejor recurso solar de Panamá; temporada seca prolongada</td>
+</tr>
+<tr>
+<td>Veraguas</td>
+<td>Pacífico interior</td>
+<td>1,750–1,850</td>
+<td>Mixto; algunas zonas muy buenas</td>
+</tr>
+<tr>
+<td>Chiriquí</td>
+<td>Pacífico occidental</td>
+<td>1,750–1,870</td>
+<td>Ciudad de David: excelente</td>
+</tr>
+<tr>
+<td>Coclé</td>
+<td>Interior</td>
+<td>1,680–1,780</td>
+<td>Bueno</td>
+</tr>
+<tr>
+<td>Panamá (interior/central)</td>
+<td>Pacífico</td>
+<td>1,650–1,750</td>
+<td>Aceptable</td>
+</tr>
+<tr>
+<td>Ciudad de Panamá (área metropolitana)</td>
+<td>Costa Pacífica</td>
+<td>1,580–1,680</td>
+<td>La neblina urbana reduce levemente la irradiancia</td>
+</tr>
+<tr>
+<td>Colón</td>
+<td>Caribe</td>
+<td>1,480–1,580</td>
+<td>Alta precipitación; más nubosidad</td>
+</tr>
+<tr>
+<td>Bocas del Toro</td>
+<td>Caribe</td>
+<td>1,400–1,550</td>
+<td>Provincia más lluviosa; peor recurso solar</td>
+</tr>
+<tr>
+<td>Darién</td>
+<td>Pacífico/interior</td>
+<td>1,600–1,720</td>
+<td>Aislado; red eléctrica limitada</td>
+</tr>
+<tr>
+<td>Kuna Yala (Guna Yala)</td>
+<td>Costa Caribe</td>
+<td>1,450–1,560</td>
+<td>Islas; aplicaciones fuera de la red</td>
+</tr>
+</tbody></table>
+<h3>2.2 Notas sobre la Visualización de GHI</h3>
+<p>La irradiancia solar en Panamá muestra una clara <strong>división Pacífico vs. Caribe</strong>:</p>
+<ul>
+<li><strong>Provincias de la vertiente Pacífica</strong> (todas las provincias al oeste de la divisoria continental, más Ciudad de Panamá): Mayor irradiancia, cielos más despejados, temporada seca definida (diciembre–abril)</li>
+<li><strong>Provincias de la vertiente Caribe</strong> (Colón, Bocas del Toro, Guna Yala, partes de Darién): Menor irradiancia, lluvia durante todo el año, sin temporada seca definida</li>
+</ul>
+<p><strong>Área objetivo de Solaris:</strong> Provincias de la vertiente Pacífica, especialmente el interior del arco seco (Herrera, Los Santos, Veraguas) y los centros comerciales de Ciudad de Panamá y David.</p>
+<hr>
+<h2>3. Horas Pico de Sol</h2>
+<h3>3.1 Definición</h3>
+<p><strong>Horas Pico de Sol (HPS)</strong> = el número de horas equivalentes por día en las que el sol produce 1,000 W/m² de irradiancia. Las HPS se usan para estimar la producción de energía solar:</p>
+<pre><code>Generación diaria (kWh) = Capacidad del sistema (kWp) × HPS × Tasa de Rendimiento
+</code></pre>
+<h3>3.2 HPS por Ubicación y Mes</h3>
+<p>Promedio diario de HPS (kWh/m²/día) para ubicaciones clave en Panamá:</p>
+<table>
+<thead>
+<tr>
+<th>Mes</th>
+<th>Ciudad de Panamá</th>
+<th>David (Chiriquí)</th>
+<th>Chitré (Herrera)</th>
+<th>Colón</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Enero</td>
+<td>5.2</td>
+<td>5.4</td>
+<td>5.6</td>
+<td>4.2</td>
+</tr>
+<tr>
+<td>Febrero</td>
+<td>5.5</td>
+<td>5.7</td>
+<td>5.8</td>
+<td>4.3</td>
+</tr>
+<tr>
+<td>Marzo</td>
+<td>5.4</td>
+<td>5.6</td>
+<td>5.7</td>
+<td>4.1</td>
+</tr>
+<tr>
+<td>Abril</td>
+<td>4.8</td>
+<td>5.0</td>
+<td>5.2</td>
+<td>3.9</td>
+</tr>
+<tr>
+<td>Mayo</td>
+<td>3.8</td>
+<td>4.2</td>
+<td>4.5</td>
+<td>3.5</td>
+</tr>
+<tr>
+<td>Junio</td>
+<td>3.5</td>
+<td>4.0</td>
+<td>4.2</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td>Julio</td>
+<td>3.7</td>
+<td>4.2</td>
+<td>4.5</td>
+<td>3.4</td>
+</tr>
+<tr>
+<td>Agosto</td>
+<td>3.8</td>
+<td>4.3</td>
+<td>4.7</td>
+<td>3.5</td>
+</tr>
+<tr>
+<td>Septiembre</td>
+<td>3.5</td>
+<td>4.0</td>
+<td>4.3</td>
+<td>3.2</td>
+</tr>
+<tr>
+<td>Octubre</td>
+<td>3.4</td>
+<td>3.9</td>
+<td>4.2</td>
+<td>3.1</td>
+</tr>
+<tr>
+<td>Noviembre</td>
+<td>3.9</td>
+<td>4.2</td>
+<td>4.5</td>
+<td>3.6</td>
+</tr>
+<tr>
+<td>Diciembre</td>
+<td>4.8</td>
+<td>5.1</td>
+<td>5.3</td>
+<td>4.1</td>
+</tr>
+<tr>
+<td><strong>Promedio anual</strong></td>
+<td><strong>4.28</strong></td>
+<td><strong>4.63</strong></td>
+<td><strong>4.87</strong></td>
+<td><strong>3.68</strong></td>
+</tr>
+</tbody></table>
+<p>Fuentes: Conjunto de datos NASA POWER; PVGIS-5 (JRC); Datos de irradiancia SolarGIS para Panamá.</p>
+<h3>3.3 Inclinación Óptima del Panel Solar</h3>
+<p>Para sistemas de inclinación fija en Panamá:</p>
+<table>
+<thead>
+<tr>
+<th>Ubicación</th>
+<th>Latitud</th>
+<th>Inclinación óptima (fija)</th>
+<th>Azimut orientado al sur</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ciudad de Panamá</td>
+<td>8.9°N</td>
+<td>8–10°</td>
+<td>180° (sur verdadero)</td>
+</tr>
+<tr>
+<td>David, Chiriquí</td>
+<td>8.4°N</td>
+<td>8–10°</td>
+<td>180°</td>
+</tr>
+<tr>
+<td>Chitré, Herrera</td>
+<td>7.9°N</td>
+<td>7–9°</td>
+<td>180°</td>
+</tr>
+<tr>
+<td>Bocas del Toro</td>
+<td>9.3°N</td>
+<td>9–10°</td>
+<td>180°</td>
+</tr>
+</tbody></table>
+<p><strong>Nota práctica:</strong> En instalaciones sobre techos, la pendiente del techo suele determinar la inclinación. Un techo a 15° de inclinación orientado al sur alcanzará el 97–99% del rendimiento óptimo de inclinación fija en Panamá. Para techos planos, una inclinación de 10° con lastre es un buen equilibrio entre rendimiento y carga de viento.</p>
+<hr>
+<h2>4. Variación Estacional e Impacto de la Temporada de Lluvias</h2>
+<h3>4.1 Las Dos Estaciones de Panamá</h3>
+<p>Panamá tiene un clima de <strong>dos estaciones bien marcadas</strong>:</p>
+<ul>
+<li><strong>Temporada seca (verano):</strong> Diciembre–Abril (~5 meses) — cielos despejados, nubosidad mínima, generación solar máxima</li>
+<li><strong>Temporada lluviosa (invierno):</strong> Mayo–Noviembre (~7 meses) — lluvia por las tardes, mayor nubosidad, menor generación</li>
+</ul>
+<h3>4.2 Generación en Temporada Seca vs. Lluviosa</h3>
+<p>División típica para una instalación en el Pacífico en Ciudad de Panamá:</p>
+<table>
+<thead>
+<tr>
+<th>Estación</th>
+<th>Duración</th>
+<th>% de Generación Anual</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Temporada seca (Dic–Abr)</td>
+<td>5 meses</td>
+<td>~42%</td>
+</tr>
+<tr>
+<td>Temporada lluviosa (May–Nov)</td>
+<td>7 meses</td>
+<td>~58%</td>
+</tr>
+</tbody></table>
+<p><strong>Índice de generación mensual</strong> (normalizado al promedio anual = 100%):</p>
+<table>
+<thead>
+<tr>
+<th>Mes</th>
+<th>Índice de Generación</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Enero</td>
+<td>122%</td>
+<td>Pico de temporada seca</td>
+</tr>
+<tr>
+<td>Febrero</td>
+<td>129%</td>
+<td>Mes de mayor generación</td>
+</tr>
+<tr>
+<td>Marzo</td>
+<td>127%</td>
+<td></td>
+</tr>
+<tr>
+<td>Abril</td>
+<td>112%</td>
+<td>Transición</td>
+</tr>
+<tr>
+<td>Mayo</td>
+<td>89%</td>
+<td>Comienzan las lluvias</td>
+</tr>
+<tr>
+<td>Junio</td>
+<td>82%</td>
+<td></td>
+</tr>
+<tr>
+<td>Julio</td>
+<td>87%</td>
+<td></td>
+</tr>
+<tr>
+<td>Agosto</td>
+<td>89%</td>
+<td></td>
+</tr>
+<tr>
+<td>Septiembre</td>
+<td>82%</td>
+<td>Menor generación</td>
+</tr>
+<tr>
+<td>Octubre</td>
+<td>80%</td>
+<td>Mes más lluvioso</td>
+</tr>
+<tr>
+<td>Noviembre</td>
+<td>91%</td>
+<td>Transición</td>
+</tr>
+<tr>
+<td>Diciembre</td>
+<td>114%</td>
+<td>Inicia la temporada seca</td>
+</tr>
+</tbody></table>
+<h3>4.3 Impacto de la Temporada Lluviosa en la Generación</h3>
+<p>La temporada lluviosa (mayo–noviembre) reduce la generación solar, pero <strong>no la elimina</strong>:</p>
+<ul>
+<li>La lluvia en Panamá es típicamente <strong>lluvia vespertina</strong> (precipitación convectiva). Las horas solares de la mañana y el mediodía suelen permanecer despejadas.</li>
+<li>En un día típico de temporada lluviosa: despejado de 6 AM–12 PM, nubes se forman de 12–2 PM, lluvia de 2–6 PM</li>
+<li>Esto significa que <strong>~70% de las horas pico de generación</strong> (9 AM–1 PM) suelen estar libres de nubes incluso en la temporada lluviosa</li>
+<li>La irradiancia difusa (de cielos nublados) aún genera ~25–40% del rendimiento en cielo despejado</li>
+</ul>
+<p><strong>Implicación práctica:</strong> No sobredimensione las pérdidas de la temporada lluviosa ante los clientes. El rendimiento anual es confiable. Las proyecciones mensuales deben reflejar la estacionalidad.</p>
+<h3>4.4 Planificación de Instalaciones en Temporada Lluviosa</h3>
+<table>
+<thead>
+<tr>
+<th>Problema</th>
+<th>Impacto</th>
+<th>Mitigación</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Retrasos por lluvia</td>
+<td>Instalación detenida durante lluvias intensas</td>
+<td>Programar trabajos críticos de instalación en temporada seca o en las mañanas</td>
+</tr>
+<tr>
+<td>Barro en montajes sobre suelo</td>
+<td>Riesgo de acceso y seguridad</td>
+<td>Caminos de grava de acceso; no se recomienda instalar sobre suelo en temporada lluviosa</td>
+</tr>
+<tr>
+<td>Tiempos de curado en humedad</td>
+<td>Rendimiento de sellantes/adhesivos</td>
+<td>Usar sellantes impermeables de curado rápido; prever tiempo adicional</td>
+</tr>
+<tr>
+<td>Riesgo de rayos en tormentas eléctricas</td>
+<td>Seguridad del instalador</td>
+<td>No realizar trabajos en altura durante tormentas eléctricas</td>
+</tr>
+<tr>
+<td>Suciedad en paneles (algas/hongos)</td>
+<td>Aumento de pérdidas anuales de 2–5%</td>
+<td>Usar paneles con recubrimiento antirreflectante e hidrofóbico; programar limpieza anual</td>
+</tr>
+</tbody></table>
+<p><strong>Recomendación:</strong> Solaris debe <strong>programar la mayoría de las instalaciones comerciales y sobre suelo entre diciembre y abril</strong> (temporada seca). Las instalaciones residenciales en techo pueden realizarse durante todo el año con monitoreo meteorológico.</p>
+<hr>
+<h2>5. Temperatura y Reducción de Rendimiento</h2>
+<h3>5.1 Perfil de Temperatura en Panamá</h3>
+<table>
+<thead>
+<tr>
+<th>Ubicación</th>
+<th>Temp. máx. diaria prom. (°C)</th>
+<th>Temp. prom. del módulo (°C)</th>
+<th>Reducción por temperatura</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ciudad de Panamá</td>
+<td>32°C</td>
+<td>50–60°C</td>
+<td>-4 a -7% vs. CTE</td>
+</tr>
+<tr>
+<td>Interior (Chiriquí, Herrera)</td>
+<td>34–36°C</td>
+<td>55–65°C</td>
+<td>-5 a -9%</td>
+</tr>
+<tr>
+<td>Costa Caribe</td>
+<td>30–32°C</td>
+<td>48–58°C</td>
+<td>-3 a -6%</td>
+</tr>
+</tbody></table>
+<p><strong>Las Condiciones de Prueba Estándar (CTE) se establecen a 25°C de temperatura de celda.</strong> En el calor de Panamá, el rendimiento real del módulo es típicamente <strong>5–8% menor que la potencia nominal CTE</strong> durante las horas pico de generación.</p>
+<h3>5.2 Impacto del Coeficiente de Temperatura</h3>
+<p>Para un panel monocristalino PERC típico con coeficiente de temperatura de -0.35%/°C:</p>
+<pre><code>Potencia nominal CTE:        500 Wp (a 25°C)
+Temperatura de operación:    58°C (mediodía típico en Panamá)
+Delta de temperatura:        58 - 25 = 33°C
+Reducción de potencia:       33 × (-0.35%) = -11.55%
+Potencia real de operación:  500 × (1 - 0.1155) = 442 Wp
+</code></pre>
+<p><strong>Implicación para el diseño:</strong> En Panamá, el <strong>rendimiento anual real es 8–12% menor que el cálculo basado en CTE</strong>. Siempre use PVGIS/PVsyst con datos meteorológicos específicos de Panamá para estimaciones precisas de rendimiento — no use fórmulas simples de CTE × HPS.</p>
+<h3>5.3 Selección de Paneles Solares para Clima Cálido</h3>
+<p>Tecnologías de paneles preferidas para el entorno de alta temperatura de Panamá:</p>
+<table>
+<thead>
+<tr>
+<th>Tecnología</th>
+<th>Coeficiente de temperatura</th>
+<th>Rendimiento relativo en Panamá</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Mono PERC estándar</td>
+<td>-0.35%/°C</td>
+<td>Bueno (estándar de la industria)</td>
+</tr>
+<tr>
+<td>TOPCon (tipo N)</td>
+<td>-0.30%/°C</td>
+<td>Mejor (recomendado)</td>
+</tr>
+<tr>
+<td>HJT (Heterounión)</td>
+<td>-0.25%/°C</td>
+<td>Ideal para clima cálido; mayor costo</td>
+</tr>
+<tr>
+<td>Bifacial</td>
+<td>Igual que el tipo frontal</td>
+<td>Rendimiento extra por albedo del suelo (montaje en suelo)</td>
+</tr>
+</tbody></table>
+<p><strong>Recomendación:</strong> Para Panamá, especifique paneles con coeficiente de temperatura ≤ -0.32%/°C. Los paneles TOPCon (LONGi Hi-MO6, JA Solar DeepBlue 4.0) son una excelente opción de costo intermedio.</p>
+<hr>
+<h2>6. Mejores Provincias para la Energía Solar</h2>
+<h3>6.1 Clasificación por Calidad del Recurso Solar</h3>
+<table>
+<thead>
+<tr>
+<th>Posición</th>
+<th>Provincia</th>
+<th>GHI Anual</th>
+<th>Ventaja Principal</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Herrera</td>
+<td>~1,910 kWh/m²/año</td>
+<td>Arco seco; temporada seca más larga</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Los Santos</td>
+<td>~1,930 kWh/m²/año</td>
+<td>Mayor GHI; tierras agrícolas disponibles</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Veraguas</td>
+<td>~1,800 kWh/m²/año</td>
+<td>Buen recurso; mercado comercial en crecimiento</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Chiriquí</td>
+<td>~1,810 kWh/m²/año</td>
+<td>Economía sólida; David como hub comercial</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Coclé</td>
+<td>~1,730 kWh/m²/año</td>
+<td>Industria azucarera; buen potencial agrícola</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Panamá (interior)</td>
+<td>~1,700 kWh/m²/año</td>
+<td>Mercado grande; buen recurso</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Ciudad de Panamá (área metro)</td>
+<td>~1,630 kWh/m²/año</td>
+<td>Mayor demanda; recurso moderado</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Colón</td>
+<td>~1,530 kWh/m²/año</td>
+<td>Hub logístico; menor recurso</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Bocas del Toro</td>
+<td>~1,470 kWh/m²/año</td>
+<td>Potencial fuera de red/híbrido; red eléctrica débil</td>
+</tr>
+</tbody></table>
+<h3>6.2 Matriz de Oportunidades</h3>
+<table>
+<thead>
+<tr>
+<th>Provincia</th>
+<th>Recurso Solar</th>
+<th>Tamaño de Mercado</th>
+<th>Competencia</th>
+<th>Prioridad Solaris</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Herrera / Los Santos</td>
+<td>★★★★★</td>
+<td>★★★</td>
+<td>★★ (baja)</td>
+<td>ALTA — agrícola + comercial</td>
+</tr>
+<tr>
+<td>Chiriquí (David)</td>
+<td>★★★★</td>
+<td>★★★★</td>
+<td>★★★ (media)</td>
+<td>ALTA — hub comercial</td>
+</tr>
+<tr>
+<td>Ciudad de Panamá</td>
+<td>★★★</td>
+<td>★★★★★</td>
+<td>★★★★★ (alta)</td>
+<td>ALTA — mayor mercado</td>
+</tr>
+<tr>
+<td>Veraguas</td>
+<td>★★★★</td>
+<td>★★★</td>
+<td>★★ (baja)</td>
+<td>MEDIA — mercado en crecimiento</td>
+</tr>
+<tr>
+<td>Panamá Oeste</td>
+<td>★★★</td>
+<td>★★★★</td>
+<td>★★★ (media)</td>
+<td>MEDIA — crecimiento residencial</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>7. Modelado del Rendimiento del Sistema</h2>
+<h3>7.1 Metodología Recomendada</h3>
+<p>Para una estimación precisa del rendimiento:</p>
+<ol>
+<li>Use <strong>PVGIS-5</strong> (gratuito, Comisión Europea) o <strong>PVsyst</strong> (de pago, estándar profesional)</li>
+<li>Ingrese las coordenadas GPS específicas del sitio para obtener datos meteorológicos</li>
+<li>Seleccione la estación meteorológica más cercana o datos satelitales (NASA POWER / Meteonorm)</li>
+<li>Aplique factores de pérdida específicos de Panamá (suciedad, temperatura, humedad)</li>
+<li>Valide con: Tasa de Rendimiento × GHI × Capacidad del sistema</li>
+</ol>
+<h3>7.2 Referencia Rápida de PVGIS</h3>
+<p>PVGIS está disponible en: re.jrc.ec.europa.eu/pvg_tools/</p>
+<p>Para un sistema típico en Ciudad de Panamá orientado al sur con inclinación de 10° (10 kWp):</p>
+<ul>
+<li>Entrada: Lat 8.99, Lon -79.52; 10 kWp; inclinación 10°; azimut 0°</li>
+<li>Producción esperada: ~14,200–14,800 kWh/año</li>
+<li>Tasa de Rendimiento: ~0.80</li>
+</ul>
+<h3>7.3 Pérdidas del Sistema (Específicas de Panamá)</h3>
+<table>
+<thead>
+<tr>
+<th>Factor de pérdida</th>
+<th>% Típico</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Pérdidas por temperatura</td>
+<td>6–9%</td>
+</tr>
+<tr>
+<td>Suciedad / polvo</td>
+<td>2–4%</td>
+</tr>
+<tr>
+<td>Sombreado (específico del sitio)</td>
+<td>1–10%</td>
+</tr>
+<tr>
+<td>Pérdidas en cableado DC</td>
+<td>1–2%</td>
+</tr>
+<tr>
+<td>Pérdidas en el inversor</td>
+<td>2–3%</td>
+</tr>
+<tr>
+<td>Pérdidas en cableado AC</td>
+<td>0.5–1%</td>
+</tr>
+<tr>
+<td>Desajuste de módulos</td>
+<td>1–2%</td>
+</tr>
+<tr>
+<td>Pérdidas por reflexión</td>
+<td>2–3%</td>
+</tr>
+<tr>
+<td><strong>Pérdidas totales del sistema</strong></td>
+<td><strong>15–34%</strong></td>
+</tr>
+<tr>
+<td><strong>Tasa de Rendimiento típica</strong></td>
+<td><strong>0.75–0.84</strong></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>8. Fuentes de Datos Meteorológicos y Herramientas</h2>
+<table>
+<thead>
+<tr>
+<th>Fuente</th>
+<th>URL</th>
+<th>Tipo</th>
+<th>Costo</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>PVGIS-5</td>
+<td>re.jrc.ec.europa.eu</td>
+<td>Herramienta en línea + API</td>
+<td>Gratuito</td>
+<td>UE JRC; buena cobertura global</td>
+</tr>
+<tr>
+<td>NASA POWER</td>
+<td>power.larc.nasa.gov</td>
+<td>Descarga de datos</td>
+<td>Gratuito</td>
+<td>Grilla 1° × 1°; buena cobertura para Panamá</td>
+</tr>
+<tr>
+<td>SolarGIS</td>
+<td>solargis.com</td>
+<td>Mapas + datos</td>
+<td>De pago (básico gratuito)</td>
+<td>Alta resolución; uso profesional</td>
+</tr>
+<tr>
+<td>Meteonorm</td>
+<td>meteonorm.com</td>
+<td>Software</td>
+<td>De pago</td>
+<td>Estándar de la industria; datos por hora</td>
+</tr>
+<tr>
+<td>ETESA (Panamá)</td>
+<td>etesa.com.pa</td>
+<td>Datos históricos</td>
+<td>Gratuito</td>
+<td>Específico de Panamá; datos solares limitados</td>
+</tr>
+<tr>
+<td>Global Solar Atlas</td>
+<td>globalsolaratlas.info</td>
+<td>Mapas</td>
+<td>Gratuito</td>
+<td>Banco Mundial; cobertura de Panamá</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>9. Riesgos Climáticos y Mitigación</h2>
+<h3>9.1 Riesgo de Huracanes y Tormentas Tropicales</h3>
+<p>Panamá se encuentra <strong>al sur de la zona principal de huracanes</strong>. Los datos históricos muestran un impacto directo de huracanes muy bajo:</p>
+<ul>
+<li>Aterrizajes directos de huracanes: extremadamente raros (último significativo: efectos del Huracán Mitch 1998)</li>
+<li>Tormentas tropicales: ocasionales (efectos a nivel de depresión tropical más comunes)</li>
+<li>Norma de diseño por viento: <strong>120 km/h de velocidad básica del viento</strong> (equivalente ASCE 7 para Panamá) en la mayoría de las provincias</li>
+<li><strong>Chiriquí y Bocas del Toro:</strong> Mayor riesgo de viento; diseñar para <strong>140 km/h</strong></li>
+</ul>
+<p><strong>Diseño de montaje:</strong> Todas las instalaciones de Solaris deben usar sistemas de montaje con clasificación de <strong>≥2,400 Pa de presión de levantamiento</strong>. Para instalaciones costeras y en Chiriquí, especifique sistemas con clasificación de <strong>≥3,600 Pa de levantamiento</strong>.</p>
+<h3>9.2 Riesgo de Inundaciones</h3>
+<p>Los sistemas de montaje sobre suelo en zonas bajas (costa Pacífica, cerca de ríos) pueden estar expuestos a inundaciones durante eventos extremos de temporada lluviosa. La selección del sitio debe:</p>
+<ul>
+<li>Confirmar una separación mínima de 30 cm del panel sobre el nivel de inundación de 100 años</li>
+<li>Evitar instalaciones en zonas designadas como llanuras de inundación</li>
+<li>Asegurar que el inversor y los componentes eléctricos estén a ≥60 cm de elevación sobre el suelo</li>
+</ul>
+<h3>9.3 Humedad y Corrosión</h3>
+<p>La humedad tropical de Panamá se encuentra entre las más altas del mundo (82% de HR promedio; costa Caribe &gt;90%). Para una larga vida útil del equipo:</p>
+<ul>
+<li>Todo el herraje de montaje: aluminio anodizado o acero galvanizado en caliente (≥85 µm de recubrimiento de zinc)</li>
+<li>Instalaciones costeras (&lt;5 km del océano): tornillos de acero inoxidable 316L obligatorios</li>
+<li>Clasificación IP del inversor: IP65 mínimo para todas las instalaciones exteriores; IP66 para costeras</li>
+<li>Tuberías conduit: conduit flexible hermético a líquidos para todos los tendidos exteriores expuestos</li>
+<li>Cajas de conexiones: IP65 mínimo; IP67 para instalaciones a nivel del suelo</li>
+</ul>
+<h3>9.4 Riesgo Sísmico</h3>
+<p>Panamá tiene actividad sísmica moderada (zonas sísmicas de San Blas y Chiriquí). El diseño de cimentación para sistemas de montaje en suelo debe considerar:</p>
+<ul>
+<li>Evaluación del tipo de suelo (los suelos blandos requieren cimentaciones más profundas/grandes)</li>
+<li>Clasificación de zona sísmica según los códigos de construcción locales</li>
+<li>Revisión por ingeniero estructural del diseño de cimentación para sistemas &gt;100 kW</li>
+</ul>
+<hr>
+<h2>10. Tabla Resumen del Recurso Solar</h2>
+<table>
+<thead>
+<tr>
+<th>Provincia</th>
+<th>GHI (kWh/m²/año)</th>
+<th>HPS (prom.)</th>
+<th>Rendimiento específico (kWh/kWp/año)</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Los Santos</td>
+<td>1,930</td>
+<td>5.3</td>
+<td>1,600–1,650</td>
+<td>El mejor de Panamá</td>
+</tr>
+<tr>
+<td>Herrera</td>
+<td>1,910</td>
+<td>5.2</td>
+<td>1,580–1,640</td>
+<td>Arco seco; agrícola</td>
+</tr>
+<tr>
+<td>Chiriquí (David)</td>
+<td>1,810</td>
+<td>5.0</td>
+<td>1,490–1,560</td>
+<td>Comercial occidental</td>
+</tr>
+<tr>
+<td>Veraguas</td>
+<td>1,790</td>
+<td>4.9</td>
+<td>1,470–1,530</td>
+<td>Interior</td>
+</tr>
+<tr>
+<td>Coclé</td>
+<td>1,730</td>
+<td>4.7</td>
+<td>1,420–1,490</td>
+<td>Panamá central</td>
+</tr>
+<tr>
+<td>Panamá (interior)</td>
+<td>1,700</td>
+<td>4.7</td>
+<td>1,400–1,470</td>
+<td>Mixto urbano/rural</td>
+</tr>
+<tr>
+<td>Ciudad de Panamá (área metro)</td>
+<td>1,640</td>
+<td>4.5</td>
+<td>1,350–1,420</td>
+<td>Urbano; efecto de neblina</td>
+</tr>
+<tr>
+<td>Panamá Oeste</td>
+<td>1,660</td>
+<td>4.5</td>
+<td>1,360–1,430</td>
+<td>Suburbano</td>
+</tr>
+<tr>
+<td>Colón</td>
+<td>1,530</td>
+<td>4.2</td>
+<td>1,260–1,330</td>
+<td>Costa Caribe</td>
+</tr>
+<tr>
+<td>Bocas del Toro</td>
+<td>1,470</td>
+<td>4.0</td>
+<td>1,210–1,280</td>
+<td>Recurso más débil</td>
+</tr>
+</tbody></table>
+<hr>
+<p><em>Fuentes: NASA POWER Climatology (edición 2024); PVGIS-5 JRC Comisión Europea; Mapas de irradiancia SolarGIS para Panamá; Datos de estaciones meteorológicas de ETESA; Perfil de País de Panamá IRENA 2024.</em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

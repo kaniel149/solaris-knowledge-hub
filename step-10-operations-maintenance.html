@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>step 10 operations maintenance — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#00BCD422;color:#00BCD4;border:1px solid #00BCD444;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">CRM Guide</span>
+</div>
+<a href="index.html">&larr; Back to Index</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>step 10 operations maintenance</h1>
+<p class="subtitle">Solaris Panama — CRM Guide</p>
+</div></div>
+<div class="content"><h1>Step 10 — Operations &amp; Maintenance (O&amp;M)</h1>
+<blockquote>
+<p><strong>Solaris CRM Guide</strong> | Panama Market | Step 10 of 10</p>
+</blockquote>
+<hr>
+<h2>Overview</h2>
+<p>Operations &amp; Maintenance (O&amp;M) is the post-commissioning lifecycle of every solar system Solaris installs. A well-executed O&amp;M program ensures systems continue producing at their designed output, customers remain satisfied and loyal, and Solaris generates recurring monthly revenue (MRR) from service contracts.</p>
+<p>O&amp;M is not a nice-to-have — it is a business model. Every installed system is a long-term service relationship. Customers who experience good O&amp;M become the source of referrals, testimonials, and case studies.</p>
+<hr>
+<h2>O&amp;M Service Tiers</h2>
+<table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Included Services</th>
+<th>Annual Price (per system)</th>
+<th>Monthly Price</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Basic</strong></td>
+<td>Annual inspection + cleaning, monitoring alerts</td>
+<td>$250/year</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td><strong>Standard</strong></td>
+<td>Semi-annual cleaning, quarterly monitoring review, priority response</td>
+<td>$480/year</td>
+<td>$40/month</td>
+</tr>
+<tr>
+<td><strong>Premium</strong></td>
+<td>Monthly monitoring, bi-annual cleaning, 48h emergency response SLA, annual performance report</td>
+<td>$960/year</td>
+<td>$80/month</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>O&amp;M contracts are multi-year (2–5 years) with annual price escalation of 3%. Offer a discount for 3+ year upfront payment.</p>
+</blockquote>
+<hr>
+<h2>Monitoring — Daily Responsibilities</h2>
+<p>The Solaris O&amp;M team should review the monitoring dashboard every business day:</p>
+<h3>Daily Monitoring Checklist</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Check fleet overview for any systems with &quot;Fault&quot; or &quot;Offline&quot; status</li>
+<li><input disabled="" type="checkbox"> Verify yesterday&#39;s production matches expected yield (±15% of P50 estimate is acceptable)</li>
+<li><input disabled="" type="checkbox"> Check for communication loss alerts (inverter offline but no fault — usually WiFi issue)</li>
+<li><input disabled="" type="checkbox"> Review any automated alerts generated by the monitoring platform</li>
+<li><input disabled="" type="checkbox"> For any anomaly, open an O&amp;M ticket in CRM and assign to a technician</li>
+</ul>
+<h3>Common Monitoring Alerts and Responses</h3>
+<table>
+<thead>
+<tr>
+<th>Alert Type</th>
+<th>Likely Cause</th>
+<th>Response</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Production drop &gt;30%</td>
+<td>Shading, soiling, partial string failure</td>
+<td>Field inspection within 5 business days</td>
+</tr>
+<tr>
+<td>System offline</td>
+<td>WiFi disconnected, inverter fault, power outage</td>
+<td>Call customer within 24 hours</td>
+</tr>
+<tr>
+<td>String not producing</td>
+<td>Panel failure, connector issue, string breaker</td>
+<td>Field inspection within 3 business days</td>
+</tr>
+<tr>
+<td>Inverter fault code</td>
+<td>Overheating, grid fault, internal error</td>
+<td>Diagnose remotely; field visit if unresolved in 48h</td>
+</tr>
+<tr>
+<td>Performance degradation over months</td>
+<td>Panel soiling (dust, bird droppings)</td>
+<td>Schedule cleaning</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Preventive Maintenance Schedule</h2>
+<h3>Panama-Specific Maintenance Calendar</h3>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Frequency</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Panel cleaning</td>
+<td>Every 6 months (dry season: Jan–Apr; start of rainy: May)</td>
+<td>Panama dust in dry season; organic matter in rainy season</td>
+</tr>
+<tr>
+<td>Visual roof inspection</td>
+<td>Every 6 months</td>
+<td>Check for roof damage, new shading, panel cracks</td>
+</tr>
+<tr>
+<td>Electrical connection check</td>
+<td>Annual</td>
+<td>Torque check, thermal imaging if available</td>
+</tr>
+<tr>
+<td>Inverter check</td>
+<td>Annual</td>
+<td>Error log review, firmware update, cooling fan check</td>
+</tr>
+<tr>
+<td>Grounding system check</td>
+<td>Every 2 years</td>
+<td>Continuity and resistance test</td>
+</tr>
+<tr>
+<td>String performance analysis</td>
+<td>Annual</td>
+<td>Compare string-level production; identify degradation</td>
+</tr>
+<tr>
+<td>Full performance report</td>
+<td>Annual</td>
+<td>Compare actual vs. modeled production; trend analysis</td>
+</tr>
+</tbody></table>
+<h3>Cleaning Procedure (Panama Climate)</h3>
+<ol>
+<li>Use deionized or low-mineral water (avoid hard water — leaves calcium deposits)</li>
+<li>Soft brushes or squeegees only — never abrasive pads</li>
+<li>Clean early morning or late afternoon — never on hot panels in midday sun (thermal shock risk)</li>
+<li>During dry season: dust and bird droppings are primary soiling</li>
+<li>During rainy season: green algae growth is common — use diluted panel cleaning solution</li>
+<li>Document pre-cleaning and post-cleaning production levels to show improvement</li>
+<li>Photograph any damaged panels found during cleaning and report immediately</li>
+</ol>
+<hr>
+<h2>O&amp;M Ticket Management</h2>
+<p>Every issue generates a ticket in the CRM O&amp;M module:</p>
+<h3>Ticket Priority Levels</h3>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Description</th>
+<th>Response SLA</th>
+<th>Resolution SLA</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Critical</td>
+<td>System completely down, safety risk</td>
+<td>Contact within 4 hours</td>
+<td>On-site within 24 hours</td>
+</tr>
+<tr>
+<td>High</td>
+<td>Production loss &gt;50%, active fault code</td>
+<td>Contact within 24 hours</td>
+<td>On-site within 3 business days</td>
+</tr>
+<tr>
+<td>Medium</td>
+<td>Partial production loss, monitoring issue</td>
+<td>Contact within 48 hours</td>
+<td>Resolve within 5 business days</td>
+</tr>
+<tr>
+<td>Low</td>
+<td>Cosmetic damage, minor alert, information request</td>
+<td>Contact within 5 business days</td>
+<td>Resolve within 10 business days</td>
+</tr>
+</tbody></table>
+<h3>Ticket Workflow</h3>
+<ol>
+<li>Alert received (monitoring platform, customer call, or scheduled visit)</li>
+<li>Ticket created in CRM — assign priority, category, and technician</li>
+<li>Customer notified: &quot;We&#39;ve detected [issue] on your system and have assigned a technician.&quot;</li>
+<li>Technician diagnoses (remote first, then on-site if needed)</li>
+<li>Repair completed — technician documents findings, parts used, and resolution</li>
+<li>Customer notified of resolution</li>
+<li>Ticket closed in CRM with full notes</li>
+</ol>
+<hr>
+<h2>Warranty Claims</h2>
+<h3>Equipment Warranty Summary (Standard Solaris Installations)</h3>
+<table>
+<thead>
+<tr>
+<th>Equipment</th>
+<th>Product Warranty</th>
+<th>Performance Warranty</th>
+<th>Workmanship Warranty</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Solar panels</td>
+<td>12 years</td>
+<td>25 years (≥80% output)</td>
+<td>10 years (Solaris)</td>
+</tr>
+<tr>
+<td>Inverter</td>
+<td>10 years (extendable)</td>
+<td>—</td>
+<td>10 years (Solaris)</td>
+</tr>
+<tr>
+<td>Racking</td>
+<td>10 years</td>
+<td>—</td>
+<td>10 years (Solaris)</td>
+</tr>
+</tbody></table>
+<h3>Warranty Claim Process</h3>
+<ol>
+<li>Document the defect: photos, monitoring data, error logs</li>
+<li>Confirm the defect is covered (not caused by weather event, tampering, or misuse)</li>
+<li>Contact the equipment manufacturer with: serial number, purchase date, proof of defect</li>
+<li>Track the claim in CRM: ticket category = &quot;Warranty Claim&quot;</li>
+<li>If manufacturer approves replacement: coordinate logistics, install, and close ticket</li>
+<li>If manufacturer delays: escalate and update customer weekly</li>
+</ol>
+<hr>
+<h2>Checklist</h2>
+<ul>
+<li><input disabled="" type="checkbox"> O&amp;M contract offered and signed (ideally at commissioning)</li>
+<li><input disabled="" type="checkbox"> System registered in Solaris monitoring dashboard</li>
+<li><input disabled="" type="checkbox"> Monitoring alerts configured for this system</li>
+<li><input disabled="" type="checkbox"> Customer&#39;s phone number registered for alerts</li>
+<li><input disabled="" type="checkbox"> First monitoring check completed (Day 1 after commissioning)</li>
+<li><input disabled="" type="checkbox"> First 30-day performance review completed and shared with customer</li>
+<li><input disabled="" type="checkbox"> First scheduled maintenance visit booked (6 months post-commissioning)</li>
+<li><input disabled="" type="checkbox"> O&amp;M contract invoiced (annual or monthly per contract terms)</li>
+<li><input disabled="" type="checkbox"> Customer satisfaction check at 90 days post-commissioning</li>
+</ul>
+<hr>
+<h2>CRM Fields to Fill</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Required</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>om_contract_status</code></td>
+<td>Yes</td>
+<td>None / Offered / Signed / Active / Expired</td>
+</tr>
+<tr>
+<td><code>om_tier</code></td>
+<td>If active</td>
+<td>Basic / Standard / Premium</td>
+</tr>
+<tr>
+<td><code>om_contract_start_date</code></td>
+<td>If signed</td>
+<td>Start date</td>
+</tr>
+<tr>
+<td><code>om_contract_end_date</code></td>
+<td>If signed</td>
+<td>End date</td>
+</tr>
+<tr>
+<td><code>om_annual_value_usd</code></td>
+<td>If signed</td>
+<td>Annual contract value</td>
+</tr>
+<tr>
+<td><code>last_maintenance_date</code></td>
+<td>Yes</td>
+<td>Date of last on-site maintenance</td>
+</tr>
+<tr>
+<td><code>next_maintenance_date</code></td>
+<td>Yes</td>
+<td>Scheduled next maintenance</td>
+</tr>
+<tr>
+<td><code>open_tickets_count</code></td>
+<td>Auto</td>
+<td>Number of open O&amp;M tickets</td>
+</tr>
+<tr>
+<td><code>system_performance_ratio</code></td>
+<td>Yes</td>
+<td>Actual vs. modeled production %</td>
+</tr>
+<tr>
+<td><code>lifetime_kwh_produced</code></td>
+<td>Auto</td>
+<td>From monitoring integration</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Common Mistakes</h2>
+<ol>
+<li><p><strong>Not offering the O&amp;M contract at commissioning.</strong> The best time to sign an O&amp;M contract is when the customer is excited about their new system. Waiting weeks to follow up lowers conversion significantly.</p>
+</li>
+<li><p><strong>Ignoring monitoring alerts for days.</strong> Some teams check monitoring only when a customer complains. By then, the customer has already lost confidence. Monitor daily and respond proactively.</p>
+</li>
+<li><p><strong>Cleaning panels with the wrong tools.</strong> Hard brushes, abrasive pads, or high-pressure water can scratch anti-reflective panel coatings and void the manufacturer&#39;s performance warranty. Use approved soft brushes and low-pressure water.</p>
+</li>
+<li><p><strong>Not documenting warranty claims properly.</strong> Manufacturers require specific evidence: serial number, purchase date, photo evidence, monitoring data showing the fault. Missing documentation causes claim rejections.</p>
+</li>
+<li><p><strong>Failing to update maintenance records in CRM.</strong> If a technician visits a site but doesn&#39;t update the CRM, the next technician has no history and may duplicate work or miss recurring issues. All field visits must be documented in CRM within 24 hours.</p>
+</li>
+</ol>
+<hr>
+<h2>Tips</h2>
+<ul>
+<li><strong>Build an O&amp;M route.</strong> Group customers in the same area for the same cleaning cycle. A technician who cleans 5 rooftops in the same neighborhood in one day is far more efficient than 5 separate trips.</li>
+<li><strong>Send customers a monthly production summary.</strong> A one-page PDF or WhatsApp message showing &quot;Your system produced [X kWh] this month, saving you approximately $[X]&quot; keeps the customer engaged and reminds them of the value they&#39;re getting.</li>
+<li><strong>Use O&amp;M visits to generate referrals.</strong> When the technician arrives for a maintenance visit, they should always ask: &quot;Is there anyone in your neighborhood or among your friends who has been asking about solar? We&#39;d love to meet them.&quot;</li>
+<li><strong>Track system performance ratio (PR).</strong> PR = Actual production ÷ Expected production. A PR below 75% consistently means something is wrong. Benchmark and investigate proactively.</li>
+<li><strong>Create an annual performance report.</strong> Send each customer an annual summary showing: kWh produced, CO₂ avoided, money saved, system health status. This is a powerful retention and referral tool.</li>
+</ul>
+<hr>
+<h2>O&amp;M KPIs to Track in CRM</h2>
+<table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Target</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>O&amp;M contract attach rate (% of installed systems)</td>
+<td>≥ 70%</td>
+</tr>
+<tr>
+<td>Average ticket resolution time</td>
+<td>≤ 5 business days</td>
+</tr>
+<tr>
+<td>System performance ratio (fleet average)</td>
+<td>≥ 80%</td>
+</tr>
+<tr>
+<td>Customer satisfaction score (NPS)</td>
+<td>≥ 60</td>
+</tr>
+<tr>
+<td>Annual O&amp;M MRR</td>
+<td>Track monthly trend</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>You Have Reached the End of the CRM Pipeline</h2>
+<p>From first contact to long-term service — every step of the Solaris customer journey is managed in one CRM. Return to the beginning for your next lead:</p>
+<p><strong><a href="./step-01-lead-capture.md">← Step 01 — Lead Capture</a></strong> | <strong><a href="./step-09-commissioning.md">← Step 09 — Commissioning</a></strong></p>
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body></html>

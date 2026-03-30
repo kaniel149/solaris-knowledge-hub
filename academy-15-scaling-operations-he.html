@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>academy 15 scaling operations — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">אקדמיה</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>academy 15 scaling operations</h1>
+<p class="subtitle">סולאריס פנמה — אקדמיה</p>
+</div></div>
+<div class="content"><h1>מודול 4.3 — הרחבת פעולות</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | מודול 4: פעולות וצמיחה</p>
+</blockquote>
+<hr>
+<h2>סקירה כללית</h2>
+<p>צמיחה מפרויקט אחד לחודש ל-10 או 100 דורשת יותר מעבודה קשה יותר. היא דורשת מערכות, אנשים ותשתיות שעובדות בלעדיך בכל חדר. מודול זה מכסה את תוכנית ההפעלה לצמיחת עסק סולארי בפנמה.</p>
+<hr>
+<h2>שלבי הצמיחה</h2>
+<table>
+<thead>
+<tr>
+<th>שלב</th>
+<th>פרויקטים/חודש</th>
+<th>גודל צוות</th>
+<th>אתגר מרכזי</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>יחיד</td>
+<td>1–3</td>
+<td>1–2 אנשים</td>
+<td>עושה הכל בעצמך</td>
+</tr>
+<tr>
+<td>צוות קטן</td>
+<td>4–8</td>
+<td>3–6 אנשים</td>
+<td>העברת משימות, שמירת איכות</td>
+</tr>
+<tr>
+<td>צמיחה</td>
+<td>8–20</td>
+<td>7–15 אנשים</td>
+<td>עקביות תהליכים, תזרים מזומנים</td>
+</tr>
+<tr>
+<td>קנה מידה</td>
+<td>20–50</td>
+<td>15–40 אנשים</td>
+<td>ניהול, ביצוע מרובי-פרויקטים</td>
+</tr>
+<tr>
+<td>אזורי</td>
+<td>50–100+</td>
+<td>40+ אנשים</td>
+<td>שוקי-מרובים, פיתוח צוות</td>
+</tr>
+</tbody></table>
+<p>רוב שותפי Solaris נמצאים בשלב 2–3. מודול זה מתמקד במעברי יחיד → צוות קטן וצוות קטן → צמיחה.</p>
+<hr>
+<h2>שלב 1: יחיד (1–3 פרויקטים/חודש)</h2>
+<p>בשלב זה, אתה מטפל במכירות, תכנון, ניהול פרויקטים ותמיכת לקוחות בעצמך.</p>
+<h3>צוואר הבקבוק שלך</h3>
+<p>זמן. יש לך רק ~160 שעות/חודש. ב-3 פרויקטים/חודש:</p>
+<ul>
+<li>כל פרויקט לוקח ~25–30 שעות מזמנך (ביקור אתר, הצעה, ASEP, ניהול פרויקט, פיקוח על התקנה)</li>
+<li>3 פרויקטים = ~85 שעות</li>
+<li>יש לך ~75 שעות שנשארות למכירות, ניהול ועוד</li>
+</ul>
+<p><strong>כיצד לצאת ממלכודת היחיד:</strong></p>
+<ol>
+<li>גייס מנהל/מתאם חלקי-משרה לפני שתצטרך אחד במשרה מלאה</li>
+<li>פתח קשר אמין עם קבלן-משנה להתקנה</li>
+<li>מנע הכל: השתמש ב-Solaris CRM לכל שלב, ללא יוצאים מהכלל</li>
+</ol>
+<h3>גיוס ראשון: מכירות או פעולות?</h3>
+<p>לרוב המפעילים היחידים בפנמה:</p>
+<ul>
+<li>אם אתה טכני: <strong>גייס מכירות תחילה</strong> (אתה יכול להמשיך לנהל פרויקטים בזמן שמישהו מביא לידים)</li>
+<li>אם אתה איש מכירות: <strong>גייס מתאם פרויקטים תחילה</strong> (פרויקטים מתחילים להחליק כשאתה מוכר)</li>
+</ul>
+<hr>
+<h2>שלב 2: צוות קטן (4–8 פרויקטים/חודש)</h2>
+<h3>צוות המינימום הכדאי</h3>
+<table>
+<thead>
+<tr>
+<th>תפקיד</th>
+<th>מספר</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>סוכן מכירות</td>
+<td>1–2</td>
+<td>ייעודי למעקב לידים, הצעות, סגירה</td>
+</tr>
+<tr>
+<td>מתאם פרויקטים</td>
+<td>1</td>
+<td>מנהל ניירת ASEP, תיזמון, תקשורת לקוח</td>
+</tr>
+<tr>
+<td>מתקין/חשמלאי ראשי</td>
+<td>1</td>
+<td>מוסמך, מנוסה; מפעיל צוות התקנה</td>
+</tr>
+<tr>
+<td>עוזר / חניך מתקין</td>
+<td>1–2</td>
+<td>מסייע בהתקנות; מתפתח למתקין ראשי</td>
+</tr>
+<tr>
+<td>בעלים/מנהל</td>
+<td>1</td>
+<td>תכנון, בקרת איכות, מכירות מורכבות, קשרי בנק/ספק</td>
+</tr>
+</tbody></table>
+<p><strong>סה&quot;כ: 5–7 אנשים מספקים 4–8 פרויקטים/חודש</strong></p>
+<h3>גיוסים מרכזיים לפנמה</h3>
+<p><strong>מהנדס חשמל מוסמך (Ing. Eléctrico):</strong> אתה צריך מהנדס חשמל מוסמך רשום ב-MTPE (Ministerio de Trabajo y Promoción del Empleo del sector de ingeniería). אפשרויות:</p>
+<ul>
+<li>גיוס פנימי (אידיאלי ל-&gt;10 פרויקטים/חודש)</li>
+<li>חוזה עם מהנדס עצמאי רשום (נפוץ בשלב מוקדם, $150–300 ל-SLD)</li>
+</ul>
+<p><strong>מתאם מנוסה ASEP:</strong> מישהו שמכיר את תהליכי ה-ENSA ו-Naturgy יכול לקצר משמעותית את זמני אישור על ידי הגשת בקשות שלמות בפעם הראשונה.</p>
+<hr>
+<h2>בניית צוות ההתקנה</h2>
+<h3>קריטריוני גיוס</h3>
+<table>
+<thead>
+<tr>
+<th>איכות</th>
+<th>למה חשוב</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>אישור מתקין ASEP (או מוכן לקבל)</td>
+<td>נדרש לחתימת תעודות התקנה</td>
+</tr>
+<tr>
+<td>ניסיון בגגות אבץ/בטון</td>
+<td>גג פנמה — לא לכל המתקינים יש זאת</td>
+</tr>
+<tr>
+<td>כושר גופני, נוח עם גבהים</td>
+<td>עבודת גג דורשת זאת</td>
+</tr>
+<tr>
+<td>מוכן ללמוד</td>
+<td>סולארי עדיין חדש יחסית; נכונות להתאמן חשובה</td>
+</tr>
+<tr>
+<td>אמין ודייקן</td>
+<td>הרשמות לקוח מתחילות עם צוות ההתקנה</td>
+</tr>
+</tbody></table>
+<h3>הכשרת המתקינים שלך</h3>
+<p>הכשרה מינימלית לפני שליחת מישהו לאתר עבודה:</p>
+<ol>
+<li><strong>תיאוריה סולארית (8 שעות):</strong> יסודות PV, בטיחות, יסודות חשמל</li>
+<li><strong>מערכות עיגוד (יום 1 בעבודה):</strong> צפה, ואז עשה תחת פיקוח</li>
+<li><strong>חשמל (2 ימים בעבודה):</strong> תחת פיקוח חשמלאי מוסמך בלבד</li>
+<li><strong>בטיחות (4 שעות):</strong> הגנה מפני נפילה, בטיחות חשמלית, שימוש ב-PPE</li>
+<li><strong>הפעלה (יום 1):</strong> בדיקה, הגדרת ניטור</li>
+</ol>
+<p><strong>השתמש ב-Academy זה כתוכנית לימודים שלך</strong> — הקצה מודולים לפי תפקיד.</p>
+<h3>מערכת בקרת איכות</h3>
+<p>ב-4+ פרויקטים/חודש, אינך יכול להיות בכל אתר עבודה. בנה QC לתהליך שלך:</p>
+<ol>
+<li><strong>רשימת בדיקה לפני-התקנה</strong> — המתאם מאשר ציוד ביד לפני שהצוות עוזב המחסן</li>
+<li><strong>דרישות תמונה באמצע-התקנה</strong> — הצוות שולח תמונות ב: עוגני גג מותקנים, פאנלים מותקנים, כבלים מרוצים, ממיר מותקן, חיבורי לוח</li>
+<li><strong>רשימת בדיקה להפעלה</strong> — המתקין הראשי משלים וחותם; נשלחת למתאם לפני מסירת לקוח</li>
+<li><strong>חתימת לקוח</strong> — הלקוח חותם על מסמך מסירה המאשר שהמערכת פועלת</li>
+</ol>
+<hr>
+<h2>תהליכים לסטנדרטיזציה מוקדמת</h2>
+<h3>תהליך מכירות</h3>
+<ul>
+<li>תבנית הצעה תקנית (Solaris CRM)</li>
+<li>רמות תמחור תקניות (עדכן רבעונית)</li>
+<li>קצב מעקב תקני (מודול 2.2)</li>
+<li>תגובות התנגדות תקניות (מודול 2.2)</li>
+</ul>
+<h3>תהליך פרויקט</h3>
+<ul>
+<li>תבניות BOM תקניות לפי גודל מערכת (3kW, 5kW, 8kW, 10kW, 20kW, 50kW)</li>
+<li>חבילת מסמכים ASEP תקנית ל-ENSA ול-Naturgy</li>
+<li>רשימת בדיקה לפעלה תקנית</li>
+<li>מסמך מסירה תקני ללקוח</li>
+</ul>
+<h3>תהליך O&amp;M</h3>
+<ul>
+<li>לוח תחזוקה תקני לפי גודל מערכת</li>
+<li>תבנית דוח ביקור תקנית</li>
+<li>פרוטוקול תגובה לתקלות תקני</li>
+</ul>
+<p><strong>תעד הכל.</strong> אם אתה עושה משהו 5+ פעמים, צור רשימת בדיקה או תבנית.</p>
+<hr>
+<h2>ניהול תזרים מזומנים</h2>
+<p>לפרויקטים סולאריים יש דפוס תזרים מזומנים מאתגר:</p>
+<ul>
+<li>ציוד חייב להירכש לפני התקנה</li>
+<li>חלק מהלקוחות משלמים יתרה לאחר התקנה</li>
+<li>נדרש אישור ASEP לפני הכרזה על פרויקט שהושלם</li>
+</ul>
+<h3>שיטות עבודה מומלצות לתזרים מזומנים</h3>
+<p><strong>לוח תשלומים:</strong></p>
+<table>
+<thead>
+<tr>
+<th>אבן דרך</th>
+<th>% שנגבה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>חוזה חתום</td>
+<td>פיקדון 30–50%</td>
+</tr>
+<tr>
+<td>ציוד נמסר לאתר</td>
+<td>20–30%</td>
+</tr>
+<tr>
+<td>התקנה הושלמה</td>
+<td>20–30%</td>
+</tr>
+<tr>
+<td>אישור ASEP / חיבור לרשת</td>
+<td>יתרה</td>
+</tr>
+</tbody></table>
+<p><strong>אל תשלם יתרה מלאה עד לאישור ASEP.</strong> זה נותן לך מנוף להשלמת התהליך ומגן על הלקוח.</p>
+<p><strong>תנאי תשלום לספקים:</strong></p>
+<ul>
+<li>נהל על 30–60 יום תנאים עם מפיצי ציוד ברגע שיש לך נפח</li>
+<li>השתמש במצוף לגישור תזרים מזומנים של פרויקטים גדולים יותר</li>
+</ul>
+<p><strong>יעד הון חוזר:</strong> שמור על מספיק הון חוזר להפעיל 2–3 פרויקטים בו-זמנית ללא מימון מבנק</p>
+<hr>
+<h2>שיווק ויצירת לידים בקנה מידה</h2>
+<h3>ב-1–3 פרויקטים/חודש</h3>
+<ul>
+<li>רשת אישית, מפה לאוזן, הפניות</li>
+<li>פרסום מדיה חברתית אחד-שניים בשבוע</li>
+</ul>
+<h3>ב-4–8 פרויקטים/חודש</h3>
+<ul>
+<li>מודעות פייסבוק/אינסטגרם בתשלום ($300–500/חודש)</li>
+<li>Google Ads לביטויי מותג + &quot;paneles solares Panama&quot;</li>
+<li>תוכנית הפניות מובנית (מודול 4.2)</li>
+<li>שותפות B2B אחת (יזם, בנק, ועד בית)</li>
+</ul>
+<h3>ב-8–20 פרויקטים/חודש</h3>
+<ul>
+<li>מתאם שיווק ייעודי או סוכנות</li>
+<li>SEO באתר החברה (השקעה של 6–12 חודש)</li>
+<li>שיווק אימייל ללקוחות עבר (ניוזלטר חודשי)</li>
+<li>אופטימיזציית פרופיל עסקי Google (ביקורות הן מרכזיות)</li>
+<li>שותפויות עם בנקים המציעים הלוואות ירוקות</li>
+<li>נוכחות באירועי תעשייה (APROSOLAR, תערוכות בנייה)</li>
+</ul>
+<h3>ב-20–50 פרויקטים/חודש</h3>
+<ul>
+<li>תקציב שיווק מלא: $3,000–8,000/חודש</li>
+<li>שיווק תוכן (YouTube — סרטוני &quot;Mi sistema solar en Panama&quot; ממירים טוב)</li>
+<li>צוות מכירות פנימי לשיחות כשירות ראשוניות</li>
+<li>רצפי טיפוח לידים מונעי CRM</li>
+<li>תכנון הרחבה גיאוגרפית</li>
+</ul>
+<hr>
+<h2>מדדים מרכזיים למעקב</h2>
+<h3>מדדי מכירות</h3>
+<table>
+<thead>
+<tr>
+<th>מדד</th>
+<th>יעד</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>לידים חדשים לחודש</td>
+<td>40–60 לסוכן מכירות</td>
+</tr>
+<tr>
+<td>המרת ליד → הצעה</td>
+<td>&gt;60%</td>
+</tr>
+<tr>
+<td>המרת הצעה → חוזה</td>
+<td>&gt;30%</td>
+</tr>
+<tr>
+<td>גודל עסקה ממוצע ($)</td>
+<td>עקוב אחר מגמות</td>
+</tr>
+<tr>
+<td>מחזור מכירות (ימים)</td>
+<td>&lt;21 ימים למגורים</td>
+</tr>
+</tbody></table>
+<h3>מדדי פעולות</h3>
+<table>
+<thead>
+<tr>
+<th>מדד</th>
+<th>יעד</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>פרויקטים מותקנים לחודש</td>
+<td>לפי יעדי שלב לעיל</td>
+</tr>
+<tr>
+<td>ימים מחוזה להתקנה</td>
+<td>&lt;30 ימים</td>
+</tr>
+<tr>
+<td>ימים מהתקנה לאישור ASEP</td>
+<td>עקוב; יעד &lt;8 שבועות</td>
+</tr>
+<tr>
+<td>פגמי התקנה / שיעור עבודה מחדש</td>
+<td>&lt;5% מהעבודות</td>
+</tr>
+<tr>
+<td>ציון שביעות רצון לקוח (NPS)</td>
+<td>&gt;50</td>
+</tr>
+</tbody></table>
+<h3>מדדים פיננסיים</h3>
+<table>
+<thead>
+<tr>
+<th>מדד</th>
+<th>יעד</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>מרווח גולמי לפרויקט</td>
+<td>&gt;22%</td>
+</tr>
+<tr>
+<td>MRR של O&amp;M</td>
+<td>עקוב אחר צמיחה חודשית</td>
+</tr>
+<tr>
+<td>ימי חשבונות לקבל</td>
+<td>&lt;45 ימים</td>
+</tr>
+<tr>
+<td>הכנסה לעובד</td>
+<td>$15,000–25,000/חודש בקנה מידה</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>טעויות צמיחה נפוצות</h2>
+<ul>
+<li><strong>הרחבת מכירות לפני שפעולות מוכנות</strong> — מכירת יתר יוצרת צבר התקנות והורסת אמון לקוחות</li>
+<li><strong>גיוס מהיר מדי</strong> — הוסף תפקידים רק כאשר הצוות הנוכחי עקבי בקיבולת; גיוס מוקדם מדי הורס תזרים מזומנים</li>
+<li><strong>דילוג על תיעוד</strong> — ככל שהצוות גדל, תהליכים מילוליים נכשלים; רשימות בדיקה ותבניות מתועדות הן לא-ניתנות לוויתור</li>
+<li><strong>התעלמות מתזרים מזומנים</strong> — עסקים רווחיים נכשלים מבעיות תזרים; נהל אוסף בצורה אגרסיבית</li>
+<li><strong>אי-פיתוח אנשים</strong> — המתקין הראשי שלך צריך להיות מסוגל להפעיל עבודה באופן עצמאי; המתאם שלך צריך להיות מסוגל לטפל בהגשות ASEP בלעדיך; השקע בהכשרה</li>
+<li><strong>עשיית הכל בעצמך</strong> — צוואר הבקבוק של המייסד הוא מגבלת הצמיחה הנפוצה ביותר בעסקים קטנים סולאריים; האצל בשיטתיות</li>
+</ul>
+<hr>
+<h2>תבנית תוכנית צמיחה ל-12 חודשים</h2>
+<table>
+<thead>
+<tr>
+<th>רבעון</th>
+<th>פרויקטים/חודש</th>
+<th>צוות</th>
+<th>יוזמה מרכזית</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Q1</td>
+<td>3–5</td>
+<td>3–4 אנשים</td>
+<td>סטנדרטיזציית תהליכים, גיוס מתאם</td>
+</tr>
+<tr>
+<td>Q2</td>
+<td>5–8</td>
+<td>5–7 אנשים</td>
+<td>גיוס סוכן מכירות שני, השקת תוכנית הפניות</td>
+</tr>
+<tr>
+<td>Q3</td>
+<td>8–12</td>
+<td>7–10 אנשים</td>
+<td>השקת מודעות בתשלום, הוסף חבר לצוות התקנה</td>
+</tr>
+<tr>
+<td>Q4</td>
+<td>10–15</td>
+<td>10–15 אנשים</td>
+<td>הרחב לשוק שני (למשל צ&#39;יריקי או אצ&#39;וארו)</td>
+</tr>
+</tbody></table>
+<p><strong>תחזית הכנסות (שנתי):</strong></p>
+<ul>
+<li>פרויקט ממוצע: $10,000</li>
+<li>100 פרויקטים/שנה (יעד שנה 1): <strong>$1,000,000 הכנסות</strong></li>
+<li>במרווח גולמי 25%: <strong>$250,000 רווח גולמי</strong></li>
+<li>בנוסף הכנסת O&amp;M (50 מערכות × $50/חודש × 12 חודשים): <strong>+$30,000/שנה וגדל</strong></li>
+</ul>
+<hr>
+<p><em>הבא: <a href="README.md">README — סקירת Solaris Academy</a></em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

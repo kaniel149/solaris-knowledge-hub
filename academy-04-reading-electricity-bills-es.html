@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Módulo 1.4 — Lectura de Facturas de Electricidad en Panamá — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academia</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Módulo 1.4 — Lectura de Facturas de Electricidad en Panamá</h1>
+<p class="subtitle">Solaris Panamá — Academia</p>
+</div>
+</div>
+<div class="content">
+<h1>Módulo 1.4 — Lectura de Facturas de Electricidad en Panamá</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Módulo 1: Fundamentos Solares</p>
+</blockquote>
+<hr>
+<h2>Descripción General</h2>
+<p>Entender la factura de electricidad del cliente es el primer paso en cualquier venta de energía solar. Panamá tiene dos distribuidoras principales — <strong>ENSA</strong> y <strong>Naturgy</strong> — con diferentes formatos de factura y estructuras tarifarias. Este módulo te enseña a leer ambas y a extraer los datos clave para el dimensionamiento solar.</p>
+<hr>
+<h2>Distribuidoras de Electricidad en Panamá</h2>
+<table>
+<thead>
+<tr>
+<th>Distribuidora</th>
+<th>Cobertura</th>
+<th>Sitio Web</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>ENSA</strong> (Empresa de Distribución Eléctrica Noreste)</td>
+<td>Panamá oriental (provincia de Panamá este, Darién, Colón)</td>
+<td>ensa.com.pa</td>
+</tr>
+<tr>
+<td><strong>Naturgy</strong> (antes Unión Fenosa)</td>
+<td>Ciudad de Panamá, Panamá Oeste, Chiriquí, Coclé, Veraguas, Bocas del Toro, Herrera, Los Santos</td>
+<td>naturgy.com.pa</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Consejo:</strong> El encabezado de la factura del cliente indica la distribuidora. Busca el logotipo de la empresa y el formato del número de cuenta.</p>
+</blockquote>
+<hr>
+<h2>Factura ENSA — Campos Clave</h2>
+<pre><code>EMPRESA DE DISTRIBUCIÓN ELÉCTRICA NORESTE, S.A.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Cuenta / Account:     [número de 10 dígitos]
+Nombre:               [Nombre del cliente]
+Dirección:            [Dirección del servicio]
+Periodo de factura:   DD/MM/AAAA – DD/MM/AAAA  ← período de facturación (típicamente 28-31 días)
+
+CONSUMO / CONSUMPTION
+  Lectura anterior:   [lectura anterior del medidor en kWh]
+  Lectura actual:     [lectura actual del medidor en kWh]
+  Consumo del período: [diferencia = kWh consumidos este mes]  ← DATO CLAVE
+
+IMPORTE / CHARGES
+  Cargo fijo:         $X.XX   ← cargo fijo mensual (siempre se paga, incluso con solar)
+  Energía (kWh):      $X.XX   ← cargo variable × consumo
+  Cargo de distribución: $X.XX
+  Subsidio:           -$X.XX  ← subsidio (si aplica, residencial &lt;500kWh/mes)
+  Impuestos / ITBMS:  $X.XX   ← impuesto del 7% para no residenciales
+  TOTAL A PAGAR:      $X.XX   ← total a pagar
+</code></pre>
+<h3>Qué Registrar de ENSA:</h3>
+<ol>
+<li><strong>kWh mensuales</strong> — el &quot;Consumo del período&quot; de cada mes</li>
+<li><strong>Cargo fijo</strong> — la parte que no desaparece con la energía solar</li>
+<li><strong>Tarifa variable ($/kWh)</strong> — cargos variables totales ÷ kWh consumidos</li>
+<li><strong>Categoría tarifaria</strong> — residencial (T-10), pequeño comercial (T-20), mediano comercial (T-30), grande industrial</li>
+</ol>
+<hr>
+<h2>Factura Naturgy — Campos Clave</h2>
+<pre><code>NATURGY PANAMÁ, S.A.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+No. de cuenta:        [número de cuenta]
+Servicio:             [residencial/comercial/industrial]
+Período:              MM/AAAA
+
+DETALLES DE CONSUMO
+  Consumo activo:     XXX kWh   ← energía consumida este mes  ← DATO CLAVE
+  Demanda máxima:     X.X kW    ← demanda máxima (relevante para tarifas comerciales T-40+)
+
+CONCEPTOS FACTURADOS
+  Cargo por cliente:  $X.XX     ← cargo fijo por cliente
+  Energía activa:     $X.XX     ← energía × tarifa
+  Cargo por distribución: $X.XX
+  Cargo ETESA:        $X.XX     ← cargo por transmisión
+  Fondo de Ahorro:    $X.XX     ← cargo por fondo de ahorro
+  ITBMS (7%):         $X.XX     ← impuesto (solo comercial)
+  TOTAL:              $X.XX
+</code></pre>
+<h3>Qué Registrar de Naturgy:</h3>
+<ol>
+<li><strong>Consumo activo (kWh)</strong> — energía mensual consumida</li>
+<li><strong>Demanda máxima (kW)</strong> — para clientes comerciales, este valor genera cargos por demanda</li>
+<li><strong>Categoría tarifaria</strong> — T-10 (residencial), T-20 (pequeño comercial), T-40 (mediano comercial), T-50 (grande industrial)</li>
+</ol>
+<hr>
+<h2>Categorías Tarifarias de un Vistazo</h2>
+<table>
+<thead>
+<tr>
+<th>Código</th>
+<th>Categoría</th>
+<th>kWh Mensuales Típicos</th>
+<th>¿Medición Neta?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T-10</td>
+<td>Residencial</td>
+<td>100–1,500 kWh</td>
+<td>Sí (≤10 kW proceso simplificado)</td>
+</tr>
+<tr>
+<td>T-20</td>
+<td>Pequeño comercial</td>
+<td>200–3,000 kWh</td>
+<td>Sí</td>
+</tr>
+<tr>
+<td>T-30/T-40</td>
+<td>Mediano comercial</td>
+<td>3,000–30,000 kWh</td>
+<td>Sí (requiere estudio)</td>
+</tr>
+<tr>
+<td>T-50</td>
+<td>Industrial / Grande</td>
+<td>30,000+ kWh</td>
+<td>Sí (modelo PPA para más de 500 kW)</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Cómo Calcular la Tarifa Efectiva ($/kWh)</h2>
+<p>No todos los cargos por kWh se pueden recuperar con la energía solar. Algunos cargos son fijos.</p>
+<p><strong>Fórmula:</strong></p>
+<pre><code>Tarifa efectiva = (Factura total – Cargos fijos) ÷ kWh mensuales
+</code></pre>
+<p><strong>Ejemplo (residencial ENSA):</strong></p>
+<ul>
+<li>Factura total: $120</li>
+<li>Cargo fijo: $8</li>
+<li>kWh mensuales: 600</li>
+<li>Tarifa efectiva = ($120 – $8) ÷ 600 = <strong>$0.187/kWh</strong></li>
+</ul>
+<p><strong>Tarifas efectivas en Panamá (aproximado 2025):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Categoría</th>
+<th>Tarifa Efectiva ($/kWh)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Residencial &lt;300 kWh</td>
+<td>$0.12–0.15 (subsidiado)</td>
+</tr>
+<tr>
+<td>Residencial 300–750 kWh</td>
+<td>$0.16–0.20</td>
+</tr>
+<tr>
+<td>Residencial &gt;750 kWh</td>
+<td>$0.20–0.26</td>
+</tr>
+<tr>
+<td>Pequeño comercial</td>
+<td>$0.18–0.24</td>
+</tr>
+<tr>
+<td>Mediano comercial</td>
+<td>$0.16–0.22</td>
+</tr>
+<tr>
+<td>Industrial</td>
+<td>$0.12–0.18</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Nota:</strong> Las tarifas comerciales en Panamá incluyen cargos por demanda ($/kW). Un sistema solar por sí solo no reducirá los cargos por demanda a menos que se complemente con una batería y un controlador de gestión de demanda.</p>
+</blockquote>
+<hr>
+<h2>Plantilla de Análisis de 12 Meses</h2>
+<p>Solicita 12 meses de facturas (o ENSA/Naturgy puede proporcionar el historial de consumo). Registra:</p>
+<table>
+<thead>
+<tr>
+<th>Mes</th>
+<th>kWh</th>
+<th>Monto de Factura ($)</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ene</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Feb</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Mar</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>...</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Dic</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>TOTAL</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>PROMEDIO</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+<p>Luego:</p>
+<ul>
+<li>kWh anuales ÷ 12 = <strong>promedio mensual para el dimensionamiento</strong></li>
+<li>Usar el promedio, no el mes de mayor consumo, para evitar el sobredimensionamiento</li>
+</ul>
+<hr>
+<h2>Créditos por Medición Neta — Cómo Aparecen Después de Instalar el Solar</h2>
+<p>Después de que ASEP apruebe tu sistema y ENSA/Naturgy instale el medidor bidireccional, la factura mostrará:</p>
+<p><strong>Sección de medición neta ENSA:</strong></p>
+<pre><code>Energía generada / exportada:   XXX kWh
+Crédito por energía exportada:  -$X.XX
+Energía consumida de la red:    XXX kWh
+Cargo neto:                     $X.XX
+</code></pre>
+<p><strong>Sección de medición neta Naturgy:</strong></p>
+<pre><code>Energía inyectada:              XXX kWh
+Valor de energía inyectada:     -$X.XX
+Energía tomada de la red:       XXX kWh
+Facturación neta:               $X.XX
+</code></pre>
+<p>La tarifa del crédito por exportación la establece <strong>ASEP</strong> (típicamente igual a la tarifa de energía del cliente, no la tarifa mayorista). Los créditos se trasladan mensualmente y vencen a los 12 meses.</p>
+<hr>
+<h2>Consejos Prácticos para Ventas</h2>
+<ol>
+<li><strong>Siempre solicitar 12 meses de facturas</strong> — un solo mes no es suficiente para un dimensionamiento preciso</li>
+<li><strong>Buscar anomalías</strong> — un mes con consumo muy alto puede ser un evento puntual (fiesta, falla de equipos)</li>
+<li><strong>Observar si el horario del negocio afecta el consumo</strong> — algunos clientes comerciales operan 24/7, otros solo de 8 a 5</li>
+<li><strong>Los cargos fijos permanecen después del solar</strong> — siempre mostrar la factura residual en la propuesta</li>
+<li><strong>Mayor consumo = mejor retorno de inversión</strong> — los clientes que pagan más de $200/mes generalmente tienen los mejores períodos de retorno</li>
+</ol>
+<hr>
+<h2>Errores Comunes al Leer Facturas</h2>
+<ul>
+<li><strong>Confundir kW con kWh</strong> — kW es potencia (demanda), kWh es energía (consumo); solo los kWh se compensan con la producción solar</li>
+<li><strong>Ignorar el ITBMS para clientes comerciales</strong> — impuesto del 7% en facturas comerciales, por lo que los ahorros comerciales son mayores</li>
+<li><strong>Usar solo el mes actual</strong> — la variación estacional en Panamá puede ser del 30–50% entre la temporada seca y la lluviosa</li>
+<li><strong>Olvidar el cargo fijo</strong> — un cliente que paga $8–15/mes en cargos fijos nunca tendrá una factura de $0 solo con el solar</li>
+</ul>
+<hr>
+<p><em>Siguiente: <a href="05-panama-solar-market.md">Módulo 2.1 — Mercado Solar de Panamá</a></em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

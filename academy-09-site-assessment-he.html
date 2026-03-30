@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>academy 09 site assessment — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">אקדמיה</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>academy 09 site assessment</h1>
+<p class="subtitle">סולאריס פנמה — אקדמיה</p>
+</div></div>
+<div class="content"><h1>מודול 3.1 — הערכת אתר</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | מודול 3: פעולות טכניות</p>
+</blockquote>
+<hr>
+<h2>סקירה כללית</h2>
+<p>הערכת אתר יסודית מונעת הפתעות יקרות במהלך ההתקנה. באקלים פנמה, גורמים נוספים — לחות, רוח, תקני בנייה טרופיים — דורשים תשומת לב ספציפית שהדרכה גנרית לעתים קרובות מחמיצה.</p>
+<p><strong>מתי לבצע:</strong> לפני הגשת הצעה. לעולם אל תציע ללא ראיית האתר.</p>
+<p><strong>זמן נדרש:</strong> 45–90 דקות למגורים, 2–4 שעות למסחר.</p>
+<hr>
+<h2>הכנה לפני הביקור</h2>
+<p>לפני הגעה לאתר:</p>
+<ul>
+<li><input disabled="" type="checkbox"> עיין בכתובת הלקוח על Google Earth/Maps — בדוק גודל ואוריינטציית גג</li>
+<li><input disabled="" type="checkbox"> שים לב למכשולים סמוכים (עצים, בניינים) הנראים בתצוגת לוויין</li>
+<li><input disabled="" type="checkbox"> בדוק PVGIS למשאבי שמש משוערים באותו מיקום</li>
+<li><input disabled="" type="checkbox"> אשר גישה (קודי שער, זמן פגישה, איש קשר)</li>
+<li><input disabled="" type="checkbox"> הכן כלים: סרט מדידה, אפליקציית מצפן, קלינומטר/אינקלינומטר, מצלמה, לוח</li>
+</ul>
+<p><strong>כלים להערכת אתר:</strong></p>
+<table>
+<thead>
+<tr>
+<th>כלי</th>
+<th>שימוש</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>סמארטפון (Google Maps + מצפן)</td>
+<td>אוריינטציית גג</td>
+</tr>
+<tr>
+<td>אפליקציית SunSurveyor או Solargis</td>
+<td>ניתוח הצללה עם שכבת AR</td>
+</tr>
+<tr>
+<td>סרט מדידה (50מ&#39;)</td>
+<td>מימדי גג</td>
+</tr>
+<tr>
+<td>אינקלינומטר או אפליקציה</td>
+<td>מדידת שיפוע גג</td>
+</tr>
+<tr>
+<td>מצלמה (רזולוציה גבוהה)</td>
+<td>תיעוד</td>
+</tr>
+<tr>
+<td>בודק מתח / אמפרמטר מהדק</td>
+<td>הערכת לוח חשמל</td>
+</tr>
+<tr>
+<td>לוח עם טופס הערכה</td>
+<td>איסוף נתונים שיטתי</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>הערכת גג</h2>
+<h3>שלב 1: אוריינטציה</h3>
+<p>מדוד אזימוט הגג (הכיוון אליו יפנו הפאנלים):</p>
+<ul>
+<li><strong>פנייה דרומה</strong> (180°): אופטימלי לפנמה — ייצור שנתי מקסימלי</li>
+<li><strong>מזרח או מערב</strong> (90° או 270°): כ-15–20% פחות ייצור מדרום</li>
+<li><strong>פנייה צפונה</strong> (0°): הימנע — תפוקה מופחתת משמעותית</li>
+<li>לפנמה כמעט-קווי-משווה, <strong>דרום</strong> הוא העדיפות; מזרח/מערב מקובל אם שטח דרום אינו מספיק</li>
+</ul>
+<h3>שלב 2: נטייה (שיפוע)</h3>
+<table>
+<thead>
+<tr>
+<th>שיפוע גג</th>
+<th>תיאור</th>
+<th>ביצועים סולאריים</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0–5°</td>
+<td>שטוח</td>
+<td>הוסף מסגרת הטיה ל-5–10°</td>
+</tr>
+<tr>
+<td>5–15°</td>
+<td>שיפוע נמוך</td>
+<td>טוב לפנמה, ניקוי עצמי בגשם</td>
+</tr>
+<tr>
+<td>15–30°</td>
+<td>שיפוע בינוני</td>
+<td>טווח אופטימלי</td>
+</tr>
+<tr>
+<td>&gt;35°</td>
+<td>תלול</td>
+<td>תשואה מופחתת, סכנות בטיחות למתקינים</td>
+</tr>
+</tbody></table>
+<h3>שלב 3: שטח זמין</h3>
+<p>מדוד שטח גג שמיש:</p>
+<ul>
+<li>הוצא אזורים בתוך <strong>50 ס&quot;מ מקצות גג</strong> (הרמת רוח, בטיחות)</li>
+<li>הוצא אזורים מוצלים מעל 20% משעות השיא</li>
+<li>הימנע מאזורים מעל אורות גג, יחידות HVAC, פתחי אוורור</li>
+<li>שים לב לפינויים מינימליים הנדרשים על ידי קודי אש/בנייה מקומיים (בדרך כלל נתיב גישה של 0.9מ&#39;)</li>
+</ul>
+<h3>שלב 4: חומר ומצב גג</h3>
+<table>
+<thead>
+<tr>
+<th>חומר</th>
+<th>דירוג</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>בטון/רעפים</td>
+<td>מצוין</td>
+<td>חזק, עמיד; השתמש בוויי עיגוד לרעף חרס</td>
+</tr>
+<tr>
+<td>גג אבץ/פח (Techo de Zinc)</td>
+<td>טוב</td>
+<td>הנפוץ ביותר בפנמה; אמת מצב מחברים</td>
+</tr>
+<tr>
+<td>מתכת מגולגלת (Plycem/Fibraforte)</td>
+<td>טוב</td>
+<td>בדוק שבריריות, סדקי גיל</td>
+</tr>
+<tr>
+<td>רעף חרס (Teja)</td>
+<td>טוב</td>
+<td>השתמש בוויי עיגוד ספציפיים לרעף, הימנע מסדיקה</td>
+</tr>
+<tr>
+<td>אזבסט-צמנט</td>
+<td>אין להתקין</td>
+<td>מסוכן; דורש הסרה מורשית</td>
+</tr>
+<tr>
+<td>ממברנה/EPDM</td>
+<td>בסדר</td>
+<td>עיגוד משקל מאזן או עיגוד מיוחד בלבד</td>
+</tr>
+<tr>
+<td>גג רעפי עץ</td>
+<td>זהירות</td>
+<td>בדוק יסודיות את שלמות המבנה</td>
+</tr>
+</tbody></table>
+<p><strong>דגלים אדומים — עצור והתייעץ לפני המשך:</strong></p>
+<ul>
+<li>חלודה גלויה על גג מתכת</li>
+<li>רעפים סדוקים או רופפים (&gt;5% מהשטח)</li>
+<li>כתמי מים גלויים/ריקבון בקורות (אם נגישים)</li>
+<li>גיל גג &gt;25 שנה ללא בדיקה אחרונה</li>
+</ul>
+<h3>שלב 5: קיבולת מבנית</h3>
+<p>גגות מגורים תקניים בפנמה תומכים בעומס נוסף של:</p>
+<ul>
+<li><strong>מסגרת פח מתכת:</strong> בדוק מרווח ועובי חסמי גג</li>
+<li><strong>לוח בטון:</strong> קיבולת טיפוסית 150–200 ק&quot;ג/מ&quot;ר — סולארי מוסיף ~25–30 ק&quot;ג/מ&quot;ר</li>
+<li><strong>מסגרת עץ:</strong> אשר גודל ומרווח קורות; בנייה ישנה עשויה לדרוש חיזוק</li>
+</ul>
+<blockquote>
+<p><strong>הערה ספציפית לפנמה:</strong> בתים רבים בפנים פנמה בנויים לפי תקנים מקומיים שעשויים שלא לעמוד בדרישות העומס. במקרה של ספק, דרוש הערכה מבנית של מהנדס לפני המשך.</p>
+</blockquote>
+<hr>
+<h2>ניתוח הצללה</h2>
+<h3>סוגי מקורות הצללה</h3>
+<table>
+<thead>
+<tr>
+<th>מקור</th>
+<th>חומרה</th>
+<th>פתרון</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>עצים סמוכים</td>
+<td>גבוהה</td>
+<td>קצץ, העבר פאנלים, או השתמש באופטימיזטורים</td>
+</tr>
+<tr>
+<td>בניינים סמוכים</td>
+<td>גבוהה</td>
+<td>בדוק השלכת צל בפגות הגשם</td>
+</tr>
+<tr>
+<td>תכונות גג (פתחי אוורור, מזגן)</td>
+<td>בינונית</td>
+<td>שנה פריסת פאנלים</td>
+</tr>
+<tr>
+<td>צלחות לוויין / אנטנות</td>
+<td>נמוכה</td>
+<td>העבר צלחת</td>
+</tr>
+<tr>
+<td>אבק / לכלוך</td>
+<td>נמוכה</td>
+<td>לוח ניקוי קבוע</td>
+</tr>
+</tbody></table>
+<h3>שיטת ניתוח הצללה</h3>
+<ol>
+<li>השתמש ב<strong>אפליקציית SunSurveyor</strong> (iOS/Android) — כוון למכשול, האפליקציה מציגה מסלול שמש ושעות הצללה</li>
+<li>הערך ב<strong>מקרה הגרוע ביותר</strong>: 21 בדצמבר (צהריים סולאריים, שמש נמוכה ביותר בשמיים)</li>
+<li><strong>הצללה של 10%</strong> בשעות השיא = ~5–10% אובדן ייצור שנתי</li>
+<li><strong>הצללה מעל 30%</strong>: שנה פריסה או השתמש במיקרו-ממירים/אופטימיזטורים</li>
+</ol>
+<hr>
+<h2>הערכה חשמלית</h2>
+<h3>לוח ראשי (Tablero Principal)</h3>
+<p>בדוק ותעד:</p>
+<ul>
+<li><input disabled="" type="checkbox"> מותג ודירוג לוח (למשל Siemens, Square D, 100A, 200A, 400A)</li>
+<li><input disabled="" type="checkbox"> מקומות מפסק פנויים למעגל סולארי</li>
+<li><input disabled="" type="checkbox"> חד-פאזי (120/240V) או תלת-פאזי (120/208V או 240/415V)</li>
+<li><input disabled="" type="checkbox"> מרחק ממיקום ממיר מוצע ללוח ראשי</li>
+<li><input disabled="" type="checkbox"> גיל ומצב חיווט (חיווט אלומיניום בבתים ישנים = דאגה)</li>
+</ul>
+<p><strong>דרישות מינימום לחיבור סולארי:</strong></p>
+<ul>
+<li>שירות של 100A מינימום למגורים (200A עדיף)</li>
+<li>לפחות 2 מקומות מפסק חד-קוטב פנויים (או 1 דו-קוטב)</li>
+<li>בדיקת קיבולת לוח: סכום כל המפסקים חייב שלא לעלות על 120% מדירוג המפסק הראשי לאחר הוספת מפסק סולארי (כלל NEC 120% חל בפנמה)</li>
+</ul>
+<h3>מיקום מונה</h3>
+<ul>
+<li>ציין מיקום מונה ENSA/Naturgy ונגישות</li>
+<li>מונה דו-כיווני יותקן כאן לאחר אישור ASEP</li>
+<li>אשר שהמונה נמצא בגבול נכס הלקוח (לא בתוך מתחם נעול)</li>
+</ul>
+<h3>בעיות חיווט קיימות</h3>
+<table>
+<thead>
+<tr>
+<th>בעיה</th>
+<th>פעולה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>חיווט אלומיניום ישן</td>
+<td>סמן ללקוח — סכנה פוטנציאלית, עשוי לדרוש תיקון</td>
+</tr>
+<tr>
+<td>ללא הארקה</td>
+<td>תעד; הוסף מוט הארקה כחלק מהתקנת הסולארי</td>
+</tr>
+<tr>
+<td>מעגלים עמוסים</td>
+<td>ייעץ ללקוח לטפל בנפרד לפני הסולארי</td>
+</tr>
+<tr>
+<td>לוחות לא תקינים</td>
+<td>סמן — עשוי לדרוש שדרוג חשמל לפני שה-ASEP יאשר</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>הערכה סביבתית</h2>
+<h3>לחות וקורוזיה</h3>
+<p>לחות פנמה (80–95% RH) מאיצה:</p>
+<ul>
+<li>קורוזיה של מחברים מתכתיים</li>
+<li>פירוק מעטפת כבל</li>
+<li>חדירת לחות לממיר</li>
+</ul>
+<p><strong>רשימת בדיקה להפחתה:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> ממיר מדורג IP65+; IP67+ להתקנות חיצוניות</li>
+<li><input disabled="" type="checkbox"> מחברי MC4 IP68 עם הרפיית מתיחה</li>
+<li><input disabled="" type="checkbox"> ריצות צינור אטומות עם חורי ניקוז בנקודות נמוכות</li>
+<li><input disabled="" type="checkbox"> ממיר מותקן במיקום מוצל ומאוורר (לא קיר מערבי בשמש אחה&quot;צ)</li>
+</ul>
+<h3>חשיפה לרוח</h3>
+<table>
+<thead>
+<tr>
+<th>מיקום</th>
+<th>תכנון רוח</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>יבשה מוגנת</td>
+<td>סטנדרטי (90 קמ&quot;ש)</td>
+</tr>
+<tr>
+<td>גבעה פתוחה / רכס</td>
+<td>משופר (110–130 קמ&quot;ש)</td>
+</tr>
+<tr>
+<td>חוף (השקט)</td>
+<td>משופר (120–140 קמ&quot;ש)</td>
+</tr>
+<tr>
+<td>חוף קריבי</td>
+<td>אזור הוריקן (150+ קמ&quot;ש באירועים)</td>
+</tr>
+</tbody></table>
+<h3>טמפרטורה ואוורור</h3>
+<ul>
+<li>ממירים פועלים בצורה מיטבית בפחות מ-45°C סביבה</li>
+<li>בפנמה, שמש ישירה על קיר ממיר יכולה להגיע ל-55–65°C</li>
+<li>תמיד עגן ממיר בצל, עם לפחות 30 ס&quot;מ פינוי מכל הצדדים</li>
+</ul>
+<hr>
+<h2>סיכום רשימת בדיקה להערכת אתר</h2>
+<h3>גג</h3>
+<ul>
+<li><input disabled="" type="checkbox"> אוריינטציה נמדדה</li>
+<li><input disabled="" type="checkbox"> שיפוע נמדד</li>
+<li><input disabled="" type="checkbox"> שטח שימושי חושב</li>
+<li><input disabled="" type="checkbox"> חומר ומצב דורגו</li>
+<li><input disabled="" type="checkbox"> דאגות מבניות נרשמו</li>
+<li><input disabled="" type="checkbox"> תמונות צולמו (כל הזוויות)</li>
+</ul>
+<h3>הצללה</h3>
+<ul>
+<li><input disabled="" type="checkbox"> ניתוח הצללה הושלם (אפליקציה או ידני)</li>
+<li><input disabled="" type="checkbox"> מקורות הצללה זוהו ומופו</li>
+<li><input disabled="" type="checkbox"> החלטה: מחרוזת סטנדרטית או אופטימיזטור/מיקרו-ממיר נדרש?</li>
+</ul>
+<h3>חשמל</h3>
+<ul>
+<li><input disabled="" type="checkbox"> אמפראז&#39; ומותג לוח ראשי נרשמו</li>
+<li><input disabled="" type="checkbox"> פאזה (חד/תלת) אושרה</li>
+<li><input disabled="" type="checkbox"> מקומות מפסק פנויים?</li>
+<li><input disabled="" type="checkbox"> מרחק לוח לממיר נמדד</li>
+<li><input disabled="" type="checkbox"> מיקום מונה אושר</li>
+</ul>
+<h3>סביבה</h3>
+<ul>
+<li><input disabled="" type="checkbox"> לחות / חשיפה לחוף נרשמה</li>
+<li><input disabled="" type="checkbox"> רמת חשיפה לרוח נרשמה</li>
+<li><input disabled="" type="checkbox"> מיקום עיגוד ממיר זוהה (מוצל, מאוורר)</li>
+</ul>
+<hr>
+<h2>טעויות הערכה נפוצות</h2>
+<ul>
+<li><strong>אי-מדידת הגג</strong> — הערכה מתצלומי לוויין מובילה לספירות פאנלים שגויות</li>
+<li><strong>החמצת הצללה נסתרת</strong> — עץ שנראה נמוך בתצלומי לוויין עשוי להטיל צל משמעותי</li>
+<li><strong>אי-בדיקת שלמות מבנית</strong> — קריסת גג היא אחריות חמורה</li>
+<li><strong>התעלמות מהלוח הראשי</strong> — לוחות קטנים מדי או ללא מקום מפסק יכולים להוסיף $500–$2,000 לעלות הפרויקט</li>
+<li><strong>דילוג על בדיקת אזבסט</strong> — גגות אבץ/צמנט-סיבים ישנים בפנמה עשויים להכיל אזבסט; בדיקה חובה</li>
+</ul>
+<hr>
+<p><em>הבא: <a href="10-system-design.md">מודול 3.2 — תכנון מערכת</a></em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

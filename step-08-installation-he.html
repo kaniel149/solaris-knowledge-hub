@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>step 08 installation — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#00BCD422;color:#00BCD4;border:1px solid #00BCD444;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">מדריך CRM</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>step 08 installation</h1>
+<p class="subtitle">סולאריס פנמה — מדריך CRM</p>
+</div></div>
+<div class="content"><h1>שלב 08 — התקנה</h1>
+<blockquote>
+<p><strong>מדריך Solaris CRM</strong> | שוק פנמה | שלב 8 מתוך 10</p>
+</blockquote>
+<hr>
+<h2>סקירה כללית</h2>
+<p>ההתקנה היא ביצוע פיזי של הפרויקט — הרכבת פאנלים, חיבור המערכת החשמלית והכנה להפעלה. זהו השלב הנראה ביותר וזה שהלקוח יזכור הכי הרבה. התקנה נקייה ומקצועית בונה ביטחון ויוצרת הפניות. התקנה ממהרת או מבולגנת יוצרת תביעות אחריות ופה לפה שלילי.</p>
+<p>באקלים הטרופי של פנמה, תכנון ההתקנה חייב להתחשב בעיכובי עונת הגשמים, חום ולחות גבוהים במהלך העבודה, וסיכוני בטיחות ממשטחים רטובים.</p>
+<p><strong>משך התקנה טיפוסי:</strong> 1–2 ימים למגורים (3–10 kWp); 3–7 ימים למסחרי (10–100 kWp).</p>
+<hr>
+<h2>דרישות טרום-התקנה</h2>
+<p>לפני תזמון צוות ההתקנה, אשרו את כל הדברים הבאים:</p>
+<ul>
+<li><input disabled="" type="checkbox"> היתר ASEP מאושר ומועלה ל-CRM</li>
+<li><input disabled="" type="checkbox"> כל הציוד באתר (פאנלים, ממיר, מסגרת, BOS)</li>
+<li><input disabled="" type="checkbox"> תשלום 2 התקבל מהלקוח</li>
+<li><input disabled="" type="checkbox"> תאריך התקנה אושר עם הלקוח (הודעה מינימום 3 ימים מראש)</li>
+<li><input disabled="" type="checkbox"> גישה לאתר אושרה (קודי שער, אישור ועד בית, הודעה לשומר)</li>
+<li><input disabled="" type="checkbox"> קבלן חשמל מורשה הוזמן (אם נדרש לחיבור לרשת)</li>
+<li><input disabled="" type="checkbox"> ציוד בטיחות זמין (רתמות, קסדות, מגפי אנטי-החלקה)</li>
+<li><input disabled="" type="checkbox"> פיגום או ציוד הרמה מסודר לגבהים &gt;3 מ&#39;</li>
+<li><input disabled="" type="checkbox"> ENSA/Naturgy הודיעו על העבודה המתוכננת (למערכות הדורשות ניתוק זמני)</li>
+</ul>
+<hr>
+<h2>צוות ההתקנה</h2>
+<table>
+<thead>
+<tr>
+<th>תפקיד</th>
+<th>אחריות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>מנהל התקנה</td>
+<td>מפקח על הצוות, מוודא איכות, חותם על כל שלב</td>
+</tr>
+<tr>
+<td>טכנאי גג (x1–2)</td>
+<td>מרכיב מסגרת ופאנלים</td>
+</tr>
+<tr>
+<td>טכנאי חשמל</td>
+<td>מחבר ממיר, מחרוזות DC, חיבור AC ללוח</td>
+</tr>
+<tr>
+<td>צוות קרקע (x1)</td>
+<td>טיפול בחומרים, העברת ציוד, ניקוי אתר</td>
+</tr>
+<tr>
+<td>מנהל פרויקט (מרחוק)</td>
+<td>עדכוני סטטוס CRM, תקשורת לקוח, הסלמת בעיות</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>שלבי התקנה</h2>
+<h3>שלב 1: הכנת אתר (בוקר יום 1)</h3>
+<ul>
+<li><input disabled="" type="checkbox"> בדקו מצב האתר — שלמות גג, תחזית מזג אוויר</li>
+<li><input disabled="" type="checkbox"> הודיעו לכל הצוות על נהלי בטיחות ותוכנית היום</li>
+<li><input disabled="" type="checkbox"> אשרו שפריסת הפאנל תואמת את תכנון הגג המאושר מהצעת המחיר</li>
+<li><input disabled="" type="checkbox"> הכינו חומרים וכלים; ארגנו אזור סידור פאנלים</li>
+<li><input disabled="" type="checkbox"> סמנו נקודות עיגון מסגרת על משטח הגג (השתמשו בגיר או קלטת)</li>
+</ul>
+<h3>שלב 2: התקנת מסגרת</h3>
+<ul>
+<li><input disabled="" type="checkbox"> התקינו עוגנים/פלאשינג בנקודות המסומנות (הבטיחו איטום עמיד מים)</li>
+<li><input disabled="" type="checkbox"> הרכיבו פרופילי מסילה אופקיים</li>
+<li><input disabled="" type="checkbox"> ישרו ויישרו את כל המסילות (השתמשו בפלס לייזר)</li>
+<li><input disabled="" type="checkbox"> התקינו לחיצות אמצע ולחיצות קצה (מומנט לפי מפרט יצרן — בדרך כלל 14–18 Nm)</li>
+<li><input disabled="" type="checkbox"> בדקו יישור מסגרת עם פריסת פאנל מוצעת</li>
+</ul>
+<h3>שלב 3: הרכבת פאנלים</h3>
+<ul>
+<li><input disabled="" type="checkbox"> התקינו פאנלים מהשורה התחתונה כלפי מעלה</li>
+<li><input disabled="" type="checkbox"> חברו מחברי MC4 עם כל מחרוזת שמוצבת</li>
+<li><input disabled="" type="checkbox"> תייגו כל מחרוזת (מחרוזת 1, מחרוזת 2, וכד&#39;) בקצה המחבר/ממיר</li>
+<li><input disabled="" type="checkbox"> אמתו קוטביות פאנל לפני חיבור לממיר</li>
+<li><input disabled="" type="checkbox"> בצעו בדיקת מתח מעגל פתוח (Voc) על כל מחרוזת לפני חיבור</li>
+<li><input disabled="" type="checkbox"> ניהול כבלים: אבטחו כבלים DC למסגרת בקשרוני UV כל 30 ס&quot;מ</li>
+</ul>
+<h3>שלב 4: התקנת ממיר וחשמל</h3>
+<ul>
+<li><input disabled="" type="checkbox"> הרכיבו ממיר על קיר (מיקום מוגן מצל, מאוורר היטב)</li>
+<li><input disabled="" type="checkbox"> הניחו כבל DC מגג לממיר — בתוך צינור</li>
+<li><input disabled="" type="checkbox"> הניחו כבל AC מממיר ללוח ראשי — בתוך צינור</li>
+<li><input disabled="" type="checkbox"> התקינו מפסק ניתוק DC (בין פאנלים לממיר)</li>
+<li><input disabled="" type="checkbox"> התקינו מפסק ניתוק AC (בין ממיר ללוח ראשי)</li>
+<li><input disabled="" type="checkbox"> חברו חוט הארקה ממערכת המסגרת להארקת הבניין</li>
+<li><input disabled="" type="checkbox"> התקינו מפסק AC ייעודי חדש בלוח ראשי לפלט ממיר</li>
+<li><input disabled="" type="checkbox"> חברו מכשיר מעקב / שער WiFi</li>
+</ul>
+<h3>שלב 5: בדיקת חשמל (לפני הפעלה)</h3>
+<ul>
+<li><input disabled="" type="checkbox"> כל חיבורי DC הדוקים, מתויגים ומוגנים</li>
+<li><input disabled="" type="checkbox"> כל חיבורי AC הדוקים ולפי קוד</li>
+<li><input disabled="" type="checkbox"> מערכת הארקה שלמה ונבדקה (בדיקת רציפות)</li>
+<li><input disabled="" type="checkbox"> אין מוליכים חשופים או כבלים לא מאובטחים</li>
+<li><input disabled="" type="checkbox"> כל הצינורות נתמכים כהלכה ועמידים למזג אוויר</li>
+<li><input disabled="" type="checkbox"> ממיר עדיין לא מופעל — המתינו לשלב ההפעלה</li>
+</ul>
+<hr>
+<h2>רשימת בטיחות (ספציפית לפנמה)</h2>
+<ul>
+<li><input disabled="" type="checkbox"> בדקו תחזית מזג אוויר לפני תחילת עבודת גג — אל תעבדו על גג בגשם או מיד לאחריו (משטחים רטובים + חום 35°C = נפילות)</li>
+<li><input disabled="" type="checkbox"> כל הצוות נועל מגפי אנטי-החלקה על גג — עונת הגשמים בפנמה הופכת משטחים חלקלקים אפילו ללא גשם בשעה האחרונה</li>
+<li><input disabled="" type="checkbox"> רתמה נדרשת לעבודת גג על כל מבנה מעל 2 מטר (תקנת בטיחות בעבודה MITRADEL)</li>
+<li><input disabled="" type="checkbox"> כל עבודת חשמל מבוצעת עם המפסק הראשי כבוי — אמתו עם מולטימטר לפני נגיעה בחוטים</li>
+<li><input disabled="" type="checkbox"> אין עבודת DC בשמש אמצע היום מלאה — מתח המעגל הפתוח של הממיר יכול להיות מסוכן בימים חמים</li>
+<li><input disabled="" type="checkbox"> הידרציה: לצוות חייב להיות גישה למים; חום פנמה ב-32–36°C גורם להתייבשות מהירה</li>
+<li><input disabled="" type="checkbox"> ערכת עזרה ראשונה באתר בכל עת</li>
+<li><input disabled="" type="checkbox"> מספרי קשר חירום מפורסמים באתר העבודה</li>
+</ul>
+<hr>
+<h2>נקודות בדיקת איכות</h2>
+<p>לאחר ההתקנה, לפני עזיבת האתר, מנהל ההתקנה חייב לאמת:</p>
+<ol>
+<li><strong>יישור פאנלים</strong> — כל הפאנלים בשורות ישרות, ללא אי-יישור נראה לעין</li>
+<li><strong>ללא נזק לגג</strong> — ללא רעפים שבורים, דליפות חדשות, או חורים ללא פלאשינג</li>
+<li><strong>ניהול כבלים</strong> — אין כבלים חשופים על פני הגג; כל הכבלים בצינור או קבועים כהלכה</li>
+<li><strong>שלמות מסגרת</strong> — אין לחיצות רופפות; כל הברגים מהודקים למומנט</li>
+<li><strong>הרכבת ממיר</strong> — מורכב היטב, ללא רטט, פתחי קירור פנויים</li>
+<li><strong>חיבורי חשמל</strong> — כל המסופים הדוקים, אין מוליכים חשופים נראים</li>
+<li><strong>ניקוי אתר</strong> — כל האריזה הוסרה, אין כלים או פסולת על הגג או בנכס הלקוח</li>
+<li><strong>הדרכת לקוח</strong> — הציגו ללקוח את המערכת המותקנת והסבירו מה נעשה</li>
+</ol>
+<hr>
+<h2>עדכוני סטטוס CRM במהלך התקנה</h2>
+<p>עדכנו את ה-CRM בסיום כל שלב:</p>
+<table>
+<thead>
+<tr>
+<th>אבן דרך</th>
+<th>עדכון סטטוס CRM</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>צוות מגיע לאתר</td>
+<td>&quot;התקנה התחילה — צוות באתר&quot;</td>
+</tr>
+<tr>
+<td>מסגרת הושלמה</td>
+<td>&quot;מסגרת הותקנה&quot;</td>
+</tr>
+<tr>
+<td>פאנלים הורכבו</td>
+<td>&quot;פאנלים הורכבו&quot;</td>
+</tr>
+<tr>
+<td>חשמל הושלם</td>
+<td>&quot;חיבורי חשמל הושלמו&quot;</td>
+</tr>
+<tr>
+<td>התקנה הושלמה</td>
+<td>&quot;התקנה הושלמה — מוכן להפעלה&quot;</td>
+</tr>
+<tr>
+<td>הדרכת לקוח בוצעה</td>
+<td>&quot;אישור לקוח על התקנה&quot;</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>שדות CRM למילוי</h2>
+<table>
+<thead>
+<tr>
+<th>שדה</th>
+<th>נדרש</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>installation_status</code></td>
+<td>כן</td>
+<td>מתוזמן / בתהליך / הושלם / בהמתנה</td>
+</tr>
+<tr>
+<td><code>installation_start_date</code></td>
+<td>כן</td>
+<td>תאריך התחלה בפועל</td>
+</tr>
+<tr>
+<td><code>installation_end_date</code></td>
+<td>כן</td>
+<td>תאריך השלמת עבודת התקנה</td>
+</tr>
+<tr>
+<td><code>installation_crew_lead</code></td>
+<td>כן</td>
+<td>שם מנהל הצוות</td>
+</tr>
+<tr>
+<td><code>panels_installed_count</code></td>
+<td>כן</td>
+<td>פאנלים שהורכבו בפועל (צריך להתאים ל-PO)</td>
+</tr>
+<tr>
+<td><code>installation_photos_url</code></td>
+<td>כן</td>
+<td>קישור לתיקיית תמונות התקנה ב-CRM</td>
+</tr>
+<tr>
+<td><code>quality_inspection_passed</code></td>
+<td>כן</td>
+<td>כן / לא — עם הערות אם נמצאו בעיות</td>
+</tr>
+<tr>
+<td><code>installation_notes</code></td>
+<td>כן</td>
+<td>כל חריגות מהתוכנית, בעיות שנתקלו</td>
+</tr>
+<tr>
+<td><code>customer_walkthrough_done</code></td>
+<td>כן</td>
+<td>כן / לא</td>
+</tr>
+<tr>
+<td><code>commissioning_ready</code></td>
+<td>כן</td>
+<td>כן — כשכל השלבים הושלמו</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>טעויות נפוצות</h2>
+<ol>
+<li><p><strong>תחילת התקנה ללא אישור ASEP.</strong> לעולם לא. חיבור לרשת ומדידה נטו תלויים בכך. מפקח יכול להורות לנתק ולהסיר את המערכת.</p>
+</li>
+<li><p><strong>אי-איטום חדירות גג.</strong> כל נקודת עיגון שחודרת ממברנה עמידת מים חייבת להיות אטומה. בעונת הגשמים של פנמה, חדירה לא אטומה אחת יוצרת דליפה חמורה. השתמשו בפלאשינג ואטם מתאים לחומר הגג.</p>
+</li>
+<li><p><strong>הידוק תת-מומנטי של חיבורי מסגרת.</strong> בסביבת פנמה (רוח, התפשטות תרמית/התכווצות מהפרשי טמפרטורה יום/לילה), חיבורים בהידוק נמוך מתרופפים עם הזמן. עקבו בדיוק אחר מפרטי מומנט היצרן.</p>
+</li>
+<li><p><strong>מהירות ניהול כבלים.</strong> &quot;נסדר זאת מאוחר יותר&quot; לעולם לא קורה. ריצות כבלים מבולגנות נפגעות מ-UV, הופכות לבית לחרקים ונראות לא מקצועיות. עשו זאת נכון בפעם הראשונה.</p>
+</li>
+<li><p><strong>אי-צילום תמונות התקנה.</strong> תמונות שצולמו במהלך התקנה קריטיות לתביעות אחריות, בדיקות ASEP ותחזוקה עתידית. הקצו חבר צוות אחד לתיעוד כל שלב.</p>
+</li>
+</ol>
+<hr>
+<h2>טיפים</h2>
+<ul>
+<li><strong>תזמנו שעת התחלה מוקדמת (6:30–7:00 בבוקר).</strong> חום פנמה מגיע לשיא בשעה 1–3 אחר הצהריים. רוב עבודת המבנה יכולה להיעשות בקור הבוקר. השתמשו אחר הצהריים לעבודת חשמל בתוך הבניין.</li>
+<li><strong>השתמשו במערכת קידוד כבלים צבעונית.</strong> DC חיובי: אדום; DC שלילי: שחור; קו AC: שחור/חום; ניטרלי: לבן; הארקה: ירוק. תיוג עקבי הופך תחזוקה ופתרון תקלות עתידיים למהירים.</li>
+<li><strong>הכינו את הלקוח למה לצפות.</strong> אמרו ללקוח ערב קודם: &quot;מחר נהיה על הגג שלכם מ-7 בבוקר עד כ-4 אחר הצהריים. נדפוק לידיעתכם כשנגיע ושוב כשנסיים את ההדרכה. אם יש לכם חששות במהלך היום, התקשרו ל[מספר הטלפון של מנהל הצוות].&quot;</li>
+<li><strong>שמרו יומן תמונות לפי שלב.</strong> תמונות לפני/במהלך/אחרי לגבי מסגרת, פאנלים, חשמל. ארגנו בתיקיית CRM משותפת מיד לאחר העבודה.</li>
+</ul>
+<hr>
+<h2>הצעד הבא</h2>
+<p>עם השלמת התקנה ומעבור בדיקת איכות:</p>
+<p><strong><a href="./step-09-commissioning.md">שלב 09 — הפעלה ←</a></strong></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

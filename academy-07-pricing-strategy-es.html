@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Módulo 2.3 — Estrategia de Precios — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academia</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Módulo 2.3 — Estrategia de Precios</h1>
+<p class="subtitle">Solaris Panamá — Academia</p>
+</div>
+</div>
+<div class="content">
+<h1>Módulo 2.3 — Estrategia de Precios</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Módulo 2: Negocios Solar en Panamá</p>
+</blockquote>
+<hr>
+<h2>Cómo Se Fijan los Precios de los Proyectos Solares</h2>
+<p>El precio de un proyecto solar tiene dos componentes: <strong>costo de equipos</strong> y <strong>costos indirectos (soft costs)</strong>. Entender ambos te permite fijar precios competitivos mientras proteges tus márgenes.</p>
+<hr>
+<h2>Estructura de Costos</h2>
+<h3>Costos de Equipos (Sistema Residencial Típico de 5–10 kW)</h3>
+<table>
+<thead>
+<tr>
+<th>Ítem</th>
+<th>% del Costo Total de Equipos</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Paneles solares</td>
+<td>35–45%</td>
+</tr>
+<tr>
+<td>Inversor</td>
+<td>15–20%</td>
+</tr>
+<tr>
+<td>Estructura de montaje</td>
+<td>10–15%</td>
+</tr>
+<tr>
+<td>Cables, conectores, conduit</td>
+<td>8–12%</td>
+</tr>
+<tr>
+<td>Dispositivos de protección (breakers, DPS, RCD)</td>
+<td>5–8%</td>
+</tr>
+<tr>
+<td>Equipos de monitoreo</td>
+<td>2–5%</td>
+</tr>
+<tr>
+<td>Batería (si es híbrido)</td>
+<td>25–35% del total (como adicional)</td>
+</tr>
+</tbody></table>
+<h3>Costos Indirectos (Soft Costs)</h3>
+<table>
+<thead>
+<tr>
+<th>Ítem</th>
+<th>Rango Típico</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Mano de obra de instalación</td>
+<td>$500–$1,500 (residencial)</td>
+</tr>
+<tr>
+<td>Registro ASEP e ingeniería</td>
+<td>$200–$600</td>
+</tr>
+<tr>
+<td>Permiso eléctrico (SIACAP/municipio)</td>
+<td>$100–$300</td>
+</tr>
+<tr>
+<td>Transporte y logística</td>
+<td>$150–$400</td>
+</tr>
+<tr>
+<td>Gastos generales de gestión del proyecto</td>
+<td>5–8% del trabajo</td>
+</tr>
+<tr>
+<td>Comisión de ventas</td>
+<td>3–8% del contrato</td>
+</tr>
+<tr>
+<td>Reserva de garantía</td>
+<td>2–3% del contrato</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Precios de Referencia del Mercado Panameño (2025)</h2>
+<h3>Residencial Conectado a la Red ($/Wp instalado)</h3>
+<table>
+<thead>
+<tr>
+<th>Tamaño del Sistema</th>
+<th>Económico</th>
+<th>Mercado</th>
+<th>Premium</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3–5 kWp</td>
+<td>$1.30–1.50</td>
+<td>$1.50–1.80</td>
+<td>$1.80–2.20</td>
+</tr>
+<tr>
+<td>5–10 kWp</td>
+<td>$1.20–1.40</td>
+<td>$1.40–1.70</td>
+<td>$1.70–2.00</td>
+</tr>
+<tr>
+<td>10–30 kWp</td>
+<td>$1.10–1.30</td>
+<td>$1.25–1.55</td>
+<td>$1.55–1.85</td>
+</tr>
+</tbody></table>
+<p><strong>Ejemplo:</strong> Sistema residencial de 8 kWp a precio de mercado:</p>
+<ul>
+<li>8,000 Wp × $1.55/Wp = <strong>$12,400 total</strong></li>
+</ul>
+<h3>Comercial Conectado a la Red ($/Wp instalado)</h3>
+<table>
+<thead>
+<tr>
+<th>Tamaño del Sistema</th>
+<th>Económico</th>
+<th>Mercado</th>
+<th>Premium</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>30–100 kWp</td>
+<td>$0.95–1.15</td>
+<td>$1.10–1.35</td>
+<td>$1.35–1.65</td>
+</tr>
+<tr>
+<td>100–500 kWp</td>
+<td>$0.80–1.00</td>
+<td>$0.95–1.20</td>
+<td>$1.20–1.50</td>
+</tr>
+</tbody></table>
+<h3>Adicionales</h3>
+<table>
+<thead>
+<tr>
+<th>Ítem</th>
+<th>Costo Adicional</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Almacenamiento en batería (por kWh LiFePO4)</td>
+<td>$400–$700/kWh</td>
+</tr>
+<tr>
+<td>Almacenamiento en batería (por kWh plomo-ácido)</td>
+<td>$150–$250/kWh</td>
+</tr>
+<tr>
+<td>Montaje en tierra vs. techo</td>
+<td>+$0.15–0.30/Wp</td>
+</tr>
+<tr>
+<td>Estructura con inclinación para techo plano</td>
+<td>+$0.08–0.15/Wp</td>
+</tr>
+<tr>
+<td>Techo complejo (múltiples pendientes, obstrucciones)</td>
+<td>+$300–$800</td>
+</tr>
+<tr>
+<td>Actualización a sistema trifásico</td>
+<td>+$200–$500</td>
+</tr>
+<tr>
+<td>Cableado adicional (&gt;30m de paneles a inversor)</td>
+<td>+$50–$150 por cada 10m</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Objetivos de Margen Bruto</h2>
+<table>
+<thead>
+<tr>
+<th>Tipo de Proyecto</th>
+<th>Margen Bruto Objetivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Residencial</td>
+<td>20–30%</td>
+</tr>
+<tr>
+<td>Comercial (&lt;100 kW)</td>
+<td>15–25%</td>
+</tr>
+<tr>
+<td>Comercial (100–500 kW)</td>
+<td>12–20%</td>
+</tr>
+<tr>
+<td>Contratos de O&amp;M (recurrentes)</td>
+<td>50–65%</td>
+</tr>
+</tbody></table>
+<p><strong>Margen bruto = (Ingresos – Costos directos) / Ingresos</strong></p>
+<p>Los costos directos incluyen: equipos + mano de obra + permisos + transporte. Excluir: comisiones de ventas, gastos generales, reserva de garantía.</p>
+<hr>
+<h2>Modelos de Fijación de Precios</h2>
+<h3>1. Precio por Costo Más Margen</h3>
+<p>Agregar un margen fijo sobre los costos totales.</p>
+<pre><code>Precio = Costos directos totales × (1 + margen%)
+</code></pre>
+<p>Ejemplo: Costos directos = $9,500, margen = 30%
+Precio = $9,500 × 1.30 = <strong>$12,350</strong></p>
+<p><strong>Ventajas:</strong> Simple, margen predecible
+<strong>Desventajas:</strong> Puede dejar dinero sobre la mesa si el mercado soporta más</p>
+<h3>2. Precio Basado en Valor</h3>
+<p>Fijar el precio según el valor entregado (ahorros) en lugar de los costos.</p>
+<pre><code>Precio = Ahorros anuales del cliente × Años de retorno que están dispuestos a aceptar
+</code></pre>
+<p>Ejemplo: El cliente ahorra $2,400/año, dispuesto a pagar por un retorno de 6 años:
+Precio = $2,400 × 6 = <strong>$14,400</strong></p>
+<p><strong>Ventajas:</strong> Captura más valor, especialmente para clientes con facturas altas
+<strong>Desventajas:</strong> Requiere confianza en las estimaciones de ahorro</p>
+<h3>3. Precio Competitivo</h3>
+<p>Fijar el precio en relación con las cotizaciones de la competencia.</p>
+<ul>
+<li>Obtener información sobre los precios de la competencia en tu mercado objetivo</li>
+<li>Fijar precios dentro del 5–10% de los competidores con equipos comparables</li>
+<li>Diferenciarse en calidad, garantía, servicio — no solo en precio</li>
+</ul>
+<hr>
+<h2>Estrategia de Descuentos</h2>
+<p><strong>Nunca descontar de inmediato</strong> — es una señal de que tu precio estaba inflado.</p>
+<p>Motivos aceptables para hacer descuentos:</p>
+<ul>
+<li>El cliente presenta 2 o más cotizaciones de la competencia</li>
+<li>Proyecto grande (&gt;20 kWp) — descuento por volumen</li>
+<li>Referido de otro cliente (recompensarlos)</li>
+<li>Decisión rápida (firma dentro de las 48 horas de la propuesta)</li>
+<li>Pago en efectivo vs. financiamiento</li>
+</ul>
+<p><strong>Descuentos máximos:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Situación</th>
+<th>Descuento Máximo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Negociación general</td>
+<td>3–5%</td>
+</tr>
+<tr>
+<td>Gran volumen (&gt;30 kWp)</td>
+<td>5–8%</td>
+</tr>
+<tr>
+<td>Contrato de flota (múltiples sistemas)</td>
+<td>8–12%</td>
+</tr>
+<tr>
+<td>Pago en efectivo (vs. financiado)</td>
+<td>2–3%</td>
+</tr>
+</tbody></table>
+<p><strong>Alternativa al descuento:</strong> Agregar valor en su lugar. Ofrece monitoreo extendido, un año adicional de O&amp;M, o paneles de mayor potencia en lugar de bajar el precio.</p>
+<hr>
+<h2>Presentación del Precio en la Propuesta</h2>
+<h3>No Mostrar el Desglose de Costos Ítem por Ítem</h3>
+<p>Presenta un <strong>precio total del sistema</strong>, no una lista de piezas. El desglose invita al cliente a comparar componentes individuales en Amazon.</p>
+<p><strong>Buena presentación:</strong></p>
+<blockquote>
+<p>&quot;El sistema completo llave en mano para su hogar es $12,800, que incluye equipos, instalación, registro ante ASEP y 2 años de monitoreo.&quot;</p>
+</blockquote>
+<p><strong>Mala presentación:</strong></p>
+<blockquote>
+<p>&quot;Paneles: $4,200. Inversor: $2,100. Instalación: $1,500. Permisos: $400...&quot;</p>
+</blockquote>
+<h3>Presentar Tres Opciones (Bueno / Mejor / Óptimo)</h3>
+<table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Sistema</th>
+<th>Precio</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Estándar</td>
+<td>6 kWp, inversor Growatt</td>
+<td>$9,200</td>
+<td>75% de compensación de factura</td>
+</tr>
+<tr>
+<td>Recomendado</td>
+<td>8 kWp, inversor Huawei</td>
+<td>$12,400</td>
+<td>95% de compensación de factura</td>
+</tr>
+<tr>
+<td>Premium</td>
+<td>10 kWp, Huawei + batería</td>
+<td>$19,500</td>
+<td>100% + respaldo</td>
+</tr>
+</tbody></table>
+<p>Esta técnica ancla al cliente en la opción premium y hace que la opción del medio parezca razonable. La mayoría de los clientes elige la opción del medio o la superior.</p>
+<hr>
+<h2>Métricas Financieras para Presentar a los Clientes</h2>
+<p>Siempre presenta estas tres métricas en tu propuesta:</p>
+<h3>1. Período de Retorno</h3>
+<pre><code>Retorno (años) = Costo del sistema / Ahorros anuales
+</code></pre>
+<p>Objetivo: <strong>5–7 años</strong> para residencial, <strong>4–6 años</strong> para comercial</p>
+<h3>2. Ahorros Anuales</h3>
+<pre><code>Ahorros anuales = kWh anuales compensados × Tarifa efectiva ($/kWh)
+</code></pre>
+<p>Incluir aumentos de tarifa proyectados (ENSA/Naturgy típicamente aumentan 2–5%/año)</p>
+<h3>3. ROI a 25 Años</h3>
+<p>Mostrar los ahorros acumulados durante 25 años (período de garantía de los paneles) frente al costo del sistema.</p>
+<p>Ejemplo: Inversión de $12,400, ahorros de $2,300/año → ahorros acumulados a 25 años = <strong>$57,500</strong> → <strong>ROI = 363%</strong></p>
+<hr>
+<h2>Errores Comunes en la Fijación de Precios</h2>
+<ul>
+<li><strong>Fijar precios demasiado bajos</strong> — subvalúa tu trabajo, atrae clientes sensibles al precio que se quejan más</li>
+<li><strong>Fijar precios sin conocer las tarifas de la competencia</strong> — puedes estar dejando negocios sobre la mesa o perdiendo innecesariamente</li>
+<li><strong>Usar números de producción optimistas</strong> — infla los ahorros y genera clientes insatisfechos cuando la realidad no coincide</li>
+<li><strong>No incluir todos los costos indirectos</strong> — los permisos, el transporte y la reserva de O&amp;M comen los márgenes si se olvidan</li>
+<li><strong>Hacer descuentos para cerrar cada negocio</strong> — educa a los clientes y sus referidos a negociar siempre con dureza</li>
+</ul>
+<hr>
+<p><em>Siguiente: <a href="08-financing-options.md">Módulo 2.4 — Opciones de Financiamiento</a></em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

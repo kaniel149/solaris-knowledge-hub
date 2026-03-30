@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Módulo 1.1 — Cómo Funciona la Energía Solar — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academia</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Módulo 1.1 — Cómo Funciona la Energía <span class="accent">Solar</span></h1>
+<p class="subtitle">Solaris Panamá — Academia</p>
+</div>
+</div>
+<div class="content">
+<h1>Módulo 1.1 — Cómo Funciona la Energía Solar</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Módulo 1: Fundamentos Solares</p>
+</blockquote>
+<hr>
+<h2>El Efecto Fotovoltaico</h2>
+<p>Los paneles solares convierten la luz solar directamente en electricidad mediante el <strong>efecto fotovoltaico (FV)</strong>. Cuando los fotones de la luz solar impactan las células de silicio dentro de un panel, liberan electrones, generando corriente continua (CC).</p>
+<p>Datos clave:</p>
+<ul>
+<li>Panamá recibe en promedio <strong>4.5–5.5 horas pico de sol (HPS)</strong> por día</li>
+<li>La costa del Pacífico (Ciudad de Panamá, La Chorrera) recibe una irradiación más constante que el lado Atlántico</li>
+<li>La humedad y las nubes reducen la producción — considerar un <strong>factor de corrección del 15–20%</strong> para el clima tropical de Panamá</li>
+</ul>
+<hr>
+<h2>Componentes Principales</h2>
+<h3>1. Paneles Solares (Módulos FV)</h3>
+<p>Convierten la luz solar → electricidad CC. Se miden en <strong>Vatios pico (Wp)</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Eficiencia</th>
+<th>Mejor Uso</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Monocristalino</td>
+<td>20–23%</td>
+<td>Mayoría de instalaciones residenciales y comerciales</td>
+</tr>
+<tr>
+<td>Policristalino</td>
+<td>16–18%</td>
+<td>Proyectos de bajo presupuesto</td>
+</tr>
+<tr>
+<td>Bifacial</td>
+<td>22–25%</td>
+<td>Montaje en tierra, techos planos</td>
+</tr>
+</tbody></table>
+<h3>2. Inversor</h3>
+<p>Convierte CC → CA (120/240V, 60Hz — estándar de la red eléctrica de Panamá).</p>
+<p>Tipos:</p>
+<ul>
+<li><strong>Inversor de cadena (string)</strong> — el más común, rentable para techos sin sombra</li>
+<li><strong>Microinversor</strong> — optimización a nivel de panel, mejor para techos con sombra</li>
+<li><strong>Inversor híbrido</strong> — incluye gestión de baterías para instalaciones fuera de red o con respaldo</li>
+</ul>
+<h3>3. Estructura de Montaje</h3>
+<p>Sostiene los paneles en el techo o en el suelo. Debe resistir las cargas de viento de Panamá (se aplican los mapas de zonas de viento de ETESA). Los sistemas de riel de aluminio son estándar; acero galvanizado en caliente para montajes en tierra.</p>
+<h3>4. Cables y Protección CA/CC</h3>
+<ul>
+<li>Los cables CC van de los paneles al inversor (típicamente 4–6 mm²)</li>
+<li>Los cables CA van del inversor al tablero principal</li>
+<li>Protecciones requeridas: fusibles/interruptores CC, interruptor CA, dispositivo de protección contra sobretensiones (DPS), protección contra fallas a tierra</li>
+</ul>
+<h3>5. Medidor Bidireccional</h3>
+<p>Lo instala ENSA o Naturgy tras la aprobación de ASEP. Registra la energía exportada a la red y la energía consumida de ella — indispensable para la facturación por medición neta.</p>
+<h3>6. Sistema de Monitoreo</h3>
+<p>La mayoría de los inversores modernos (Huawei, SolarEdge, Fronius, Growatt) incluyen monitoreo por Wi-Fi. El cliente puede ver la producción diaria/mensual a través de una aplicación.</p>
+<hr>
+<h2>Tipos de Sistemas</h2>
+<h3>Sistema Conectado a la Red (On-Grid)</h3>
+<ul>
+<li>Conectado a la red de ENSA/Naturgy</li>
+<li>El excedente de energía se exporta bajo la <strong>Ley de Medición Neta de Panamá (Ley 37-2013, actualizada en 2019)</strong></li>
+<li>Sin almacenamiento de baterías — el sistema se apaga durante los cortes de la red (anti-isla)</li>
+<li><strong>Ideal para:</strong> el 90% de los clientes residenciales y comerciales en Panamá</li>
+</ul>
+<h3>Sistema Fuera de Red (Off-Grid)</h3>
+<ul>
+<li>Completamente independiente de la red eléctrica</li>
+<li>Requiere banco de baterías + generador de respaldo</li>
+<li>Mayor costo, utilizado donde no hay conexión a la red disponible</li>
+<li><strong>Ideal para:</strong> fincas remotas, islas, zonas de interior sin servicio de ENSA/Naturgy</li>
+</ul>
+<h3>Sistema Híbrido</h3>
+<ul>
+<li>Conectado a la red + almacenamiento de baterías</li>
+<li>Proporciona energía de respaldo durante cortes</li>
+<li>Se puede programar para autoconsumo o reducción de picos de demanda</li>
+<li><strong>Ideal para:</strong> clientes con apagones frecuentes, cargas críticas o tarifas elevadas en horas pico</li>
+</ul>
+<hr>
+<h2>Cómo Funciona la Medición Neta en Panamá</h2>
+<ol>
+<li>El sistema produce energía → se usa primero en el hogar/negocio</li>
+<li>El excedente de energía → se exporta a la red → se acredita en la factura de ENSA/Naturgy</li>
+<li>De noche o en días nublados → el cliente toma energía de la red</li>
+<li>Factura mensual = consumo de la red menos los créditos por exportación</li>
+<li><strong>Traslado de créditos:</strong> los créditos no utilizados se trasladan al siguiente mes (hasta 12 meses según la normativa vigente)</li>
+</ol>
+<p><strong>Límites según las regulaciones de ASEP:</strong></p>
+<ul>
+<li>Residencial: hasta <strong>10 kW</strong> proceso simplificado</li>
+<li>Comercial/Industrial: hasta <strong>500 kW</strong> (requiere estudio de ingeniería completo)</li>
+<li>Los sistemas superiores a 500 kW requieren un acuerdo de compraventa de energía (PPA)</li>
+</ul>
+<hr>
+<h2>Consideraciones Específicas de Panamá</h2>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Impacto</th>
+<th>Cómo Manejarlo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Alta humedad (80–95%)</td>
+<td>Acelera la corrosión</td>
+<td>Usar conectores tipo marino (MC4 IP68), herrajes de acero inoxidable</td>
+</tr>
+<tr>
+<td>Temporada de lluvias (mayo–nov)</td>
+<td>Reducción temporal de producción</td>
+<td>Dimensionar el sistema según el promedio anual, no el pico de temporada seca</td>
+</tr>
+<tr>
+<td>Tormentas tropicales</td>
+<td>Riesgo de daños físicos</td>
+<td>Anclaje adecuado, cálculos de carga de viento según ETESA</td>
+</tr>
+<tr>
+<td>Aire salino (zonas costeras)</td>
+<td>Degradación de paneles y metales</td>
+<td>Recubrimientos anticorrosivos, inspecciones anuales</td>
+</tr>
+<tr>
+<td>Altas temperaturas (28–35°C)</td>
+<td>La eficiencia del panel cae ~0.4%/°C por encima de 25°C</td>
+<td>Considerar el coeficiente de temperatura en el diseño</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Términos Clave que Debes Conocer</h2>
+<ul>
+<li><strong>kWp</strong> — kilovatio pico: potencia nominal del sistema en condiciones estándar de prueba</li>
+<li><strong>kWh</strong> — kilovatio-hora: unidad de energía que aparece en tu factura de electricidad</li>
+<li><strong>HPS</strong> — Horas Pico de Sol: horas equivalentes de sol pleno por día</li>
+<li><strong>PR (Ratio de Rendimiento)</strong> — producción real vs. teórica (objetivo: 75–82% en Panamá)</li>
+<li><strong>ASEP</strong> — Autoridad Nacional de los Servicios Públicos (regulador de servicios públicos de Panamá)</li>
+<li><strong>ENSA</strong> — Empresa de Distribución Eléctrica Noreste, S.A. (Panamá oriental)</li>
+<li><strong>Naturgy</strong> — distribuidora para Ciudad de Panamá, Panamá occidental y Chiriquí</li>
+</ul>
+<hr>
+<h2>Errores Comunes</h2>
+<ul>
+<li><strong>Sobredimensionar para la temporada seca</strong> — el sistema rinde por debajo de las expectativas en los meses lluviosos; siempre usar promedios anuales</li>
+<li><strong>Ignorar la corrección por temperatura</strong> — los paneles pierden eficiencia con el calor; los valores de la hoja de datos son a 25°C</li>
+<li><strong>Tensión de inversor incorrecta</strong> — Panamá opera a 120/240V 60Hz; verificar antes de hacer el pedido</li>
+<li><strong>Omitir el DPS</strong> — la protección contra sobretensiones es requerida por ASEP y protege equipos costosos</li>
+<li><strong>Sin monitoreo</strong> — los clientes sin monitoreo no detectan fallas; ofrece el monitoreo como estándar</li>
+</ul>
+<hr>
+<p><em>Siguiente: <a href="02-system-sizing.md">Módulo 1.2 — Dimensionamiento del Sistema</a></em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

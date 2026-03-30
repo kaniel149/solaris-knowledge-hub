@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>academy 01 how solar works — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">אקדמיה</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>academy 01 how solar works</h1>
+<p class="subtitle">סולאריס פנמה — אקדמיה</p>
+</div></div>
+<div class="content"><h1>מודול 1.1 — כיצד עובדת מערכת סולארית</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | מודול 1: יסודות האנרגיה הסולארית</p>
+</blockquote>
+<hr>
+<h2>האפקט הפוטו-וולטאי</h2>
+<p>פאנלים סולאריים ממירים אור שמש ישירות לחשמל באמצעות <strong>האפקט הפוטו-וולטאי (PV)</strong>. כאשר פוטונים מאור השמש פוגעים בתאי הסיליקון שבתוך הפאנל, הם משחררים אלקטרונים ויוצרים זרם ישר (DC).</p>
+<p>עובדות מפתח:</p>
+<ul>
+<li>פנמה מקבלת בממוצע <strong>4.5–5.5 שעות שיא שמש (PSH)</strong> ביום</li>
+<li>חוף האוקיינוס השקט (עיר פנמה, צ&#39;ורֶרה) מקבל קרינה עקבית יותר מצד האטלנטי</li>
+<li>לחות וענניות מפחיתות את התפוקה — יש לחשב <strong>הפחתה של 15–20%</strong> לאקלים הטרופי של פנמה</li>
+</ul>
+<hr>
+<h2>רכיבי המערכת הבסיסיים</h2>
+<h3>1. פאנלים סולאריים (מודולי PV)</h3>
+<p>ממירים אור שמש → חשמל DC. נמדדים ב-<strong>ואט שיא (Wp)</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>סוג</th>
+<th>יעילות</th>
+<th>שימוש עיקרי</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>מונוקריסטלי</td>
+<td>20–23%</td>
+<td>רוב מערכות הבית והמסחר</td>
+</tr>
+<tr>
+<td>פוליקריסטלי</td>
+<td>16–18%</td>
+<td>פרויקטים בתקציב מוגבל</td>
+</tr>
+<tr>
+<td>ביפאציאל</td>
+<td>22–25%</td>
+<td>התקנת קרקע, גגות שטוחים</td>
+</tr>
+</tbody></table>
+<h3>2. ממיר (אינוורטר)</h3>
+<p>ממיר DC → חשמל AC (120/240V, 60Hz — תקן רשת החשמל בפנמה).</p>
+<p>סוגים:</p>
+<ul>
+<li><strong>ממיר מחרוזת (String inverter)</strong> — הנפוץ ביותר, חסכוני לגגות ללא הצללה</li>
+<li><strong>מיקרו-ממיר (Microinverter)</strong> — אופטימיזציה ברמת פאנל, מתאים לגגות עם הצללה</li>
+<li><strong>ממיר היברידי (Hybrid inverter)</strong> — כולל ניהול סוללות למערכות עצמאיות או גיבוי</li>
+</ul>
+<h3>3. מבנה עיגון</h3>
+<p>תומך בפאנלים על הגג או הקרקע. חייב לעמוד בעומסי הרוח של פנמה (חלות מפות אזורי הרוח של ETESA). מערכות פסי אלומיניום הן תקניות; פלדה מגולוונת בחמצן לעיגוד קרקע.</p>
+<h3>4. כבלים AC/DC והגנה</h3>
+<ul>
+<li>כבלי DC מחברים פאנלים לממיר (בדרך כלל 4–6 מ&quot;מ²)</li>
+<li>כבלי AC מחברים ממיר ללוח החשמל הראשי</li>
+<li>הגנה נדרשת: מנתקי DC/מפסקים, מפסק AC, מגן מתח-קפיצה (SPD), הגנה מפני תקלת הארקה</li>
+</ul>
+<h3>5. מונה דו-כיווני</h3>
+<p>מותקן על ידי ENSA או Naturgy לאחר אישור ASEP. עוקב אחר אנרגיה שמוזרמת לרשת ואנרגיה הנצרכת ממנה — חיוני לחיוב מדידה נטו.</p>
+<h3>6. מערכת ניטור</h3>
+<p>רוב הממירים המודרניים (Huawei, SolarEdge, Fronius, Growatt) כוללים ניטור Wi-Fi. הלקוח יכול לראות ייצור יומי/חודשי דרך אפליקציה.</p>
+<hr>
+<h2>סוגי מערכות</h2>
+<h3>מחוברת לרשת (On-Grid)</h3>
+<ul>
+<li>מחוברת לרשת ENSA/Naturgy</li>
+<li>אנרגיה עודפת מוזרמת תחת <strong>חוק המדידה הנטו של פנמה (חוק 37-2013, עודכן 2019)</strong></li>
+<li>ללא אחסון סוללות — המערכת מכבה בעת הפסקות חשמל (מניעת איים)</li>
+<li><strong>מתאים ל:</strong> 90% מהלקוחות המגורים והמסחריים בפנמה</li>
+</ul>
+<h3>עצמאית (Off-Grid)</h3>
+<ul>
+<li>בלתי תלויה לחלוטין ברשת החשמל</li>
+<li>דורשת בנק סוללות + גנרטור גיבוי</li>
+<li>עלות גבוהה יותר, משמשת היכן שאין חיבור לרשת</li>
+<li><strong>מתאים ל:</strong> חוות נידחות, איים, אזורי הרים ללא שירות ENSA/Naturgy</li>
+</ul>
+<h3>היברידית</h3>
+<ul>
+<li>מחוברת לרשת + אחסון סוללות</li>
+<li>מספקת גיבוי חשמל בזמן הפסקות</li>
+<li>ניתנת לתכנות לצריכה עצמית או קיצוץ שיא</li>
+<li><strong>מתאים ל:</strong> לקוחות עם הפסקות תכופות, עומסים קריטיים, או תעריפי שיא גבוהים</li>
+</ul>
+<hr>
+<h2>כיצד פועלת מדידה נטו בפנמה</h2>
+<ol>
+<li>המערכת מייצרת אנרגיה → נצרכת תחילה על ידי הבית/עסק</li>
+<li>אנרגיה עודפת → מוזרמת לרשת → זוכה בחשבון ENSA/Naturgy</li>
+<li>בלילה או בימים מעוננים → הלקוח מושך מהרשת</li>
+<li>חשבון חודשי = צריכה מהרשת פחות זיכויי יצוא</li>
+<li><strong>גלגול זיכויים:</strong> זיכויים שלא נוצלו מועברים קדימה (עד 12 חודשים לפי התקנות הנוכחיות)</li>
+</ol>
+<p><strong>מגבלות לפי תקנות ASEP:</strong></p>
+<ul>
+<li>מגורים: עד <strong>10 kW</strong> בתהליך מפושט</li>
+<li>מסחר/תעשייה: עד <strong>500 kW</strong> (דורש מחקר הנדסי מלא)</li>
+<li>מערכות מעל 500 kW דורשות הסכם רכישת חשמל (PPA)</li>
+</ul>
+<hr>
+<h2>שיקולים ספציפיים לפנמה</h2>
+<table>
+<thead>
+<tr>
+<th>גורם</th>
+<th>השפעה</th>
+<th>כיצד לטפל</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>לחות גבוהה (80–95%)</td>
+<td>מאיצה קורוזיה</td>
+<td>שימוש במחברים מדרגת ימי (MC4 IP68), חומרה מנירוסטה</td>
+</tr>
+<tr>
+<td>עונת גשמים כבדה (מאי–נובמבר)</td>
+<td>ירידה זמנית בתפוקה</td>
+<td>תכנון מערכת לפי ממוצע שנתי, לא לפי שיא עונת היובש</td>
+</tr>
+<tr>
+<td>סופות טרופיות</td>
+<td>סכנת נזק פיזי</td>
+<td>עיגון נאות, חישובי עומס רוח לפי ETESA</td>
+</tr>
+<tr>
+<td>אוויר מלוח (אזורי חוף)</td>
+<td>בלייה של פאנלים וחומרה</td>
+<td>ציפויים אנטי-קורוזיה, בדיקות שנתיות</td>
+</tr>
+<tr>
+<td>טמפרטורות גבוהות (28–35°C)</td>
+<td>יעילות הפאנל יורדת ~0.4%/°C מעל 25°C</td>
+<td>התחשבות במקדם הטמפרטורה בתכנון</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>מונחי מפתח לדעת</h2>
+<ul>
+<li><strong>kWp</strong> — קילוואט-שיא: הספק נקוב של המערכת בתנאי בדיקה סטנדרטיים</li>
+<li><strong>kWh</strong> — קוט&quot;ש (קילוואט-שעה): יחידת אנרגיה בחשבון החשמל</li>
+<li><strong>PSH</strong> — שעות שיא שמש: שעות שמש מלאות שקולות ביום</li>
+<li><strong>PR (Performance Ratio)</strong> — יחס ביצועים: תפוקה בפועל מול תיאורטית (יעד: 75–82% בפנמה)</li>
+<li><strong>ASEP</strong> — Autoridad Nacional de los Servicios Públicos (גוף הפיקוח על השירותים הציבוריים בפנמה)</li>
+<li><strong>ENSA</strong> — Empresa de Distribución Eléctrica Noreste, S.A. (פנמה המזרחית)</li>
+<li><strong>Naturgy</strong> — מפיץ החשמל לעיר פנמה, מערב פנמה וצ&#39;יריקי</li>
+</ul>
+<hr>
+<h2>טעויות נפוצות</h2>
+<ul>
+<li><strong>תכנון יתר לעונת היובש</strong> — המערכת מתאכזבת בחודשי הגשמים; יש להשתמש תמיד בממוצעים שנתיים</li>
+<li><strong>התעלמות מהפחתת טמפרטורה</strong> — פאנלים מאבדים יעילות בחום; ערכי גיליון המפרט הם ב-25°C</li>
+<li><strong>מתח ממיר שגוי</strong> — פנמה עובדת על 120/240V 60Hz; יש לאמת לפני ההזמנה</li>
+<li><strong>ויתור על SPD</strong> — הגנה מפני קפיצות מתח נדרשת על ידי ASEP ומגינה על ציוד יקר</li>
+<li><strong>ללא ניטור</strong> — לקוחות ללא ניטור אינם מבחינים בתקלות; יש למכור ניטור כתקן</li>
+</ul>
+<hr>
+<p><em>הבא: <a href="02-system-sizing.md">מודול 1.2 — תכנון גודל המערכת</a></em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

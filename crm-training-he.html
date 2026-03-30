@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>crm training — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#E91E6322;color:#E91E63;border:1px solid #E91E6344;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">מצגת</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>crm training</h1>
+<p class="subtitle">סולאריס פנמה — מצגת</p>
+</div></div>
+<div class="content"><h1>תסריט מצגת: הכשרת CRM Solaris — צוות פנימי</h1>
+<blockquote>
+<p><strong>קהל יעד:</strong> נציגי מכירות, מנהלי פרויקטים, טכנאי O&amp;M, צוות אדמיניסטרטיבי
+<strong>משך:</strong> 45–60 דקות (עם תרגילים)
+<strong>פורמט:</strong> 15 שקפים
+<strong>שפה:</strong> עברית</p>
+</blockquote>
+<hr>
+<h2>שקף 1 — כותרת</h2>
+<p><strong>ויזואל:</strong> צילום מסך לוח מחוונים CRM עם מיתוג Solaris. נקי ומקצועי. תמונת צוות אופציונלית.</p>
+<p><strong>על המסך:</strong></p>
+<pre><code>הכשרת CRM של SOLARIS
+כיצד להשתמש ב-CRM של Solaris לניהול
+פרויקטים מליד ועד תחזוקה
+
+הכשרת צוות פנימי
+[תאריך]
+מנוהל על ידי: [שם]
+</code></pre>
+<p><strong>הערות דובר:</strong>
+&quot;ברוכים הבאים, צוות. הכשרה זו מכסה את כל מה שאתם צריכים לדעת כדי להשתמש ב-CRM של Solaris ביעילות. בין אם אתם נציג מכירות הלוכד ליד חדש, מנהל פרויקט עוקב אחר היתר, או טכנאי מעדכן סטטוס התקנה — ה-CRM הוא מקור האמת הבודד שלכם. כשאתם בספק, זה ב-CRM. בואו נעבור על המערכת כולה יחד.&quot;</p>
+<hr>
+<h2>שקף 2 — למה אנחנו משתמשים ב-CRM</h2>
+<p><strong>ויזואל:</strong> מפוצל: כאוס (פתקיות נייר, צילומי מסך WhatsApp, גיליונות אלקטרוניים, מידע אבוד) לעומת סדר (לוח מחוונים CRM נקי, הכל במקום אחד).</p>
+<p><strong>על המסך:</strong>
+<strong>ללא CRM:</strong></p>
+<ul>
+<li>לידים נשכחים</li>
+<li>מעקבים שהוחמצו</li>
+<li>ללא נראות לסטטוס פרויקט</li>
+<li>הכנסות אבודות</li>
+<li>חוויית לקוח לא עקבית</li>
+</ul>
+<p><strong>עם CRM:</strong></p>
+<ul>
+<li>כל ליד במעקב מהקשר הראשון</li>
+<li>תזכורות ומשימות אוטומטיות</li>
+<li>היסטוריית פרויקט מלאה במקום אחד</li>
+<li>הכנסות צפויות</li>
+<li>חוויית לקוח מקצועית</li>
+</ul>
+<p><strong>הערות דובר:</strong>
+&quot;תנו לי להיות ישיר: אם זה לא ב-CRM, זה לא קיים. הלידים שלכם, השיחות שלכם, משימות המעקב שלכם, סטטוס הפרויקט שלכם, המספרים הסידוריים של הציוד שלכם, מספרי ההיתרים שלכם — הכל חי ב-CRM. כשלקוח מתקשר ואומר &#39;מה הסטטוס של הפרויקט שלי,&#39; אתם יכולים לענות תוך 30 שניות. כשהמנהל שלכם שואל על ערך הצינור, זה לוקח 10 שניות. כשעובד חדש מצטרף, הוא יכול לראות היסטוריית פרויקט מלאה מיום אחד. ה-CRM עובד רק אם כולם משתמשים בו — בעקביות.&quot;</p>
+<hr>
+<h2>שקף 3 — סקירת CRM: חמשת המודולים הראשיים</h2>
+<p><strong>ויזואל:</strong> סקירת לוח מחוונים עם חמישה כרטיסי מודול. אייקונים לכל אחד.</p>
+<p><strong>על המסך:</strong></p>
+<pre><code>1. לידים         — לקוחות פוטנציאליים שטרם הוכשרו
+2. צינור          — לידים מוכשרים בשלבי מכירה פעילים
+3. פרויקטים      — חוזים חתומים בביצוע
+4. O&amp;M           — מערכות מותקנות תחת תחזוקה
+5. דוחות         — ניתיחים, הכנסות, ביצועי צוות
+</code></pre>
+<p><strong>הערות דובר:</strong>
+&quot;ל-CRM יש חמישה אזורים ראשיים. לידים הוא המקום שבו כניסות חדשות. צינור הוא המקום שבו חיים לקוחות פוטנציאליים מוכשרים כשאתם מקדמים אותם מהצעת מחיר לסגירה. פרויקטים הוא המקום שאליו הכל הולך לאחר חתימת חוזה — היתרים, רכש, התקנה, הפעלה. O&amp;M הוא המודול שלאחר-ההפעלה לחוזי תחזוקה וטיקטים. דוחות מציגים את המספרים. אעבור על כל מודול בפירוט.&quot;</p>
+<hr>
+<h2>שקף 4 — מודול 1: לידים</h2>
+<p><strong>ויזואל:</strong> צילום מסך רשימת לידים ב-CRM עם כותרות עמודות, תגי סטטוס ורשומת ליד פתוחה מצד ימין.</p>
+<p><strong>על המסך:</strong>
+<strong>כיצד ליצור ליד חדש:</strong></p>
+<ol>
+<li>לחצו על <code>+ ליד חדש</code> במודול לידים</li>
+<li>מלאו שדות נדרשים: שם, טלפון, אימייל, מקור, סוג נכס, עיריה</li>
+<li>הגדירו ציון ליד: חם / פושר / קר</li>
+<li>הוסיפו הערות ראשוניות (מינימום 2 משפטים)</li>
+<li>צרו משימת מעקב</li>
+<li>הקצו לעצמכם או לנציג מכירות מתאים</li>
+</ol>
+<p><strong>שדות נדרשים (חייבים למלא את כולם):</strong></p>
+<ul>
+<li>שם מלא, טלפון (+507), אימייל</li>
+<li>מקור ליד (רשימה נפתחת)</li>
+<li>אומדן חשבון חודשי (USD)</li>
+<li>סוג נכס</li>
+<li>ציון ליד</li>
+</ul>
+<p><strong>הערות דובר:</strong>
+&quot;כל אינטראקציה עם לקוח מתחילה עם רשומת ליד. הזינו אותה תוך 2 שעות מהקשר הראשון — לא בסוף היום. ציון הליד הוא ההערכה שלכם: האם זה חם (חשבון גבוה, בעלים, רוצה לנוע מהר), פושר (מעוניין אבל לא דחוף), או קר (שלב מוקדם, לא מוכן). הגדירו משימת מעקב מיידית. אם אין משימה, הליד לעולם לא יעקב אחריו.&quot;</p>
+<p><strong>תרגיל:</strong> צרו ליד תרגול באמצעות פרטי כניסה לחשבון הדמו.</p>
+<hr>
+<h2>שקף 5 — מודול 2: צינור</h2>
+<p><strong>ויזואל:</strong> תצוגת לוח Kanban של הצינור עם עמודות לכל שלב.</p>
+<p><strong>על המסך:</strong>
+<strong>שלבי צינור:</strong></p>
+<table>
+<thead>
+<tr>
+<th>שלב</th>
+<th>מה זה אומר</th>
+<th>מי אחראי</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>חדש</td>
+<td>זה עתה נכנס, טרם הוכשר</td>
+<td>נציג מכירות</td>
+</tr>
+<tr>
+<td>מוכשר</td>
+<td>קריטריוני BANT אושרו</td>
+<td>נציג מכירות</td>
+</tr>
+<tr>
+<td>סיור אתר מתוזמן</td>
+<td>ביקור הוזמן</td>
+<td>נציג מכירות</td>
+</tr>
+<tr>
+<td>סיור אתר הושלם</td>
+<td>סיור הושלם, מתכנן הצעת מחיר</td>
+<td>נציג מכירות / מהנדס</td>
+</tr>
+<tr>
+<td>הצעת מחיר נשלחה</td>
+<td>הצעה נמסרה</td>
+<td>נציג מכירות</td>
+</tr>
+<tr>
+<td>משא ומתן</td>
+<td>לקוח בוחן, שואל שאלות</td>
+<td>נציג מכירות</td>
+</tr>
+<tr>
+<td>חוזה נחתם</td>
+<td>זכינו! חוזה ותשלום 1 התקבלו</td>
+<td>נציג מכירות</td>
+</tr>
+<tr>
+<td>פסול</td>
+<td>לא עומד בקריטריונים</td>
+<td>נציג מכירות</td>
+</tr>
+<tr>
+<td>אבוד</td>
+<td>מוכשר אבל בחר במתחרה</td>
+<td>נציג מכירות</td>
+</tr>
+</tbody></table>
+<p><strong>הערות דובר:</strong>
+&quot;הצינור מציג לכם היכן נמצאת כל הזדמנות בתהליך המכירה. המטרה היא תמיד להקדים לידים — או לקבל החלטה ברורה לפסול. ליד שיושב ב&#39;הצעת מחיר נשלחה&#39; 30 יום ללא תנועה הוא גולם (לא הולך לסגור) או מעקב שהוחמץ. הצינור צריך להיסקר על ידי נציגי מכירות מדי יום ועל ידי המנהל שבועי.&quot;</p>
+<p><strong>נקודות מדיניות מרכזיות:</strong></p>
+<ul>
+<li>גרור ושחרר כדי לנוע בין שלבים</li>
+<li>שדות נדרשים חייבים להיות שלמים לפני קידום</li>
+<li>הוסיפו הערה בכל פעם שיש לכם קשר עם לקוח פוטנציאלי</li>
+</ul>
+<hr>
+<h2>שקף 6 — מעקב: משימות ותזכורות</h2>
+<p><strong>ויזואל:</strong> רשימת משימות ב-CRM עם תאריכי יעד, משתמשים מוקצים ותיבות סימון סטטוס.</p>
+<p><strong>על המסך:</strong>
+<strong>כיצד משימות עובדות:</strong></p>
+<ul>
+<li>משימות מצורפות לרשומות ליד, פרויקט או O&amp;M</li>
+<li>לכל משימה יש: תאריך יעד, אדם מוקצה, עדיפות</li>
+<li>משימות שעבר מועדן מופיעות באדום בלוח המחוונים שלכם</li>
+<li>סמנו משימה כהושלמה רק כשהיא אכן הושלמה — לא לפני כן</li>
+</ul>
+<p><strong>לוח מעקב סטנדרטי (לאחר שליחת הצעת מחיר):</strong></p>
+<ul>
+<li>יום 3: &quot;קיבלתם את הצעת המחיר? יש שאלות?&quot;</li>
+<li>יום 7: &quot;האם תרצו לסקור את הצעת המחיר יחד?&quot;</li>
+<li>יום 14: &quot;הצעת המחיר תקפה עוד שבועיים&quot;</li>
+<li>יום 30: הערכה מחדש — ארכיון או המשך טיפוח</li>
+</ul>
+<p><strong>הערות דובר:</strong>
+&quot;משימות הן פעימת הלב של ה-CRM. כל אינטראקציה צריכה להוביל לתוצאה סגורה (עסקה זכתה, אבדה או פסולה) או למשימה הבאה. אם סיימתם שיחה ולא יצרתם משימה הבאה, הליד בלימבו. משמעת סביב יצירת משימות היא מה שמפריד בין סוגרים עקביים לאנשים שמתפספסים. בדקו את רשימת המשימות שלכם כל בוקר לפני שאתם עושים כל דבר אחר.&quot;</p>
+<hr>
+<h2>שקף 7 — מודול 3: פרויקטים</h2>
+<p><strong>ויזואל:</strong> רשומת פרויקט פתוחה, המציגה את כל השלבים: היתרים, רכש, התקנה, הפעלה — כל אחד עם אינדיקטור סטטוס.</p>
+<p><strong>על המסך:</strong>
+<strong>רשומת פרויקט נוצרת כאשר:</strong></p>
+<ul>
+<li>חוזה נחתם ✓</li>
+<li>תשלום 1 התקבל ✓</li>
+</ul>
+<p><strong>רשומת פרויקט מכילה:</strong></p>
+<ul>
+<li>כל פרטי לקוח וחוזה</li>
+<li>מפרטי ציוד ומספרים סידוריים</li>
+<li>מעקב היתר ASEP (מספר תיק, סטטוס, תאריך אישור)</li>
+<li>מעקב רכש (מספרי PO, תאריכי הגעה)</li>
+<li>מעקב התקנה (צוות, תאריכים, תמונות)</li>
+<li>נתוני הפעלה (תאריך הפעלה, הגדרת מעקב)</li>
+<li>מעקב תשלומים (שלושת אבני הדרך)</li>
+</ul>
+<p><strong>הערות דובר:</strong>
+&quot;כשעסקה נסגרת, ה-CRM יוצר אוטומטית רשומת פרויקט. זוהי הרשומה הראשית לכל מה שקורה עד ההפעלה. כל העלאת מסמך, כל עדכון סטטוס, כל תשלום שהתקבל — הכל הולך לכאן. מנהלי פרויקטים הם בעלי רשומה זו. נציגי מכירות הם לקריאה בלבד על פרויקטים אלא אם כן הם מנהל הפרויקט.&quot;</p>
+<hr>
+<h2>שקף 8 — עדכוני סטטוס פרויקט</h2>
+<p><strong>ויזואל:</strong> רשימה נפתחת סטטוס עם כל השלבים. צילום מסך אפליקציית CRM ניידת המציג עדכון סטטוס מהיר.</p>
+<p><strong>על המסך:</strong>
+<strong>שלבי פרויקט ומי מעדכן אותם:</strong></p>
+<table>
+<thead>
+<tr>
+<th>שלב</th>
+<th>מופעל על ידי</th>
+<th>מעודכן על ידי</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>חוזה נחתם</td>
+<td>מכירות סוגרות עסקה</td>
+<td>נציג מכירות</td>
+</tr>
+<tr>
+<td>רישוי בתהליך</td>
+<td>בקשה הוגשה</td>
+<td>מנהל פרויקט</td>
+</tr>
+<tr>
+<td>רישוי מאושר</td>
+<td>אישור ASEP התקבל</td>
+<td>מנהל פרויקט</td>
+</tr>
+<tr>
+<td>ציוד הוזמן</td>
+<td>PO הוגש</td>
+<td>רכש</td>
+</tr>
+<tr>
+<td>ציוד הגיע</td>
+<td>אספקה אושרה</td>
+<td>רכש</td>
+</tr>
+<tr>
+<td>התקנה מתוזמנת</td>
+<td>צוות הוזמן</td>
+<td>מנהל פרויקט</td>
+</tr>
+<tr>
+<td>התקנה בתהליך</td>
+<td>צוות באתר</td>
+<td>מנהל התקנה (אפליקציה ניידת)</td>
+</tr>
+<tr>
+<td>התקנה הושלמה</td>
+<td>צוות סיים</td>
+<td>מנהל התקנה</td>
+</tr>
+<tr>
+<td>הפעלה הושלמה</td>
+<td>מערכת פועלת</td>
+<td>מנהל פרויקט</td>
+</tr>
+<tr>
+<td>סגור</td>
+<td>כל התשלומים התקבלו</td>
+<td>מנהל פרויקט</td>
+</tr>
+</tbody></table>
+<p><strong>הערות דובר:</strong>
+&quot;כל שינוי סטטוס צריך לקרות בזמן אמת — לא למחרת. מנהל ההתקנה שלנו מעדכן את ה-CRM מהאפליקציה הניידת בכל שלב. מנהל הפרויקט יכול לראות התקדמות מהמשרד. הלקוח מקבל הודעת WhatsApp ממנהל הפרויקט בכל אבן דרך מרכזית (היתר מאושר, ציוד הגיע, התקנה הושלמה, מערכת פועלת). תקשורת יזומה זו היא חלק ממסירת שירות מקצועית שלנו.&quot;</p>
+<hr>
+<h2>שקף 9 — שדות נדרשים לפי שלב</h2>
+<p><strong>ויזואל:</strong> טבלה המציגה שדות CRM הנדרשים בכל שלב פרויקט.</p>
+<p><strong>על המסך:</strong>
+<strong>לפני קידום לכל שלב, שדות אלה חייבים להיות שלמים:</strong></p>
+<table>
+<thead>
+<tr>
+<th>קידום ל...</th>
+<th>שדות נדרשים</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>רישוי</td>
+<td>שם חוקי לקוח, cédula/RUC, PDF חוזה מועלה</td>
+</tr>
+<tr>
+<td>ציוד הוזמן</td>
+<td>מספר תיק ASEP, שם מהנדס SLD</td>
+</tr>
+<tr>
+<td>התקנה מתוזמנת</td>
+<td>תאריך אישור ASEP, תאריך הגעת ציוד, מספרים סידוריים</td>
+</tr>
+<tr>
+<td>הפעלה</td>
+<td>תמונות התקנה, בדיקת איכות עברה</td>
+</tr>
+<tr>
+<td>סגור</td>
+<td>תאריך הפעלה, מעקב פעיל, תשלום 3 התקבל</td>
+</tr>
+</tbody></table>
+<p><strong>הערות דובר:</strong>
+&quot;ה-CRM אוכף איכות נתונים על ידי דרישת שדות לפני שאתם יכולים לקדם שלב פרויקט. זו לא ביורוקרטיה — זו הגנה. אם ננסה לתזמן התקנה ללא תאריך אישור ASEP במערכת, אולי נתקין ללא היתר. אם נסגור פרויקט ללא אישור תשלום 3, נאבד הכנסות. השדות הנדרשים קיימים כי כולם שרפו אותנו — או מתחרה — בשלב מסוים.&quot;</p>
+<hr>
+<h2>שקף 10 — העלאת מסמכים</h2>
+<p><strong>ויזואל:</strong> ממשק העלאת מסמכים ב-CRM. ארגון קבצים בתוך רשומת ליד/פרויקט.</p>
+<p><strong>על המסך:</strong>
+<strong>מוסכמת שמות מסמכים:</strong></p>
+<pre><code>[שם_משפחה_לקוח]_[סוג_מסמך]_[תאריך]
+דוגמאות:
+  Garcia_Contract_Signed_2026-03-15.pdf
+  Garcia_ASEP_Authorization_2026-05-02.pdf
+  Garcia_Installation_Photos.zip
+  Garcia_Invoice_Payment1_2026-03-15.pdf
+</code></pre>
+<p><strong>מסמכים נדרשים לפי שלב:</strong></p>
+<ul>
+<li>שלב חוזה: PDF חוזה חתום, עותק תעודת זהות לקוח</li>
+<li>רישוי: בקשת ASEP, SLD, גיליוני נתונים</li>
+<li>רכש: חשבונית מסחרית, רשימת אריזה</li>
+<li>התקנה: תיקיית תמונות התקנה</li>
+<li>הפעלה: תעודת תפעול ASEP, דוח הפעלה</li>
+</ul>
+<p><strong>הערות דובר:</strong>
+&quot;מסמכים חייבים להיות מועלים ל-CRM — לא מאוחסנים בטלפונים אישיים, WhatsApp, או Google Drive אישי. מוסכמת השמות הדוקה כדי שכל חבר צוות יוכל למצוא מסמך תוך 10 שניות. אם מישהו חולה ואתם צריכים לטפל בפרויקט שלו, אתם צריכים למצוא את הרשאת ASEP תוך 10 שניות. שמות עקביים מאפשרים את זה. ביקורת: אם מסמך קיים אבל לא ב-CRM, העלו אותו היום.&quot;</p>
+<hr>
+<h2>שקף 11 — מודול 4: O&amp;M (תפעול ותחזוקה)</h2>
+<p><strong>ויזואל:</strong> צילום מסך מודול O&amp;M המציג חוזים פעילים, טיקטים פתוחים ומשימות מתוזמנות.</p>
+<p><strong>על המסך:</strong>
+<strong>מודול O&amp;M מכיל:</strong></p>
+<ul>
+<li>כל חוזי שירות O&amp;M פעילים</li>
+<li>טיקטי תחזוקה פתוחים ופתורים</li>
+<li>משימות תחזוקה מתוזמנות (לפי מערכת)</li>
+<li>נתוני ביצועי מערכת (מקושר למעקב)</li>
+<li>מעקב תביעות אחריות</li>
+</ul>
+<p><strong>רמות עדיפות טיקט:</strong></p>
+<ul>
+<li>🔴 קריטי — SLA קשר 4 שעות</li>
+<li>🟠 גבוה — SLA קשר 24 שעות</li>
+<li>🟡 בינוני — SLA קשר 48 שעות</li>
+<li>🟢 נמוך — SLA קשר 5 ימי עסקים</li>
+</ul>
+<p><strong>הערות דובר:</strong>
+&quot;ברגע שפרויקט מגיע להפעלה, הוא עובר למודול O&amp;M. צוות הטכנאים וצוות הצלחת לקוחות הם בעלי מודול זה. כל ביקור תחזוקה, כל התראת מעקב, כל תלונת לקוח הופכת לטיקט. אנחנו עוקבים אחר זמן פתרון בכל טיקט — היעד שלנו הוא 100% מענה בתוך SLA. טיקטים שנשארים פתוחים מעבר ל-SLA מוסלמים למנהל אוטומטית.&quot;</p>
+<hr>
+<h2>שקף 12 — דוחות וניתיחים</h2>
+<p><strong>ויזואל:</strong> לוח מחוונים דוחות עם מדדים מרכזיים: ערך צינור, לידים חדשים חודשיים, שיעור המרה, התקנות החודש, MRR.</p>
+<p><strong>על המסך:</strong>
+<strong>דוחות מרכזיים לדעת:</strong></p>
+<table>
+<thead>
+<tr>
+<th>דוח</th>
+<th>תדירות</th>
+<th>מי משתמש</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>סקירת צינור</td>
+<td>יומי</td>
+<td>נציגי מכירות, מנהל</td>
+</tr>
+<tr>
+<td>לידים חדשים לפי מקור</td>
+<td>שבועי</td>
+<td>שיווק, מנהל</td>
+</tr>
+<tr>
+<td>שיעור המרה (ליד ← סגירה)</td>
+<td>שבועי</td>
+<td>מנהל</td>
+</tr>
+<tr>
+<td>פרויקטים בתהליך</td>
+<td>יומי</td>
+<td>מנהלי פרויקטים</td>
+</tr>
+<tr>
+<td>משימות שעבר מועדן</td>
+<td>יומי</td>
+<td>כל המשתמשים</td>
+</tr>
+<tr>
+<td>MRR (חוזי O&amp;M)</td>
+<td>חודשי</td>
+<td>הנהלה</td>
+</tr>
+<tr>
+<td>ביצועי מערכת צי</td>
+<td>שבועי</td>
+<td>צוות O&amp;M</td>
+</tr>
+</tbody></table>
+<p><strong>הערות דובר:</strong>
+&quot;דוחות מספרים לכם על בריאות העסק. סקירת הצינור היא האופן שבו מנהל המכירות יודע איזה הכנסות לצפות החודש. דוחות מקורות לידים מראים אילו ערוצי שיווק עובדים. שיעורי המרה מציגים היכן אנחנו מאבדים עסקאות — אם 60% מהלידים מתים ב&#39;הצעת מחיר נשלחה,&#39; יש לנו בעיית איכות הצעת מחיר. כל יום שני בבוקר, מנהל הצוות סוקר את דוח הצינור. ודאו שהנתונים שלכם נקיים לפני יום שני.&quot;</p>
+<hr>
+<h2>שקף 13 — גישת CRM ניידת</h2>
+<p><strong>ויזואל:</strong> צילומי מסך אפליקציה ניידת — לכידת ליד, עדכון סטטוס פרויקט, העלאת תמונה, רשימת משימות.</p>
+<p><strong>על המסך:</strong>
+<strong>CRM נייד מיועד ל:</strong></p>
+<ul>
+<li>טכנאים המעדכנים סטטוס פרויקט מהשטח</li>
+<li>נציגי מכירות הלוכדים פרטי ליד בפגישה</li>
+<li>העלאת תמונות ישירות ממצלמת הטלפון</li>
+<li>בדיקת רשימת משימות בדרכים</li>
+<li>תיעוד שיחה או שיחת WhatsApp</li>
+</ul>
+<p><strong>כיצד לגשת:</strong></p>
+<ul>
+<li>iOS: App Store ← חפשו &quot;[שם אפליקציית CRM]&quot;</li>
+<li>Android: Play Store ← חפשו &quot;[שם אפליקציית CRM]&quot;</li>
+<li>כניסה: אותם פרטי גישה כמו שולחן עבודה</li>
+</ul>
+<p><strong>שיטת עבודה מומלצת:</strong>
+עדכנו CRM באתר, לא מזיכרון שעות מאוחר יותר.</p>
+<p><strong>הערות דובר:</strong>
+&quot;האפליקציה הניידת נדרשת לצוותי התקנה. כשהצוות מגיע לאתר, מנהל מעדכן את הסטטוס ל&#39;התקנה בתהליך&#39; מהאפליקציה הניידת — ממש אז, לא מהמשרד מאוחר יותר. תמונות שצולמו בטלפון מועלות ישירות לרשומת הפרויקט מהאפליקציה. זה יוצר רשומה בזמן אמת ללא כל עבודה אדמיניסטרטיבית נוספת. הורידו אותה היום אם עדיין לא עשיתם זאת.&quot;</p>
+<hr>
+<h2>שקף 14 — טעויות נפוצות להימנע מהן</h2>
+<p><strong>ויזואל:</strong> גרפיקת שלטי אזהרה. X אדום על כל התנהגות רעה.</p>
+<p><strong>על המסך:</strong>
+<strong>❌ אל תעשו את הדברים האלה:</strong></p>
+<ol>
+<li>הזנת ליד ללא כל השדות הנדרשים</li>
+<li>שמירת שיחה ב-WhatsApp בלבד — רשמו כל קשר ב-CRM</li>
+<li>סימון משימה כהושלמה לפני שהיא אכן הושלמה</li>
+<li>קידום שלב פרויקט ללא השלמת שדות נדרשים</li>
+<li>אחסון מסמכי פרויקט במכשירים אישיים בלבד</li>
+<li>עדכון סטטוס &quot;כשאחזור למשרד&quot; — עשו זאת בשטח</li>
+<li>שימוש בשמכם האישי במקום &quot;Solaris&quot; לתקשורת לקוחות המתועדת ב-CRM</li>
+<li>דילוג על משימת מעקב לאחר כל אינטראקציה עם לקוח</li>
+</ol>
+<p><strong>הערות דובר:</strong>
+&quot;תנו לי להיות ישיר לגבי הטעויות המובילות. הגדולה ביותר: שמירת שיחות ב-WhatsApp ללא תיעודן ב-CRM. הטלפון שלכם אינו רשומת העסק. אם אתם עוזבים את החברה, היסטוריית השיחה נעלמת. אם לקוח חולק על מה שסוכם, אין לנו מה להציג. תעדו כל שיחה משמעותית כהערה ב-CRM — זה לוקח 30 שניות.&quot;</p>
+<hr>
+<h2>שקף 15 — קבלת עזרה ושמירה על עדכניות</h2>
+<p><strong>ויזואל:</strong> רשימת משאבי תמיכה. לוגו קבוצת WhatsApp צוות. קישורי מסמכי הכשרה.</p>
+<p><strong>על המסך:</strong>
+<strong>משאבי תמיכה ב-CRM:</strong></p>
+<p>📱 <strong>קבוצת עזרה CRM פנימית (WhatsApp):</strong> [שם קבוצה]</p>
+<ul>
+<li>פרסמו שאלות כאן — הצוות עונה מהר</li>
+</ul>
+<p>📖 <strong>תיקיית תיעוד CRM:</strong> [קישור למסמכים]</p>
+<ul>
+<li>מצגת הכשרה זו + מדריכים כתובים + הדרכות וידאו</li>
+</ul>
+<p>🙋 <strong>מנהל CRM:</strong> [שם] — [קשר]</p>
+<ul>
+<li>תיקוני נתונים, גישת משתמשים, בקשות דוחות</li>
+</ul>
+<p>📅 <strong>סקירת CRM חודשית:</strong> [יום] בשעה [שעה]</p>
+<ul>
+<li>הצוות סוקר צינור, איכות נתונים ותכונות חדשות</li>
+</ul>
+<p><strong>לאחר הכשרה זו:</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> היכנסו ל-CRM ואמתו שהפרופיל שלכם שלם</li>
+<li><input disabled="" type="checkbox"> הורידו את האפליקציה הניידת</li>
+<li><input disabled="" type="checkbox"> צרו ליד תרגול אחד בסביבת הדמו</li>
+<li><input disabled="" type="checkbox"> סקרו את הלידים הקיימים שלכם ועדכנו רשומות ישנות</li>
+</ul>
+<p><strong>הערות דובר:</strong>
+&quot;ה-CRM הוא כלי חי — הוא משתפר כשאנחנו לומדים יותר על העסק שלנו. אנחנו מקיימים מפגש סקירה חודשי לדיון במה שעובד, אילו נתונים חסרים לנו, וכיצד לשפר את התהליך שלנו. המשוב שלכם הופך את המערכת לטובה יותר. אם משהו לא ברור, שאלו. אם שדה מבלבל או תהליך עבודה שבור, אמרו למנהל CRM. המטרה היא מערכת שעוזרת לכם לעשות את העבודה שלכם טוב יותר, לא מערכת שיוצרת עבודה נוספת. שאלות לפני שאנחנו נסגרים?&quot;</p>
+<hr>
+<p><em>סוף תסריט מצגת הכשרת CRM</em>
+<em>עודכן לאחרונה: מרץ 2026 | Solaris Energy Panama — לשימוש פנימי בלבד</em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>step 10 operations maintenance — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#00BCD422;color:#00BCD4;border:1px solid #00BCD444;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">מדריך CRM</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>step 10 operations maintenance</h1>
+<p class="subtitle">סולאריס פנמה — מדריך CRM</p>
+</div></div>
+<div class="content"><h1>שלב 10 — תפעול ותחזוקה (O&amp;M)</h1>
+<blockquote>
+<p><strong>מדריך Solaris CRM</strong> | שוק פנמה | שלב 10 מתוך 10</p>
+</blockquote>
+<hr>
+<h2>סקירה כללית</h2>
+<p>תפעול ותחזוקה (O&amp;M) הם מחזור החיים שלאחר ההפעלה של כל מערכת סולארית ש-Solaris מתקינה. תוכנית O&amp;M מבוצעת היטב מבטיחה שמערכות ממשיכות לייצר בתפוקה המתוכננת, לקוחות נשארים מרוצים ונאמנים, ו-Solaris מייצרת הכנסה חודשית חוזרת (MRR) מחוזי שירות.</p>
+<p>O&amp;M אינו תוספת — הוא מודל עסקי. כל מערכת מותקנת היא מערכת יחסי שירות לטווח ארוך. לקוחות שחווים O&amp;M טוב הופכים למקור הפניות, המלצות ומקרי בוחן.</p>
+<hr>
+<h2>רמות שירות O&amp;M</h2>
+<table>
+<thead>
+<tr>
+<th>רמה</th>
+<th>שירותים כלולים</th>
+<th>מחיר שנתי (למערכת)</th>
+<th>מחיר חודשי</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>בסיסי</strong></td>
+<td>בדיקה שנתית + ניקוי, התראות מעקב</td>
+<td>$250/שנה</td>
+<td>לא רלוונטי</td>
+</tr>
+<tr>
+<td><strong>סטנדרט</strong></td>
+<td>ניקוי חצי-שנתי, סקירת מעקב רבעונית, מענה עדיפות</td>
+<td>$480/שנה</td>
+<td>$40/חודש</td>
+</tr>
+<tr>
+<td><strong>פרמיום</strong></td>
+<td>מעקב חודשי, ניקוי דו-שנתי, SLA מענה חירום 48 שעות, דוח ביצועים שנתי</td>
+<td>$960/שנה</td>
+<td>$80/חודש</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>חוזי O&amp;M הם רב-שנתיים (2–5 שנים) עם עלייה שנתית של 3% במחיר. הציעו הנחה לתשלום מקדים של 3+ שנים.</p>
+</blockquote>
+<hr>
+<h2>מעקב — אחריות יומיות</h2>
+<p>צוות O&amp;M של Solaris צריך לסקור את לוח מחוונים המעקב כל יום עסקים:</p>
+<h3>רשימת בדיקת מעקב יומית</h3>
+<ul>
+<li><input disabled="" type="checkbox"> בדקו סקירת צי לכל מערכות עם סטטוס &quot;תקלה&quot; או &quot;לא מקוון&quot;</li>
+<li><input disabled="" type="checkbox"> אמתו שהייצור של אתמול תואם תשואה צפויה (±15% מהאומדן P50 מקובל)</li>
+<li><input disabled="" type="checkbox"> בדקו התראות אובדן תקשורת (ממיר לא מקוון אבל ללא תקלה — בדרך כלל בעיית WiFi)</li>
+<li><input disabled="" type="checkbox"> סקרו התראות אוטומטיות שנוצרו על ידי פלטפורמת המעקב</li>
+<li><input disabled="" type="checkbox"> לכל חריגה, פתחו טיקט O&amp;M ב-CRM והקצו לטכנאי</li>
+</ul>
+<h3>התראות מעקב נפוצות ותגובות</h3>
+<table>
+<thead>
+<tr>
+<th>סוג התראה</th>
+<th>סיבה סבירה</th>
+<th>תגובה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ירידת ייצור &gt;30%</td>
+<td>הצללה, לכלוך, כשל מחרוזת חלקי</td>
+<td>בדיקת שטח תוך 5 ימי עסקים</td>
+</tr>
+<tr>
+<td>מערכת לא מקוונת</td>
+<td>WiFi מנותק, תקלת ממיר, הפסקת חשמל</td>
+<td>התקשרו ללקוח תוך 24 שעות</td>
+</tr>
+<tr>
+<td>מחרוזת לא מייצרת</td>
+<td>כשל פאנל, בעיית מחבר, מפסק מחרוזת</td>
+<td>בדיקת שטח תוך 3 ימי עסקים</td>
+</tr>
+<tr>
+<td>קוד תקלת ממיר</td>
+<td>התחממות יתר, תקלת רשת, שגיאה פנימית</td>
+<td>אבחון מרחוק; ביקור שטח אם לא נפתר תוך 48 שעות</td>
+</tr>
+<tr>
+<td>ירידת ביצועים לאורך חודשים</td>
+<td>לכלוך פאנלים (אבק, גללי ציפורים)</td>
+<td>תזמנו ניקוי</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>לוח תחזוקה מניעתית</h2>
+<h3>לוח תחזוקה ספציפי לפנמה</h3>
+<table>
+<thead>
+<tr>
+<th>משימה</th>
+<th>תדירות</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ניקוי פאנלים</td>
+<td>כל 6 חודשים (עונה יבשה: ינואר–אפריל; תחילת גשמים: מאי)</td>
+<td>אבק בעונה יבשה; חומר אורגני בעונת גשמים</td>
+</tr>
+<tr>
+<td>בדיקה ויזואלית של גג</td>
+<td>כל 6 חודשים</td>
+<td>בדקו נזקי גג, הצללה חדשה, סדקים בפאנלים</td>
+</tr>
+<tr>
+<td>בדיקת חיבורי חשמל</td>
+<td>שנתי</td>
+<td>בדיקת מומנט, הדמיה תרמית אם זמינה</td>
+</tr>
+<tr>
+<td>בדיקת ממיר</td>
+<td>שנתי</td>
+<td>סקירת יומן שגיאות, עדכון קושחה, בדיקת מאוורר קירור</td>
+</tr>
+<tr>
+<td>בדיקת מערכת הארקה</td>
+<td>כל שנתיים</td>
+<td>בדיקת רציפות והתנגדות</td>
+</tr>
+<tr>
+<td>ניתוח ביצועי מחרוזת</td>
+<td>שנתי</td>
+<td>השוו ייצור ברמת מחרוזת; זהו ירידת ביצועים</td>
+</tr>
+<tr>
+<td>דוח ביצועים מלא</td>
+<td>שנתי</td>
+<td>השוו ייצור בפועל לעומת מדוגמן; ניתוח מגמות</td>
+</tr>
+</tbody></table>
+<h3>נוהל ניקוי (אקלים פנמה)</h3>
+<ol>
+<li>השתמשו במים מיוננים או דלי מינרלים (הימנעו ממים קשים — משאירים משקעי סידן)</li>
+<li>מברשות רכות או מגרדות בלבד — לעולם לא ריפודים שוחקים</li>
+<li>נקו בבוקר מוקדם או אחר הצהריים המאוחרות — לעולם לא על פאנלים חמים בשמש אמצע היום (סיכון הלם תרמי)</li>
+<li>בעונה יבשה: אבק וגללי ציפורים הם הלכלוך הראשי</li>
+<li>בעונת גשמים: צמיחת אצות ירוקות נפוצה — השתמשו בתמיסת ניקוי פאנלים מדוללת</li>
+<li>תעדו רמות ייצור לפני הניקוי ואחריו להצגת שיפור</li>
+<li>צלמו כל פאנל פגום שנמצא בניקוי ודווחו מיד</li>
+</ol>
+<hr>
+<h2>ניהול טיקטי O&amp;M</h2>
+<p>כל בעיה יוצרת טיקט במודול O&amp;M של CRM:</p>
+<h3>רמות עדיפות טיקט</h3>
+<table>
+<thead>
+<tr>
+<th>עדיפות</th>
+<th>תיאור</th>
+<th>SLA תגובה</th>
+<th>SLA פתרון</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>קריטי</td>
+<td>מערכת מושבתת לחלוטין, סיכון בטיחותי</td>
+<td>קשר תוך 4 שעות</td>
+<td>באתר תוך 24 שעות</td>
+</tr>
+<tr>
+<td>גבוה</td>
+<td>אובדן ייצור &gt;50%, קוד תקלה פעיל</td>
+<td>קשר תוך 24 שעות</td>
+<td>באתר תוך 3 ימי עסקים</td>
+</tr>
+<tr>
+<td>בינוני</td>
+<td>אובדן ייצור חלקי, בעיית מעקב</td>
+<td>קשר תוך 48 שעות</td>
+<td>פתרון תוך 5 ימי עסקים</td>
+</tr>
+<tr>
+<td>נמוך</td>
+<td>נזק קוסמטי, התראה קלה, בקשת מידע</td>
+<td>קשר תוך 5 ימי עסקים</td>
+<td>פתרון תוך 10 ימי עסקים</td>
+</tr>
+</tbody></table>
+<h3>תהליך עבודה עם טיקטים</h3>
+<ol>
+<li>התראה מתקבלת (פלטפורמת מעקב, שיחת לקוח, או ביקור מתוזמן)</li>
+<li>טיקט נוצר ב-CRM — הקצו עדיפות, קטגוריה וטכנאי</li>
+<li>לקוח מקבל הודעה: &quot;זיהינו [בעיה] במערכת שלכם והקצינו טכנאי.&quot;</li>
+<li>טכנאי מאבחן (מרחוק תחילה, ואחר כך באתר אם נדרש)</li>
+<li>תיקון הושלם — טכנאי מתעד ממצאים, חלקים בשימוש ופתרון</li>
+<li>לקוח מקבל הודעה על פתרון</li>
+<li>טיקט נסגר ב-CRM עם הערות מלאות</li>
+</ol>
+<hr>
+<h2>תביעות אחריות</h2>
+<h3>סיכום אחריות ציוד (התקנות Solaris סטנדרטיות)</h3>
+<table>
+<thead>
+<tr>
+<th>ציוד</th>
+<th>אחריות מוצר</th>
+<th>אחריות ביצועים</th>
+<th>אחריות עבודה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>פאנלים סולאריים</td>
+<td>12 שנה</td>
+<td>25 שנה (≥80% תפוקה)</td>
+<td>10 שנה (Solaris)</td>
+</tr>
+<tr>
+<td>ממיר</td>
+<td>10 שנה (ניתן להארכה)</td>
+<td>—</td>
+<td>10 שנה (Solaris)</td>
+</tr>
+<tr>
+<td>מסגרת</td>
+<td>10 שנה</td>
+<td>—</td>
+<td>10 שנה (Solaris)</td>
+</tr>
+</tbody></table>
+<h3>תהליך תביעת אחריות</h3>
+<ol>
+<li>תעדו את הפגם: תמונות, נתוני מעקב, יומני שגיאות</li>
+<li>אשרו שהפגם מכוסה (לא נגרם על ידי אירוע מזג אוויר, פגיעה מכוונת, או שימוש לרעה)</li>
+<li>צרו קשר עם יצרן הציוד עם: מספר סידורי, תאריך רכישה, הוכחת פגם</li>
+<li>עקבו אחר התביעה ב-CRM: קטגוריית טיקט = &quot;תביעת אחריות&quot;</li>
+<li>אם יצרן מאשר החלפה: תאמו לוגיסטיקה, התקינו וסגרו טיקט</li>
+<li>אם יצרן מעכב: הסלימו ועדכנו לקוח שבועי</li>
+</ol>
+<hr>
+<h2>רשימת משימות</h2>
+<ul>
+<li><input disabled="" type="checkbox"> חוזה O&amp;M הוצע ונחתם (באופן אידיאלי בהפעלה)</li>
+<li><input disabled="" type="checkbox"> מערכת רשומה בלוח מחוונים מעקב Solaris</li>
+<li><input disabled="" type="checkbox"> התראות מעקב מוגדרות למערכת זו</li>
+<li><input disabled="" type="checkbox"> מספר הטלפון של הלקוח רשום לקבלת התראות</li>
+<li><input disabled="" type="checkbox"> בדיקת מעקב ראשונה הושלמה (יום 1 לאחר הפעלה)</li>
+<li><input disabled="" type="checkbox"> סקירת ביצועים ל-30 יום ראשונים הושלמה ושותפה עם לקוח</li>
+<li><input disabled="" type="checkbox"> ביקור תחזוקה מתוזמן ראשון הוזמן (6 חודשים לאחר הפעלה)</li>
+<li><input disabled="" type="checkbox"> חוזה O&amp;M חויב (שנתי או חודשי לפי תנאי חוזה)</li>
+<li><input disabled="" type="checkbox"> בדיקת שביעות רצון לקוח ב-90 יום לאחר הפעלה</li>
+</ul>
+<hr>
+<h2>שדות CRM למילוי</h2>
+<table>
+<thead>
+<tr>
+<th>שדה</th>
+<th>נדרש</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>om_contract_status</code></td>
+<td>כן</td>
+<td>ללא / הוצע / חתום / פעיל / פג תוקף</td>
+</tr>
+<tr>
+<td><code>om_tier</code></td>
+<td>אם פעיל</td>
+<td>בסיסי / סטנדרט / פרמיום</td>
+</tr>
+<tr>
+<td><code>om_contract_start_date</code></td>
+<td>אם חתום</td>
+<td>תאריך התחלה</td>
+</tr>
+<tr>
+<td><code>om_contract_end_date</code></td>
+<td>אם חתום</td>
+<td>תאריך סיום</td>
+</tr>
+<tr>
+<td><code>om_annual_value_usd</code></td>
+<td>אם חתום</td>
+<td>ערך חוזה שנתי</td>
+</tr>
+<tr>
+<td><code>last_maintenance_date</code></td>
+<td>כן</td>
+<td>תאריך תחזוקה אחרונה באתר</td>
+</tr>
+<tr>
+<td><code>next_maintenance_date</code></td>
+<td>כן</td>
+<td>תאריך תחזוקה הבאה מתוזמנת</td>
+</tr>
+<tr>
+<td><code>open_tickets_count</code></td>
+<td>אוטומטי</td>
+<td>מספר טיקטי O&amp;M פתוחים</td>
+</tr>
+<tr>
+<td><code>system_performance_ratio</code></td>
+<td>כן</td>
+<td>ייצור בפועל לעומת ייצור מדוגמן %</td>
+</tr>
+<tr>
+<td><code>lifetime_kwh_produced</code></td>
+<td>אוטומטי</td>
+<td>מאינטגרציית מעקב</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>טעויות נפוצות</h2>
+<ol>
+<li><p><strong>אי-הצעת חוזה O&amp;M בהפעלה.</strong> הזמן הטוב ביותר לחתום על חוזה O&amp;M הוא כשהלקוח נרגש מהמערכת החדשה שלו. המתנה שבועות למעקב מפחיתה המרה משמעותית.</p>
+</li>
+<li><p><strong>התעלמות מהתראות מעקב ימים.</strong> חלק מהצוותים בודקים מעקב רק כשלקוח מתלונן. עד אז, הלקוח כבר איבד אמון. עקבו מדי יום והגיבו באופן יזום.</p>
+</li>
+<li><p><strong>ניקוי פאנלים עם כלים לא נכונים.</strong> מברשות קשות, ריפודים שוחקים, או מים בלחץ גבוה יכולים לשרוט ציפויים אנטי-רפלקטיביים של פאנלים ולבטל את אחריות ביצועי היצרן. השתמשו במברשות רכות מאושרות ומים בלחץ נמוך.</p>
+</li>
+<li><p><strong>אי-תיעוד תביעות אחריות כהלכה.</strong> יצרנים דורשים ראיות ספציפיות: מספר סידורי, תאריך רכישה, ראיות צילום, נתוני מעקב המציגים את התקלה. תיעוד חסר גורם לדחיית תביעות.</p>
+</li>
+<li><p><strong>אי-עדכון רשומות תחזוקה ב-CRM.</strong> אם טכנאי מבקר באתר אבל לא מעדכן את ה-CRM, הטכנאי הבא אין לו היסטוריה ועלול לשכפל עבודה או להחמיץ בעיות חוזרות. כל ביקורי שטח חייבים להיות מתועדים ב-CRM תוך 24 שעות.</p>
+</li>
+</ol>
+<hr>
+<h2>טיפים</h2>
+<ul>
+<li><strong>בנו מסלול O&amp;M.</strong> קבצו לקוחות באותו אזור לאותו מחזור ניקוי. טכנאי שמנקה 5 גגות בשכונה אחת ביום אחד יעיל הרבה יותר מ-5 נסיעות נפרדות.</li>
+<li><strong>שלחו ללקוחות סיכום ייצור חודשי.</strong> PDF של עמוד אחד או הודעת WhatsApp המציגה &quot;המערכת שלכם ייצרה [X kWh] החודש, וחסכה לכם כ-$[X]&quot; שומרת את הלקוח מעורב ומזכירה לו את הערך שהוא מקבל.</li>
+<li><strong>השתמשו בביקורי O&amp;M לייצור הפניות.</strong> כשהטכנאי מגיע לביקור תחזוקה, הוא תמיד צריך לשאול: &quot;האם יש מישהו בשכונה שלכם או בין חבריכם שביקש לגבי סולארי? נשמח להכיר אותם.&quot;</li>
+<li><strong>עקבו אחר יחס ביצועי מערכת (PR).</strong> PR = ייצור בפועל ÷ ייצור צפוי. PR מתחת ל-75% ברציפות אומר שמשהו לא בסדר. בדדו וחקרו באופן יזום.</li>
+<li><strong>צרו דוח ביצועים שנתי.</strong> שלחו לכל לקוח סיכום שנתי המציג: kWh שיוצר, CO₂ שנמנע, כסף שנחסך, סטטוס בריאות מערכת. זהו כלי שימור והפניות עוצמתי.</li>
+</ul>
+<hr>
+<h2>KPI של O&amp;M לעקוב ב-CRM</h2>
+<table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>יעד</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>שיעור צירוף חוזי O&amp;M (% מהמערכות המותקנות)</td>
+<td>≥ 70%</td>
+</tr>
+<tr>
+<td>זמן פתרון טיקט ממוצע</td>
+<td>≤ 5 ימי עסקים</td>
+</tr>
+<tr>
+<td>יחס ביצועי מערכת (ממוצע צי)</td>
+<td>≥ 80%</td>
+</tr>
+<tr>
+<td>ציון שביעות רצון לקוח (NPS)</td>
+<td>≥ 60</td>
+</tr>
+<tr>
+<td>MRR שנתי O&amp;M</td>
+<td>עקבו אחר מגמה חודשית</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>הגעתם לסוף צינור ה-CRM</h2>
+<p>מהקשר הראשון ועד שירות לטווח ארוך — כל שלב במסע לקוח Solaris מנוהל ב-CRM אחד. חזרו להתחלה עבור הליד הבא שלכם:</p>
+<p><strong><a href="./step-01-lead-capture.md">← שלב 01 — לכידת לידים</a></strong> | <strong><a href="./step-09-commissioning.md">← שלב 09 — הפעלה</a></strong></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

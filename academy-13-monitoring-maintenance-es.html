@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Módulo 4.1 — Monitoreo y Mantenimiento — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academia</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Módulo 4.1 — Monitoreo y Mantenimiento</h1>
+<p class="subtitle">Solaris Panamá — Academia</p>
+</div>
+</div>
+<div class="content">
+<h1>Módulo 4.1 — Monitoreo y Mantenimiento</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Módulo 4: Operaciones y Crecimiento</p>
+</blockquote>
+<hr>
+<h2>Descripción General</h2>
+<p>Un sistema solar que funciona silenciosamente durante 25 años no ocurre por accidente. El monitoreo detecta el bajo rendimiento antes de que los clientes lo noten. El mantenimiento preventivo evita que problemas pequeños se conviertan en fallas costosas. En el clima de Panamá, el mantenimiento es más importante — y más frecuente — que en ambientes más secos.</p>
+<p>Este módulo es la base del <strong>negocio de contratos de O&amp;M (Operación y Mantenimiento)</strong> de Solaris — ingresos mensuales recurrentes.</p>
+<hr>
+<h2>Monitoreo Remoto</h2>
+<h3>Qué Monitorear</h3>
+<table>
+<thead>
+<tr>
+<th>Parámetro</th>
+<th>Rango Normal</th>
+<th>Umbral de Alerta</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Producción diaria (kWh)</td>
+<td>Según línea base</td>
+<td>&lt;70% de lo esperado</td>
+</tr>
+<tr>
+<td>Potencia pico (kW)</td>
+<td>Hasta kWp nominal</td>
+<td>&lt;60% en día despejado</td>
+</tr>
+<tr>
+<td>Temperatura del inversor</td>
+<td>20–55°C</td>
+<td>&gt;65°C</td>
+</tr>
+<tr>
+<td>Voltaje del string</td>
+<td>Según diseño</td>
+<td>&gt;5% de desviación del promedio del string</td>
+</tr>
+<tr>
+<td>Voltaje de la red</td>
+<td>114–126V (monofásico)</td>
+<td>Fuera de 110–130V</td>
+</tr>
+<tr>
+<td>Frecuencia de la red</td>
+<td>59.7–60.3 Hz</td>
+<td>Fuera de 59.5–60.5 Hz</td>
+</tr>
+</tbody></table>
+<h3>Plataformas de Monitoreo</h3>
+<table>
+<thead>
+<tr>
+<th>Plataforma</th>
+<th>Marca de Inversor</th>
+<th>Características</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Huawei FusionSolar</td>
+<td>Huawei</td>
+<td>Detección de fallas con IA, datos por string</td>
+</tr>
+<tr>
+<td>mySolarEdge</td>
+<td>SolarEdge</td>
+<td>Monitoreo a nivel de panel (con optimizadores)</td>
+</tr>
+<tr>
+<td>Fronius Solar.web</td>
+<td>Fronius</td>
+<td>Excelente gestión de múltiples sitios</td>
+</tr>
+<tr>
+<td>ShinePhone / ShineServer</td>
+<td>Growatt</td>
+<td>Básico a intermedio</td>
+</tr>
+<tr>
+<td>Solar-Log</td>
+<td>Multi-marca</td>
+<td>Gestión profesional de flota</td>
+</tr>
+<tr>
+<td>Sungrow iSolarCloud</td>
+<td>Sungrow</td>
+<td>App móvil sólida</td>
+</tr>
+</tbody></table>
+<p><strong>Integración con Solaris CRM:</strong> Conectar todos los sistemas de clientes a un panel de monitoreo central. Configurar alertas automáticas por bajo rendimiento.</p>
+<h3>Producción de Referencia</h3>
+<p>Para cada sistema instalado, calcular y registrar el <strong>perfil de producción mensual esperado</strong>:</p>
+<pre><code>kWh esperados (mes M) = kWp × PSH(M) × Días(M) × PR
+</code></pre>
+<p>Usar los PSH mensuales específicos del sitio desde PVGIS. Almacenar en el CRM. Usar como línea base para la detección de anomalías.</p>
+<p><strong>Ejemplo — Sistema de 8 kWp en Ciudad de Panamá:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Mes</th>
+<th>PSH</th>
+<th>Días</th>
+<th>kWh Esperados</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Enero</td>
+<td>5.6</td>
+<td>31</td>
+<td>1,084</td>
+</tr>
+<tr>
+<td>Febrero</td>
+<td>5.8</td>
+<td>28</td>
+<td>1,013</td>
+</tr>
+<tr>
+<td>Marzo</td>
+<td>6.0</td>
+<td>31</td>
+<td>1,161</td>
+</tr>
+<tr>
+<td>Abril</td>
+<td>5.2</td>
+<td>30</td>
+<td>972</td>
+</tr>
+<tr>
+<td>Mayo</td>
+<td>4.0</td>
+<td>31</td>
+<td>774</td>
+</tr>
+<tr>
+<td>Junio</td>
+<td>3.6</td>
+<td>30</td>
+<td>673</td>
+</tr>
+<tr>
+<td>Julio</td>
+<td>3.8</td>
+<td>31</td>
+<td>736</td>
+</tr>
+<tr>
+<td>Agosto</td>
+<td>3.7</td>
+<td>31</td>
+<td>717</td>
+</tr>
+<tr>
+<td>Septiembre</td>
+<td>3.5</td>
+<td>30</td>
+<td>655</td>
+</tr>
+<tr>
+<td>Octubre</td>
+<td>3.6</td>
+<td>31</td>
+<td>697</td>
+</tr>
+<tr>
+<td>Noviembre</td>
+<td>4.2</td>
+<td>30</td>
+<td>786</td>
+</tr>
+<tr>
+<td>Diciembre</td>
+<td>5.3</td>
+<td>31</td>
+<td>1,027</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Programa de Mantenimiento Preventivo (Panamá)</h2>
+<p>El clima tropical de Panamá requiere un mantenimiento más frecuente que los climas templados. Desarrollar contratos de O&amp;M en torno a este programa.</p>
+<h3>Cada 3 Meses — Limpieza de Paneles</h3>
+<p>Fuentes de suciedad específicas de Panamá:</p>
+<ul>
+<li>Polvo de arcilla roja de caminos sin pavimentar (temporada seca — diciembre a abril)</li>
+<li>Hojas de mango/palma y excremento de aves (todo el año)</li>
+<li>Polen (pico en temporada seca)</li>
+<li>Residuo de salitre (ubicaciones costeras)</li>
+</ul>
+<p><strong>Procedimiento de limpieza:</strong></p>
+<ol>
+<li>Programar la limpieza en la mañana (evitar choque térmico con agua fría en paneles calientes)</li>
+<li>Usar cepillo suave + agua tibia con jabón suave no abrasivo (o solo agua)</li>
+<li>Enjuagar bien — sin residuos de jabón</li>
+<li>NO usar lavadora a presión alta — daña el encapsulante de las celdas con el tiempo</li>
+<li>Nunca fregar con materiales abrasivos</li>
+<li>Revisar grietas visibles, delaminación o decoloración mientras se limpia</li>
+<li>Tomar fotos; registrar en CRM</li>
+</ol>
+<p><strong>Impacto en la producción por paneles sucios:</strong> 5–15% de pérdida en temporada seca; menos durante la temporada lluviosa (la lluvia natural limpia).</p>
+<h3>Cada 6 Meses — Inspección Eléctrica</h3>
+<p>Realizar:</p>
+<ul>
+<li><input disabled="" type="checkbox"> Revisar todos los conectores MC4: asentados, sin corrosión, sin decoloración (señales térmicas)</li>
+<li><input disabled="" type="checkbox"> Inspeccionar los recorridos de cables: sin agrietamiento por UV, sin rozaduras en bordes metálicos</li>
+<li><input disabled="" type="checkbox"> Verificar amarras de cable y abrazaderas de conduit: reemplazar las que hayan fallado</li>
+<li><input disabled="" type="checkbox"> Verificar ranuras de ventilación del inversor: libres de insectos y escombros</li>
+<li><input disabled="" type="checkbox"> Revisar el registro de errores del inversor: ¿hay fallas recurrentes?</li>
+<li><input disabled="" type="checkbox"> Probar el interruptor de desconexión AC: opera libremente</li>
+<li><input disabled="" type="checkbox"> Inspección visual del techo: sin paneles desplazados, sin herraje de montaje aflojado</li>
+<li><input disabled="" type="checkbox"> Inspeccionar los sellos de penetración del techo: sin agrietamiento ni separación</li>
+</ul>
+<h3>Anualmente — Inspección Completa del Sistema</h3>
+<p>Realizar todas las tareas de 3 y 6 meses más:</p>
+<ul>
+<li><input disabled="" type="checkbox"> Escaneo térmico (infrarrojo) de los strings de paneles si hay cámara disponible — detecta puntos calientes</li>
+<li><input disabled="" type="checkbox"> Verificación de torque en el herraje de montaje (muestra del 10%)</li>
+<li><input disabled="" type="checkbox"> Prueba de continuidad de puesta a tierra: &lt;1 Ω desde el marco del panel hasta la tierra</li>
+<li><input disabled="" type="checkbox"> Prueba de resistencia de aislamiento (megóhmetro): &gt;1 MΩ en todos los circuitos de string</li>
+<li><input disabled="" type="checkbox"> Limpieza del filtro de aire del inversor (si es de modelo con ventilador)</li>
+<li><input disabled="" type="checkbox"> Revisar la producción del año vs. la esperada — calcular PR real</li>
+<li><input disabled="" type="checkbox"> Actualizar la línea base de monitoreo del cliente si se detecta degradación de paneles</li>
+<li><input disabled="" type="checkbox"> Revisar el estado de la garantía y los próximos vencimientos</li>
+</ul>
+<h3>Después de Tormentas / Inspección de Emergencia</h3>
+<p>La temporada lluviosa de Panamá trae tormentas eléctricas vespertinas. Después de cualquier tormenta importante (viento fuerte, relámpagos):</p>
+<ul>
+<li><input disabled="" type="checkbox"> Inspección visual de todos los paneles — grietas, desplazamiento</li>
+<li><input disabled="" type="checkbox"> Revisar todo el herraje de montaje — pernos, empalmes de riel, anclajes del techo</li>
+<li><input disabled="" type="checkbox"> Revisar el inversor para ver si hay códigos de error (los relámpagos pueden activar los dispositivos de protección)</li>
+<li><input disabled="" type="checkbox"> Verificar que la puesta a tierra esté intacta</li>
+<li><input disabled="" type="checkbox"> Revisar todos los sellos de penetración del techo — la tormenta puede haberlos aflojado</li>
+<li><input disabled="" type="checkbox"> Prueba de SPD: los dispositivos SPD pueden activarse y necesitar reemplazo después de un evento de rayo directo</li>
+</ul>
+<hr>
+<h2>Resolución de Problemas Comunes</h2>
+<h3>Sistema Sin Producción</h3>
+<table>
+<thead>
+<tr>
+<th>Síntoma</th>
+<th>Causa Probable</th>
+<th>Acción</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Inversor apagado, sin pantalla</td>
+<td>Corte de la red o breaker disparado</td>
+<td>Verificar electricidad de la distribuidora; reiniciar breaker</td>
+</tr>
+<tr>
+<td>Inversor muestra &quot;falla de red&quot;</td>
+<td>Voltaje/frecuencia de la red fuera de rango</td>
+<td>Verificar distribuidora; reiniciar cuando la red se estabilice</td>
+</tr>
+<tr>
+<td>Producción muy baja (10–30% de lo esperado)</td>
+<td>Sombra parcial, paneles sucios o falla de string</td>
+<td>Revisar sombra, limpiar paneles, verificar voltaje del string</td>
+</tr>
+<tr>
+<td>Producción al ~50% de lo esperado</td>
+<td>Canal MPPT/string fallido</td>
+<td>Revisar fusibles del string, conexiones MC4</td>
+</tr>
+<tr>
+<td>Alerta de sobrecalentamiento del inversor</td>
+<td>Ventilación bloqueada o calor ambiental excesivo</td>
+<td>Limpiar ventilación; agregar sombra para el inversor</td>
+</tr>
+</tbody></table>
+<h3>Un String con Bajo Rendimiento</h3>
+<ol>
+<li>Medir Voc de cada string en la entrada del inversor (con el inversor apagado)</li>
+<li>Comparar strings — si uno está 10%+ más bajo, ese string tiene un problema</li>
+<li>Recorrer el string: medir el voltaje en cada panel en secuencia para aislar la falla</li>
+<li>Culpables comunes: conector MC4 fallido, un panel agrietado/con bypass, celda con microgrieta</li>
+</ol>
+<h3>Códigos de Falla del Inversor</h3>
+<p>La mayoría de los fabricantes de inversores publican guías de referencia de códigos de falla. Códigos comunes:</p>
+<table>
+<thead>
+<tr>
+<th>Tipo de Código</th>
+<th>Causa Típica</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sobrevoltaje/subtensión de red</td>
+<td>Fluctuación de la distribuidora — se recupera automáticamente</td>
+</tr>
+<tr>
+<td>Falla de aislamiento (GFCI)</td>
+<td>Falla a tierra en circuito DC; revisar cables</td>
+</tr>
+<tr>
+<td>Sobre temperatura</td>
+<td>Ventilación bloqueada</td>
+</tr>
+<tr>
+<td>Polaridad inversa del string</td>
+<td>Error de cableado; apagar y corregir</td>
+</tr>
+<tr>
+<td>Comunicación perdida</td>
+<td>Wi-Fi desconectado; revisar router</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Estructura del Contrato de O&amp;M</h2>
+<p>Los contratos de O&amp;M crean <strong>Ingresos Mensuales Recurrentes (MRR)</strong> para Solaris.</p>
+<h3>Paquetes Típicos de O&amp;M</h3>
+<table>
+<thead>
+<tr>
+<th>Nivel</th>
+<th>Incluye</th>
+<th>Precio Mensual</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Básico</td>
+<td>Monitoreo remoto + inspección anual</td>
+<td>$25–40/mes</td>
+</tr>
+<tr>
+<td>Estándar</td>
+<td>Monitoreo remoto + inspección semestral + limpieza de paneles</td>
+<td>$45–70/mes</td>
+</tr>
+<tr>
+<td>Premium</td>
+<td>Monitoreo remoto + limpieza trimestral + inspección anual completa + respuesta en 24 horas</td>
+<td>$80–120/mes</td>
+</tr>
+</tbody></table>
+<h3>Términos del Contrato de O&amp;M</h3>
+<ul>
+<li><strong>Duración:</strong> 1, 2 o 3 años (ofrecer descuento por compromiso de 2–3 años)</li>
+<li><strong>Tiempo de respuesta:</strong> 48 horas para no crítico; 24 horas para crítico (sistema apagado)</li>
+<li><strong>Qué incluye:</strong> Mano de obra para mantenimiento programado; los repuestos son adicionales</li>
+<li><strong>Exclusiones:</strong> Daños por vandalismo, inundaciones, huracanes, desastres naturales</li>
+<li><strong>Ajuste de precio:</strong> Incluir cláusula de ajuste de precio anual del 3–5%</li>
+</ul>
+<h3>Meta de MRR por O&amp;M</h3>
+<table>
+<thead>
+<tr>
+<th>Sistemas con O&amp;M</th>
+<th>Precio Promedio Mensual</th>
+<th>Ingresos Mensuales O&amp;M</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>20 sistemas</td>
+<td>$50</td>
+<td>$1,000</td>
+</tr>
+<tr>
+<td>50 sistemas</td>
+<td>$55</td>
+<td>$2,750</td>
+</tr>
+<tr>
+<td>100 sistemas</td>
+<td>$60</td>
+<td>$6,000</td>
+</tr>
+<tr>
+<td>200 sistemas</td>
+<td>$60</td>
+<td>$12,000</td>
+</tr>
+</tbody></table>
+<p><strong>El O&amp;M es la parte más rentable de un negocio solar</strong> — bajo costo marginal después de la primera inspección, y construye una relación que genera referencias y oportunidades de venta adicional.</p>
+<hr>
+<h2>Seguimiento de Mantenimiento en el CRM</h2>
+<p>Registrar en Solaris CRM después de cada visita de mantenimiento:</p>
+<ul>
+<li>Fecha y técnico</li>
+<li>Tareas realizadas</li>
+<li>Notas sobre el estado de los paneles</li>
+<li>Datos de producción revisados (real vs. esperado)</li>
+<li>Problemas encontrados y acciones tomadas</li>
+<li>Fecha de la próxima visita programada</li>
+<li>Comentarios/observaciones del cliente</li>
+<li>Fotos adjuntas</li>
+</ul>
+<hr>
+<h2>Errores Comunes de Mantenimiento</h2>
+<ul>
+<li><strong>Solo limpiar cuando el cliente llama</strong> — un programa proactivo de limpieza es más profesional y previene pérdidas de producción</li>
+<li><strong>No registrar las visitas de mantenimiento</strong> — crea problemas de responsabilidad e imposibilita el seguimiento de problemas recurrentes</li>
+<li><strong>Ignorar fallas de baja gravedad del inversor</strong> — una falla &quot;menor&quot; registrada repetidamente suele preceder una falla mayor</li>
+<li><strong>Usar productos de limpieza agresivos</strong> — Tilex, cloro o abrasivos pueden degradar los recubrimientos de los paneles y anular las garantías</li>
+<li><strong>No reemplazar dispositivos SPD disparados</strong> — un SPD disparado no ofrece protección; reemplazar después de cualquier evento de rayo significativo</li>
+</ul>
+<hr>
+<p><em>Siguiente: <a href="14-customer-management.md">Módulo 4.2 — Gestión de Clientes</a></em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

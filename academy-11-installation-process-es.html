@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Módulo 3.3 — Proceso de Instalación — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academia</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Módulo 3.3 — Proceso de Instalación</h1>
+<p class="subtitle">Solaris Panamá — Academia</p>
+</div>
+</div>
+<div class="content">
+<h1>Módulo 3.3 — Proceso de Instalación</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Módulo 3: Operaciones Técnicas</p>
+</blockquote>
+<hr>
+<h2>Descripción General</h2>
+<p>Una instalación profesional protege la inversión del cliente, satisface los requisitos de inspección de ASEP y previene reclamos de garantía. El clima tropical de Panamá — alta humedad, intensa radiación UV, tormentas vespertinas y viento — exige prácticas de construcción que van más allá de la capacitación solar genérica.</p>
+<p><strong>Tiempo típico de instalación:</strong></p>
+<ul>
+<li>Residencial 5–10 kWp: <strong>1–2 días</strong> (equipo de 2 personas)</li>
+<li>Comercial 30–100 kWp: <strong>3–7 días</strong> (equipo de 3–5 personas)</li>
+</ul>
+<hr>
+<h2>Preparación Previa a la Instalación</h2>
+<h3>1–2 Días Antes</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Equipos entregados y verificados contra la lista de materiales (BOM)</li>
+<li><input disabled="" type="checkbox"> Verificar cantidad de paneles, modelo del inversor, longitudes de cable</li>
+<li><input disabled="" type="checkbox"> Todos los dispositivos de protección y conectores disponibles</li>
+<li><input disabled="" type="checkbox"> Herramientas y equipo de seguridad revisados</li>
+<li><input disabled="" type="checkbox"> Cliente notificado de la fecha y hora de instalación</li>
+<li><input disabled="" type="checkbox"> ENSA/Naturgy notificada si es requerido (algunos distritos exigen aviso previo)</li>
+<li><input disabled="" type="checkbox"> Permiso de trabajo publicado en el sitio (si aplica requisito municipal)</li>
+</ul>
+<h3>Verificación del Equipo el Día de la Instalación</h3>
+<pre><code>Paneles:    [ ] Cantidad correcta  [ ] Sin daños visibles  [ ] Mismo modelo/lote
+Inversor:   [ ] Modelo correcto  [ ] Sin daños de envío
+Cables:     [ ] Calibre y longitud correctos  [ ] Certificados para solar (no cable NM estándar)
+Conectores: [ ] MC4 IP68  [ ] Misma marca que el fabricante del panel (o compatible)
+Soportes:   [ ] Todas las piezas de riel  [ ] Todas las abrazaderas  [ ] Todo el herraje
+Protección: [ ] Breakers  [ ] SPD  [ ] RCD  [ ] Cajas de registro
+</code></pre>
+<hr>
+<h2>Requisitos de Seguridad</h2>
+<h3>Equipos de Protección Personal (EPP)</h3>
+<table>
+<thead>
+<tr>
+<th>Artículo</th>
+<th>Requerido Para</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Casco de seguridad</td>
+<td>Todo trabajo en techo</td>
+</tr>
+<tr>
+<td>Arnés + línea de vida (detención de caída)</td>
+<td>Techos &gt;2m o inclinación &gt;15°</td>
+</tr>
+<tr>
+<td>Botas antideslizantes</td>
+<td>Todo trabajo en techo</td>
+</tr>
+<tr>
+<td>Lentes de seguridad</td>
+<td>Perforación, corte, engarzado</td>
+</tr>
+<tr>
+<td>Guantes aislados</td>
+<td>Conexiones eléctricas</td>
+</tr>
+<tr>
+<td>Chaleco reflectivo</td>
+<td>Al trabajar cerca del tráfico</td>
+</tr>
+</tbody></table>
+<h3>Consideraciones de Seguridad Específicas para Panamá</h3>
+<p><strong>Tormentas vespertinas:</strong></p>
+<ul>
+<li>Verificar el pronóstico del tiempo antes de comenzar el trabajo cada día</li>
+<li>Temporada lluviosa de Panamá (mayo–noviembre): detener trabajos en techo si se escucha trueno a menos de 30 km</li>
+<li>Nunca conectar componentes eléctricos bajo la lluvia</li>
+</ul>
+<p><strong>Calor y deshidratación:</strong></p>
+<ul>
+<li>Las temperaturas en techos de zinc pueden alcanzar 65–70°C al mediodía bajo el sol</li>
+<li>Programar trabajos en techo en la mañana temprano (7–11am) durante la temporada seca</li>
+<li>Descansos para hidratación obligatorios cada 45 minutos</li>
+</ul>
+<p><strong>Seguridad eléctrica:</strong></p>
+<ul>
+<li>Los paneles están activos a la luz del día — tratar todos los cables DC como energizados</li>
+<li>Cubrir los paneles con lonas opacas al realizar conexiones de circuito activo</li>
+<li>Usar herramientas aisladas para todo trabajo DC</li>
+<li>Regla de dos personas: nunca trabajar solo en circuitos activos</li>
+</ul>
+<hr>
+<h2>Fase 1: Estructura de Montaje</h2>
+<h3>Paso 1: Marcado del Diseño</h3>
+<ul>
+<li>Transferir el diseño de paneles del plano al techo</li>
+<li>Marcar posiciones de vigas/correas (usar detector de vigas o golpear en techos metálicos)</li>
+<li>Marcar puntos de anclaje asegurando que los fijadores lleguen a los miembros estructurales, no solo al revestimiento</li>
+</ul>
+<h3>Paso 2: Instalar Anclajes en el Techo</h3>
+<p><strong>Techo de lámina metálica (zinc):</strong></p>
+<ol>
+<li>Perforar agujero piloto (mismo tamaño que el diámetro de raíz del fijador)</li>
+<li>Aplicar sellador de caucho butílico en la parte inferior del soporte</li>
+<li>Instalar pie en L o gancho con tornillo de cabeza hexagonal autorroscante de acero inoxidable</li>
+<li>Aplicar sellador sobre la cabeza del fijador</li>
+<li>Prueba: jalar — el anclaje no debe moverse</li>
+</ol>
+<p><strong>Techo de concreto/plano:</strong></p>
+<ol>
+<li>Marcar y perforar agujeros de anclaje</li>
+<li>Insertar anclajes de expansión (M8 o M10 de acero inoxidable)</li>
+<li>Aplicar parche de membrana impermeable si se penetra membrana existente</li>
+</ol>
+<p><strong>Techo de teja de barro:</strong></p>
+<ol>
+<li>Retirar cuidadosamente las tejas en los puntos de anclaje (guardar para reinstalar)</li>
+<li>Instalar ganchos para teja a través de los listones expuestos</li>
+<li>Reinstalar tejas alrededor de los ganchos</li>
+<li>Sellar alrededor de los ganchos con sellador de techo compatible</li>
+</ol>
+<h3>Paso 3: Instalar Rieles</h3>
+<ol>
+<li>Conectar rieles a pies en L/ganchos usando pernos en T y tuercas de canal</li>
+<li>Usar empalmes de riel en las uniones; asegurar espacios en los empalmes para expansión térmica</li>
+<li>Alinear rieles usando hilo de nivelación — crítico para la alineación de paneles</li>
+<li>Apretar todos los pernos según las especificaciones del fabricante (típicamente 10–14 Nm)</li>
+</ol>
+<p><strong>Consejo para Panamá:</strong> Usar <strong>rieles de aluminio anodizado</strong> (6063-T5 o superior). El aluminio sin tratar puede picarse en la atmósfera de humedad + ambiente industrial de Panamá, cerca del canal.</p>
+<h3>Paso 4: Conexión a Tierra</h3>
+<ul>
+<li>Instalar terminal de puesta a tierra en cada sección de riel</li>
+<li>Unir todas las secciones de riel con cable de cobre desnudo de 6 mm²</li>
+<li>Llevar el cable de conexión equipotencial a la varilla de tierra (o conectar al sistema de tierra del edificio)</li>
+</ul>
+<hr>
+<h2>Fase 2: Instalación de Paneles</h2>
+<h3>Paso 1: Subir los Paneles al Techo</h3>
+<ul>
+<li>Usar cuerda y canastilla para paneles en techos &gt;3m; nunca cargar paneles por una escalera sin apoyo</li>
+<li>Al menos dos personas para paneles de &gt;1.8m de largo</li>
+<li>No pisar los paneles</li>
+</ul>
+<h3>Paso 2: Instalar Paneles en los Rieles</h3>
+<ol>
+<li>Deslizar los pernos en T de la abrazadera central en el canal del riel</li>
+<li>Posicionar el primer panel; usar abrazaderas de extremo en el lado alejado</li>
+<li>Usar abrazaderas centrales entre paneles adyacentes</li>
+<li>Dejar espacio para expansión térmica: <strong>mínimo 3mm entre paneles</strong></li>
+<li>Apretar abrazaderas centrales y de extremo según especificaciones (típicamente 15–20 Nm)</li>
+<li>Verificar que todos los paneles estén nivelados y alineados</li>
+</ol>
+<h3>Paso 3: Conexiones de Conectores MC4</h3>
+<ol>
+<li>Tender cables positivos (rojos) y negativos (negros) en recorridos organizados</li>
+<li>Usar amarras de cable para sujetar cables a los rieles cada 30 cm — previene daños por vibración del viento</li>
+<li>Engargar contactos MC4 usando la herramienta de engarzado MC4 adecuada (no alicates)</li>
+<li>Conectar paneles en serie (positivo de uno al negativo del siguiente)</li>
+<li>Tapar cualquier conector MC4 que no se use con tapas MC4 — NUNCA dejar conectores abiertos</li>
+<li>Etiquetar el positivo y negativo de cada string en cada extremo</li>
+</ol>
+<p><strong>Regla crítica:</strong> Nunca conectar strings DC al inversor hasta que TODAS las conexiones estén completas y verificadas.</p>
+<hr>
+<h2>Fase 3: Inversor y Sistema Eléctrico</h2>
+<h3>Paso 1: Montar el Inversor</h3>
+<ul>
+<li>Elegir una pared sombreada y bien ventilada — preferiblemente orientada al norte o bajo el alero del techo</li>
+<li>Espacio libre: 30 cm arriba y abajo, 15 cm a los lados (según fabricante)</li>
+<li>Evitar montar donde la luz solar directa caliente la carcasa</li>
+<li>Altura: 1.0–1.8m del suelo (para acceso cómodo de servicio)</li>
+<li>Montar con pernos de acero inoxidable en mampostería o estructura de madera</li>
+</ul>
+<h3>Paso 2: Cableado DC del Techo al Inversor</h3>
+<ol>
+<li>Tender cables DC en conduit de PVC resistente a UV o conduit metálico</li>
+<li>En penetraciones del techo: usar accesorios de conduit herméticos; sellar con espuma expansiva + silicona</li>
+<li>Etiquetar cada conduit: &quot;SOLAR DC — ACTIVO A LA LUZ DEL DÍA&quot;</li>
+<li>En el inversor: instalar interruptor/desconexión DC antes de los terminales de entrada del inversor</li>
+<li>Conectar strings: verificar polaridad con multímetro antes de insertar MC4</li>
+</ol>
+<p><strong>Verificación de polaridad:</strong></p>
+<pre><code>Voltaje DC esperado = Voc del panel × Número de paneles en serie × corrección de temperatura
+Medir con multímetro: debe coincidir dentro de ±5%
+Terminal positivo = voltaje más positivo (sonda roja = cable +)
+</code></pre>
+<h3>Paso 3: Dispositivos de Protección</h3>
+<p>Instalar según el DU:</p>
+<ol>
+<li>Caja de protección DC: fusibles por string, interruptor principal DC, SPD DC</li>
+<li>Caja de protección AC: breaker AC, SPD AC, RCD (30mA)</li>
+<li>Etiquetar todos los dispositivos con sus calibres e identificadores de circuito</li>
+</ol>
+<h3>Paso 4: Conexión AC al Tablero Principal</h3>
+<ol>
+<li>Instalar breaker de circuito AC dedicado para solar en el tablero principal</li>
+<li>Tender cable AC en conduit desde el inversor al tablero principal</li>
+<li>Conectar: salida AC del inversor → protección AC → breaker solar del tablero principal</li>
+<li>Verificar que el breaker esté en posición OFF antes de conectar</li>
+</ol>
+<h3>Paso 5: Sistema de Puesta a Tierra</h3>
+<ol>
+<li>Clavar varilla de tierra (mínimo 1.5m enchapada en cobre, 16mm de diámetro) al menos 1m del edificio</li>
+<li>Conectar varilla de tierra con cobre desnudo de 6 mm² a la barra de puesta a tierra del tablero principal</li>
+<li>Unir chasis del inversor, rieles de montaje, carcasa del tablero AC a la barra de tierra</li>
+<li>Verificar continuidad: &lt;1 ohm desde el marco del panel hasta la varilla de tierra</li>
+</ol>
+<hr>
+<h2>Fase 4: Verificaciones de Calidad (Pre-Puesta en Servicio)</h2>
+<p>Antes de energizar, verificar:</p>
+<ul>
+<li><input disabled="" type="checkbox"> Todos los conectores MC4 completamente asentados (se escucha el clic, no se pueden separar a mano)</li>
+<li><input disabled="" type="checkbox"> Sin conductores expuestos en ningún lugar</li>
+<li><input disabled="" type="checkbox"> Todas las entradas de conduit selladas</li>
+<li><input disabled="" type="checkbox"> Continuidad de puesta a tierra medida: &lt;1 ohm</li>
+<li><input disabled="" type="checkbox"> Voltaje del string DC medido y correcto</li>
+<li><input disabled="" type="checkbox"> Polaridad del string DC correcta en la entrada del inversor</li>
+<li><input disabled="" type="checkbox"> Todos los breakers e interruptores en posición OFF</li>
+<li><input disabled="" type="checkbox"> Techo libre de herramientas y escombros</li>
+<li><input disabled="" type="checkbox"> Montaje del inversor seguro</li>
+</ul>
+<hr>
+<h2>Lista de Verificación de Humedad y Estanqueidad para Panamá</h2>
+<ul>
+<li><input disabled="" type="checkbox"> Todas las penetraciones del techo selladas con silicona para uso tropical (curado neutro)</li>
+<li><input disabled="" type="checkbox"> Todas las cajas eléctricas exteriores: mínimo IP65; accesorios de conduit para exterior</li>
+<li><input disabled="" type="checkbox"> Conectores MC4 completamente acoplados; sin conexiones parciales</li>
+<li><input disabled="" type="checkbox"> Bandejas de cables con orificios de drenaje en los puntos bajos (prevenir acumulación de agua)</li>
+<li><input disabled="" type="checkbox"> Inversor: ranuras de ventilación orientadas hacia abajo o protegidas del ingreso de lluvia</li>
+<li><input disabled="" type="checkbox"> Todos los metales distintos separados con pasta anticorrosión (ej., contacto de zinc y aluminio)</li>
+</ul>
+<hr>
+<h2>Errores Comunes de Instalación</h2>
+<ul>
+<li><strong>Apretar demasiado las abrazaderas de los paneles</strong> — los marcos de paneles agrietados anulan la garantía; usar llave de torque</li>
+<li><strong>Mezclar marcas de MC4</strong> — Amphenol + Stäubli = posible riesgo de incendio; no son compatibles MC4</li>
+<li><strong>Sellado inadecuado</strong> — una temporada lluviosa y un mal sello en la penetración del techo se convierte en una fuga</li>
+<li><strong>Paneles instalados al revés</strong> — error en el cableado de strings positivo/negativo; siempre confirmar la polaridad</li>
+<li><strong>Sin etiquetado de paneles</strong> — dificulta la resolución de problemas futuros; etiquetar cada string claramente</li>
+<li><strong>Reducir costos en la puesta a tierra</strong> — los inspectores de ASEP verifican; un enlace equipotencial faltante = falla en la inspección</li>
+</ul>
+<hr>
+<p><em>Siguiente: <a href="12-commissioning.md">Módulo 3.4 — Puesta en Servicio</a></em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

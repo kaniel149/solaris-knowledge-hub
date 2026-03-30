@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Módulo 1.3 — Guía de Equipos — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academia</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Módulo 1.3 — <span class="accent">Guía</span> de Equipos</h1>
+<p class="subtitle">Solaris Panamá — Academia</p>
+</div>
+</div>
+<div class="content">
+<h1>Módulo 1.3 — Guía de Equipos</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Módulo 1: Fundamentos Solares</p>
+</blockquote>
+<hr>
+<h2>Descripción General</h2>
+<p>Elegir el equipo correcto es fundamental para el rendimiento del sistema, la satisfacción del cliente y el soporte de garantía. Esta guía cubre las principales categorías de equipos disponibles en el mercado panameño y qué aspectos considerar.</p>
+<hr>
+<h2>1. Paneles Solares</h2>
+<h3>Qué Buscar</h3>
+<table>
+<thead>
+<tr>
+<th>Especificación</th>
+<th>Residencial</th>
+<th>Comercial</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Potencia de salida</td>
+<td>400–500 Wp</td>
+<td>500–700 Wp</td>
+</tr>
+<tr>
+<td>Eficiencia</td>
+<td>≥20%</td>
+<td>≥21%</td>
+</tr>
+<tr>
+<td>Coeficiente de temperatura (Pmax)</td>
+<td>≤ -0.35%/°C</td>
+<td>≤ -0.35%/°C</td>
+</tr>
+<tr>
+<td>Garantía — producto</td>
+<td>12–15 años</td>
+<td>12–15 años</td>
+</tr>
+<tr>
+<td>Garantía — rendimiento</td>
+<td>25–30 años</td>
+<td>25–30 años</td>
+</tr>
+<tr>
+<td>Clasificación IP</td>
+<td>IP67/IP68</td>
+<td>IP67/IP68</td>
+</tr>
+</tbody></table>
+<h3>Marcas Disponibles en Panamá</h3>
+<table>
+<thead>
+<tr>
+<th>Marca</th>
+<th>Origen</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>LONGi</td>
+<td>China</td>
+<td>Líder del mercado, serie HiMO con excelente relación calidad-precio</td>
+</tr>
+<tr>
+<td>JA Solar</td>
+<td>China</td>
+<td>Confiable, fuerte soporte de garantía en LATAM</td>
+</tr>
+<tr>
+<td>Jinko Solar</td>
+<td>China</td>
+<td>Alta eficiencia, serie Tiger muy popular</td>
+</tr>
+<tr>
+<td>Canadian Solar</td>
+<td>Canadá/China</td>
+<td>Buena red de distribuidores en LATAM</td>
+</tr>
+<tr>
+<td>SunPower</td>
+<td>EE.UU.</td>
+<td>Monocristalino premium, máxima eficiencia</td>
+</tr>
+<tr>
+<td>Risen Energy</td>
+<td>China</td>
+<td>Opción económica para proyectos sensibles al costo</td>
+</tr>
+</tbody></table>
+<p><strong>Recomendación Solaris:</strong> LONGi Hi-MO5/6 o JA Solar DeepBlue 3.0 para uso residencial; Jinko Tiger Neo para proyectos comerciales premium.</p>
+<h3>Requisitos Específicos para Panamá</h3>
+<ul>
+<li>Todos los paneles deben tener <strong>resistencia a PID</strong> (Degradación Inducida por Potencial) — la alta humedad acelera este fenómeno</li>
+<li>Verificar que los paneles hayan pasado la <strong>prueba de corrosión por niebla salina (IEC 61701)</strong> para proyectos costeros</li>
+<li>Los <strong>paneles bifaciales</strong> pueden obtener entre 5–15% de rendimiento adicional en techos planos blancos o montajes en tierra</li>
+</ul>
+<hr>
+<h2>2. Inversores</h2>
+<h3>Inversores de Cadena (String)</h3>
+<p>La opción más común para uso residencial y comercial en Panamá.</p>
+<p><strong>Principales marcas:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Marca</th>
+<th>Modelos Principales</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Huawei FusionSolar</td>
+<td>SUN2000 3–100KTL</td>
+<td>Mejor aplicación de monitoreo, optimización con IA</td>
+</tr>
+<tr>
+<td>SolarEdge</td>
+<td>SE3000H–SE10000H</td>
+<td>Optimizadores CC para sombra, excelente seguridad</td>
+</tr>
+<tr>
+<td>Fronius</td>
+<td>Symo, Primo</td>
+<td>Calidad austríaca, fuerte soporte técnico</td>
+</tr>
+<tr>
+<td>Growatt</td>
+<td>Series MIN, MID, MAX</td>
+<td>Económico, bueno para uso residencial</td>
+</tr>
+<tr>
+<td>Sungrow</td>
+<td>Serie SG</td>
+<td>Confiable, presencia creciente en LATAM</td>
+</tr>
+<tr>
+<td>ABB/FIMER</td>
+<td>Series Uno, Trio</td>
+<td>Grado industrial</td>
+</tr>
+</tbody></table>
+<p><strong>Para Panamá:</strong> Huawei SUN2000 es el más instalado en Centroamérica. Growatt para proyectos sensibles al costo.</p>
+<h3>Inversores Híbridos (con Batería)</h3>
+<table>
+<thead>
+<tr>
+<th>Marca</th>
+<th>Modelos Principales</th>
+<th>Compatibilidad de Batería</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Huawei</td>
+<td>SUN2000-5/10KTL-M1</td>
+<td>Batería LUNA2000</td>
+</tr>
+<tr>
+<td>Solax</td>
+<td>X1-Hybrid, X3-Hybrid</td>
+<td>Batería Triple Power</td>
+</tr>
+<tr>
+<td>Growatt</td>
+<td>Serie SPH</td>
+<td>Batería Growatt ARK</td>
+</tr>
+<tr>
+<td>SolarEdge</td>
+<td>StorEdge</td>
+<td>LG, Tesla Powerwall</td>
+</tr>
+<tr>
+<td>Victron Energy</td>
+<td>MultiPlus</td>
+<td>Cualquier batería vía BMS</td>
+</tr>
+</tbody></table>
+<h3>Microinversores</h3>
+<table>
+<thead>
+<tr>
+<th>Marca</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Enphase IQ8</td>
+<td>El mejor para techos con sombra compleja</td>
+</tr>
+<tr>
+<td>APsystems</td>
+<td>Buena relación calidad-precio, usado en LATAM</td>
+</tr>
+</tbody></table>
+<p><strong>Cuándo usar microinversores:</strong> techos con mansardas, chimeneas o múltiples orientaciones. Para techos estándar sin sombra en Panamá, los inversores de cadena ofrecen mejor retorno de inversión.</p>
+<hr>
+<h2>3. Sistemas de Montaje</h2>
+<h3>Montaje en Techo — Lámina Metálica (Zinc)</h3>
+<p>El más común en Panamá. Usar:</p>
+<ul>
+<li><strong>Montaje con gancho</strong> o <strong>pie en L</strong> con tornillos selladores</li>
+<li>Sistema de riel de aluminio (anodizado)</li>
+<li>Abrazaderas intermedias y extremas dimensionadas para las cargas de viento locales</li>
+</ul>
+<p><strong>Diseño ante viento:</strong> El código de construcción de Panamá (REP) requiere cálculos para zonas de viento. Costa Pacífica: viento de diseño de 90–110 km/h; Atlántico/Caribe: hasta 140 km/h.</p>
+<h3>Montaje en Techo — Concreto/Techo Plano</h3>
+<ul>
+<li><strong>Sistema lastre</strong> (sin penetraciones) — requiere capacidad de carga suficiente del techo</li>
+<li><strong>Anclaje con penetración</strong> — a través de la membrana del techo con sellos impermeables</li>
+<li>Inclinación mínima: 5–10° para autolimpieza</li>
+</ul>
+<h3>Montaje en Tierra</h3>
+<ul>
+<li>Postes de acero galvanizado hincados o empernados en zapatas de concreto</li>
+<li>Los seguidores de un eje aumentan el rendimiento entre 15–25% pero incrementan el costo y el mantenimiento</li>
+<li>Inclinación fija de 10–15° es el estándar en Panamá (latitud casi ecuatorial)</li>
+</ul>
+<h3>Marcas en Panamá</h3>
+<table>
+<thead>
+<tr>
+<th>Marca</th>
+<th>Tipo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Schletter</td>
+<td>Premium, europeo</td>
+</tr>
+<tr>
+<td>K2 Systems</td>
+<td>Calidad alemana</td>
+</tr>
+<tr>
+<td>Renusol</td>
+<td>Buenos sistemas para techo plano</td>
+</tr>
+<tr>
+<td>IronRidge</td>
+<td>Marca estadounidense, común en LATAM</td>
+</tr>
+<tr>
+<td>Unirac</td>
+<td>Económico</td>
+</tr>
+<tr>
+<td>Fabricación local</td>
+<td>Para montajes en tierra cuando los costos de importación son altos</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>4. Cables y Cableado</h2>
+<h3>Lado CC</h3>
+<table>
+<thead>
+<tr>
+<th>Aplicación</th>
+<th>Calibre del Cable</th>
+<th>Corriente Máxima</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cadena de paneles (hasta 10A)</td>
+<td>4 mm²</td>
+<td>30A</td>
+</tr>
+<tr>
+<td>Cadena de paneles (10–15A)</td>
+<td>6 mm²</td>
+<td>40A</td>
+</tr>
+<tr>
+<td>Combinador al inversor</td>
+<td>10–16 mm²</td>
+<td>60–80A</td>
+</tr>
+</tbody></table>
+<ul>
+<li>Usar <strong>cable CC certificado para solar</strong> (TÜV 2Pfg 1169/08.2007 o certificado UL)</li>
+<li><strong>Conectores MC4</strong> — clasificados IP68. Usar conectores del mismo fabricante; mezclar marcas puede causar problemas de garantía</li>
+<li>La cubierta resistente a los rayos UV es obligatoria dada la exposición solar tropical de Panamá</li>
+</ul>
+<h3>Lado CA</h3>
+<ul>
+<li>Dimensionar según las normas NEC Panamá / NFPA 70</li>
+<li>Residencial típico: cobre THHN/THWN de 4–6 mm²</li>
+<li>Instalar en tubo conduit (PVC o metálico) para secciones exteriores y las que penetran el techo</li>
+<li><strong>Accesorios de conduit antihumedad</strong> — fundamentales dada la humedad de Panamá</li>
+</ul>
+<h3>Puesta a Tierra</h3>
+<ul>
+<li>Todos los componentes metálicos deben conectarse a tierra</li>
+<li>Varilla de tierra: cobre enchapado mínimo de 2.4m, o según pruebas de resistividad del suelo</li>
+<li>Conductor de bonding: cobre desnudo de 6 mm² como mínimo</li>
+</ul>
+<hr>
+<h2>5. Protección contra Sobrecorrientes y Seguridad</h2>
+<table>
+<thead>
+<tr>
+<th>Dispositivo</th>
+<th>Ubicación</th>
+<th>Dimensionamiento</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Fusible/MCB CC</td>
+<td>Salida de cadena</td>
+<td>1.25 × Icc por cadena</td>
+</tr>
+<tr>
+<td>Combinador CC</td>
+<td>Antes del inversor</td>
+<td>Suma de corrientes de cadenas × 1.25</td>
+</tr>
+<tr>
+<td>Interruptor CA</td>
+<td>Salida CA del inversor</td>
+<td>Corriente CA nominal del inversor × 1.25</td>
+</tr>
+<tr>
+<td>Desconexión principal</td>
+<td>Tablero CA</td>
+<td>Accesible, con llave</td>
+</tr>
+<tr>
+<td>DPS (protector de sobretensión)</td>
+<td>Lado CC + lado CA</td>
+<td>Tipo II como mínimo</td>
+</tr>
+<tr>
+<td>RCD/GFCI</td>
+<td>Lado CA</td>
+<td>30 mA para uso residencial</td>
+</tr>
+</tbody></table>
+<p><strong>Requisito ASEP:</strong> todos los sistemas conectados a la red deben tener un interruptor de desconexión CA accesible y visible para el personal de la distribuidora.</p>
+<hr>
+<h2>6. Equipos de Monitoreo</h2>
+<p>La mayoría de los inversores incluyen monitoreo Wi-Fi integrado. Para instalaciones profesionales, considerar:</p>
+<table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Ideal Para</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aplicación del fabricante del inversor (Huawei FusionSolar, SolarEdge Monitoring)</td>
+<td>Residencial estándar</td>
+</tr>
+<tr>
+<td>Monitoreo de terceros (Solar-Log, SolarEdge API)</td>
+<td>Comercial, múltiples sitios</td>
+</tr>
+<tr>
+<td>Medidor de energía inteligente</td>
+<td>Medición de autoconsumo vs. exportación</td>
+</tr>
+<tr>
+<td>Sensores de pinza amperimétrica (CT clamp)</td>
+<td>Monitoreo de consumo no invasivo</td>
+</tr>
+</tbody></table>
+<p><strong>Consejo del CRM Solaris:</strong> conectar todos los sistemas de clientes al monitoreo para detectar de forma proactiva el bajo rendimiento y programar el mantenimiento — esta es la base para los contratos de O&amp;M.</p>
+<hr>
+<h2>Almacenamiento de Equipos en Panamá</h2>
+<ul>
+<li>Almacenar los paneles de forma vertical, protegidos de las inclemencias del tiempo</li>
+<li>Inversores: mantener secos, rango de almacenamiento de 0–50°C</li>
+<li>Baterías: evitar temperaturas superiores a 40°C (almacenamiento en sombra, en interiores)</li>
+<li>Cables/conectores: mantener sellados en el embalaje original hasta su uso</li>
+</ul>
+<hr>
+<h2>Errores Comunes</h2>
+<ul>
+<li><strong>Mezclar marcas de conectores</strong> — la especificación MC4 requiere pares del mismo fabricante; mezclar Amphenol con Stäubli representa un riesgo de incendio</li>
+<li><strong>Cableado CA subdimensionado</strong> — muchos instaladores dimensionan correctamente el lado CC pero colocan cableado CA subdimensionado; seguir el NEC</li>
+<li><strong>Sin DPS</strong> — un solo rayo puede destruir el inversor y los paneles; el DPS es un seguro de bajo costo</li>
+<li><strong>Montaje incorrecto según el tipo de techo</strong> — ganchos para teja en lámina metálica, o pies en L en teja de barro, generan filtraciones y daños</li>
+<li><strong>Sin verificación de continuidad de tierra</strong> — verificar la resistencia del lazo de tierra antes de energizar</li>
+</ul>
+<hr>
+<p><em>Siguiente: <a href="04-reading-electricity-bills.md">Módulo 1.4 — Lectura de Facturas de Electricidad</a></em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>step 09 commissioning — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#00BCD422;color:#00BCD4;border:1px solid #00BCD444;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">CRM Guide</span>
+</div>
+<a href="index.html">&larr; Back to Index</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>step 09 commissioning</h1>
+<p class="subtitle">Solaris Panama — CRM Guide</p>
+</div></div>
+<div class="content"><h1>Step 09 — Commissioning</h1>
+<blockquote>
+<p><strong>Solaris CRM Guide</strong> | Panama Market | Step 9 of 10</p>
+</blockquote>
+<hr>
+<h2>Overview</h2>
+<p>Commissioning is the process of starting up, testing, and handing over the completed solar system to the customer. It includes the technical startup of the inverter and monitoring system, the official ASEP inspection, coordination with ENSA or Naturgy for the net metering meter change, and a full customer training session.</p>
+<p>Commissioning is not complete until the system is live, producing power, appearing on the monitoring dashboard, and the customer has been trained to read their production data.</p>
+<p><strong>This step triggers the final payment (Payment 3 — 20%).</strong></p>
+<hr>
+<h2>Pre-Commissioning Checklist</h2>
+<p>Before powering on the system:</p>
+<ul>
+<li><input disabled="" type="checkbox"> ASEP approval on file (uploaded to CRM)</li>
+<li><input disabled="" type="checkbox"> All installation quality checks passed (see Step 08)</li>
+<li><input disabled="" type="checkbox"> All electrical connections verified correct and tight</li>
+<li><input disabled="" type="checkbox"> DC string voltages measured and within expected range</li>
+<li><input disabled="" type="checkbox"> AC side connections complete and breaker in OFF position</li>
+<li><input disabled="" type="checkbox"> Monitoring gateway or device installed and connected to WiFi</li>
+<li><input disabled="" type="checkbox"> Inverter firmware version noted (update if not latest version)</li>
+<li><input disabled="" type="checkbox"> Customer present or reachable by phone for startup</li>
+</ul>
+<hr>
+<h2>System Startup Procedure</h2>
+<h3>Step 1: DC Side First</h3>
+<ol>
+<li>Close DC disconnect switch</li>
+<li>Measure DC voltage at inverter input (should match Voc × string voltage calculation)</li>
+<li>Verify polarity is correct (positive to positive, negative to negative)</li>
+<li>If voltage is unexpected, stop and diagnose before proceeding</li>
+</ol>
+<h3>Step 2: Power On Inverter</h3>
+<ol>
+<li>Turn on main AC breaker for the inverter circuit</li>
+<li>Close AC disconnect switch</li>
+<li>Power on the inverter using its startup procedure (refer to manufacturer manual)</li>
+<li>Inverter will enter &quot;Initializing&quot; state — wait 1–5 minutes</li>
+<li>Inverter should show &quot;Normal&quot; or &quot;Feeding&quot; status</li>
+<li>Verify active power production on inverter display (kW reading)</li>
+</ol>
+<h3>Step 3: Monitoring Setup</h3>
+<ol>
+<li>Connect inverter or monitoring gateway to WiFi network</li>
+<li>Register the system in the monitoring platform (SolarEdge, Sungrow iSolarCloud, Fronius Solar.web, etc.)</li>
+<li>Assign the system to the customer&#39;s account (or create one)</li>
+<li>Verify data is appearing live: power (kW), energy today (kWh), system status</li>
+<li>Set up customer-facing app access</li>
+<li>Configure production alerts (email/SMS if production drops &gt;20%)</li>
+</ol>
+<h3>Step 4: Verify Production</h3>
+<ol>
+<li>Note the initial production reading (kWh meter set to 0 at commissioning)</li>
+<li>Confirm production matches expected performance within ±10% for current conditions</li>
+<li>If production is significantly lower, check: shading, partial string failure, inverter settings</li>
+<li>Record first-hour production in CRM commissioning report</li>
+</ol>
+<hr>
+<h2>ASEP Inspection</h2>
+<p>For systems requiring an ASEP on-site inspection (varies by system size and location):</p>
+<ul>
+<li>Contact the ASEP inspector assigned to the case number to schedule the inspection</li>
+<li>Inspection requirements: system must be fully installed and operational at time of inspection</li>
+<li>Have on hand: ASEP authorization resolution, SLD, panel/inverter datasheets, installation photos</li>
+<li>ASEP inspector will verify: system matches the approved design, anti-islanding function works, grounding is correct, disconnect switches are accessible and labeled</li>
+<li>If inspection passes: ASEP issues a &quot;Certificado de Operación&quot; (operation certificate)</li>
+<li>If issues found: ASEP issues a correction notice — address within 10 business days and request re-inspection</li>
+</ul>
+<hr>
+<h2>ENSA / Naturgy Meter Change</h2>
+<p>Net metering requires the utility to replace the standard meter with a bidirectional meter:</p>
+<h3>Process</h3>
+<ol>
+<li>Submit the &quot;Solicitud de Medición Neta&quot; (net metering application) to ENSA or Naturgy</li>
+<li>Required documents: copy of ASEP authorization, copy of ASEP operation certificate, customer account number, site plan</li>
+<li>ENSA/Naturgy schedules the meter change — typically 15–30 business days</li>
+<li>A utility technician visits to install the bidirectional meter</li>
+<li>From this date, the customer starts accumulating net metering credits</li>
+</ol>
+<h3>Tracking</h3>
+<ul>
+<li>Log the net metering application submission date in CRM</li>
+<li>Set a follow-up task for 20 business days to check status</li>
+<li>Record the new bidirectional meter number in CRM when installed</li>
+<li>Confirm with the customer that their next bill shows the correct measurement</li>
+</ul>
+<hr>
+<h2>Customer Training</h2>
+<p>Before leaving the site on commissioning day, train the customer on:</p>
+<h3>What to Show</h3>
+<ol>
+<li><strong>Monitoring app/dashboard</strong> — How to view today&#39;s production, total energy, and system status</li>
+<li><strong>Inverter display</strong> — What the status lights mean (normal = green; fault = red)</li>
+<li><strong>Disconnect switches</strong> — Location of DC and AC disconnect; when and why they might use them (emergency shutdown)</li>
+<li><strong>Main panel breaker</strong> — Which breaker is for the solar system</li>
+<li><strong>ENSA/Naturgy bill reading</strong> — How their bill will change once net metering is active</li>
+</ol>
+<h3>What to Explain</h3>
+<ul>
+<li>&quot;Your system will produce more in summer (dry season) and slightly less during heavy cloud cover in rainy season — this is normal.&quot;</li>
+<li>&quot;If you see the inverter show a fault for more than 24 hours, call us — first call is always free.&quot;</li>
+<li>&quot;Your monitoring app will show daily, monthly, and lifetime production. You can check it anytime.&quot;</li>
+<li>&quot;The first electricity bill after commissioning may not yet show net metering credits — that takes one billing cycle after the meter is changed.&quot;</li>
+</ul>
+<h3>Training Checklist</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Monitoring app installed on customer&#39;s phone</li>
+<li><input disabled="" type="checkbox"> Customer logged into their monitoring account</li>
+<li><input disabled="" type="checkbox"> Customer can see live production data</li>
+<li><input disabled="" type="checkbox"> Customer understands the disconnect switch locations</li>
+<li><input disabled="" type="checkbox"> Customer given emergency contact number (Solaris support)</li>
+<li><input disabled="" type="checkbox"> Customer training walkthrough documented (note any questions asked)</li>
+</ul>
+<hr>
+<h2>Handover Documentation</h2>
+<p>Provide the customer with a physical or digital Commissioning Handover Package:</p>
+<ol>
+<li><strong>System Summary Sheet</strong> — Size, equipment, production estimate, warranty summary</li>
+<li><strong>ASEP Authorization Resolution</strong> (copy)</li>
+<li><strong>Panel and Inverter Datasheets</strong> with warranty card information</li>
+<li><strong>Monitoring App Login Credentials</strong></li>
+<li><strong>Solaris Emergency Contact Card</strong></li>
+<li><strong>O&amp;M Schedule Reminder</strong> — First cleaning recommended at 6 months</li>
+</ol>
+<hr>
+<h2>CRM Fields to Fill</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Required</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>commissioning_status</code></td>
+<td>Yes</td>
+<td>Pending / In Progress / Complete</td>
+</tr>
+<tr>
+<td><code>commissioning_date</code></td>
+<td>Yes</td>
+<td>Date system was energized</td>
+</tr>
+<tr>
+<td><code>initial_production_kwh</code></td>
+<td>Yes</td>
+<td>kWh reading at commissioning</td>
+</tr>
+<tr>
+<td><code>monitoring_platform</code></td>
+<td>Yes</td>
+<td>Name of monitoring system</td>
+</tr>
+<tr>
+<td><code>customer_app_setup</code></td>
+<td>Yes</td>
+<td>Yes / No</td>
+</tr>
+<tr>
+<td><code>asep_inspection_date</code></td>
+<td>If required</td>
+<td>Date of ASEP inspection</td>
+</tr>
+<tr>
+<td><code>asep_operation_cert_number</code></td>
+<td>If issued</td>
+<td>Certificate number</td>
+</tr>
+<tr>
+<td><code>net_metering_applied_date</code></td>
+<td>Yes</td>
+<td>Date NM application submitted</td>
+</tr>
+<tr>
+<td><code>bidirectional_meter_installed</code></td>
+<td>Yes</td>
+<td>Yes / No + date when Yes</td>
+</tr>
+<tr>
+<td><code>payment_3_invoiced_date</code></td>
+<td>Yes</td>
+<td>Date final payment invoice sent</td>
+</tr>
+<tr>
+<td><code>payment_3_received_date</code></td>
+<td>Yes</td>
+<td>Date final payment received</td>
+</tr>
+<tr>
+<td><code>commissioning_report_url</code></td>
+<td>Yes</td>
+<td>Link to full commissioning report in CRM</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Common Mistakes</h2>
+<ol>
+<li><p><strong>Commissioning before ASEP inspection.</strong> For systems that require ASEP on-site inspection, energizing the system before the inspector signs off can result in the inspection being failed. Confirm whether an inspection is required before startup.</p>
+</li>
+<li><p><strong>Not setting up monitoring at commissioning.</strong> Monitoring setup should happen the same day the system starts. Customers who don&#39;t see their app working on Day 1 call customer support repeatedly. Set it up before you leave.</p>
+</li>
+<li><p><strong>Forgetting the net metering application.</strong> The net metering application to ENSA/Naturgy is often forgotten in the excitement of commissioning day. Submit it the same day or the next morning. Every day delayed is a day the customer isn&#39;t accumulating credits.</p>
+</li>
+<li><p><strong>Not collecting Payment 3.</strong> Commissioning is the trigger for the final 20% payment. Issue the invoice immediately upon system energization. Don&#39;t let the project close without collecting all revenue.</p>
+</li>
+<li><p><strong>Skipping customer training.</strong> A customer who doesn&#39;t know how to use the monitoring app will generate support calls for months. 30 minutes of training at commissioning saves hours of support time later.</p>
+</li>
+</ol>
+<hr>
+<h2>Tips</h2>
+<ul>
+<li><strong>Commission on a sunny day.</strong> If it&#39;s heavily overcast, production will be low and the customer won&#39;t be impressed. If weather forecast shows clouds, reschedule 1–2 days for a clear morning. The first impression of the system matters.</li>
+<li><strong>Take a commissioning photo with the customer.</strong> A customer smiling in front of their new solar system is your best marketing asset. Ask permission and post to Solaris social media (with their approval).</li>
+<li><strong>Start the O&amp;M conversation at commissioning.</strong> &quot;Now that your system is live, we offer a maintenance plan to keep it running at peak performance. Let me send you the details.&quot; Converting commissioning customers to O&amp;M contracts is much easier than cold outreach.</li>
+<li><strong>Send a WhatsApp message summarizing the handover.</strong> &quot;Your solar system is live! You saved [X kWh] today already. Your ENSA/Naturgy meter change application has been submitted. If you have any questions, I&#39;m here. Welcome to the Solaris family!&quot;</li>
+</ul>
+<hr>
+<h2>Next Step</h2>
+<p>System is live and running. Begin ongoing service:</p>
+<p><strong><a href="./step-10-operations-maintenance.md">Step 10 — Operations &amp; Maintenance →</a></strong></p>
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body></html>

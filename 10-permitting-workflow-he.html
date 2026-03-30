@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>10 permitting workflow — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#2196F322;color:#2196F3;border:1px solid #2196F344;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">מחקר שוק</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>10 permitting workflow</h1>
+<p class="subtitle">סולאריס פנמה — מחקר שוק</p>
+</div></div>
+<div class="content"><h1>תהליך רישוי סולאר בפנמה</h1>
+<p><strong>מסמך מחקר — Solaris CRM | שוק פנמה</strong>
+<strong>תאריך:</strong> מרץ 2026
+<strong>סטטוס:</strong> מחקר מקיף (v1.0)</p>
+<hr>
+<h2>תוכן עניינים</h2>
+<ol>
+<li><a href="#1-%D7%A1%D7%A7%D7%99%D7%A8%D7%AA-%D7%94%D7%A8%D7%99%D7%A9%D7%95%D7%99">סקירת הרישוי</a></li>
+<li><a href="#2-%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-%D7%9E%D7%94%D7%99%D7%A8-%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D-10-kw-%D7%97%D7%95%D7%A7-372023">מסלול מהיר: מגורים ≤10 kW (חוק 37/2023)</a></li>
+<li><a href="#3-%D7%AA%D7%94%D7%9C%D7%99%D7%9A-%D7%A1%D7%98%D7%A0%D7%93%D7%A8%D7%98%D7%99-10500-kw">תהליך סטנדרטי: 10–500 kW</a></li>
+<li><a href="#4-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%D7%99%D7%9D-%D7%92%D7%93%D7%95%D7%9C%D7%99%D7%9D-500-kw-%D7%96%D7%99%D7%9B%D7%99%D7%95%D7%9F-%D7%99%D7%99%D7%A6%D7%95%D7%A8">פרויקטים גדולים: &gt;500 kW (זיכיון ייצור)</a></li>
+<li><a href="#5-%D7%94%D7%99%D7%AA%D7%A8-%D7%91%D7%A0%D7%99%D7%99%D7%94-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99">היתר בנייה עירוני</a></li>
+<li><a href="#6-%D7%A8%D7%99%D7%A9%D7%95%D7%9D-%D7%9E%D7%AA%D7%A7%D7%99%D7%9F-asep">רישום מתקין ASEP</a></li>
+<li><a href="#7-%D7%AA%D7%91%D7%A0%D7%99%D7%95%D7%AA-%D7%9E%D7%A1%D7%9E%D7%9B%D7%99%D7%9D-%D7%95%D7%A8%D7%A9%D7%99%D7%9E%D7%95%D7%AA-%D7%91%D7%93%D7%99%D7%A7%D7%94">תבניות מסמכים ורשימות בדיקה</a></li>
+<li><a href="#8-%D7%A1%D7%99%D7%9B%D7%95%D7%9D-%D7%9C%D7%95%D7%97-%D7%96%D7%9E%D7%A0%D7%99%D7%9D-%D7%9C%D7%A4%D7%99-%D7%92%D7%95%D7%93%D7%9C-%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA">סיכום לוח זמנים לפי גודל מערכת</a></li>
+<li><a href="#9-%D7%91%D7%A2%D7%99%D7%95%D7%AA-%D7%A0%D7%A4%D7%95%D7%A6%D7%95%D7%AA-%D7%95%D7%A4%D7%AA%D7%A8%D7%95%D7%A0%D7%95%D7%AA">בעיות נפוצות ופתרונות</a></li>
+<li><a href="#10-%D7%9C%D7%95%D7%97-%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99-%D7%A8%D7%99%D7%A9%D7%95%D7%99">לוח תשלומי רישוי</a></li>
+</ol>
+<hr>
+<h2>1. סקירת הרישוי</h2>
+<p>כל התקנת סולאר בפנמה המתחברת לרשת דורשת אישור משני מסלולים נפרדים:</p>
+<ol>
+<li><strong>חיבור לרשת (מונה דו-כיווני):</strong> מוגש לחברת החלוקה הרלוונטית (ENSA, EDEMET, או EDECHI) שמתאמת עם ASEP</li>
+<li><strong>היתר בנייה עירוני:</strong> מוגש לרשות המקומית (Municipio) לממד המבני/הבנייתי</li>
+</ol>
+<p>שני המסלולים חייבים להיות מושלמים לפני הפעלת המערכת. הם יכולים לרוץ <strong>במקביל</strong>, כפי שעושה Solaris כדי למזער את ציר הזמן הכולל של הפרויקט.</p>
+<h3>1.1 סיכום רשויות הרישוי</h3>
+<table>
+<thead>
+<tr>
+<th>רשות</th>
+<th>אחריות</th>
+<th>פרטי קשר</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ENSA</td>
+<td>אישור מונה דו-כיווני, אזור עיר פנמה / קולון</td>
+<td>משרדי עיר פנמה; פורטל ENSA</td>
+</tr>
+<tr>
+<td>EDEMET</td>
+<td>אישור מונה דו-כיווני, אזור פנמה אואסטה</td>
+<td>משרדי Arraijan / La Chorrera</td>
+</tr>
+<tr>
+<td>EDECHI</td>
+<td>אישור מונה דו-כיווני, צ&#39;יריקי / מחוזות מערביים</td>
+<td>משרדי David, צ&#39;יריקי</td>
+</tr>
+<tr>
+<td>ASEP</td>
+<td>פיקוח רגולטורי; ערעורים; רישוי &gt;500 kW</td>
+<td>עיר פנמה; asep.gob.pa</td>
+</tr>
+<tr>
+<td>Municipio de Panamá</td>
+<td>היתר בנייה, עיר פנמה</td>
+<td>פורטל מקוון; עיר פנמה</td>
+</tr>
+<tr>
+<td>Municipios אחרים</td>
+<td>היתר בנייה, טריטוריה מתאימה</td>
+<td>פנייה אישית ל-Municipio</td>
+</tr>
+<tr>
+<td>SNE</td>
+<td>תעודות פטור ממכס (חוק 45)</td>
+<td>עיר פנמה; sne.gob.pa</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>2. מסלול מהיר: מגורים ≤10 kW (חוק 37/2023)</h2>
+<p>חוק 37 משנת 2023 יצר תהליך פשוט למערכות סולאר ביתיות ≤10 kW AC. זהו המסלול הסטנדרטי של Solaris לכל פרויקטי המגורים.</p>
+<h3>2.1 תהליך שלב-אחר-שלב</h3>
+<p><strong>שלב 1: סקר אתר ועיצוב (שבוע 1)</strong></p>
+<ul>
+<li>השלם טופס סקר אתר של Solaris</li>
+<li>הכן דיאגרמת קו יחיד חשמלית</li>
+<li>חשב מפרטי מערכת ואמת שבתוך מגבלת צריכה עצמית 150%</li>
+<li>צלם לוח חשמלי קיים, גג ומונה</li>
+</ul>
+<p><strong>שלב 2: הכנת חבילת בקשה (שבועות 1–2)</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> טופס בקשה מלא של ENSA/EDEMET/EDECHI (הורד מאתר חברת החלוקה)</li>
+<li><input disabled="" type="checkbox"> מסמך בעלות נכס (escritura) או מכתב דייר</li>
+<li><input disabled="" type="checkbox"> תעודת זהות לאומית (cédula) של בעל הנכס</li>
+<li><input disabled="" type="checkbox"> עותק חשבון חשמל אחרון (מציג מספר חשבון ומספר מונה)</li>
+<li><input disabled="" type="checkbox"> דיאגרמת קו יחיד חשמלית (חתומה על ידי חשמלאי מוסמך)</li>
+<li><input disabled="" type="checkbox"> גיליוני מפרט ציוד (דאטאשיט פאנל, דאטאשיט אינוורטר)</li>
+<li><input disabled="" type="checkbox"> אישורי אינוורטר (UL 1741 או IEC 62109+62116)</li>
+<li><input disabled="" type="checkbox"> עותק רישיון קבלן חשמל (רישיון Solaris)</li>
+<li><input disabled="" type="checkbox"> היתר בנייה עירוני (או קבלת בקשה)</li>
+</ul>
+<p><strong>שלב 3: הגשה לחברת חלוקה (שבוע 2)</strong></p>
+<ul>
+<li>הגש דרך פורטל מקוון (ל-ENSA יש בקשה מוקדמת מקוונת) או בעצמך במשרד חברת החלוקה</li>
+<li>בקש אישור בקשה/קבלה עם מספר אסמכתא</li>
+</ul>
+<p><strong>שלב 4: סקירה טכנית (שבועות 2–5)</strong></p>
+<ul>
+<li>חברת החלוקה סוקרת תיעוד לשלמות: 3–7 ימי עסקים</li>
+<li>אם מסמכים חסרים: בקשת תיקון נשלחת (מוסיף 1–2 שבועות)</li>
+<li>הנפקת אישור טכני: אישור חיבור מותנה</li>
+</ul>
+<p><strong>שלב 5: היתר בנייה עירוני (במקביל, שבועות 2–5)</strong></p>
+<ul>
+<li>הגש בו-זמנית עם בקשת השירות</li>
+<li>מסמכים נדרשים: ראה סעיף 5</li>
+<li>זמן עיבוד: 2–4 שבועות</li>
+</ul>
+<p><strong>שלב 6: התקנה (שבועות 5–6)</strong></p>
+<ul>
+<li>התקן פאנלים, אינוורטר, עיגון, כיבול</li>
+<li>התקנת מגורים אופיינית: 1–2 ימים</li>
+<li>אל תפעיל חשמל עד שאישור השירות בידיך</li>
+</ul>
+<p><strong>שלב 7: פיקוח לאחר התקנה (שבועות 6–7)</strong></p>
+<ul>
+<li>הודע לחברת החלוקה שההתקנה הושלמה</li>
+<li>ביקור טכנאי חברת החלוקה: בדרך כלל 1–2 שבועות לאחר ההודעה</li>
+<li>הטכנאי מאמת: ההתקנה תואמת תכנון מאושר; המנתק נגיש; התיוג נכון</li>
+</ul>
+<p><strong>שלב 8: התקנת מונה דו-כיווני (שבועות 7–10)</strong></p>
+<ul>
+<li>לאחר אישור פיקוח, חברת החלוקה תזמן החלפת מונה</li>
+<li>המתן: 1–3 שבועות לתור התקנת מונה</li>
+<li>חשמל הלקוח ייופסק לזמן קצר (~30–60 דקות) במהלך החלפת מונה</li>
+</ul>
+<p><strong>שלב 9: אישור סופי והפעלה</strong></p>
+<ul>
+<li>חתום הסכם חיבור לרשת עם חברת החלוקה</li>
+<li>סגור מנתק AC; המערכת מתחילה לייצר</li>
+<li>אמת שהמונה הדו-כיווני מתעד יבוא ויצוא</li>
+</ul>
+<p><strong>ציר זמן כולל (מגורים ≤10 kW, תהליך תקין): 8–12 שבועות</strong></p>
+<h3>2.2 עיכובים נפוצים</h3>
+<table>
+<thead>
+<tr>
+<th>בעיה</th>
+<th>עיכוב אופייני שנוסף</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>מסמכים חסרים בהגשה ראשונה</td>
+<td>+1–3 שבועות</td>
+</tr>
+<tr>
+<td>היתר עירוני מעוכב (חג, כוח אדם)</td>
+<td>+1–4 שבועות</td>
+</tr>
+<tr>
+<td>פיגור בהתקנת מונה</td>
+<td>+1–4 שבועות</td>
+</tr>
+<tr>
+<td>לקוח לא זמין לפיקוח</td>
+<td>+1–2 שבועות</td>
+</tr>
+<tr>
+<td>חריגה מיחס צריכה עצמית 150% (נדרש עיצוב מחדש)</td>
+<td>+1–2 שבועות</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>3. תהליך סטנדרטי: 10–500 kW</h2>
+<p>למערכות מסחריות ותעשייתיות מ-10 kW עד 500 kW, התהליך דומה למסלול המהיר למגורים אך עם דרישות תיעוד טכני נוספות וזמני סקירה ארוכים יותר.</p>
+<h3>3.1 תהליך שלב-אחר-שלב</h3>
+<p><strong>שלב 1: לימוד רשת לפני בקשה (אופציונלי אך מומלץ ל-&gt;100 kW)</strong></p>
+<ul>
+<li>צור קשר עם Departamento Técnico של חברת החלוקה</li>
+<li>בקש אישור קיבולת אירוח לנקודת החיבור הספציפית</li>
+<li>ציר זמן: 2–4 שבועות; עשוי להיות חינמי או עלות $200–500</li>
+<li><strong>המלצת Solaris: תמיד בצע זאת לפרויקטים &gt;50 kW לפני התחייבות להצעה</strong></li>
+</ul>
+<p><strong>שלב 2: עיצוב הנדסי</strong></p>
+<ul>
+<li>מהנדס חשמל מוסמך (עם רישיון ASEP) מכין:<ul>
+<li>דיאגרמת קו יחיד (SLD)</li>
+<li>דיאגרמת שלושה קווים (TLD) למערכות תלת-פאזיות</li>
+<li>שרטוט פריסת ציוד</li>
+<li>מכתב הערכה מבנית (מהנדס מבני מוסמך)</li>
+<li>תיעוד תהליך עומס / עיצוב מחרוזות</li>
+</ul>
+</li>
+<li>ציר זמן: 1–2 שבועות</li>
+</ul>
+<p><strong>שלב 3: הרכבת חבילת בקשה</strong></p>
+<table>
+<thead>
+<tr>
+<th>מסמך</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>טופס בקשה של חברת חלוקה</td>
+<td>טופס ENSA FDGER-xxx או מקביל</td>
+</tr>
+<tr>
+<td>מסמכי נכס (escritura)</td>
+<td>שטר בעלות חוקי</td>
+</tr>
+<tr>
+<td>רישום מסחרי (Registro Público)</td>
+<td>לבעלים מסחריים/תאגידיים</td>
+</tr>
+<tr>
+<td>חשבון חשמל + חשבוניות</td>
+<td>12 חודשים מועדף</td>
+</tr>
+<tr>
+<td>דיאגרמת קו יחיד (חתומת מהנדס)</td>
+<td>מהנדס חשמל מוסמך</td>
+</tr>
+<tr>
+<td>דיאגרמת שלושה קווים (חתומת מהנדס)</td>
+<td>מערכות תלת-פאזיות</td>
+</tr>
+<tr>
+<td>דאטאשיטים + אישורי ציוד</td>
+<td>פאנלים + אינוורטר + ממסר הגנה</td>
+</tr>
+<tr>
+<td>מכתב הערכה מבנית</td>
+<td>מהנדס מבני/אזרחי מוסמך</td>
+</tr>
+<tr>
+<td>רישיון קבלן + ביטוח</td>
+<td>רישיון ASEP של Solaris + ביטוח אחריות</td>
+</tr>
+<tr>
+<td>היתר בנייה עירוני</td>
+<td>או קבלת בקשה (מסלול מקביל)</td>
+</tr>
+</tbody></table>
+<p><strong>שלב 4: הגשה ומעקב אחר בקשה</strong></p>
+<ul>
+<li>הגש למחלקה הטכנית של חברת החלוקה (פנייה אישית לפרויקטים גדולים)</li>
+<li>קבל קבלה ממוספרת; עקוב דרך שיחות מעקב קבועות</li>
+<li>סקירה טכנית: 4–10 שבועות</li>
+</ul>
+<p><strong>שלב 5: שאלות טכניות / דרישות נוספות</strong></p>
+<ul>
+<li>חברת החלוקה עשויה לדרוש:<ul>
+<li>לימוד הרמוניות (למערכות &gt;100 kW)</li>
+<li>תוכנית תיקון מקדם הספק</li>
+<li>מפרטי ממסר הגנה ייעודי</li>
+<li>תיעוד שנאי (אם חיבור MV)</li>
+</ul>
+</li>
+<li>הגב מיידית למנוע החלקה בציר הזמן</li>
+</ul>
+<p><strong>שלב 6: אישור מותנה</strong></p>
+<ul>
+<li>מכתב אישור מותנה בכתב מחברת החלוקה</li>
+<li>עשוי לכלול תנאים ספציפיים (הגדרות ממסר, דרישות פיקוח, סוג מונה)</li>
+</ul>
+<p><strong>שלב 7: התקנה</strong></p>
+<ul>
+<li>התקן לפי תכנון מאושר</li>
+<li>אל תסטה מדיאגרמת הקו היחיד המאושרת ללא הודעה מחדש</li>
+<li>תיעוד איכות במהלך ההתקנה (תמונות לפי פרוטוקול Solaris)</li>
+</ul>
+<p><strong>שלב 8: תיעוד כבנוי</strong></p>
+<ul>
+<li>הכן שרטוטים כבנויים המשקפים כל שינויי שדה</li>
+<li>קריטי למערכות MV ופרויקטי C&amp;I גדולים</li>
+</ul>
+<p><strong>שלב 9: פיקוח סופי</strong></p>
+<ul>
+<li>צוות טכני של חברת החלוקה + נציג ASEP (לפרויקטים גדולים יותר)</li>
+<li>אמת: ההתקנה תואמת תכנון מאושר; הגדרות ממסר הגנה; תיוג; גישה</li>
+</ul>
+<p><strong>שלב 10: הסכם חיבור לרשת והתקנת מונה</strong></p>
+<ul>
+<li>חתום הסכם חיבור לרשת פורמלי</li>
+<li>מונה מסחרי דו-כיווני מותקן (עשוי להיות מונה תלת-פאזי גדול יותר)</li>
+<li>לחיבורי MV: ETESA או חברת חלוקה מתקינה מדידת MV</li>
+</ul>
+<p><strong>ציר זמן כולל (10–100 kW): 12–20 שבועות</strong>
+<strong>ציר זמן כולל (100–500 kW): 16–28 שבועות</strong></p>
+<hr>
+<h2>4. פרויקטים גדולים: &gt;500 kW (זיכיון ייצור)</h2>
+<p>פרויקטים מעל 500 kW חורגים ממסגרת המונה הדו-כיווני ודורשים <strong>זיכיון ייצור</strong> מ-ASEP.</p>
+<h3>4.1 שלבים מרכזיים</h3>
+<table>
+<thead>
+<tr>
+<th>שלב</th>
+<th>פעילות</th>
+<th>ציר זמן</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>לימוד כדאיות חיבור לרשת (ETESA או מפיץ)</td>
+<td>3–6 חודשים</td>
+</tr>
+<tr>
+<td>2</td>
+<td>הערכת השפעה סביבתית (MiAmbiente)</td>
+<td>4–18 חודשים (לפי קטגוריה)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>בקשת זיכיון ASEP</td>
+<td>הגשה + 6–12 חודשים סקירה</td>
+</tr>
+<tr>
+<td>4</td>
+<td>תיעוד זכויות קרקע</td>
+<td>מקביל</td>
+</tr>
+<tr>
+<td>5</td>
+<td>סגירה פיננסית + חוזה EPC</td>
+<td>מקביל</td>
+</tr>
+<tr>
+<td>6</td>
+<td>בנייה</td>
+<td>3–9 חודשים</td>
+</tr>
+<tr>
+<td>7</td>
+<td>הפעלת ETESA/חברת חלוקה</td>
+<td>1–3 חודשים</td>
+</tr>
+<tr>
+<td><strong>סה&quot;כ (&gt;1 MW עיגון קרקעי)</strong></td>
+<td></td>
+<td><strong>18–36 חודשים</strong></td>
+</tr>
+</tbody></table>
+<p><strong>הערה:</strong> פיתוח פרויקטים גדולים חורג מהיקף הפעילות הראשוני של Solaris. סעיף זה נכלל לעיון כאשר לקוחות שואלים על פרויקטים מעל 500 kW.</p>
+<hr>
+<h2>5. היתר בנייה עירוני</h2>
+<h3>5.1 סקירה</h3>
+<p><strong>היתר הבנייה</strong> (permiso de construcción) נדרש מהרשות המקומית (Municipio) לכל התקנות סולאריות המשנות מבנה בניין. הוא רץ <strong>במקביל</strong> לבקשת השירות.</p>
+<h3>5.2 מסמכים נדרשים (סטנדרטי)</h3>
+<table>
+<thead>
+<tr>
+<th>מסמך</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>טופס בקשה</td>
+<td>זמין ב-Municipio או מקוון (עיר פנמה)</td>
+</tr>
+<tr>
+<td>שרטוט ארכיטקטוני המציג פריסת פאנלים</td>
+<td>מבט עליון של גג עם מיקומי פאנלים</td>
+</tr>
+<tr>
+<td>מכתב הערכה מבנית</td>
+<td>ממהנדס מבני מוסמך</td>
+</tr>
+<tr>
+<td>מסמך בעלות נכס</td>
+<td>Escritura או RUC למסחרי</td>
+</tr>
+<tr>
+<td>תעודת זהות בעלים (cédula או דרכון)</td>
+<td></td>
+</tr>
+<tr>
+<td>תעודת קבלן + רישיון</td>
+<td>רישיון מהנדס/קבלן Solaris</td>
+</tr>
+<tr>
+<td>קבלת תשלום אגרה</td>
+<td>ראה לוח תעריפים למטה</td>
+</tr>
+</tbody></table>
+<h3>5.3 ציר זמן לפי עירייה</h3>
+<table>
+<thead>
+<tr>
+<th>עירייה</th>
+<th>תהליך</th>
+<th>ציר זמן אופייני</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>עיר פנמה (Municipio de Panamá)</td>
+<td>פורטל מקוון (ePanama.gob.pa)</td>
+<td>2–4 שבועות</td>
+</tr>
+<tr>
+<td>David (Municipio de David)</td>
+<td>פנייה אישית ב-Alcaldía</td>
+<td>2–4 שבועות</td>
+</tr>
+<tr>
+<td>Santiago (Municipio de Santiago, Veraguas)</td>
+<td>פנייה אישית</td>
+<td>3–5 שבועות</td>
+</tr>
+<tr>
+<td>La Chorrera (Municipio de Arraiján/Chorrera)</td>
+<td>פנייה אישית</td>
+<td>2–4 שבועות</td>
+</tr>
+<tr>
+<td>Chitré (Municipio de Chitré)</td>
+<td>פנייה אישית</td>
+<td>2–4 שבועות</td>
+</tr>
+<tr>
+<td>Colón (Municipio de Colón)</td>
+<td>פנייה אישית</td>
+<td>3–6 שבועות</td>
+</tr>
+</tbody></table>
+<h3>5.4 פורטל מקוון של עיר פנמה</h3>
+<p>לעיר פנמה יש פורטל היתרי בנייה מקוון בכתובת <strong>ePanama.gob.pa</strong>. התקנות סולאריות:</p>
+<ul>
+<li>הירשם כ-&quot;Instalación de Sistema de Energía Solar Fotovoltaica&quot;</li>
+<li>קטגוריה: עבודות קלות / obras menores (למגורים &lt;100 kW)</li>
+<li>העלה את כל המסמכים דיגיטלית</li>
+<li>שלם אגרה מקוונת</li>
+</ul>
+<hr>
+<h2>6. רישום מתקין ASEP</h2>
+<h3>6.1 מדוע זה נדרש</h3>
+<p>Solaris חייבת להיות רשומה ב-ASEP כ<strong>מתקין מורשה של מערכות אנרגיה מתחדשת</strong> (instalador autorizado de sistemas de energía renovable). ללא רישום זה:</p>
+<ul>
+<li>חברות חלוקה לא יעבדו בקשות חיבור לרשת שהוגשו על ידי Solaris</li>
+<li>אחריות לקוח מנקודת מבט ASEP עלולה להתבטל</li>
+<li>סיכון משפטי לפעילות כקבלן לא מורשה</li>
+</ul>
+<h3>6.2 שלבי רישום</h3>
+<table>
+<thead>
+<tr>
+<th>שלב</th>
+<th>פעולה</th>
+<th>עלות / ציר זמן</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>קבל רישיון קבלן חשמל של ASEP (Licencia de Contratista Eléctrico)</td>
+<td>בחינה + בקשה; אגרה ~$300; 4–8 שבועות</td>
+</tr>
+<tr>
+<td>2</td>
+<td>רשום חברה ב-ASEP כמתקין אנרגיה מתחדשת</td>
+<td>אגרה $200–500; 2–4 שבועות</td>
+</tr>
+<tr>
+<td>3</td>
+<td>ספק הוכחת חשמלאים מוסמכים בצוות</td>
+<td>תעודות + מכתבי ניסיון</td>
+</tr>
+<tr>
+<td>4</td>
+<td>הגש תעודת ביטוח אחריות</td>
+<td>כיסוי מינימלי $100,000</td>
+</tr>
+<tr>
+<td>5</td>
+<td>חדש מדי שנה</td>
+<td>אגרה שנתית + מסמכים מעודכנים</td>
+</tr>
+</tbody></table>
+<p><strong>עדיפות:</strong> רישום ASEP צריך להיות <strong>הצעד המנהלי הראשון</strong> של Solaris לפני קבלת פרויקטים בתשלום.</p>
+<hr>
+<h2>7. תבניות מסמכים ורשימות בדיקה</h2>
+<h3>7.1 חבילת בקשה סטנדרטית של Solaris (מגורים)</h3>
+<p>Solaris צריכה לשמור <strong>תבניות ממולאות מראש</strong> עבור:</p>
+<ul>
+<li>טופס בקשת מונה דו-כיווני ENSA (PDF ניתן למילוי)</li>
+<li>תבנית דיאגרמת קו יחיד (מגורים סטנדרטי; התאם לפי פרויקט)</li>
+<li>אוסף גיליוני נתוני ציוד (חבילה סטנדרטית Huawei + LONGi)</li>
+<li>מכתב כיסוי קבלן חשמל (נייר מכתבים Solaris)</li>
+<li>רשימת בדיקה לסקירת שלמות חבילת בקשה לפני הגשה</li>
+</ul>
+<h3>7.2 בקרת איכות — סקירת בקשה</h3>
+<p>לפני הגשת כל בקשה, חייב לאמת חבר צוות טכני בכיר של Solaris:</p>
+<ul>
+<li><input disabled="" type="checkbox"> כל השדות בטופס בקשת המפיץ מולאו</li>
+<li><input disabled="" type="checkbox"> מספר מונה מחשבון החשמל תואם לבקשה</li>
+<li><input disabled="" type="checkbox"> קיבולת המערכת בתוך מגבלת מונה דו-כיווני (≤500 kW, או ≤10 kW למסלול מהיר)</li>
+<li><input disabled="" type="checkbox"> האינוורטר ברשימת המאושרים של ASEP/מפיץ</li>
+<li><input disabled="" type="checkbox"> דיאגרמת קו יחיד חתומה וחתומת מהנדס מוסמך</li>
+<li><input disabled="" type="checkbox"> כל דאטאשיטי הציוד נכללו</li>
+<li><input disabled="" type="checkbox"> תמונה של לוח חשמלי קיים נכללה</li>
+<li><input disabled="" type="checkbox"> היתר עירוני או קבלת בקשה נכללו</li>
+<li><input disabled="" type="checkbox"> כל העמודים חתומים על ידי בעל הנכס</li>
+</ul>
+<p><strong>בקשה לא שלמה היא הגורם הנפוץ ביותר לעיכובים. השקע זמן בלהכין אותה נכון בפעם הראשונה.</strong></p>
+<hr>
+<h2>8. סיכום לוח זמנים לפי גודל מערכת</h2>
+<table>
+<thead>
+<tr>
+<th>סוג מערכת</th>
+<th>תהליך ASEP/שירות</th>
+<th>היתר עירוני</th>
+<th>פרויקט כולל</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>מגורים ≤10 kW</td>
+<td>8–12 שבועות</td>
+<td>2–4 שבועות (מקביל)</td>
+<td><strong>8–14 שבועות</strong></td>
+</tr>
+<tr>
+<td>מסחרי קטן 10–100 kW</td>
+<td>12–18 שבועות</td>
+<td>3–5 שבועות (מקביל)</td>
+<td><strong>12–20 שבועות</strong></td>
+</tr>
+<tr>
+<td>מסחרי גדול 100–500 kW</td>
+<td>16–26 שבועות</td>
+<td>4–8 שבועות (מקביל)</td>
+<td><strong>16–28 שבועות</strong></td>
+</tr>
+<tr>
+<td>תעשייתי &gt;500 kW (זיכיון)</td>
+<td>12–24+ חודשים</td>
+<td>משתנה</td>
+<td><strong>18–36 חודשים</strong></td>
+</tr>
+</tbody></table>
+<p><strong>תקשורת לקוח:</strong> תמיד צטט את <strong>טווח הגבול העליון</strong> של ציר הזמן בשלב ההצעה. הבטח פחות ותמסור יותר בציר הזמן.</p>
+<hr>
+<h2>9. בעיות נפוצות ופתרונות</h2>
+<table>
+<thead>
+<tr>
+<th>בעיה</th>
+<th>סיבה</th>
+<th>פתרון</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>בקשה הוחזרה — לא שלמה</td>
+<td>מסמכים חסרים</td>
+<td>השתמש ברשימת בדיקה של Solaris; הקצה רכז היתרים ייעודי</td>
+</tr>
+<tr>
+<td>קיבולת מזין חרגה</td>
+<td>מגבלת אירוח רשת</td>
+<td>בדוק קיבולת מזין לפני ההצעה; הקטן או שנה נקודת חיבור</td>
+</tr>
+<tr>
+<td>מחלוקת בעלות לקוח</td>
+<td>נכס בנאמנות/ירושה</td>
+<td>קבל מכתב הרשאה נוטריוני מכל הבעלים</td>
+</tr>
+<tr>
+<td>מכתב מבני נדחה</td>
+<td>מהנדס לא בעל רישיון ASEP</td>
+<td>שמור רשימת מהנדסים בעלי רישיון ASEP; אמת לפני שכירה</td>
+</tr>
+<tr>
+<td>התקנת מונה מעוכבת חודשים</td>
+<td>פיגור ENSA/EDECHI</td>
+<td>עקוב שבועי; הסלם לאיש קשר מפקח; תעד כל שיחות</td>
+</tr>
+<tr>
+<td>אינוורטר לא ברשימת מאושרים</td>
+<td>ציוד לא מאושר</td>
+<td>הזמן רק מרשימת ציוד מאושר של Solaris; אמת מראש עם מפיץ</td>
+</tr>
+<tr>
+<td>עיכובי היתר עירוני</td>
+<td>שרטוטים לא שלמים</td>
+<td>השתמש בשרטט מוסמך; כלול כל המימדים והתצוגות הנדרשות</td>
+</tr>
+<tr>
+<td>מסלול מהיר חוק 37 נדחה</td>
+<td>מערכת &gt;10 kW AC</td>
+<td>אשר מחדש תכנון מערכת; אם אכן &gt;10 kW, הפנה לתהליך סטנדרטי</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>10. לוח תשלומי רישוי</h2>
+<table>
+<thead>
+<tr>
+<th>אגרה</th>
+<th>סכום (USD)</th>
+<th>משולם ל</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>בקשת מונה דו-כיווני ENSA</td>
+<td>$0–50</td>
+<td>ENSA (משתנה)</td>
+</tr>
+<tr>
+<td>שדרוג מונה דו-כיווני</td>
+<td>$80–150</td>
+<td>חברת חלוקה</td>
+</tr>
+<tr>
+<td>רישום מתקין ASEP</td>
+<td>$300–500</td>
+<td>ASEP</td>
+</tr>
+<tr>
+<td>היתר עירוני (מגורים)</td>
+<td>$50–200</td>
+<td>Municipio</td>
+</tr>
+<tr>
+<td>היתר עירוני (מסחרי &lt;500 kW)</td>
+<td>$100–400</td>
+<td>Municipio</td>
+</tr>
+<tr>
+<td>אגרת מתווך מכס</td>
+<td>$300–800</td>
+<td>Agente de Aduanas</td>
+</tr>
+<tr>
+<td>תעודת פטור יבוא SNE</td>
+<td>$50–200</td>
+<td>SNE</td>
+</tr>
+<tr>
+<td>מהנדס מוסמך (שרטוטים)</td>
+<td>$400–700</td>
+<td>משרד הנדסה</td>
+</tr>
+<tr>
+<td>אישור מהנדס מבני</td>
+<td>$300–600</td>
+<td>משרד מבני</td>
+</tr>
+</tbody></table>
+<p><strong>Solaris צריכה לכלול את כל עלויות הרישוי כסעיף מחיר קבוע בכל הצעה.</strong> מחירי חבילת רישוי אופיינית:</p>
+<ul>
+<li>מגורים (≤10 kW): $800–$1,500 הכל כלול</li>
+<li>מסחרי (10–100 kW): $2,000–$4,000 הכל כלול</li>
+<li>תעשייתי (100–500 kW): $4,000–$8,000 הכל כלול</li>
+</ul>
+<hr>
+<p><em>מקורות: ASEP Resolution AN No. 5779 (תיקון 2020); חוק 37 משנת 2023; דרישות טכניות ENSA לחיבור אנרגיה מתחדשת; פורטל היתרי בנייה מקוון של Municipio de Panamá; הנחיות נוהל SNE; ניסיון שטח ממתקיני סולאר בפנמה.</em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

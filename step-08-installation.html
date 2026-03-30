@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>step 08 installation — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#00BCD422;color:#00BCD4;border:1px solid #00BCD444;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">CRM Guide</span>
+</div>
+<a href="index.html">&larr; Back to Index</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>step 08 installation</h1>
+<p class="subtitle">Solaris Panama — CRM Guide</p>
+</div></div>
+<div class="content"><h1>Step 08 — Installation</h1>
+<blockquote>
+<p><strong>Solaris CRM Guide</strong> | Panama Market | Step 8 of 10</p>
+</blockquote>
+<hr>
+<h2>Overview</h2>
+<p>Installation is the physical execution of the project — mounting panels, connecting the electrical system, and preparing for commissioning. It is the most visible step and the one the customer will remember most. A clean, professional installation builds confidence and generates referrals. A rushed or messy installation creates warranty claims and negative word-of-mouth.</p>
+<p>In Panama&#39;s tropical climate, installation planning must account for rain season delays, high heat and humidity during work, and safety risks from wet surfaces.</p>
+<p><strong>Typical installation duration:</strong> 1–2 days for residential (3–10 kWp); 3–7 days for commercial (10–100 kWp).</p>
+<hr>
+<h2>Pre-Installation Requirements</h2>
+<p>Before scheduling the installation crew, confirm all of the following:</p>
+<ul>
+<li><input disabled="" type="checkbox"> ASEP permit approved and uploaded to CRM</li>
+<li><input disabled="" type="checkbox"> All equipment on-site (panels, inverter, racking, BOS)</li>
+<li><input disabled="" type="checkbox"> Payment 2 received from customer</li>
+<li><input disabled="" type="checkbox"> Installation date confirmed with customer (minimum 3 days notice)</li>
+<li><input disabled="" type="checkbox"> Site access confirmed (gate codes, HOA permission, security guard notice)</li>
+<li><input disabled="" type="checkbox"> Licensed electrical subcontractor booked (if required for grid connection)</li>
+<li><input disabled="" type="checkbox"> Safety equipment available (harnesses, helmets, non-slip boots)</li>
+<li><input disabled="" type="checkbox"> Scaffolding or lift equipment arranged for heights &gt;3m</li>
+<li><input disabled="" type="checkbox"> ENSA/Naturgy notified of planned work (for systems requiring temporary disconnection)</li>
+</ul>
+<hr>
+<h2>Installation Team</h2>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Installation Lead</td>
+<td>Oversees the crew, ensures quality, signs off on each phase</td>
+</tr>
+<tr>
+<td>Roof Technician (x1–2)</td>
+<td>Mounts racking and panels</td>
+</tr>
+<tr>
+<td>Electrical Technician</td>
+<td>Wires inverter, DC strings, AC connection to panel</td>
+</tr>
+<tr>
+<td>Ground Crew (x1)</td>
+<td>Material handling, equipment passing, site cleanup</td>
+</tr>
+<tr>
+<td>Project Manager (remote)</td>
+<td>CRM status updates, customer communication, issue escalation</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Installation Phases</h2>
+<h3>Phase 1: Site Preparation (Day 1 Morning)</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Inspect site conditions — roof integrity, weather forecast</li>
+<li><input disabled="" type="checkbox"> Brief all crew on safety procedures and the day&#39;s plan</li>
+<li><input disabled="" type="checkbox"> Confirm panel layout matches the approved roof design from the proposal</li>
+<li><input disabled="" type="checkbox"> Lay out materials and tools; organize panel staging area</li>
+<li><input disabled="" type="checkbox"> Mark racking anchor points on roof surface (use chalk or tape)</li>
+</ul>
+<h3>Phase 2: Racking Installation</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Install anchors/flashings at marked points (ensure waterproof sealing)</li>
+<li><input disabled="" type="checkbox"> Mount horizontal rail profiles</li>
+<li><input disabled="" type="checkbox"> Level and align all rails (use laser level)</li>
+<li><input disabled="" type="checkbox"> Install mid-clamps and end-clamps (torque per manufacturer specs — typically 14–18 Nm)</li>
+<li><input disabled="" type="checkbox"> Check racking alignment with proposed panel layout</li>
+</ul>
+<h3>Phase 3: Panel Mounting</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Install panels from bottom row upward</li>
+<li><input disabled="" type="checkbox"> Connect MC4 connectors as each string is laid out</li>
+<li><input disabled="" type="checkbox"> Label each string (String 1, String 2, etc.) at the combiner/inverter end</li>
+<li><input disabled="" type="checkbox"> Verify panel polarity before connecting to inverter</li>
+<li><input disabled="" type="checkbox"> Perform open-circuit voltage (Voc) check on each string before connection</li>
+<li><input disabled="" type="checkbox"> Cable management: secure DC cables to racking with UV-rated zip ties every 30cm</li>
+</ul>
+<h3>Phase 4: Inverter and Electrical Installation</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Mount inverter on wall (shade-protected, well-ventilated location)</li>
+<li><input disabled="" type="checkbox"> Run DC cable from roof to inverter — inside conduit</li>
+<li><input disabled="" type="checkbox"> Run AC cable from inverter to main panel — inside conduit</li>
+<li><input disabled="" type="checkbox"> Install DC disconnect switch (between panels and inverter)</li>
+<li><input disabled="" type="checkbox"> Install AC disconnect switch (between inverter and main panel)</li>
+<li><input disabled="" type="checkbox"> Connect ground wire from racking system to building ground</li>
+<li><input disabled="" type="checkbox"> Install new dedicated AC breaker in main panel for inverter output</li>
+<li><input disabled="" type="checkbox"> Connect monitoring device / WiFi gateway</li>
+</ul>
+<h3>Phase 5: Electrical Inspection (Pre-Energization)</h3>
+<ul>
+<li><input disabled="" type="checkbox"> All DC connections tight, labeled, and protected</li>
+<li><input disabled="" type="checkbox"> All AC connections tight and per code</li>
+<li><input disabled="" type="checkbox"> Grounding system complete and tested (continuity check)</li>
+<li><input disabled="" type="checkbox"> No exposed conductors or unsecured cables</li>
+<li><input disabled="" type="checkbox"> All conduit properly supported and weatherproofed</li>
+<li><input disabled="" type="checkbox"> Inverter not yet powered on — await commissioning step</li>
+</ul>
+<hr>
+<h2>Safety Checklist (Panama-Specific)</h2>
+<ul>
+<li><input disabled="" type="checkbox"> Check weather forecast before starting roof work — do not work on roof during rain or immediately after (wet surfaces + 35°C heat = falls)</li>
+<li><input disabled="" type="checkbox"> All crew wear non-slip boots on roof — Panama rainy season makes surfaces slippery even with no rain in the last hour</li>
+<li><input disabled="" type="checkbox"> Harness required for roof work on any structure over 2 meters (MITRADEL workplace safety regulation)</li>
+<li><input disabled="" type="checkbox"> All electrical work done with main breaker OFF — verify with multimeter before touching wires</li>
+<li><input disabled="" type="checkbox"> No DC work done in full midday sun — inverter open-circuit voltage can be dangerous on hot days</li>
+<li><input disabled="" type="checkbox"> Hydration: crew must have water access; Panama heat at 32–36°C causes fast dehydration</li>
+<li><input disabled="" type="checkbox"> First aid kit on-site at all times</li>
+<li><input disabled="" type="checkbox"> Emergency contact numbers posted at the worksite</li>
+</ul>
+<hr>
+<h2>Quality Inspection Points</h2>
+<p>After installation, before leaving the site, the Installation Lead must verify:</p>
+<ol>
+<li><strong>Panel alignment</strong> — All panels in straight rows, no visible misalignment</li>
+<li><strong>No roof damage</strong> — No cracked tiles, new leaks, or holes without flashing</li>
+<li><strong>Cable management</strong> — No exposed cables on roof surface; all cables in conduit or properly clipped</li>
+<li><strong>Racking integrity</strong> — No loose clamps; all bolts torqued to spec</li>
+<li><strong>Inverter mounting</strong> — Firmly mounted, no vibration, cooling vents clear</li>
+<li><strong>Electrical connections</strong> — All terminals tightened, no bare conductors visible</li>
+<li><strong>Site cleanup</strong> — All packaging removed, no tools or debris left on roof or in the customer&#39;s property</li>
+<li><strong>Customer walkthrough</strong> — Show the customer the installed system and explain what was done</li>
+</ol>
+<hr>
+<h2>CRM Status Updates During Installation</h2>
+<p>Update the CRM at each phase completion:</p>
+<table>
+<thead>
+<tr>
+<th>Milestone</th>
+<th>CRM Status Update</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Crew arrives on site</td>
+<td>&quot;Installation started — crew on site&quot;</td>
+</tr>
+<tr>
+<td>Racking complete</td>
+<td>&quot;Racking installed&quot;</td>
+</tr>
+<tr>
+<td>Panels mounted</td>
+<td>&quot;Panels mounted&quot;</td>
+</tr>
+<tr>
+<td>Electrical complete</td>
+<td>&quot;Electrical connections complete&quot;</td>
+</tr>
+<tr>
+<td>Installation complete</td>
+<td>&quot;Installation complete — ready for commissioning&quot;</td>
+</tr>
+<tr>
+<td>Customer walkthrough done</td>
+<td>&quot;Customer sign-off on installation&quot;</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>CRM Fields to Fill</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Required</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>installation_status</code></td>
+<td>Yes</td>
+<td>Scheduled / In Progress / Complete / On Hold</td>
+</tr>
+<tr>
+<td><code>installation_start_date</code></td>
+<td>Yes</td>
+<td>Actual start date</td>
+</tr>
+<tr>
+<td><code>installation_end_date</code></td>
+<td>Yes</td>
+<td>Date installation work completed</td>
+</tr>
+<tr>
+<td><code>installation_crew_lead</code></td>
+<td>Yes</td>
+<td>Name of crew lead</td>
+</tr>
+<tr>
+<td><code>panels_installed_count</code></td>
+<td>Yes</td>
+<td>Actual panels mounted (should match PO)</td>
+</tr>
+<tr>
+<td><code>installation_photos_url</code></td>
+<td>Yes</td>
+<td>Link to installation photos folder in CRM</td>
+</tr>
+<tr>
+<td><code>quality_inspection_passed</code></td>
+<td>Yes</td>
+<td>Yes / No — with notes if issues found</td>
+</tr>
+<tr>
+<td><code>installation_notes</code></td>
+<td>Yes</td>
+<td>Any deviations from plan, issues encountered</td>
+</tr>
+<tr>
+<td><code>customer_walkthrough_done</code></td>
+<td>Yes</td>
+<td>Yes / No</td>
+</tr>
+<tr>
+<td><code>commissioning_ready</code></td>
+<td>Yes</td>
+<td>Yes — when all steps complete</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Common Mistakes</h2>
+<ol>
+<li><p><strong>Starting installation without ASEP approval.</strong> Never. Grid connection and net metering depend on it. An inspector can order you to disconnect and remove the system.</p>
+</li>
+<li><p><strong>Not sealing roof penetrations.</strong> Every anchor point that penetrates a waterproof membrane must be sealed. In Panama&#39;s rainy season, a single unsealed penetration creates a serious leak. Use appropriate flashing and sealant for the roof material.</p>
+</li>
+<li><p><strong>Under-torquing racking connections.</strong> In Panama&#39;s environment (wind, thermal expansion/contraction from day/night temperature differences), under-torqued connections loosen over time. Follow manufacturer torque specifications exactly.</p>
+</li>
+<li><p><strong>Rushing cable management.</strong> &quot;We&#39;ll tidy it up later&quot; never happens. Messy cable runs get damaged by UV, become homes for insects, and look unprofessional. Do it right the first time.</p>
+</li>
+<li><p><strong>Not taking installation photos.</strong> Photos taken during installation are critical for warranty claims, ASEP inspections, and future maintenance. Assign one crew member to document each phase.</p>
+</li>
+</ol>
+<hr>
+<h2>Tips</h2>
+<ul>
+<li><strong>Schedule start time early (6:30–7:00am).</strong> Panama heat peaks around 1–3pm. Most of the structural work can be done in the morning cool. Use the afternoon for electrical work inside the building.</li>
+<li><strong>Use a color-coded cable labeling system.</strong> DC positive: red; DC negative: black; AC line: black/brown; neutral: white; ground: green. Consistent labeling makes future maintenance and troubleshooting fast.</li>
+<li><strong>Brief the customer on what to expect.</strong> Tell the customer the night before: &quot;Tomorrow we&#39;ll be on your roof from 7am to approximately 4pm. We&#39;ll knock to let you know when we arrive and again when we finish the walkthrough. If you have any concerns during the day, call [lead&#39;s phone number].&quot;</li>
+<li><strong>Keep a photo log by phase.</strong> Before/during/after photos for racking, panels, electrical. Organize in a shared CRM folder immediately after the job.</li>
+</ul>
+<hr>
+<h2>Next Step</h2>
+<p>With installation complete and quality inspection passed:</p>
+<p><strong><a href="./step-09-commissioning.md">Step 09 — Commissioning →</a></strong></p>
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body></html>

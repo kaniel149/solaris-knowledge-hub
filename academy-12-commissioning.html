@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 3.4 — Commissioning & ASEP Grid Connection — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academy</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Module 3.4 — Commissioning & <span class="accent">ASEP</span> Grid Connection</h1>
+<p class="subtitle">Solaris Panama — Academy</p>
+</div>
+</div>
+<div class="content">
+<h1>Module 3.4 — Commissioning &amp; ASEP Grid Connection</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Module 3: Technical Operations</p>
+</blockquote>
+<hr>
+<h2>Overview</h2>
+<p>Commissioning is the final step before the customer starts saving money. It involves testing the system, connecting to the inverter, and then navigating the ASEP/utility approval process to legally connect to the ENSA or Naturgy grid.</p>
+<p>This is often where projects stall. Understanding the process and setting customer expectations upfront is essential.</p>
+<hr>
+<h2>Part 1: Technical Commissioning</h2>
+<h3>Step 1: Pre-Energization Checks</h3>
+<p>Before turning anything on:</p>
+<ul>
+<li><input disabled="" type="checkbox"> All installation quality checks from Module 3.3 completed</li>
+<li><input disabled="" type="checkbox"> SLD on hand matches actual installation</li>
+<li><input disabled="" type="checkbox"> Multimeter calibrated and ready</li>
+<li><input disabled="" type="checkbox"> All breakers and disconnects in OFF position</li>
+<li><input disabled="" type="checkbox"> Customer notified that commissioning is beginning</li>
+</ul>
+<h3>Step 2: DC String Testing</h3>
+<ol>
+<li><strong>Open all string combiners/fuses</strong> (if applicable)</li>
+<li>With first string connected, measure string open-circuit voltage at inverter input:<pre><code>Expected Voc = Panel Voc × Panels in series × Temp correction
+Acceptable range: ±5% of expected
+</code></pre>
+</li>
+<li>Measure string current under load (if clamp meter available)</li>
+<li>Repeat for each string</li>
+<li>Check for voltage imbalance between strings (&gt;10% difference = investigate)</li>
+</ol>
+<h3>Step 3: Insulation Resistance Test (Megger Test)</h3>
+<p>For systems &gt;5 kWp or any commercial system, test DC insulation:</p>
+<ul>
+<li>Isolate all strings from inverter</li>
+<li>Megger test: 500V DC, positive to ground and negative to ground</li>
+<li>Minimum acceptable: <strong>&gt;1 MΩ</strong> (&gt;100 MΩ is ideal)</li>
+<li>Results below 1 MΩ = damaged cable or connector; find and fix before proceeding</li>
+</ul>
+<h3>Step 4: Grounding Verification</h3>
+<ul>
+<li>Measure resistance from each panel frame to ground rod using a clamp meter</li>
+<li>Acceptable: <strong>&lt;1 Ω</strong> for all bonds</li>
+<li>Check bonding on all rail sections</li>
+</ul>
+<h3>Step 5: Energize DC Side</h3>
+<ol>
+<li>Connect DC strings to inverter (with AC breaker still off)</li>
+<li>Inverter should power up and show voltage readings</li>
+<li>Verify: no error codes on inverter display</li>
+<li>Confirm DC input voltage on inverter matches calculated expected value</li>
+</ol>
+<h3>Step 6: Energize AC Side</h3>
+<ol>
+<li>Turn on AC breaker in main panel (solar circuit)</li>
+<li>Turn on inverter AC output disconnect</li>
+<li>Inverter will start grid connection sequence — this takes <strong>30–120 seconds</strong> (anti-islanding check)</li>
+<li>After startup: inverter should show &quot;Grid Connected&quot; or equivalent status</li>
+<li>Verify AC output voltage: should be 120V or 240V ±5%</li>
+<li>Verify AC frequency: 60 Hz ±0.5 Hz (Panama grid frequency)</li>
+</ol>
+<h3>Step 7: Production Verification</h3>
+<p>Once running, verify production:</p>
+<table>
+<thead>
+<tr>
+<th>Time of Day</th>
+<th>Expected Output</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>8–9 AM</td>
+<td>30–50% of rated</td>
+</tr>
+<tr>
+<td>10–11 AM</td>
+<td>70–90% of rated</td>
+</tr>
+<tr>
+<td>11 AM – 2 PM</td>
+<td>90–100% of rated (clear sky)</td>
+</tr>
+<tr>
+<td>3–4 PM (typical cloud buildup)</td>
+<td>40–70%</td>
+</tr>
+</tbody></table>
+<p>A 5 kWp system at 11am on a clear Panama day should be producing <strong>4.0–5.0 kW</strong>. If significantly less, investigate.</p>
+<h3>Step 8: Monitoring Setup</h3>
+<ol>
+<li>Connect inverter to Wi-Fi (customer&#39;s home network)</li>
+<li>Create customer account in manufacturer app (FusionSolar, mySolarEdge, ShinePhone, etc.)</li>
+<li>Verify data appears: realtime power, daily kWh</li>
+<li>Show customer how to read the app</li>
+<li>In Solaris CRM: link system to customer account for remote monitoring</li>
+</ol>
+<hr>
+<h2>Part 2: ASEP Grid Connection Process</h2>
+<p>This is the regulatory pathway to legally export to the ENSA or Naturgy grid and receive net metering credits. <strong>Do not skip this — operating a grid-tied system without ASEP approval is illegal and voids insurance.</strong></p>
+<h3>Overview of the Process</h3>
+<pre><code>Prepare Documents → Submit to ENSA/Naturgy → Technical Review →
+Inspection → Approval Letter → Bidirectional Meter Installation → Live!
+</code></pre>
+<p><strong>Total timeline:</strong> 4–12 weeks (varies by distributor and district)</p>
+<ul>
+<li>ENSA: typically faster, 4–8 weeks</li>
+<li>Naturgy: can take 8–14 weeks in Panama City</li>
+</ul>
+<h3>Required Documents for Submission</h3>
+<table>
+<thead>
+<tr>
+<th>Document</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Application form (formulario de solicitud)</td>
+<td>ENSA or Naturgy standard form</td>
+</tr>
+<tr>
+<td>Copy of property title or rental agreement</td>
+<td>Proves customer&#39;s right to the property</td>
+</tr>
+<tr>
+<td>Customer cedula / ID</td>
+<td>Copy front and back</td>
+</tr>
+<tr>
+<td>Current electricity bill</td>
+<td>To confirm account number</td>
+</tr>
+<tr>
+<td>Signed Single Line Diagram (SLD)</td>
+<td>Must be signed by licensed Ing. Eléctrico</td>
+</tr>
+<tr>
+<td>Technical data sheets</td>
+<td>Panels and inverter specification sheets</td>
+</tr>
+<tr>
+<td>MTPE engineer registration</td>
+<td>Proof of engineer&#39;s license</td>
+</tr>
+<tr>
+<td>Site photos</td>
+<td>Roof, panels installed, main panel</td>
+</tr>
+<tr>
+<td>System description letter</td>
+<td>Brief technical description (1 page)</td>
+</tr>
+<tr>
+<td>Power of attorney</td>
+<td>If submitting on customer&#39;s behalf</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>For systems &gt;10 kW:</strong> Additional documents required — ASEP technical study, protection relay study, and coordinated review with ENSA/Naturgy engineering department.</p>
+</blockquote>
+<h3>Submission Steps — ENSA</h3>
+<ol>
+<li>Submit application to local ENSA commercial office</li>
+<li>ENSA technical department reviews documents (5–15 business days)</li>
+<li>If incomplete: ENSA sends letter requesting missing items — <strong>respond within 5 business days to avoid starting queue over</strong></li>
+<li>If complete: ENSA schedules inspection visit</li>
+<li>Inspector visits site — usually 2–4 weeks after document approval</li>
+<li>Inspection passed: ENSA issues <strong>Resolución de Aprobación</strong></li>
+<li>ENSA installs bidirectional meter (1–3 weeks after approval)</li>
+<li>Customer is officially live on net metering</li>
+</ol>
+<h3>Submission Steps — Naturgy</h3>
+<p>Process mirrors ENSA but:</p>
+<ul>
+<li>Submit to Naturgy&#39;s centralized office (Panama City: via their customer portal or in person)</li>
+<li>Naturgy technical review can take longer (15–25 business days)</li>
+<li>Inspection scheduling typically 3–5 weeks after approval</li>
+<li>Meter installation: 1–4 weeks after approval</li>
+</ul>
+<h3>Common Reasons for Rejection</h3>
+<table>
+<thead>
+<tr>
+<th>Issue</th>
+<th>Prevention</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>SLD signed by non-registered engineer</td>
+<td>Verify MTPE registration before hiring engineer</td>
+</tr>
+<tr>
+<td>Missing equipment datasheets</td>
+<td>Always include original manufacturer PDF datasheets</td>
+</tr>
+<tr>
+<td>Inverter not on approved list</td>
+<td>Check ASEP/ENSA approved inverter list before purchasing</td>
+</tr>
+<tr>
+<td>Panel wattage doesn&#39;t match SLD</td>
+<td>Use final equipment in SLD, not preliminary specs</td>
+</tr>
+<tr>
+<td>System size exceeds allowed limit</td>
+<td>Residential: ≤10 kW simplified; &gt;10 kW requires full study</td>
+</tr>
+<tr>
+<td>Anti-islanding not certified</td>
+<td>Use inverters with IEEE 1547 or equivalent certification</td>
+</tr>
+</tbody></table>
+<h3>ASEP-Approved Inverter Note</h3>
+<p>ASEP periodically updates its approved equipment list. Common brands that are approved (verify current list):</p>
+<ul>
+<li>Huawei SUN2000 series</li>
+<li>SolarEdge SE series</li>
+<li>Fronius Primo/Symo</li>
+<li>Growatt MIN/MID series</li>
+<li>Sungrow SG series</li>
+<li>ABB/FIMER UNO/Trio series</li>
+</ul>
+<p>Always confirm approval status before ordering equipment for a project.</p>
+<hr>
+<h2>Customer Communication During This Phase</h2>
+<p>The ASEP/utility process is outside your control. Manage expectations proactively:</p>
+<p><strong>At contract signing:</strong></p>
+<blockquote>
+<p>&quot;After installation is complete, we&#39;ll submit the ASEP paperwork. ENSA typically takes 6–10 weeks to install the bidirectional meter. During this time, your system will still produce power and reduce your bill — you just won&#39;t get credits for exported power yet. We&#39;ll keep you updated at every step.&quot;</p>
+</blockquote>
+<p><strong>Set milestones:</strong></p>
+<ul>
+<li>Week 0: Documents submitted → notify customer with submission reference number</li>
+<li>Week 3–4: Technical review expected → send status update</li>
+<li>Week 6–8: Inspection scheduled → notify customer 48 hours in advance</li>
+<li>Meter installed → send congratulations message with first monitoring data</li>
+</ul>
+<hr>
+<h2>Post-Commissioning Handover</h2>
+<p>When the customer&#39;s system is fully live:</p>
+<h3>Customer Handover Checklist</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Walk customer through monitoring app — show daily production, monthly view</li>
+<li><input disabled="" type="checkbox"> Explain what a normal production curve looks like (bell curve, drops on cloudy days)</li>
+<li><input disabled="" type="checkbox"> Show emergency procedure: how to shut down the system (AC disconnect switch location)</li>
+<li><input disabled="" type="checkbox"> Explain net metering credits on future bills</li>
+<li><input disabled="" type="checkbox"> Hand over document folder: warranty cards, SLD copy, ASEP approval letter, equipment manuals</li>
+<li><input disabled="" type="checkbox"> Review O&amp;M (maintenance) contract options — <strong>best time to sell O&amp;M is at handover</strong></li>
+<li><input disabled="" type="checkbox"> Take photos for Solaris portfolio and marketing (with permission)</li>
+<li><input disabled="" type="checkbox"> Request Google/social media review</li>
+<li><input disabled="" type="checkbox"> Ask for referrals: &quot;Do you have neighbors or colleagues who might benefit from this?&quot;</li>
+</ul>
+<hr>
+<h2>Commissioning Record</h2>
+<p>Document in Solaris CRM:</p>
+<ul>
+<li>Date of technical commissioning</li>
+<li>DC string voltages measured</li>
+<li>Insulation test results</li>
+<li>First production reading (kWh)</li>
+<li>Wi-Fi monitoring active (yes/no)</li>
+<li>ASEP submission date</li>
+<li>ASEP approval date</li>
+<li>Bidirectional meter installation date</li>
+<li>System handover date</li>
+<li>Customer satisfaction notes</li>
+</ul>
+<hr>
+<h2>Common Commissioning Mistakes</h2>
+<ul>
+<li><strong>Energizing without polarity check</strong> — reverse polarity can destroy an inverter in seconds; always measure first</li>
+<li><strong>Connecting to grid before ASEP approval</strong> — illegal; ENSA/Naturgy can disconnect and fine</li>
+<li><strong>Skipping monitoring setup</strong> — customers who don&#39;t have monitoring are less engaged and less likely to refer</li>
+<li><strong>Not explaining the ASEP wait</strong> — customer expects to start saving immediately; set realistic expectations</li>
+<li><strong>No document folder for customer</strong> — warranty claims and future service are harder without documentation</li>
+</ul>
+<hr>
+<p><em>Next: <a href="13-monitoring-maintenance.md">Module 4.1 — Monitoring &amp; Maintenance</a></em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

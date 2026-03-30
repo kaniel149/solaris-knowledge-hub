@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 1.1 — How Solar Works — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academy</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Module 1.1 — How <span class="accent">Solar</span> Works</h1>
+<p class="subtitle">Solaris Panama — Academy</p>
+</div>
+</div>
+<div class="content">
+<h1>Module 1.1 — How Solar Works</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Module 1: Solar Fundamentals</p>
+</blockquote>
+<hr>
+<h2>The Photovoltaic Effect</h2>
+<p>Solar panels convert sunlight directly into electricity using the <strong>photovoltaic (PV) effect</strong>. When photons from sunlight hit silicon cells inside a panel, they knock electrons loose, creating direct current (DC) electricity.</p>
+<p>Key facts:</p>
+<ul>
+<li>Panama receives <strong>4.5–5.5 peak sun hours (PSH)</strong> per day on average</li>
+<li>The Pacific coast (Panama City, Chorrera) gets more consistent irradiation than the Atlantic side</li>
+<li>Humidity and clouds reduce output — factor in a <strong>15–20% derating</strong> for Panama&#39;s tropical climate</li>
+</ul>
+<hr>
+<h2>Core Components</h2>
+<h3>1. Solar Panels (PV Modules)</h3>
+<p>Convert sunlight → DC electricity. Measured in <strong>Watts peak (Wp)</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Efficiency</th>
+<th>Best Use</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Monocrystalline</td>
+<td>20–23%</td>
+<td>Most residential &amp; commercial</td>
+</tr>
+<tr>
+<td>Polycrystalline</td>
+<td>16–18%</td>
+<td>Budget projects</td>
+</tr>
+<tr>
+<td>Bifacial</td>
+<td>22–25%</td>
+<td>Ground mount, flat roofs</td>
+</tr>
+</tbody></table>
+<h3>2. Inverter</h3>
+<p>Converts DC → AC electricity (120/240V, 60Hz — Panama&#39;s grid standard).</p>
+<p>Types:</p>
+<ul>
+<li><strong>String inverter</strong> — most common, cost-effective for unshaded roofs</li>
+<li><strong>Microinverter</strong> — panel-level optimization, better for shaded roofs</li>
+<li><strong>Hybrid inverter</strong> — includes battery management for off-grid or backup</li>
+</ul>
+<h3>3. Mounting Structure</h3>
+<p>Supports panels on the roof or ground. Must withstand Panama&#39;s wind loads (ETESA wind zone maps apply). Aluminum rail systems are standard; hot-dip galvanized steel for ground mounts.</p>
+<h3>4. AC/DC Cables &amp; Protection</h3>
+<ul>
+<li>DC cables run from panels to inverter (typically 4–6 mm²)</li>
+<li>AC cables run from inverter to main panel</li>
+<li>Required protection: DC fuses/breakers, AC breaker, surge protection device (SPD), ground fault protection</li>
+</ul>
+<h3>5. Bidirectional Meter</h3>
+<p>Installed by ENSA or Naturgy after ASEP approval. Tracks energy exported to the grid and energy consumed from it — essential for net metering billing.</p>
+<h3>6. Monitoring System</h3>
+<p>Most modern inverters (Huawei, SolarEdge, Fronius, Growatt) include Wi-Fi monitoring. Customer can see daily/monthly production via app.</p>
+<hr>
+<h2>System Types</h2>
+<h3>On-Grid (Grid-Tied)</h3>
+<ul>
+<li>Connected to ENSA/Naturgy grid</li>
+<li>Excess energy exported under Panama&#39;s <strong>Net Metering Law (Law 37-2013, updated 2019)</strong></li>
+<li>No battery storage — system shuts down during grid outages (anti-islanding)</li>
+<li><strong>Best for:</strong> 90% of residential and commercial customers in Panama</li>
+</ul>
+<h3>Off-Grid (Stand-Alone)</h3>
+<ul>
+<li>Completely independent of utility grid</li>
+<li>Requires battery bank + backup generator</li>
+<li>Higher cost, used where grid connection is unavailable</li>
+<li><strong>Best for:</strong> remote farms, islands, highland areas without ENSA/Naturgy service</li>
+</ul>
+<h3>Hybrid</h3>
+<ul>
+<li>Grid-connected + battery storage</li>
+<li>Provides backup power during outages</li>
+<li>Can be programmed for self-consumption or peak-shaving</li>
+<li><strong>Best for:</strong> customers with frequent outages, critical loads, or high time-of-use tariffs</li>
+</ul>
+<hr>
+<h2>How Net Metering Works in Panama</h2>
+<ol>
+<li>System produces energy → used first by the home/business</li>
+<li>Excess energy → exported to grid → credited on ENSA/Naturgy bill</li>
+<li>At night or cloudy days → customer draws from grid</li>
+<li>Monthly bill = grid consumption minus export credits</li>
+<li><strong>Credit rollover:</strong> unused credits roll forward (up to 12 months under current regulations)</li>
+</ol>
+<p><strong>Limits under ASEP regulations:</strong></p>
+<ul>
+<li>Residential: up to <strong>10 kW</strong> simplified process</li>
+<li>Commercial/Industrial: up to <strong>500 kW</strong> (requires full engineering study)</li>
+<li>Systems above 500 kW require power purchase agreement (PPA)</li>
+</ul>
+<hr>
+<h2>Panama-Specific Considerations</h2>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Impact</th>
+<th>How to Handle</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>High humidity (80–95%)</td>
+<td>Accelerates corrosion</td>
+<td>Use marine-grade connectors (MC4 IP68), stainless hardware</td>
+</tr>
+<tr>
+<td>Heavy rain season (May–Nov)</td>
+<td>Temporary output reduction</td>
+<td>Size system for annual average, not dry season peak</td>
+</tr>
+<tr>
+<td>Tropical storms</td>
+<td>Physical damage risk</td>
+<td>Proper anchoring, wind load calculations per ETESA</td>
+</tr>
+<tr>
+<td>Salt air (coastal areas)</td>
+<td>Panel and metal degradation</td>
+<td>Anti-corrosion coatings, annual inspections</td>
+</tr>
+<tr>
+<td>High temperatures (28–35°C)</td>
+<td>Panel efficiency drops ~0.4%/°C above 25°C</td>
+<td>Factor in temperature coefficient in design</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Key Terms to Know</h2>
+<ul>
+<li><strong>kWp</strong> — kilowatt-peak: rated power of the system under standard test conditions</li>
+<li><strong>kWh</strong> — kilowatt-hour: energy unit on your electricity bill</li>
+<li><strong>PSH</strong> — Peak Sun Hours: equivalent hours of full sun per day</li>
+<li><strong>PR (Performance Ratio)</strong> — actual vs. theoretical output (target: 75–82% in Panama)</li>
+<li><strong>ASEP</strong> — Autoridad Nacional de los Servicios Públicos (Panama&#39;s utility regulator)</li>
+<li><strong>ENSA</strong> — Empresa de Distribución Eléctrica Noreste, S.A. (eastern Panama)</li>
+<li><strong>Naturgy</strong> — distributor for Panama City, western Panama, and Chiriquí</li>
+</ul>
+<hr>
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Oversizing for dry season</strong> — system underperforms expectations in rainy months; always use annual averages</li>
+<li><strong>Ignoring temperature derating</strong> — panels lose efficiency in heat; spec sheet values are at 25°C</li>
+<li><strong>Wrong inverter voltage</strong> — Panama is 120/240V 60Hz; verify before ordering</li>
+<li><strong>Skipping SPD</strong> — surge protection is required by ASEP and protects expensive equipment</li>
+<li><strong>No monitoring</strong> — customers without monitoring don&#39;t notice faults; sell monitoring as standard</li>
+</ul>
+<hr>
+<p><em>Next: <a href="02-system-sizing.md">Module 1.2 — System Sizing</a></em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>roi calculator — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#FF980022;color:#FF9800;border:1px solid #FF980044;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">פיננסי</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>roi calculator</h1>
+<p class="subtitle">סולאריס פנמה — פיננסי</p>
+</div></div>
+<div class="content"><h1>Solaris פנמה — מתודולוגיית חישוב ROI ודוגמאות</h1>
+<p><strong>מסמך פיננסי — Solaris CRM | שוק פנמה</strong>
+<strong>תאריך:</strong> מרץ 2026
+<strong>גרסה:</strong> 1.0</p>
+<hr>
+<h2>סקירה</h2>
+<p>מסמך זה מגדיר את מתודולוגיית חישוב ה-ROI הסטנדרטית של Solaris פנמה להצעות לקוח ולהערכת פרויקטים פנימית. מודלינג פיננסי עקבי ומדויק בונה אמון לקוחות ומבטיח שהצעות Solaris הן מוגנות ואמינות.</p>
+<p><strong>עקרון יסוד:</strong> ה-ROI של סולאר בפנמה מונע על ידי <strong>עלות חשמל שנחסכה</strong> (ערך צריכה עצמית) + <strong>קרדיטים ממונה דו-כיווני</strong> + <strong>הפחתת תשלום ביקוש</strong> (מסחרי/תעשייתי).</p>
+<hr>
+<h2>חלק 1: משתני קלט</h2>
+<h3>1.1 קלטי משאב סולארי</h3>
+<table>
+<thead>
+<tr>
+<th>קלט</th>
+<th>משתנה</th>
+<th>מקור</th>
+<th>ברירת מחדל</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>GHI שנתי (kWh/מ&quot;ר/שנה)</td>
+<td>GHI</td>
+<td>PVGIS-5 או NASA POWER לפי קואורדינטות GPS</td>
+<td>1,650 (עיר פנמה)</td>
+</tr>
+<tr>
+<td>יחס ביצועים</td>
+<td>PR</td>
+<td>PVsyst או טבלה סטנדרטית</td>
+<td>0.80</td>
+</tr>
+<tr>
+<td>שחיקת פאנל (שנה 2+)</td>
+<td>d</td>
+<td>נתוני יצרן</td>
+<td>0.50%/שנה</td>
+</tr>
+<tr>
+<td>תפוקה ספציפית שנה 1 (kWh/kWp)</td>
+<td>Y₁</td>
+<td>GHI × PR</td>
+<td>1,320–1,650</td>
+</tr>
+</tbody></table>
+<p><strong>תפוקה ספציפית לפי מחוז (אומדנים שמרניים):</strong></p>
+<table>
+<thead>
+<tr>
+<th>מחוז</th>
+<th>Y₁ (kWh/kWp/שנה)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Los Santos / Herrera</td>
+<td>1,580–1,650</td>
+</tr>
+<tr>
+<td>Chiriquí (David)</td>
+<td>1,470–1,550</td>
+</tr>
+<tr>
+<td>Veraguas</td>
+<td>1,420–1,500</td>
+</tr>
+<tr>
+<td>עיר פנמה (מטרופולין)</td>
+<td>1,350–1,430</td>
+</tr>
+<tr>
+<td>Panama Oeste</td>
+<td>1,360–1,440</td>
+</tr>
+<tr>
+<td>Colón</td>
+<td>1,280–1,360</td>
+</tr>
+</tbody></table>
+<h3>1.2 קלטים פיננסיים</h3>
+<table>
+<thead>
+<tr>
+<th>קלט</th>
+<th>משתנה</th>
+<th>מקור</th>
+<th>ברירת מחדל</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>קיבולת מערכת (kWp DC)</td>
+<td>S</td>
+<td>פלט עיצוב</td>
+<td>לפי פרויקט</td>
+</tr>
+<tr>
+<td>עלות כוללת מותקנת (USD)</td>
+<td>CAPEX</td>
+<td>הצעת Solaris</td>
+<td>לפי פרויקט</td>
+</tr>
+<tr>
+<td>שיעור תעריף לקוח (USD/קוט&quot;ש)</td>
+<td>T₀</td>
+<td>ניתוח חשבון חשמל</td>
+<td>$0.19 (מסחרי)</td>
+</tr>
+<tr>
+<td>שיעור עליית תעריף (%/שנה)</td>
+<td>e</td>
+<td>ממוצע היסטורי פנמה</td>
+<td>3.0%/שנה</td>
+</tr>
+<tr>
+<td>יחס צריכה עצמית</td>
+<td>SC</td>
+<td>ניתוח פרופיל עומס</td>
+<td>80–90%</td>
+</tr>
+<tr>
+<td>שיעור קרדיט מונה דו-כיווני (USD/קוט&quot;ש)</td>
+<td>NMC</td>
+<td>ASEP / מפיץ</td>
+<td>$0.09</td>
+</tr>
+<tr>
+<td>תשלום ביקוש (USD/kW/חודש)</td>
+<td>DC</td>
+<td>חשבון (C&amp;I בלבד)</td>
+<td>$0 (מגורים)</td>
+</tr>
+<tr>
+<td>עלות תפעול ותחזוקה (USD/kWp/שנה)</td>
+<td>OM</td>
+<td>תמחור תפעול ותחזוקה Solaris</td>
+<td>$12</td>
+</tr>
+<tr>
+<td>שיעור הנחה (WACC)</td>
+<td>r</td>
+<td>עלות הון הלקוח</td>
+<td>8%</td>
+</tr>
+<tr>
+<td>תקופת ניתוח</td>
+<td>N</td>
+<td>סטנדרט</td>
+<td>25 שנה</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>חלק 2: מתודולוגיית חישוב</h2>
+<h3>2.1 ייצור שנתי</h3>
+<p><strong>ייצור שנה 1:</strong></p>
+<pre><code>E₁ = S × Y₁
+
+כאשר:
+  S  = קיבולת מערכת (kWp)
+  Y₁ = תפוקה ספציפית שנה 1 (kWh/kWp/שנה)
+</code></pre>
+<p><strong>ייצור שנה n (מחשבת שחיקה):</strong></p>
+<pre><code>Eₙ = E₁ × (1 - d)^(n-1)
+
+כאשר:
+  d = שיעור שחיקה שנתי (0.005 = 0.5%/שנה)
+  n = מספר שנה (1, 2, 3 ... 25)
+</code></pre>
+<p><strong>ייצור מצטבר 25 שנה:</strong></p>
+<pre><code>E_total = E₁ × Σ(1 - d)^(n-1) עבור n = 1 עד 25
+        ≈ E₁ × 22.8  (באמצעות d=0.005; סדרה גיאומטרית)
+</code></pre>
+<h3>2.2 חישוב חיסכון שנתי</h3>
+<p><strong>חיסכון שנה n:</strong></p>
+<pre><code>Savings_n = [Eₙ × SC × Tₙ] + [Eₙ × (1-SC) × NMC] + [DC_savings_n]
+
+כאשר:
+  SC    = יחס צריכה עצמית
+  Tₙ   = תעריף בשנה n = T₀ × (1 + e)^(n-1)
+  NMC   = שיעור קרדיט מונה דו-כיווני (מניח קבוע)
+  DC_savings_n = הפחתת תשלום ביקוש (שנה n; C&amp;I בלבד)
+</code></pre>
+<p><strong>הפחתת תשלום ביקוש (C&amp;I):</strong></p>
+<pre><code>DC_savings_n = DC_rate × kW_reduction × 12
+
+כאשר:
+  DC_rate       = תשלום ביקוש (USD/kW/חודש)
+  kW_reduction  = הפחתת ביקוש שיא משוערת מסולאר
+                  (בדרך כלל 50–70% מהספק אינוורטר AC מדורג)
+</code></pre>
+<h3>2.3 תזרים מזומנים שנתי נטו</h3>
+<pre><code>CF_n = Savings_n - OM_n
+
+כאשר:
+  OM_n = עלות תפעול ותחזוקה בשנה n = OM × S (מניח OM נשאר קבוע במונחים ריאליים)
+</code></pre>
+<p><strong>עלות מיוחדת: החלפת אינוורטר</strong>
+בערך בשנה 12–15, אינוורטרים בדרך כלל דורשים החלפה:</p>
+<pre><code>Inverter_replacement_cost = 0.05 × CAPEX  (אומדן גס: ~5% מעלות המערכת)
+</code></pre>
+<p>זה מדורג כתזרים מזומנים שלילי בשנה 12 או 13.</p>
+<h3>2.4 תקופת החזר פשוטה (SPP)</h3>
+<pre><code>SPP = CAPEX / Savings_Year1
+
+הערה: זהו קירוב. להחזר מדויק, השתמש בניתוח תזרים מזומנים מצטבר.
+</code></pre>
+<p><strong>החזר תזרים מזומנים מצטבר:</strong>
+מצא שנה N כאשר:</p>
+<pre><code>Σ CF_n (n=1 עד N) ≥ CAPEX
+</code></pre>
+<h3>2.5 ערך נוכחי נקי (NPV)</h3>
+<pre><code>NPV = -CAPEX + Σ [CF_n / (1+r)^n]  עבור n = 1 עד 25
+
+כאשר:
+  r  = שיעור הנחה (WACC)
+  CF_n = תזרים מזומנים שנתי נטו בשנה n
+</code></pre>
+<p><strong>כלל החלטה:</strong></p>
+<ul>
+<li>NPV &gt; 0: פרויקט יוצר ערך → המלץ</li>
+<li>NPV &lt; 0: פרויקט הורס ערך → אל תמליץ</li>
+</ul>
+<h3>2.6 שיעור תשואה פנימי (IRR)</h3>
+<p>IRR הוא שיעור ההנחה שגורם ל-NPV = 0:</p>
+<pre><code>0 = -CAPEX + Σ [CF_n / (1+IRR)^n]  עבור n = 1 עד 25
+</code></pre>
+<p>פתור מספרית (השתמש בפונקציית IRR של Excel, PVsyst, או מודל פיננסי Solaris CRM).</p>
+<p><strong>אמות מידה להחלטה:</strong></p>
+<ul>
+<li>IRR &gt; 15%: מצוין; המלצה חזקה</li>
+<li>IRR 10–15%: טוב; המלץ</li>
+<li>IRR 8–10%: קביל; ניתן להמשיך עם מימון נוח</li>
+<li>IRR &lt; 8%: גבולי; בדוק הנחות או אל תמשיך</li>
+</ul>
+<h3>2.7 עלות אנרגיה מנוחה (LCOE)</h3>
+<pre><code>LCOE = [CAPEX + Σ OM_n/(1+r)^n] / [Σ Eₙ/(1+r)^n]
+
+עבור פנמה, LCOE הוא בדרך כלל: $0.04–0.07/קוט&quot;ש (מגורים/מסחרי)
+</code></pre>
+<p>LCOE משמש להשוואת עלות סולאר לעומת תעריף רשת ($0.18–0.22/קוט&quot;ש) — סולאר זול 3–5× על בסיס קוט&quot;ש לאורך חיי המערכת.</p>
+<hr>
+<h2>חלק 3: דוגמאות מחושבות</h2>
+<h3>דוגמה א&#39;: מגורים 8 kW — עיר פנמה</h3>
+<p><strong>קלטים:</strong></p>
+<table>
+<thead>
+<tr>
+<th>פרמטר</th>
+<th>ערך</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>קיבולת מערכת</td>
+<td>8 kWp</td>
+</tr>
+<tr>
+<td>תפוקה ספציפית (עיר פנמה)</td>
+<td>1,400 kWh/kWp/שנה</td>
+</tr>
+<tr>
+<td>ייצור שנה 1</td>
+<td>11,200 קוט&quot;ש</td>
+</tr>
+<tr>
+<td>תעריף לקוח</td>
+<td>$0.20/קוט&quot;ש (מיקס שכבות 3–4)</td>
+</tr>
+<tr>
+<td>צריכה עצמית</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>שיעור מונה דו-כיווני</td>
+<td>$0.09/קוט&quot;ש</td>
+</tr>
+<tr>
+<td>עליית תעריף</td>
+<td>3%/שנה</td>
+</tr>
+<tr>
+<td>עלות מערכת (מותקנת)</td>
+<td>$10,800 (הכל כלול)</td>
+</tr>
+<tr>
+<td>תפעול ותחזוקה</td>
+<td>$0 (אין חוזה תפעול ותחזוקה)</td>
+</tr>
+<tr>
+<td>שחיקה</td>
+<td>0.5%/שנה</td>
+</tr>
+<tr>
+<td>שיעור הנחה</td>
+<td>8%</td>
+</tr>
+</tbody></table>
+<p><strong>שלב 1: חיסכון שנה 1</strong></p>
+<pre><code>צריכה עצמית:   11,200 × 0.75 × $0.20 = $1,680
+מונה דו-כיווני: 11,200 × 0.25 × $0.09 = $252
+חיסכון שנה 1:                            $1,932
+</code></pre>
+<p><strong>שלב 2: החזר פשוט</strong></p>
+<pre><code>SPP = $10,800 / $1,932 = 5.6 שנים
+</code></pre>
+<p><strong>שלב 3: חיסכון מצטבר 25 שנה (עם עליית תעריף 3%, שחיקה 0.5%)</strong></p>
+<p>באמצעות חיסכון שנה 1 וגורם צמיחה:</p>
+<pre><code>חיסכון 25 שנה משוערים = $1,932 × 20.5 (גורם עלייה/שחיקה) = ~$39,600
+
+(גורם 20.5 מחשב צמיחת תעריף 3% קיזוז שחיקת ייצור 0.5%, מהוון)
+</code></pre>
+<p><strong>שלב 4: מדדים פיננסיים</strong></p>
+<pre><code>תועלת נקי 25 שנה = $39,600 - $10,800 = $28,800
+NPV (8%):  ~$11,500
+IRR:       ~17%
+</code></pre>
+<p><strong>מסקנה:</strong> השקעה חזקה. המלץ ללקוח. חיסכון חודשי סולארי (~$161) לעומת חשבון נוכחי אופייני של ~$220 = הפחתה של 73%.</p>
+<hr>
+<h3>דוגמה ב&#39;: מסחרי 100 kW — David, צ&#39;יריקי</h3>
+<p><strong>קלטים:</strong></p>
+<table>
+<thead>
+<tr>
+<th>פרמטר</th>
+<th>ערך</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>קיבולת מערכת</td>
+<td>100 kWp</td>
+</tr>
+<tr>
+<td>תפוקה ספציפית (David, צ&#39;יריקי)</td>
+<td>1,510 kWh/kWp/שנה</td>
+</tr>
+<tr>
+<td>ייצור שנה 1</td>
+<td>151,000 קוט&quot;ש</td>
+</tr>
+<tr>
+<td>תעריף לקוח</td>
+<td>$0.19/קוט&quot;ש</td>
+</tr>
+<tr>
+<td>תשלום ביקוש</td>
+<td>$10/kW/חודש</td>
+</tr>
+<tr>
+<td>הפחתת ביקוש שיא</td>
+<td>60 kW (סולאר מכסה שיא צהריים)</td>
+</tr>
+<tr>
+<td>צריכה עצמית</td>
+<td>88%</td>
+</tr>
+<tr>
+<td>שיעור מונה דו-כיווני</td>
+<td>$0.09/קוט&quot;ש</td>
+</tr>
+<tr>
+<td>עליית תעריף</td>
+<td>3%/שנה</td>
+</tr>
+<tr>
+<td>עלות מערכת (מותקנת)</td>
+<td>$120,000</td>
+</tr>
+<tr>
+<td>תפעול ותחזוקה</td>
+<td>$12/kWp/שנה = $1,200/שנה</td>
+</tr>
+<tr>
+<td>שחיקה</td>
+<td>0.5%/שנה</td>
+</tr>
+<tr>
+<td>שיעור הנחה</td>
+<td>8%</td>
+</tr>
+</tbody></table>
+<p><strong>שלב 1: חיסכון שנה 1</strong></p>
+<pre><code>צריכה עצמית:     151,000 × 0.88 × $0.19 = $25,247
+מונה דו-כיווני:  151,000 × 0.12 × $0.09 = $1,631
+הפחתת ביקוש:     60 kW × $10 × 12 חודשים = $7,200
+חיסכון גולמי שנה 1:                        $34,078
+פחות תפעול ותחזוקה:                        ($1,200)
+חיסכון נטו שנה 1:                          $32,878
+</code></pre>
+<p><strong>שלב 2: החזר פשוט</strong></p>
+<pre><code>SPP (לא ממונף) = $120,000 / $32,878 = 3.6 שנים
+</code></pre>
+<p><strong>שלב 3: חישוב NPV ו-IRR</strong></p>
+<p>תזרימי מזומנים שנה-אחרי-שנה (מפושט):</p>
+<table>
+<thead>
+<tr>
+<th>שנה</th>
+<th>ייצור (קוט&quot;ש)</th>
+<th>תעריף ($/קוט&quot;ש)</th>
+<th>חיסכון נטו ($)</th>
+<th>גורם NPV (8%)</th>
+<th>PV ($)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>151,000</td>
+<td>$0.190</td>
+<td>$32,878</td>
+<td>0.926</td>
+<td>$30,449</td>
+</tr>
+<tr>
+<td>2</td>
+<td>150,245</td>
+<td>$0.196</td>
+<td>$34,038</td>
+<td>0.857</td>
+<td>$29,171</td>
+</tr>
+<tr>
+<td>3</td>
+<td>149,494</td>
+<td>$0.202</td>
+<td>$35,226</td>
+<td>0.794</td>
+<td>$27,969</td>
+</tr>
+<tr>
+<td>5</td>
+<td>148,005</td>
+<td>$0.214</td>
+<td>$37,681</td>
+<td>0.681</td>
+<td>$25,661</td>
+</tr>
+<tr>
+<td>10</td>
+<td>143,760</td>
+<td>$0.248</td>
+<td>$43,300</td>
+<td>0.463</td>
+<td>$20,048</td>
+</tr>
+<tr>
+<td>12</td>
+<td>142,329</td>
+<td>$0.263</td>
+<td>≈$44,900 - $6,000 (החלפת אינוורטר)</td>
+<td>0.397</td>
+<td>≈$15,500</td>
+</tr>
+<tr>
+<td>15</td>
+<td>140,226</td>
+<td>$0.279</td>
+<td>$47,000</td>
+<td>0.315</td>
+<td>$14,805</td>
+</tr>
+<tr>
+<td>20</td>
+<td>136,885</td>
+<td>$0.323</td>
+<td>$52,500</td>
+<td>0.215</td>
+<td>$11,288</td>
+</tr>
+<tr>
+<td>25</td>
+<td>133,641</td>
+<td>$0.374</td>
+<td>$58,500</td>
+<td>0.146</td>
+<td>$8,541</td>
+</tr>
+</tbody></table>
+<p><strong>סיכום:</strong></p>
+<pre><code>חיסכון לא מהוון כולל 25 שנה:   ~$1,035,000
+PV כולל חיסכון (שיעור 8%):     ~$390,000
+NPV = $390,000 - $120,000 =      $270,000
+IRR:                              ~27%
+</code></pre>
+<p><strong>מסקנה:</strong> השקעה יוצאת דופן. המשאב הסולארי הגבוה יותר של David צ&#39;יריקי + יחס צריכה עצמית גבוה מספקים תשואות מעולות.</p>
+<hr>
+<h3>דוגמה ג&#39;: חקלאי 80 kW — מחוז Herrera (עיגון קרקעי)</h3>
+<p><strong>קלטים:</strong></p>
+<table>
+<thead>
+<tr>
+<th>פרמטר</th>
+<th>ערך</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>קיבולת מערכת</td>
+<td>80 kWp</td>
+</tr>
+<tr>
+<td>תפוקה ספציפית (Herrera — הטוב בפנמה)</td>
+<td>1,620 kWh/kWp/שנה</td>
+</tr>
+<tr>
+<td>ייצור שנה 1</td>
+<td>129,600 קוט&quot;ש</td>
+</tr>
+<tr>
+<td>תעריף מתקן</td>
+<td>$0.18/קוט&quot;ש</td>
+</tr>
+<tr>
+<td>צריכה עצמית</td>
+<td>82% (חוסר התאמה עונתי — כמה יצוא עונת יובש)</td>
+</tr>
+<tr>
+<td>שיעור מונה דו-כיווני</td>
+<td>$0.09/קוט&quot;ש</td>
+</tr>
+<tr>
+<td>עליית תעריף</td>
+<td>3%/שנה</td>
+</tr>
+<tr>
+<td>עלות מערכת</td>
+<td>$88,000</td>
+</tr>
+<tr>
+<td>תפעול ותחזוקה</td>
+<td>$12/kWp/שנה = $960/שנה</td>
+</tr>
+<tr>
+<td>שחיקה</td>
+<td>0.5%/שנה</td>
+</tr>
+<tr>
+<td>שיעור הנחה</td>
+<td>8%</td>
+</tr>
+<tr>
+<td>מימון</td>
+<td>הלוואת בנק 60% @ 7.5%, 10 שנים</td>
+</tr>
+</tbody></table>
+<p><strong>חיסכון לא ממונף שנה 1:</strong></p>
+<pre><code>צריכה עצמית:    129,600 × 0.82 × $0.18 = $19,143
+מונה דו-כיווני: 129,600 × 0.18 × $0.09 = $2,099
+חיסכון גולמי:                              $21,242
+פחות תפעול ותחזוקה:                       ($960)
+חיסכון נטו (לא ממונף):                   $20,282
+</code></pre>
+<p><strong>מימון (הלוואת בנק 60%):</strong></p>
+<pre><code>סכום הלוואה:   $52,800 @ 7.5%, 10 שנים
+תשלום שנתי: ~$6,300/שנה
+
+הון שהושקע (40%):  $35,200
+תזרים מזומנים נטו שנה 1 (ממונף):
+  חיסכון:               $20,282
+  תשלום הלוואה:        ($6,300)
+  נטו:                   $13,982
+
+ROE (שנה 1):  $13,982 / $35,200 = 39.7%
+</code></pre>
+<p><strong>מדדי סיכום:</strong></p>
+<pre><code>החזר פשוט (לא ממונף):  4.3 שנים
+IRR (לא ממונף, 25 שנה): 22%
+NPV (8%, לא ממונף):     ~$145,000
+ROE ממונף שנה 1:        ~40%
+</code></pre>
+<p><strong>מסקנה:</strong> תשואות לא ממונפות מעולות + תזרים מזומנים ממונף יוצא דופן מיום 1.</p>
+<hr>
+<h2>חלק 4: טבלאות עיון מהיר</h2>
+<h3>4.1 בדיקת תקופת החזר מהירה</h3>
+<p><em>(מבוסס על תעריף מגורים עיר פנמה; מערכת סטנדרטית; 80% צריכה עצמית)</em></p>
+<table>
+<thead>
+<tr>
+<th>חשבון חודשי (לפני סולאר)</th>
+<th>שכבת תעריף</th>
+<th>גודל מערכת</th>
+<th>CAPEX</th>
+<th>החזר</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>$100–150</td>
+<td>שכבה 3</td>
+<td>3 kW</td>
+<td>$4,200</td>
+<td>8.5 שנ&#39;</td>
+</tr>
+<tr>
+<td>$150–220</td>
+<td>שכבות 3–4</td>
+<td>5 kW</td>
+<td>$7,000</td>
+<td>7.0 שנ&#39;</td>
+</tr>
+<tr>
+<td>$220–350</td>
+<td>שכבה 4</td>
+<td>8 kW</td>
+<td>$10,500</td>
+<td>6.2 שנ&#39;</td>
+</tr>
+<tr>
+<td>$350–500</td>
+<td>שכבה 4</td>
+<td>12 kW</td>
+<td>$15,000</td>
+<td>5.8 שנ&#39;</td>
+</tr>
+</tbody></table>
+<p><em>(מבוסס על תעריף C&amp;I מסחרי $0.19/קוט&quot;ש; 88% צריכה עצמית; עיר פנמה)</em></p>
+<table>
+<thead>
+<tr>
+<th>חשבון חודשי</th>
+<th>גודל מערכת</th>
+<th>CAPEX</th>
+<th>החזר</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>$1,500</td>
+<td>30 kW</td>
+<td>$33,000</td>
+<td>4.4 שנ&#39;</td>
+</tr>
+<tr>
+<td>$3,000</td>
+<td>60 kW</td>
+<td>$64,500</td>
+<td>4.3 שנ&#39;</td>
+</tr>
+<tr>
+<td>$6,000</td>
+<td>120 kW</td>
+<td>$126,000</td>
+<td>4.2 שנ&#39;</td>
+</tr>
+<tr>
+<td>$12,000</td>
+<td>250 kW</td>
+<td>$245,000</td>
+<td>4.1 שנ&#39;</td>
+</tr>
+<tr>
+<td>$20,000</td>
+<td>400 kW</td>
+<td>$380,000</td>
+<td>3.8 שנ&#39;</td>
+</tr>
+</tbody></table>
+<h3>4.2 בדיקת IRR מהירה</h3>
+<p><em>(עיר פנמה; 80% צריכה עצמית; עליית תעריף 3%/שנה; שחיקה 0.5%/שנה)</em></p>
+<table>
+<thead>
+<tr>
+<th>תעריף ($/קוט&quot;ש)</th>
+<th>מגורים 5 kW</th>
+<th>מסחרי 50 kW</th>
+<th>תעשייתי 200 kW</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>$0.15</td>
+<td>10%</td>
+<td>16%</td>
+<td>14%</td>
+</tr>
+<tr>
+<td>$0.17</td>
+<td>12%</td>
+<td>19%</td>
+<td>16%</td>
+</tr>
+<tr>
+<td>$0.19</td>
+<td>14%</td>
+<td>22%</td>
+<td>18%</td>
+</tr>
+<tr>
+<td>$0.22</td>
+<td>18%</td>
+<td>27%</td>
+<td>22%</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>חלק 5: שגיאות נפוצות שיש להימנע מהן</h2>
+<table>
+<thead>
+<tr>
+<th>שגיאה</th>
+<th>השלכה</th>
+<th>גישה נכונה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>שימוש בפלט מדורג STC ללא ניכוי טמפרטורה</td>
+<td>ייצור מוגזם ב-8–15%</td>
+<td>השתמש בנתוני תפוקת PVGIS עם הפסדי טמפרטורה</td>
+</tr>
+<tr>
+<td>הנחת 100% צריכה עצמית</td>
+<td>חיסכון מוגזם</td>
+<td>נתח פרופיל עומס; השתמש ביחס SC ריאליסטי</td>
+</tr>
+<tr>
+<td>אי-מדול וריאציית ייצור עונתית</td>
+<td>הקרנות חודשיות מטעות</td>
+<td>השתמש בנתוני PVGIS חודשיים</td>
+</tr>
+<tr>
+<td>השמטת עלויות תפעול ותחזוקה</td>
+<td>חיסכון נטו מוגזם</td>
+<td>כלול תמיד $10–20/kWp/שנה תפעול ותחזוקה</td>
+</tr>
+<tr>
+<td>שימוש בתעריף נוכחי ללא עלייה</td>
+<td>חיסכון 25 שנה נמוך מדי</td>
+<td>מדל עליית תעריף שנתית 3%</td>
+</tr>
+<tr>
+<td>התעלמות מעלות החלפת אינוורטר</td>
+<td>IRR מוגזם</td>
+<td>נכה ~$0.05/Wp בשנה 13</td>
+</tr>
+<tr>
+<td>תפילת מערכת מעבר ל-150% מהצריכה</td>
+<td>סיכון דחיית ASEP</td>
+<td>הגבל ל-100–120% מהצריכה השנתית</td>
+</tr>
+<tr>
+<td>שימוש בהחזר פשוט במקום IRR</td>
+<td>איכות החלטה</td>
+<td>הצג תמיד IRR ו-NPV לצד ההחזר</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>חלק 6: עמוד סיכום פיננסי להצעה</h2>
+<p>כל הצעת לקוח Solaris חייבת לכלול עמוד סיכום פיננסי בעמוד אחד:</p>
+<pre><code>┌─────────────────────────────────────────────────────────────┐
+│  SOLARIS SOLAR — FINANCIAL SUMMARY FOR [CUSTOMER NAME]      │
+│  System: [Size] kWp | Location: [Province] | Date: [Month]  │
+├─────────────────────────────────────────────────────────────┤
+│  INVESTMENT                                                  │
+│  Total system cost:             $______                      │
+│  Your current annual electricity bill: $______              │
+│                                                             │
+│  RETURNS                                                     │
+│  Year 1 estimated savings:      $______  /year              │
+│  Year 1 estimated savings:      $______  /month             │
+│  Payback period:                ______ years                 │
+│  25-year total savings:         $______                      │
+│  IRR:                           ______%                      │
+│                                                             │
+│  GENERATION                                                  │
+│  Year 1 solar generation:       ______ kWh                  │
+│  % of your consumption covered: ______%                      │
+│  CO₂ avoided (Year 1):          ______ tonnes               │
+│                                                             │
+│  FINANCING OPTION (if applicable)                           │
+│  Monthly loan payment:          $______  /month             │
+│  Monthly bill after solar:      $______  /month             │
+│  Monthly net savings:           $______  /month             │
+│  Positive from Day 1:           ✅ YES / ❌ NO               │
+└─────────────────────────────────────────────────────────────┘
+</code></pre>
+<hr>
+<p><em>כל ההקרנות הפיננסיות הן אומדנים המבוססים על נתונים והנחות זמינים. התוצאות בפועל עשויות להשתנות בהתבסס על תנאי האתר, שונות מזג אוויר, ביצועי ציוד, שינויי תעריף והתפתחויות רגולטוריות. Solaris מספקת הקרנות אלה בתום לב; הן אינן מהוות ערובה פיננסית.</em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>07 solar resource — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#2196F322;color:#2196F3;border:1px solid #2196F344;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">מחקר שוק</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>07 solar resource</h1>
+<p class="subtitle">סולאריס פנמה — מחקר שוק</p>
+</div></div>
+<div class="content"><h1>הערכת משאב סולארי בפנמה</h1>
+<p><strong>מסמך מחקר — Solaris CRM | שוק פנמה</strong>
+<strong>תאריך:</strong> מרץ 2026
+<strong>סטטוס:</strong> מחקר מקיף (v1.0)</p>
+<hr>
+<h2>תוכן עניינים</h2>
+<ol>
+<li><a href="#1-%D7%A1%D7%A7%D7%99%D7%A8%D7%AA-%D7%94%D7%9E%D7%A9%D7%90%D7%91-%D7%94%D7%A1%D7%95%D7%9C%D7%90%D7%A8%D7%99-%D7%91%D7%A4%D7%A0%D7%9E%D7%94">סקירת המשאב הסולארי בפנמה</a></li>
+<li><a href="#2-%D7%A7%D7%A8%D7%99%D7%A0%D7%94-%D7%90%D7%95%D7%A4%D7%A7%D7%99%D7%AA-%D7%92%D7%9C%D7%95%D7%91%D7%9C%D7%99%D7%AA-ghi-%D7%9C%D7%A4%D7%99-%D7%9E%D7%97%D7%95%D7%96">קרינה אופקית גלובלית (GHI) לפי מחוז</a></li>
+<li><a href="#3-%D7%A9%D7%A2%D7%95%D7%AA-%D7%A9%D7%9E%D7%A9-%D7%A9%D7%99%D7%90">שעות שמש שיא</a></li>
+<li><a href="#4-%D7%A9%D7%99%D7%A0%D7%95%D7%99%D7%99%D7%9D-%D7%A2%D7%95%D7%A0%D7%AA%D7%99%D7%99%D7%9D-%D7%95%D7%94%D7%A9%D7%A4%D7%A2%D7%AA-%D7%A2%D7%95%D7%A0%D7%AA-%D7%94%D7%92%D7%A9%D7%9E%D7%99%D7%9D">שינויים עונתיים והשפעת עונת הגשמים</a></li>
+<li><a href="#5-%D7%98%D7%9E%D7%A4%D7%A8%D7%98%D7%95%D7%A8%D7%94-%D7%95%D7%93%D7%A8%D7%93%D7%95%D7%A8-%D7%91%D7%99%D7%A6%D7%95%D7%A2%D7%99%D7%9D">טמפרטורה ודרדור ביצועים</a></li>
+<li><a href="#6-%D7%94%D7%9E%D7%97%D7%95%D7%96%D7%95%D7%AA-%D7%94%D7%98%D7%95%D7%91%D7%99%D7%9D-%D7%91%D7%99%D7%95%D7%AA%D7%A8-%D7%9C%D7%A1%D7%95%D7%9C%D7%90%D7%A8">המחוזות הטובים ביותר לסולאר</a></li>
+<li><a href="#7-%D7%9E%D7%99%D7%93%D7%95%D7%9C-%D7%AA%D7%A9%D7%95%D7%90%D7%AA-%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA">מידול תשואת מערכת</a></li>
+<li><a href="#8-%D7%9E%D7%A7%D7%95%D7%A8%D7%95%D7%AA-%D7%A0%D7%AA%D7%95%D7%A0%D7%99-%D7%9E%D7%96%D7%92-%D7%90%D7%95%D7%95%D7%99%D7%A8-%D7%95%D7%9B%D7%9C%D7%99%D7%9D">מקורות נתוני מזג אוויר וכלים</a></li>
+<li><a href="#9-%D7%A1%D7%99%D7%9B%D7%95%D7%A0%D7%99-%D7%90%D7%A7%D7%9C%D7%99%D7%9D-%D7%95%D7%94%D7%A4%D7%97%D7%AA%D7%AA%D7%9D">סיכוני אקלים והפחתתם</a></li>
+<li><a href="#10-%D7%98%D7%91%D7%9C%D7%AA-%D7%A1%D7%99%D7%9B%D7%95%D7%9D-%D7%9E%D7%A9%D7%90%D7%91-%D7%A1%D7%95%D7%9C%D7%90%D7%A8%D7%99">טבלת סיכום משאב סולארי</a></li>
+</ol>
+<hr>
+<h2>1. סקירת המשאב הסולארי בפנמה</h2>
+<h3>1.1 מיקום גאוגרפי</h3>
+<p>פנמה ממוקמת בין <strong>קו רוחב 7°N ו-9.5°N</strong>, מה שמעניק לה משאב סולארי כמעט-קו-משווה המאופיין ב:</p>
+<ul>
+<li>גישה סולארית לאורך כל השנה (ללא שינוי עונתי קיצוני באורך יום)</li>
+<li>זוויות שמש גבוהות לאורך כל השנה (גובה שמש מקסימלי ~80–83° בקיץ)</li>
+<li>רמות קרינה עקביות עם שינוי כיסוי ענן עונתי מתון</li>
+</ul>
+<h3>1.2 פרופיל המשאב הסולארי של פנמה</h3>
+<table>
+<thead>
+<tr>
+<th>פרמטר</th>
+<th>טווח</th>
+<th>ממוצע</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>GHI שנתי (קרינה אופקית גלובלית)</td>
+<td>1,500–1,950 kWh/m²/yr</td>
+<td>~1,700 kWh/m²/yr</td>
+</tr>
+<tr>
+<td>ממוצע GHI יומי</td>
+<td>4.1–5.3 kWh/m²/day</td>
+<td>~4.7 kWh/m²/day</td>
+</tr>
+<tr>
+<td>שעות שמש שיא (PSH)</td>
+<td>4.0–5.2 שעות/יום</td>
+<td>~4.5 PSH</td>
+</tr>
+<tr>
+<td>DNI (קרינה ישירה נורמלית)</td>
+<td>1,200–1,700 kWh/m²/yr</td>
+<td>~1,400 kWh/m²/yr</td>
+</tr>
+<tr>
+<td>DHI (קרינה אופקית מפוזרת)</td>
+<td>600–900 kWh/m²/yr</td>
+<td>~720 kWh/m²/yr</td>
+</tr>
+<tr>
+<td>טמפרטורה סביבתית ממוצעת</td>
+<td>26–30°C</td>
+<td>~28°C</td>
+</tr>
+<tr>
+<td>לחות יחסית</td>
+<td>70–95%</td>
+<td>~82%</td>
+</tr>
+</tbody></table>
+<h3>1.3 השוואה למדינות שכנות</h3>
+<table>
+<thead>
+<tr>
+<th>מדינה</th>
+<th>ממוצע GHI (kWh/m²/yr)</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>פנמה (ממוצע לאומי)</td>
+<td>~1,700</td>
+<td>בינוני; מצוין בקשת יובש</td>
+</tr>
+<tr>
+<td>פנמה (קשת יובש — הררה/לוס סנטוס)</td>
+<td>~1,900</td>
+<td>מהטובים ביותר במרכז אמריקה</td>
+</tr>
+<tr>
+<td>קוסטה ריקה</td>
+<td>~1,600</td>
+<td>דומה לפסיפיק פנמה</td>
+</tr>
+<tr>
+<td>קולומביה (חוף קריבי)</td>
+<td>~1,800</td>
+<td>דומה</td>
+</tr>
+<tr>
+<td>מקסיקו (צפון)</td>
+<td>~2,000–2,200</td>
+<td>גבוה בהרבה</td>
+</tr>
+<tr>
+<td>תאילנד (לעיון)</td>
+<td>~1,750</td>
+<td>דומה לממוצע פנמה</td>
+</tr>
+</tbody></table>
+<p><strong>המשאב הסולארי של פנמה תחרותי עם שווקי הסולאר המובילים בעולם</strong>, במיוחד במחוזות הצד הפסיפי ובקשת היובש הפנימי.</p>
+<hr>
+<h2>2. קרינה אופקית גלובלית (GHI) לפי מחוז</h2>
+<h3>2.1 נתוני GHI מחוז-מחוז</h3>
+<table>
+<thead>
+<tr>
+<th>מחוז</th>
+<th>אזור</th>
+<th>GHI שנתי (kWh/m²/yr)</th>
+<th>אופי עונתי</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>לוס סנטוס</td>
+<td>פסיפיק פנימי</td>
+<td>1,900–1,960</td>
+<td>קשת יובש; ענני עונת גשמים מוגבלים</td>
+</tr>
+<tr>
+<td>הררה</td>
+<td>פסיפיק פנימי</td>
+<td>1,870–1,940</td>
+<td>סולאר הטוב ביותר בפנמה; עונת יובש ארוכה</td>
+</tr>
+<tr>
+<td>ורגואס</td>
+<td>פסיפיק פנימי</td>
+<td>1,750–1,850</td>
+<td>מעורב; אזורים מסוימים טובים מאוד</td>
+</tr>
+<tr>
+<td>צ&#39;יריקי</td>
+<td>פסיפיק מערבי</td>
+<td>1,750–1,870</td>
+<td>עיר דויד: מצוין</td>
+</tr>
+<tr>
+<td>קוקלה</td>
+<td>פנים</td>
+<td>1,680–1,780</td>
+<td>טוב</td>
+</tr>
+<tr>
+<td>פנמה (פנים/מרכז)</td>
+<td>פסיפיק</td>
+<td>1,650–1,750</td>
+<td>סביר</td>
+</tr>
+<tr>
+<td>עיר פנמה (מטרו)</td>
+<td>חוף פסיפיק</td>
+<td>1,580–1,680</td>
+<td>ערפל עירוני מפחית קרינה מעט</td>
+</tr>
+<tr>
+<td>קולון</td>
+<td>קריבי</td>
+<td>1,480–1,580</td>
+<td>גשמים גבוהים; יותר ענניים</td>
+</tr>
+<tr>
+<td>בוקס דל טורו</td>
+<td>קריבי</td>
+<td>1,400–1,550</td>
+<td>המחוז הגשום ביותר; סולאר הגרוע ביותר</td>
+</tr>
+<tr>
+<td>דריאן</td>
+<td>פסיפיק/פנים</td>
+<td>1,600–1,720</td>
+<td>מבודד; רשת מוגבלת</td>
+</tr>
+<tr>
+<td>Kuna Yala (Guna Yala)</td>
+<td>חוף קריבי</td>
+<td>1,450–1,560</td>
+<td>אי; יישומי off-grid</td>
+</tr>
+</tbody></table>
+<h3>2.2 הערות להדמיית GHI</h3>
+<p>קרינת השמש בפנמה מציגה <strong>פיצול פסיפיק לעומת קריבי</strong> ברור:</p>
+<ul>
+<li><strong>מחוזות מדרון פסיפיק</strong> (כל המחוזות מערבית לאוגרת יבשת, בתוספת עיר פנמה): קרינה גבוהה יותר, שמיים בהירים יותר, עונת יובש ברורה (דצמבר–אפריל)</li>
+<li><strong>מחוזות מדרון קריבי</strong> (קולון, בוקס דל טורו, Guna Yala, חלקי דריאן): קרינה נמוכה יותר, גשמים לאורך כל השנה, ללא עונת יובש ברורה</li>
+</ul>
+<p><strong>אזור יעד Solaris:</strong> מחוזות מדרון פסיפיק, במיוחד קשת היובש הפנימית (הררה, לוס סנטוס, ורגואס) ומרכזי המסחר של עיר פנמה ודויד.</p>
+<hr>
+<h2>3. שעות שמש שיא</h2>
+<h3>3.1 הגדרה</h3>
+<p><strong>שעות שמש שיא (PSH)</strong> = מספר השעות המקבילות ביום שבהן השמש מייצרת קרינה של 1,000 W/m². PSH משמש לאומדן ייצור אנרגיה סולארית:</p>
+<pre><code>ייצור יומי (kWh) = קיבולת מערכת (kWp) × PSH × יחס ביצועים
+</code></pre>
+<h3>3.2 PSH לפי מיקום וחודש</h3>
+<p>ממוצע PSH יומי (kWh/m²/day) עבור מיקומים מרכזיים בפנמה:</p>
+<table>
+<thead>
+<tr>
+<th>חודש</th>
+<th>עיר פנמה</th>
+<th>דויד (צ&#39;יריקי)</th>
+<th>Chitré (הררה)</th>
+<th>קולון</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ינואר</td>
+<td>5.2</td>
+<td>5.4</td>
+<td>5.6</td>
+<td>4.2</td>
+</tr>
+<tr>
+<td>פברואר</td>
+<td>5.5</td>
+<td>5.7</td>
+<td>5.8</td>
+<td>4.3</td>
+</tr>
+<tr>
+<td>מרץ</td>
+<td>5.4</td>
+<td>5.6</td>
+<td>5.7</td>
+<td>4.1</td>
+</tr>
+<tr>
+<td>אפריל</td>
+<td>4.8</td>
+<td>5.0</td>
+<td>5.2</td>
+<td>3.9</td>
+</tr>
+<tr>
+<td>מאי</td>
+<td>3.8</td>
+<td>4.2</td>
+<td>4.5</td>
+<td>3.5</td>
+</tr>
+<tr>
+<td>יוני</td>
+<td>3.5</td>
+<td>4.0</td>
+<td>4.2</td>
+<td>3.3</td>
+</tr>
+<tr>
+<td>יולי</td>
+<td>3.7</td>
+<td>4.2</td>
+<td>4.5</td>
+<td>3.4</td>
+</tr>
+<tr>
+<td>אוגוסט</td>
+<td>3.8</td>
+<td>4.3</td>
+<td>4.7</td>
+<td>3.5</td>
+</tr>
+<tr>
+<td>ספטמבר</td>
+<td>3.5</td>
+<td>4.0</td>
+<td>4.3</td>
+<td>3.2</td>
+</tr>
+<tr>
+<td>אוקטובר</td>
+<td>3.4</td>
+<td>3.9</td>
+<td>4.2</td>
+<td>3.1</td>
+</tr>
+<tr>
+<td>נובמבר</td>
+<td>3.9</td>
+<td>4.2</td>
+<td>4.5</td>
+<td>3.6</td>
+</tr>
+<tr>
+<td>דצמבר</td>
+<td>4.8</td>
+<td>5.1</td>
+<td>5.3</td>
+<td>4.1</td>
+</tr>
+<tr>
+<td><strong>ממוצע שנתי</strong></td>
+<td><strong>4.28</strong></td>
+<td><strong>4.63</strong></td>
+<td><strong>4.87</strong></td>
+<td><strong>3.68</strong></td>
+</tr>
+</tbody></table>
+<p>מקורות: מערך הנתונים NASA POWER; PVGIS-5 (JRC); נתוני SolarGIS פנמה.</p>
+<h3>3.3 הטיית פאנל אופטימלית</h3>
+<p>למערכות הטיה קבועה בפנמה:</p>
+<table>
+<thead>
+<tr>
+<th>מיקום</th>
+<th>קו רוחב</th>
+<th>הטיה אופטימלית (קבועה)</th>
+<th>אזימוט פונה דרום</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>עיר פנמה</td>
+<td>8.9°N</td>
+<td>8–10°</td>
+<td>180° (דרום אמיתי)</td>
+</tr>
+<tr>
+<td>דויד, צ&#39;יריקי</td>
+<td>8.4°N</td>
+<td>8–10°</td>
+<td>180°</td>
+</tr>
+<tr>
+<td>Chitré, הררה</td>
+<td>7.9°N</td>
+<td>7–9°</td>
+<td>180°</td>
+</tr>
+<tr>
+<td>בוקס דל טורו</td>
+<td>9.3°N</td>
+<td>9–10°</td>
+<td>180°</td>
+</tr>
+</tbody></table>
+<p><strong>הערה מעשית:</strong> להתקנות גג, מדרון הגג לרוב קובע את ההטיה. גג בהטיה של 15° ופונה דרום ישיג 97–99% מתשואת הטיה קבועה אופטימלית בפנמה. לגגות שטוחים, הטיה מאוזנת של 10° היא פשרה טובה בין תשואה ועומס רוח.</p>
+<hr>
+<h2>4. שינויים עונתיים והשפעת עונת הגשמים</h2>
+<h3>4.1 שתי העונות של פנמה</h3>
+<p>לפנמה יש <strong>אקלים דו-עונתי</strong> בולט:</p>
+<ul>
+<li><strong>עונת יובש (verano):</strong> דצמבר–אפריל (~5 חודשים) — שמיים בהירים, כיסוי ענן מינימלי, ייצור סולארי שיא</li>
+<li><strong>עונת גשמים (invierno):</strong> מאי–נובמבר (~7 חודשים) — גשמי אחר צהריים יומיים, עלייה בכיסוי ענן, ייצור מופחת</li>
+</ul>
+<h3>4.2 ייצור בעונת יובש לעומת עונת גשמים</h3>
+<p>פיצול טיפוסי להתקנה בצד הפסיפיק בעיר פנמה:</p>
+<table>
+<thead>
+<tr>
+<th>עונה</th>
+<th>משך</th>
+<th>% מהייצור השנתי</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>עונת יובש (דצ&#39;–אפר&#39;)</td>
+<td>5 חודשים</td>
+<td>~42%</td>
+</tr>
+<tr>
+<td>עונת גשמים (מאי–נוב&#39;)</td>
+<td>7 חודשים</td>
+<td>~58%</td>
+</tr>
+</tbody></table>
+<p><strong>מדד ייצור חודשי</strong> (מנורמל לממוצע שנתי = 100%):</p>
+<table>
+<thead>
+<tr>
+<th>חודש</th>
+<th>מדד ייצור</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ינואר</td>
+<td>122%</td>
+<td>שיא עונת יובש</td>
+</tr>
+<tr>
+<td>פברואר</td>
+<td>129%</td>
+<td>חודש הייצור הגבוה ביותר</td>
+</tr>
+<tr>
+<td>מרץ</td>
+<td>127%</td>
+<td></td>
+</tr>
+<tr>
+<td>אפריל</td>
+<td>112%</td>
+<td>מעבר</td>
+</tr>
+<tr>
+<td>מאי</td>
+<td>89%</td>
+<td>גשמים מתחילים</td>
+</tr>
+<tr>
+<td>יוני</td>
+<td>82%</td>
+<td></td>
+</tr>
+<tr>
+<td>יולי</td>
+<td>87%</td>
+<td></td>
+</tr>
+<tr>
+<td>אוגוסט</td>
+<td>89%</td>
+<td></td>
+</tr>
+<tr>
+<td>ספטמבר</td>
+<td>82%</td>
+<td>ייצור הנמוך ביותר</td>
+</tr>
+<tr>
+<td>אוקטובר</td>
+<td>80%</td>
+<td>החודש הגשום ביותר</td>
+</tr>
+<tr>
+<td>נובמבר</td>
+<td>91%</td>
+<td>מעבר</td>
+</tr>
+<tr>
+<td>דצמבר</td>
+<td>114%</td>
+<td>עונת יובש מתחילה</td>
+</tr>
+</tbody></table>
+<h3>4.3 השפעת עונת הגשמים על הייצור</h3>
+<p>עונת הגשמים (מאי–נובמבר) מפחיתה את ייצור הסולאר, אך <strong>אינה מבטלת אותו</strong>:</p>
+<ul>
+<li>גשמי פנמה הם בדרך כלל <strong>גשמי אחר צהריים</strong> (תבנית משקעים קונבקטיבית). שעות הבוקר ואמצע היום לרוב נשארות בהירות.</li>
+<li>ביום טיפוסי בעונת גשמים: בהיר 6 בבוקר–12 בצהרים, עננים מתפתחים 12–2 בצהריים, גשם 2–6 אחר הצהריים</li>
+<li>זה אומר שה<strong>~70% משעות ייצור השיא</strong> (9 בבוקר–1 בצהריים) לרוב ללא עננים גם בעונת גשמים</li>
+<li>קרינה מפוזרת (משמיים מעוננים) עדיין מייצרת ~25–40% מתשואה בשמיים בהירים</li>
+</ul>
+<p><strong>השלכה מעשית:</strong> אל תגזימו בהצגת הפסדי עונת גשמים ללקוחות. התשואה השנתית אמינה. הערכות חודשיות צריכות לשקף עונתיות.</p>
+<h3>4.4 תכנון התקנה בעונת גשמים</h3>
+<table>
+<thead>
+<tr>
+<th>בעיה</th>
+<th>השפעה</th>
+<th>הפחתה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>עיכובי גשם</td>
+<td>התקנה מופסקת בגשם כבד</td>
+<td>תזמנו עבודות התקנה קריטיות בעונת יובש או שעות הבוקר</td>
+</tr>
+<tr>
+<td>בוץ בהרכבות קרקע</td>
+<td>סכנת גישה ובטיחות</td>
+<td>נתיבי גרוס; התקנת עונת גשמים לא מומלצת להרכבה בקרקע</td>
+</tr>
+<tr>
+<td>זמני ריפוי לח</td>
+<td>ביצועי איטם/דבק</td>
+<td>השתמשו באיטמים עמידים ומהירי-ריפוי; הקצו זמן נוסף</td>
+</tr>
+<tr>
+<td>סכנת ברקים בסופות</td>
+<td>בטיחות המתקין</td>
+<td>אין עבודה בגבהים בסופות חשמל</td>
+</tr>
+<tr>
+<td>לכלוך פאנל (אצות/עובש)</td>
+<td>עלייה של 2–5% בהפסד שנתי</td>
+<td>השתמשו בפאנלים עם ציפוי הידרופובי-מפחית-השתקפות; תזמנו ניקוי שנתי</td>
+</tr>
+</tbody></table>
+<p><strong>המלצה:</strong> Solaris צריכה <strong>לתזמן את רוב ההתקנות המסחריות ובקרקע בין דצמבר לאפריל</strong> (עונת יובש). ניתן לבצע התקנות גג מגורים לאורך כל השנה עם ניטור מזג אוויר.</p>
+<hr>
+<h2>5. טמפרטורה ודרדור ביצועים</h2>
+<h3>5.1 פרופיל טמפרטורת פנמה</h3>
+<table>
+<thead>
+<tr>
+<th>מיקום</th>
+<th>מקסימום יומי ממוצע (°C)</th>
+<th>טמפ&#39; מודול ממוצעת (°C)</th>
+<th>דרדור טמפרטורה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>עיר פנמה</td>
+<td>32°C</td>
+<td>50–60°C</td>
+<td>-4 עד -7% לעומת STC</td>
+</tr>
+<tr>
+<td>פנים (צ&#39;יריקי, הררה)</td>
+<td>34–36°C</td>
+<td>55–65°C</td>
+<td>-5 עד -9%</td>
+</tr>
+<tr>
+<td>חוף קריבי</td>
+<td>30–32°C</td>
+<td>48–58°C</td>
+<td>-3 עד -6%</td>
+</tr>
+</tbody></table>
+<p><strong>תנאי בדיקה סטנדרטיים (STC) הם בטמפרטורת תא של 25°C.</strong> בחום פנמה, ביצועי המודול בפועל הם בדרך כלל <strong>5–8% מתחת להספק מדורג STC</strong> בשעות ייצור שיא.</p>
+<h3>5.2 השפעת מקדם טמפרטורה</h3>
+<p>עבור פאנל PERC מונו-גבישי טיפוסי עם מקדם טמפרטורה של -0.35%/°C:</p>
+<pre><code>דירוג STC:              500 Wp (ב-25°C)
+טמפ&#39; תא הפעלה:          58°C (אמצע יום פנמה טיפוסי)
+דלתא טמפרטורה:          58 - 25 = 33°C
+דרדור הספק:             33 × (-0.35%) = -11.55%
+הספק הפעלה בפועל:       500 × (1 - 0.1155) = 442 Wp
+</code></pre>
+<p><strong>השלכת עיצוב:</strong> בפנמה, <strong>התשואה השנתית בפועל נמוכה ב-8–12% מחישוב מבוסס-STC</strong>. השתמשו תמיד ב-PVGIS/PVsyst עם נתוני מזג אוויר ספציפיים לפנמה לאומדני תשואה מדויקים — לא נוסחאות פשוטות של STC × PSH.</p>
+<h3>5.3 בחירת פאנלים לאקלים חם</h3>
+<p>טכנולוגיות פאנל מועדפות לסביבת הטמפרטורה הגבוהה של פנמה:</p>
+<table>
+<thead>
+<tr>
+<th>טכנולוגיה</th>
+<th>מקדם טמפרטורה</th>
+<th>ביצועים יחסיים בפנמה</th>
+<th>המלצה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Mono PERC רגיל</td>
+<td>-0.35%/°C</td>
+<td>טוב (תקן תעשייה)</td>
+<td>בחירה רגילה</td>
+</tr>
+<tr>
+<td>TOPCon (N-type)</td>
+<td>-0.30%/°C</td>
+<td>טוב יותר (מומלץ)</td>
+<td>שדרוג מומלץ</td>
+</tr>
+<tr>
+<td>HJT (Heterojunction)</td>
+<td>-0.25%/°C</td>
+<td>הטוב ביותר לאקלים חם; עלות גבוהה יותר</td>
+<td>פרויקטים פרמיום</td>
+</tr>
+<tr>
+<td>דו-פני (כל סוג)</td>
+<td>זהה לצד קדמי</td>
+<td>תשואה נוספת מאלבדו קרקע (הרכבה בקרקע)</td>
+<td>חקלאי/שירות</td>
+</tr>
+</tbody></table>
+<p><strong>המלצה:</strong> לפנמה, ציינו פאנלים עם מקדם טמפרטורה ≤ -0.32%/°C. פאנלי TOPCon (LONGi Hi-MO6, JA Solar DeepBlue 4.0) הם בחירה מצוינת בעלות ביניים.</p>
+<hr>
+<h2>6. המחוזות הטובים ביותר לסולאר</h2>
+<h3>6.1 דירוג לפי איכות משאב סולארי</h3>
+<table>
+<thead>
+<tr>
+<th>דירוג</th>
+<th>מחוז</th>
+<th>GHI שנתי</th>
+<th>יתרון מרכזי</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>הררה</td>
+<td>~1,910 kWh/m²/yr</td>
+<td>קשת יובש; עונת יובש הארוכה ביותר</td>
+</tr>
+<tr>
+<td>2</td>
+<td>לוס סנטוס</td>
+<td>~1,930 kWh/m²/yr</td>
+<td>GHI הגבוה ביותר; קרקע חקלאית זמינה</td>
+</tr>
+<tr>
+<td>3</td>
+<td>ורגואס</td>
+<td>~1,800 kWh/m²/yr</td>
+<td>משאב טוב; שוק מסחרי צומח</td>
+</tr>
+<tr>
+<td>4</td>
+<td>צ&#39;יריקי</td>
+<td>~1,810 kWh/m²/yr</td>
+<td>כלכלה חזקה; מרכז מסחרי דויד</td>
+</tr>
+<tr>
+<td>5</td>
+<td>קוקלה</td>
+<td>~1,730 kWh/m²/yr</td>
+<td>תעשיית סוכר; פוטנציאל חקלאי טוב</td>
+</tr>
+<tr>
+<td>6</td>
+<td>פנמה (פנים)</td>
+<td>~1,700 kWh/m²/yr</td>
+<td>שוק גדול; משאב טוב</td>
+</tr>
+<tr>
+<td>7</td>
+<td>עיר פנמה (מטרו)</td>
+<td>~1,630 kWh/m²/yr</td>
+<td>ביקוש הגבוה ביותר; משאב בינוני</td>
+</tr>
+<tr>
+<td>8</td>
+<td>קולון</td>
+<td>~1,530 kWh/m²/yr</td>
+<td>מרכז לוגיסטי; משאב נמוך יותר</td>
+</tr>
+<tr>
+<td>9</td>
+<td>בוקס דל טורו</td>
+<td>~1,470 kWh/m²/yr</td>
+<td>פוטנציאל off-grid/היברידי; רשת חלשה</td>
+</tr>
+</tbody></table>
+<h3>6.2 מטריצת הזדמנויות</h3>
+<table>
+<thead>
+<tr>
+<th>מחוז</th>
+<th>משאב סולארי</th>
+<th>גודל שוק</th>
+<th>תחרות</th>
+<th>עדיפות Solaris</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>הררה / לוס סנטוס</td>
+<td>★★★★★</td>
+<td>★★★</td>
+<td>★★ (נמוך)</td>
+<td>גבוה — חקלאי + מסחרי</td>
+</tr>
+<tr>
+<td>צ&#39;יריקי (דויד)</td>
+<td>★★★★</td>
+<td>★★★★</td>
+<td>★★★ (בינוני)</td>
+<td>גבוה — מרכז מסחרי</td>
+</tr>
+<tr>
+<td>עיר פנמה</td>
+<td>★★★</td>
+<td>★★★★★</td>
+<td>★★★★★ (גבוה)</td>
+<td>גבוה — שוק הגדול ביותר</td>
+</tr>
+<tr>
+<td>ורגואס</td>
+<td>★★★★</td>
+<td>★★★</td>
+<td>★★ (נמוך)</td>
+<td>בינוני — שוק צומח</td>
+</tr>
+<tr>
+<td>פנמה אואסטה</td>
+<td>★★★</td>
+<td>★★★★</td>
+<td>★★★ (בינוני)</td>
+<td>בינוני — צמיחת מגורים</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>7. מידול תשואת מערכת</h2>
+<h3>7.1 מתודולוגיה מומלצת</h3>
+<p>לאומדן תשואה מדויק:</p>
+<ol>
+<li>השתמשו ב<strong>PVGIS-5</strong> (חינמי, נציבות האירופית) או ב<strong>PVsyst</strong> (בתשלום, תקן מקצועי)</li>
+<li>הזינו קואורדינטות GPS ספציפיות לאתר לנתוני מזג אוויר</li>
+<li>בחרו תחנת מזג אוויר קרובה ביותר או נתוני לוויין (NASA POWER / Meteonorm)</li>
+<li>החילו גורמי הפסד ספציפיים לפנמה (לכלוך, טמפרטורה, לחות)</li>
+<li>אמתו עם: יחס ביצועים × GHI × קיבולת מערכת</li>
+</ol>
+<h3>7.2 מדריך מהיר ל-PVGIS</h3>
+<p>PVGIS זמין בכתובת: re.jrc.ec.europa.eu/pvg_tools/</p>
+<p>למערכת 10° הטיה פונה דרום טיפוסית בעיר פנמה (10 kWp):</p>
+<ul>
+<li>קלט: Lat 8.99, Lon -79.52; 10 kWp; הטיה 10°; אזימוט 0°</li>
+<li>תפוקה צפויה: ~14,200–14,800 kWh/שנה</li>
+<li>יחס ביצועים: ~0.80</li>
+</ul>
+<h3>7.3 הפסדי מערכת (ספציפיים לפנמה)</h3>
+<table>
+<thead>
+<tr>
+<th>גורם הפסד</th>
+<th>% טיפוסי</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>הפסדי טמפרטורה</td>
+<td>6–9%</td>
+</tr>
+<tr>
+<td>לכלוך / אבק</td>
+<td>2–4%</td>
+</tr>
+<tr>
+<td>הצללה (ספציפי לאתר)</td>
+<td>1–10%</td>
+</tr>
+<tr>
+<td>הפסדי חיווט DC</td>
+<td>1–2%</td>
+</tr>
+<tr>
+<td>הפסדי אינוורטר</td>
+<td>2–3%</td>
+</tr>
+<tr>
+<td>הפסדי חיווט AC</td>
+<td>0.5–1%</td>
+</tr>
+<tr>
+<td>אי-התאמה</td>
+<td>1–2%</td>
+</tr>
+<tr>
+<td>הפסדי השתקפות</td>
+<td>2–3%</td>
+</tr>
+<tr>
+<td><strong>סך הפסדי מערכת</strong></td>
+<td><strong>15–34%</strong></td>
+</tr>
+<tr>
+<td><strong>יחס ביצועים טיפוסי</strong></td>
+<td><strong>0.75–0.84</strong></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>8. מקורות נתוני מזג אוויר וכלים</h2>
+<table>
+<thead>
+<tr>
+<th>מקור</th>
+<th>כתובת URL</th>
+<th>סוג</th>
+<th>עלות</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>PVGIS-5</td>
+<td>re.jrc.ec.europa.eu</td>
+<td>כלי מקוון + API</td>
+<td>חינמי</td>
+<td>EU JRC; כיסוי גלובלי טוב</td>
+</tr>
+<tr>
+<td>NASA POWER</td>
+<td>power.larc.nasa.gov</td>
+<td>הורדת נתונים</td>
+<td>חינמי</td>
+<td>רשת 1° × 1°; טוב לפנמה</td>
+</tr>
+<tr>
+<td>SolarGIS</td>
+<td>solargis.com</td>
+<td>מפות + נתונים</td>
+<td>בתשלום (או בסיסי חינמי)</td>
+<td>רזולוציה גבוהה; שימוש מקצועי</td>
+</tr>
+<tr>
+<td>Meteonorm</td>
+<td>meteonorm.com</td>
+<td>תוכנה</td>
+<td>בתשלום</td>
+<td>תקן תעשייה; נתונים שעתיים</td>
+</tr>
+<tr>
+<td>ETESA (פנמה)</td>
+<td>etesa.com.pa</td>
+<td>נתונים היסטוריים</td>
+<td>חינמי</td>
+<td>ספציפי לפנמה; נתוני סולאר מוגבלים</td>
+</tr>
+<tr>
+<td>Global Solar Atlas</td>
+<td>globalsolaratlas.info</td>
+<td>מפות</td>
+<td>חינמי</td>
+<td>הבנק העולמי; כיסוי פנמה</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>9. סיכוני אקלים והפחתתם</h2>
+<h3>9.1 סיכון הוריקן וסופת טרופית</h3>
+<p>פנמה נמצאת <strong>דרומית לחגורת ההוריקנים הראשית</strong>. נתונים היסטוריים מציגים השפעת הוריקן ישיר נמוכה מאוד:</p>
+<ul>
+<li>נחיתות הוריקן ישיר: נדירות ביותר (משמעותי אחרון: השפעות הוריקן מיץ&#39; 1998)</li>
+<li>סופות טרופיות: מדי פעם (השפעות ברמת שקע טרופי נפוצות יותר)</li>
+<li>תקן עיצוב רוח: <strong>מהירות רוח בסיסית 120 ק&quot;מ/שעה</strong> (מקביל ASCE 7 לפנמה) ברוב המחוזות</li>
+<li><strong>צ&#39;יריקי ובוקס דל טורו:</strong> סיכון רוח גבוה יותר; עיצוב ל<strong>140 ק&quot;מ/שעה</strong></li>
+</ul>
+<p><strong>עיצוב הרכבה:</strong> כל התקנות Solaris חייבות להשתמש במערכות הרכבה מדורגות ל**≥2,400 Pa לחץ עקירה**. להתקנות חופיות וצ&#39;יריקי, ציינו מערכות מדורגות ל**≥3,600 Pa עקירה**.</p>
+<h3>9.2 סיכון הצפה</h3>
+<p>מערכות הרכבה בקרקע באזורים נמוכים (חוף פסיפיק, סמוך לנהרות) עלולות להיות חשופות להצפה במהלך אירועי קיצוניות בעונת גשמים. בחירת אתר צריכה:</p>
+<ul>
+<li>אשרו פינוי מינימלי של 30 ס&quot;מ מפאנל מעל גובה הצפה ל-100 שנה</li>
+<li>הימנעו מהתקנה באזורים מוגדרים כמישור הצפה</li>
+<li>ודאו שאינוורטר ורכיבים חשמליים בגובה ≥60 ס&quot;מ מהקרקע</li>
+</ul>
+<h3>9.3 לחות וקורוזיה</h3>
+<p>הלחות הטרופית של פנמה היא מהגבוהות בעולם (82% לחות יחסית ממוצעת; חוף קריבי &gt;90%). לאורך חיים ארוך של ציוד:</p>
+<ul>
+<li>כל חומרת הרכבה: אלומיניום אנודייז או פלדה מגולוונת בחום (≥85 µm ציפוי אבץ)</li>
+<li>התקנות חופיות (&lt;5 ק&quot;מ מהים): מהדקי נירוסטה 316L חובה</li>
+<li>דירוג IP אינוורטר: IP65 מינימום לכל ההתקנות החיצוניות; IP66 לחוף</li>
+<li>צינורות: צינור גמיש אטום לנוזלים לכל ריצות חיצוניות חשופות</li>
+<li>תיבות הלחמה: IP65 מינימום; IP67 להתקנות ברמת הקרקע</li>
+</ul>
+<h3>9.4 סיכון סייסמי</h3>
+<p>לפנמה פעילות סייסמית בינונית (אזורים סייסמיים בצ&#39;יריקי, San Blas). עיצוב יסוד למערכות קרקע צריך להתחשב ב:</p>
+<ul>
+<li>הערכת סוג קרקע (קרקע רכה דורשת יסודות עמוקים/גדולים יותר)</li>
+<li>סיווג אזור סייסמי לפי קודי בנייה מקומיים</li>
+<li>בחינת מהנדס מבנה לעיצוב יסוד הרכבת קרקע למערכות &gt;100 kW</li>
+</ul>
+<hr>
+<h2>10. טבלת סיכום משאב סולארי</h2>
+<table>
+<thead>
+<tr>
+<th>מחוז</th>
+<th>GHI (kWh/m²/yr)</th>
+<th>PSH (ממוצע)</th>
+<th>תשואה ספציפית (kWh/kWp/yr)</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>לוס סנטוס</td>
+<td>1,930</td>
+<td>5.3</td>
+<td>1,600–1,650</td>
+<td>הטוב ביותר בפנמה</td>
+</tr>
+<tr>
+<td>הררה</td>
+<td>1,910</td>
+<td>5.2</td>
+<td>1,580–1,640</td>
+<td>קשת יובש; חקלאי</td>
+</tr>
+<tr>
+<td>צ&#39;יריקי (דויד)</td>
+<td>1,810</td>
+<td>5.0</td>
+<td>1,490–1,560</td>
+<td>מסחרי מערבי</td>
+</tr>
+<tr>
+<td>ורגואס</td>
+<td>1,790</td>
+<td>4.9</td>
+<td>1,470–1,530</td>
+<td>פנים</td>
+</tr>
+<tr>
+<td>קוקלה</td>
+<td>1,730</td>
+<td>4.7</td>
+<td>1,420–1,490</td>
+<td>מרכז פנמה</td>
+</tr>
+<tr>
+<td>פנמה (פנים)</td>
+<td>1,700</td>
+<td>4.7</td>
+<td>1,400–1,470</td>
+<td>שילוב עירוני/כפרי</td>
+</tr>
+<tr>
+<td>עיר פנמה (מטרו)</td>
+<td>1,640</td>
+<td>4.5</td>
+<td>1,350–1,420</td>
+<td>עירוני; השפעת ערפל</td>
+</tr>
+<tr>
+<td>פנמה אואסטה</td>
+<td>1,660</td>
+<td>4.5</td>
+<td>1,360–1,430</td>
+<td>פרברי</td>
+</tr>
+<tr>
+<td>קולון</td>
+<td>1,530</td>
+<td>4.2</td>
+<td>1,260–1,330</td>
+<td>חוף קריבי</td>
+</tr>
+<tr>
+<td>בוקס דל טורו</td>
+<td>1,470</td>
+<td>4.0</td>
+<td>1,210–1,280</td>
+<td>משאב חלש ביותר</td>
+</tr>
+</tbody></table>
+<hr>
+<p><em>מקורות: NASA POWER Climatology (גרסת 2024); PVGIS-5 JRC נציבות אירופית; מפות קרינה SolarGIS פנמה; נתוני תחנת מטאורולוגיה ETESA; פרופיל מדינת פנמה IRENA 2024.</em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

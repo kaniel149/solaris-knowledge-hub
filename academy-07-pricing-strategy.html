@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 2.3 — Pricing Strategy — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academy</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Module 2.3 — Pricing Strategy</h1>
+<p class="subtitle">Solaris Panama — Academy</p>
+</div>
+</div>
+<div class="content">
+<h1>Module 2.3 — Pricing Strategy</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Module 2: Panama Solar Business</p>
+</blockquote>
+<hr>
+<h2>How Solar Projects Are Priced</h2>
+<p>Solar project pricing has two components: <strong>equipment cost</strong> and <strong>soft costs</strong>. Understanding both lets you price competitively while protecting your margins.</p>
+<hr>
+<h2>Cost Structure</h2>
+<h3>Equipment Costs (Typical Residential 5–10 kW System)</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>% of Total Equipment Cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Solar panels</td>
+<td>35–45%</td>
+</tr>
+<tr>
+<td>Inverter</td>
+<td>15–20%</td>
+</tr>
+<tr>
+<td>Mounting structure</td>
+<td>10–15%</td>
+</tr>
+<tr>
+<td>Cables, connectors, conduit</td>
+<td>8–12%</td>
+</tr>
+<tr>
+<td>Protection devices (breakers, SPD, RCD)</td>
+<td>5–8%</td>
+</tr>
+<tr>
+<td>Monitoring equipment</td>
+<td>2–5%</td>
+</tr>
+<tr>
+<td>Battery (if hybrid)</td>
+<td>25–35% of total (add-on)</td>
+</tr>
+</tbody></table>
+<h3>Soft Costs</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Typical Range</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Installation labor</td>
+<td>$500–$1,500 (residential)</td>
+</tr>
+<tr>
+<td>ASEP registration &amp; engineering</td>
+<td>$200–$600</td>
+</tr>
+<tr>
+<td>Electrical permit (SIACAP/municipality)</td>
+<td>$100–$300</td>
+</tr>
+<tr>
+<td>Transport &amp; logistics</td>
+<td>$150–$400</td>
+</tr>
+<tr>
+<td>Project management overhead</td>
+<td>5–8% of job</td>
+</tr>
+<tr>
+<td>Sales commission</td>
+<td>3–8% of contract</td>
+</tr>
+<tr>
+<td>Warranty reserve</td>
+<td>2–3% of contract</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Panama Market Price Benchmarks (2025)</h2>
+<h3>Residential On-Grid ($/Wp installed)</h3>
+<table>
+<thead>
+<tr>
+<th>System Size</th>
+<th>Budget</th>
+<th>Market</th>
+<th>Premium</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3–5 kWp</td>
+<td>$1.30–1.50</td>
+<td>$1.50–1.80</td>
+<td>$1.80–2.20</td>
+</tr>
+<tr>
+<td>5–10 kWp</td>
+<td>$1.20–1.40</td>
+<td>$1.40–1.70</td>
+<td>$1.70–2.00</td>
+</tr>
+<tr>
+<td>10–30 kWp</td>
+<td>$1.10–1.30</td>
+<td>$1.25–1.55</td>
+<td>$1.55–1.85</td>
+</tr>
+</tbody></table>
+<p><strong>Example:</strong> 8 kWp residential system at market pricing:</p>
+<ul>
+<li>8,000 Wp × $1.55/Wp = <strong>$12,400 total</strong></li>
+</ul>
+<h3>Commercial On-Grid ($/Wp installed)</h3>
+<table>
+<thead>
+<tr>
+<th>System Size</th>
+<th>Budget</th>
+<th>Market</th>
+<th>Premium</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>30–100 kWp</td>
+<td>$0.95–1.15</td>
+<td>$1.10–1.35</td>
+<td>$1.35–1.65</td>
+</tr>
+<tr>
+<td>100–500 kWp</td>
+<td>$0.80–1.00</td>
+<td>$0.95–1.20</td>
+<td>$1.20–1.50</td>
+</tr>
+</tbody></table>
+<h3>Add-Ons</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Additional Cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Battery storage (per kWh LiFePO4)</td>
+<td>$400–$700/kWh</td>
+</tr>
+<tr>
+<td>Battery storage (per kWh lead-acid)</td>
+<td>$150–$250/kWh</td>
+</tr>
+<tr>
+<td>Ground mount vs. roof</td>
+<td>+$0.15–0.30/Wp</td>
+</tr>
+<tr>
+<td>Flat roof tilt racking</td>
+<td>+$0.08–0.15/Wp</td>
+</tr>
+<tr>
+<td>Complex roof (multiple pitches, obstructions)</td>
+<td>+$300–$800</td>
+</tr>
+<tr>
+<td>Three-phase system upgrade</td>
+<td>+$200–$500</td>
+</tr>
+<tr>
+<td>Extra cable run (&gt;30m from panels to inverter)</td>
+<td>+$50–$150 per 10m</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Gross Margin Targets</h2>
+<table>
+<thead>
+<tr>
+<th>Project Type</th>
+<th>Target Gross Margin</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Residential</td>
+<td>20–30%</td>
+</tr>
+<tr>
+<td>Commercial (&lt;100 kW)</td>
+<td>15–25%</td>
+</tr>
+<tr>
+<td>Commercial (100–500 kW)</td>
+<td>12–20%</td>
+</tr>
+<tr>
+<td>O&amp;M contracts (recurring)</td>
+<td>50–65%</td>
+</tr>
+</tbody></table>
+<p><strong>Gross margin = (Revenue – Direct costs) / Revenue</strong></p>
+<p>Direct costs include: equipment + labor + permits + transport. Exclude: sales commissions, overheads, warranty reserve.</p>
+<hr>
+<h2>Pricing Models</h2>
+<h3>1. Cost-Plus Pricing</h3>
+<p>Add a fixed markup to total costs.</p>
+<pre><code>Price = Total direct costs × (1 + markup%)
+</code></pre>
+<p>Example: Direct costs = $9,500, markup = 30%
+Price = $9,500 × 1.30 = <strong>$12,350</strong></p>
+<p><strong>Pros:</strong> Simple, predictable margin
+<strong>Cons:</strong> Leaves money on the table if market can support more</p>
+<h3>2. Value-Based Pricing</h3>
+<p>Price based on value delivered (savings) rather than costs.</p>
+<pre><code>Price = Customer annual savings × Payback years they&#39;re willing to accept
+</code></pre>
+<p>Example: Customer saves $2,400/year, willing to pay for 6-year payback:
+Price = $2,400 × 6 = <strong>$14,400</strong></p>
+<p><strong>Pros:</strong> Captures more value, especially for high-bill customers
+<strong>Cons:</strong> Requires confidence in savings estimates</p>
+<h3>3. Competitive Pricing</h3>
+<p>Price relative to competitor quotes.</p>
+<ul>
+<li>Get intelligence on competitor pricing in your target market</li>
+<li>Price within 5–10% of competitors on comparable equipment</li>
+<li>Differentiate on quality, warranty, service — not just price</li>
+</ul>
+<hr>
+<h2>Discounting Strategy</h2>
+<p><strong>Never discount immediately</strong> — it signals that your price was inflated.</p>
+<p>Acceptable discount triggers:</p>
+<ul>
+<li>Customer provides 2+ competitor quotes</li>
+<li>Large project (&gt;20 kWp) — volume discount</li>
+<li>Referral of another customer (reward them)</li>
+<li>Rapid decision (sign within 48 hours of proposal)</li>
+<li>Cash payment vs. financing</li>
+</ul>
+<p><strong>Maximum discounts:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Max Discount</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>General negotiation</td>
+<td>3–5%</td>
+</tr>
+<tr>
+<td>Large volume (&gt;30 kWp)</td>
+<td>5–8%</td>
+</tr>
+<tr>
+<td>Fleet deal (multiple systems)</td>
+<td>8–12%</td>
+</tr>
+<tr>
+<td>Cash payment (vs. financed)</td>
+<td>2–3%</td>
+</tr>
+</tbody></table>
+<p><strong>Alternative to discounting:</strong> Add value instead. Offer extended monitoring, an extra year of O&amp;M, or upgraded panels rather than dropping the price.</p>
+<hr>
+<h2>Proposal Pricing Presentation</h2>
+<h3>Do Not Show Itemized Cost Breakdown</h3>
+<p>Present a <strong>total system price</strong>, not a parts list. Itemization invites the customer to compare individual components on Amazon.</p>
+<p><strong>Good presentation:</strong></p>
+<blockquote>
+<p>&quot;The complete turnkey system for your home is $12,800, which includes equipment, installation, ASEP registration, and 2 years of monitoring.&quot;</p>
+</blockquote>
+<p><strong>Bad presentation:</strong></p>
+<blockquote>
+<p>&quot;Panels: $4,200. Inverter: $2,100. Installation: $1,500. Permits: $400...&quot;</p>
+</blockquote>
+<h3>Present Three Options (Good / Better / Best)</h3>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>System</th>
+<th>Price</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Standard</td>
+<td>6 kWp, Growatt inverter</td>
+<td>$9,200</td>
+<td>75% bill offset</td>
+</tr>
+<tr>
+<td>Recommended</td>
+<td>8 kWp, Huawei inverter</td>
+<td>$12,400</td>
+<td>95% bill offset</td>
+</tr>
+<tr>
+<td>Premium</td>
+<td>10 kWp, Huawei + battery</td>
+<td>$19,500</td>
+<td>100% + backup</td>
+</tr>
+</tbody></table>
+<p>This technique anchors the customer on the premium option and makes the middle option feel reasonable. Most customers choose the middle or top.</p>
+<hr>
+<h2>Financial Metrics to Present to Customers</h2>
+<p>Always present these three metrics in your proposal:</p>
+<h3>1. Payback Period</h3>
+<pre><code>Payback (years) = System cost / Annual savings
+</code></pre>
+<p>Target: <strong>5–7 years</strong> for residential, <strong>4–6 years</strong> for commercial</p>
+<h3>2. Annual Savings</h3>
+<pre><code>Annual savings = Annual kWh offset × Effective rate ($/kWh)
+</code></pre>
+<p>Include projected rate increases (ENSA/Naturgy typically increase 2–5%/year)</p>
+<h3>3. 25-Year ROI</h3>
+<p>Show cumulative savings over 25 years (panel warranty period) vs. system cost.</p>
+<p>Example: $12,400 investment, $2,300/year savings → 25-year cumulative savings = <strong>$57,500</strong> → <strong>ROI = 363%</strong></p>
+<hr>
+<h2>Common Pricing Mistakes</h2>
+<ul>
+<li><strong>Pricing too low</strong> — undervalues your work, attracts price-sensitive customers who complain more</li>
+<li><strong>Pricing without knowing competitor rates</strong> — you may be leaving deals on the table or losing unnecessarily</li>
+<li><strong>Using optimistic production numbers</strong> — inflates savings, leads to unhappy customers when reality doesn&#39;t match</li>
+<li><strong>Not including all soft costs</strong> — permits, transport, and O&amp;M reserve eat margins if forgotten</li>
+<li><strong>Discounting to close every deal</strong> — trains customers and referrals to always negotiate hard</li>
+</ul>
+<hr>
+<p><em>Next: <a href="08-financing-options.md">Module 2.4 — Financing Options</a></em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

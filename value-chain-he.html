@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>value chain — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#9C27B022;color:#9C27B0;border:1px solid #9C27B044;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">תפעול</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>value chain</h1>
+<p class="subtitle">סולאריס פנמה — תפעול</p>
+</div></div>
+<div class="content"><h1>Solaris פנמה — מפת שרשרת הערך</h1>
+<h2>התהליך הסולארי המלא: מליד ועד תפעול ותחזוקה</h2>
+<blockquote>
+<p>כל שלב = מודול בתוך Solaris CRM
+כל מודול = מסכים, טפסים, אוטומציות, דוחות</p>
+</blockquote>
+<hr>
+<h2>סקירה — 12 שלבים</h2>
+<pre><code>LEAD → SURVEY → ANALYSIS → DESIGN → PROPOSAL → CONTRACT → PROCURE → INSTALL → CONNECT → COMMISSION → HANDOVER → O&amp;M
+  1       2         3          4         5           6          7          8         9          10           11       12
+</code></pre>
+<hr>
+<h2>שלב 1: 📥 לכידת ליד</h2>
+<h3>מה קורה</h3>
+<ul>
+<li>ליד נכנס מ: WhatsApp, אינסטגרם, פייסבוק, אתר, הפניה, או קשר שטח</li>
+<li>נרשם אוטומטית ב-CRM עם מקור, תאריך וסטטוס</li>
+<li>מוקצה לנציג מכירות תוך 30 דקות (שעות עסקים) / שעתיים (מחוץ לשעות)</li>
+</ul>
+<h3>דרישות CRM</h3>
+<ul>
+<li><strong>טופס ליד:</strong> שם, טלפון, אימייל, סוג עסק/נכס, כתובת, מקור</li>
+<li><strong>אוטומציה:</strong> Webhook WhatsApp → ליד חדש נוצר</li>
+<li><strong>התראה:</strong> אם לא נענה תוך שעתיים → הסלמה למנהל מכירות</li>
+<li><strong>סטטוסים:</strong> חדש → נוצר קשר → סקר מתוזמן → מוכשר → אבוד</li>
+</ul>
+<h3>שדות ייחודיים לפנמה</h3>
+<ul>
+<li>מחוז (עיר פנמה / צ&#39;יריקי / Herrera / Veraguas / אחר)</li>
+<li>חברת חלוקה (ENSA / EDEMET / EDECHI)</li>
+<li>חשבון חשמל חודשי (USD) — מסנן קריטי</li>
+<li>סוג נכס (בעלות / שכירות — רק בעלים יכולים להגיש לחיבור לרשת)</li>
+<li>מגזר עסקי (קמעונאות / תעשייתי / חקלאי / מגורים)</li>
+</ul>
+<h3>שדות מסד נתונים</h3>
+<pre><code class="language-sql">leads: id, name, phone, email, business_type, property_type,
+       address, province, distributor (ENSA/EDEMET/EDECHI),
+       monthly_bill_usd, source (whatsapp/instagram/facebook/website/referral/field),
+       status, assigned_to, notes, created_at, updated_at
+</code></pre>
+<hr>
+<h2>שלב 2: 📸 סקר אתר</h2>
+<h3>מה קורה</h3>
+<ul>
+<li>ביקור פיזי באתר</li>
+<li>תמונות: גג (רחפן + ידני), לוח חשמלי, מונה, סביבה</li>
+<li>מדידות: שטח שמיש, שיפוע, כיוון, הצללה, מכשולים</li>
+<li>בדיקת מרחק: גג → לוח חשמלי → מונה ENSA/EDEMET/EDECHI</li>
+<li>בדיקות ייחודיות לפנמה: גיל גג, קורוזיה, קרבת חוף, סיכון הצפה</li>
+</ul>
+<h3>דרישות CRM</h3>
+<ul>
+<li><strong>מודול סקר</strong> עם טופס מובנה:<ul>
+<li><input disabled="" type="checkbox"> תמונת גג (אווירית — רחפן אם זמין)</li>
+<li><input disabled="" type="checkbox"> תמונת גג (קרוב — חומר ומצב)</li>
+<li><input disabled="" type="checkbox"> לוח חשמלי (פנים + חוץ)</li>
+<li><input disabled="" type="checkbox"> מונה חשמל (מספר + קריאה + סוג)</li>
+<li><input disabled="" type="checkbox"> סביבה (עצים, מבנים סמוכים, מקורות הצללה)</li>
+<li><input disabled="" type="checkbox"> מידות גג (אורך × רוחב × זווית שיפוע)</li>
+<li><input disabled="" type="checkbox"> כיוון גג (אזימוט)</li>
+<li><input disabled="" type="checkbox"> מרחק: גג → לוח (מ&#39;)</li>
+<li><input disabled="" type="checkbox"> מרחק: לוח → מונה (מ&#39;)</li>
+<li><input disabled="" type="checkbox"> סוג גג (בטון שטוח / אבץ גלי / אריחי חרס / סיפון מתכת / אחר)</li>
+<li><input disabled="" type="checkbox"> מצב גג (טוב / סביר / דורש תיקון)</li>
+<li><input disabled="" type="checkbox"> גיל גג (שנים משוערות)</li>
+<li><input disabled="" type="checkbox"> קרבת חוף (קמ&#39; מהים)</li>
+<li><input disabled="" type="checkbox"> פאזת לוח: מונו-פאזי 120/240V / תלת-פאזי 208/120V</li>
+<li><input disabled="" type="checkbox"> אמפר מפסק ראשי</li>
+<li><input disabled="" type="checkbox"> זמינות אינטרנט/Wi-Fi (לניטור)</li>
+<li><input disabled="" type="checkbox"> הערכת סיכון הצפה</li>
+</ul>
+</li>
+<li><strong>מפה:</strong> סיכת GPS של מיקום ההתקנה</li>
+<li><strong>גלריית תמונות:</strong> כל התמונות מקושרות לליד/פרויקט</li>
+<li><strong>רשימת בדיקה:</strong> כל הסעיפים חייבים להיות שלמים לפני מעבר לניתוח</li>
+</ul>
+<h3>שדות מסד נתונים</h3>
+<pre><code class="language-sql">site_surveys: id, lead_id, project_id, survey_date, surveyor_id,
+  -- Roof
+  roof_type (concrete_flat/zinc_corrugated/clay_tile/metal_deck/membrane/other),
+  roof_condition (good/fair/repair_needed),
+  roof_age_years, roof_length_m, roof_width_m,
+  roof_usable_area_m2, roof_angle_deg, roof_azimuth_deg,
+  -- Shading
+  shading_hours_peak, shading_sources, shading_direction,
+  -- Electrical
+  panel_type, panel_phase (single/three), main_breaker_amps,
+  panel_distance_m, meter_number, meter_type (standard/smart/bidirectional),
+  meter_distance_m, distributor (ENSA/EDEMET/EDECHI),
+  -- Environment
+  coastal_km, flood_risk (none/low/medium/high),
+  wifi_available bool, monitoring_plan,
+  -- Access
+  roof_access (ladder/stairs/scaffolding/crane), drone_possible bool,
+  -- Location
+  lat, lng, province, address,
+  -- Status
+  status (draft/complete/approved), notes,
+  created_at, updated_at
+
+site_survey_photos: id, survey_id, photo_url, photo_type
+  (roof_aerial/roof_close/panel_exterior/panel_interior/meter/
+   surroundings/shading/access/other), caption, created_at
+</code></pre>
+<hr>
+<h2>שלב 3: ⚡ ניתוח חשמל</h2>
+<h3>מה קורה</h3>
+<ul>
+<li>איסוף 6–12 חודשי חשבונות חשמל מ-ENSA/EDEMET/EDECHI</li>
+<li>חישוב: ממוצע חודשי, חודש שיא, פיצול עונת יובש/גשמים</li>
+<li>זיהוי מבנה שכבת תעריף (שכבות מגורים 1–4 / מסחרי / תעשייתי MV)</li>
+<li>חישוב עלות שנתית וחיסכון סולארי פוטנציאלי</li>
+<li>קביעת גודל מערכת אופטימלי בהתבסס על פרופיל צריכה ויחס צריכה עצמית</li>
+</ul>
+<h3>דרישות CRM</h3>
+<ul>
+<li><strong>מודול הזנת חשבוניות:</strong> הזן 12 חודשי חשבוניות (קוט&quot;ש + $)</li>
+<li><strong>ניתוח אוטומטי:</strong> זהה שכבת תעריף; חשב ממוצעים; סמן חריגות</li>
+<li><strong>מנוע גידול מערכת:</strong> המלץ גודל מערכת (kW) = צריכה שנתית × אחוז כיסוי יעד / (PSH × 365 × PR)</li>
+<li><strong>בדיקת נגד-תפילה:</strong> אמת שייצור שנתי ≤ 150% מצריכה שנתית (כלל ASEP)</li>
+</ul>
+<h3>שכבות תעריף מפתח פנמה (ייחוס ENSA)</h3>
+<ul>
+<li>שכבה 1: 0–100 קוט&quot;ש/חודש → $0.09/קוט&quot;ש</li>
+<li>שכבה 2: 101–300 קוט&quot;ש/חודש → $0.15/קוט&quot;ש</li>
+<li>שכבה 3: 301–500 קוט&quot;ש/חודש → $0.18/קוט&quot;ש</li>
+<li>שכבה 4: &gt;500 קוט&quot;ש/חודש → $0.22/קוט&quot;ש</li>
+<li>מסחרי LV: $0.18–0.20/קוט&quot;ש + אפשרית תשלום ביקוש</li>
+</ul>
+<h3>שדות מסד נתונים</h3>
+<pre><code class="language-sql">electricity_analysis: id, lead_id, project_id,
+  bill_months_count, avg_monthly_kwh, max_monthly_kwh, min_monthly_kwh,
+  annual_kwh, avg_monthly_usd, annual_usd,
+  tariff_type (residential_tier1/2/3/4/commercial_lv/commercial_mv/industrial),
+  weighted_avg_rate_usd, demand_charge_usd_kw,
+  recommended_system_kw, coverage_pct,
+  antioversize_check bool, notes, created_at
+
+bill_months: id, analysis_id, month, kwh, usd_total, tariff_tier
+</code></pre>
+<hr>
+<h2>שלב 4: 🏗️ עיצוב מערכת</h2>
+<h3>מה קורה</h3>
+<ul>
+<li>עיצוב טכני מלא באמצעות PVGIS / PVsyst או כלי מקביל</li>
+<li>בחירת ציוד: פאנלים, אינוורטר, עיגון, כבלים, הגנה</li>
+<li>תצורת מחרוזות ודיאגרמת פריסה</li>
+<li>חישוב תפוקה שנתית עם נתוני מזג אוויר פנמה</li>
+<li>בדיקת עומס מבני</li>
+<li>דיאגרמת קו יחיד חשמלית (על ידי מהנדס מוסמך)</li>
+</ul>
+<h3>דרישות CRM</h3>
+<ul>
+<li><strong>מודול עיצוב</strong> עם:<ul>
+<li>בחירת פאנל (מותג, דגם, Wp, כמות)</li>
+<li>בחירת אינוורטר (מותג, דגם, kW)</li>
+<li>סוג מערכת עיגון</li>
+<li>ייצור שנתי צפוי (קוט&quot;ש/שנה)</li>
+<li>יחס ביצועים (%)</li>
+<li>דיאגרמת פריסת מחרוזות (העלאת PDF/תמונה)</li>
+<li>דיאגרמת קו יחיד (העלאה)</li>
+</ul>
+</li>
+<li><strong>ספריית ציוד:</strong> מפרטים טעונים מראש לרשימת ציוד Solaris סטנדרטי</li>
+<li><strong>מחשבון תפוקה:</strong> מאוחד עם טבלת בדיקת מחוז → PSH</li>
+</ul>
+<h3>מסמכי פלט עיצוב</h3>
+<ol>
+<li>רשימת ציוד (BOM — bill of materials)</li>
+<li>דיאגרמת קו יחיד (לבקשת ENSA/EDEMET/EDECHI)</li>
+<li>שרטוט פריסת פאנלים (להיתר עירוני)</li>
+<li>דוח ביצועים (הקרנת קוט&quot;ש/שנה לפי חודש)</li>
+<li>סיכום עומס מבני (למכתב הנדסי)</li>
+</ol>
+<hr>
+<h2>שלב 5: 📋 הצעה</h2>
+<h3>מה קורה</h3>
+<ul>
+<li>יצירת הצעה לצד לקוח מנתוני CRM</li>
+<li>כלול: מפרטי מערכת, מותגי ציוד, ייצור שנתי, הקרנות פיננסיות (חיסכון, החזר, IRR)</li>
+<li>PDF מקצועי עם מיתוג Solaris</li>
+<li>הצגה ללקוח (פנים לפנים או דיגיטלי)</li>
+<li>לקוח חותם או מבקש תיקונים</li>
+</ul>
+<h3>דרישות CRM</h3>
+<ul>
+<li><strong>מחולל הצעות:</strong> מילוי אוטומטי משלבים 1–4</li>
+<li><strong>מודל פיננסי:</strong> מודל מוכן מראש (תעריף × ייצור → חיסכון → החזר → IRR)</li>
+<li><strong>אפשרויות מימון:</strong> מחשבון הלוואת בנק מזומן מובנה</li>
+<li><strong>PDF הצעה:</strong> ממותג Solaris; לקוח יכול לקבל דרך אימייל או WhatsApp</li>
+<li><strong>מעקב גרסאות:</strong> מעקב גרסאות הצעה אם לקוח מבקש שינויים</li>
+<li><strong>חתימה דיגיטלית:</strong> קבלה דיגיטלית אופציונלית</li>
+</ul>
+<h3>תכני ההצעה</h3>
+<ol>
+<li>הצגת חברת Solaris</li>
+<li>סיכום צריכת לקוח</li>
+<li>מערכת מוצעת: ציוד + מפרטים</li>
+<li>הקרנת ייצור שנתית (גרף חודשי)</li>
+<li>סיכום פיננסי: השקעה, חיסכון, החזר, IRR</li>
+<li>אפשרויות מימון (תשלום חודשי לעומת חשבון חשמל)</li>
+<li>הסבר מונה דו-כיווני ASEP</li>
+<li>סיכום אחריות</li>
+<li>הצעת שירות תפעול ותחזוקה של Solaris</li>
+<li>צעדים הבאים + ציר זמן</li>
+<li>בלוק חתימה</li>
+</ol>
+<hr>
+<h2>שלב 6: 📝 חוזה</h2>
+<h3>מה קורה</h3>
+<ul>
+<li>לקוח מאשר הצעה → חוזה מונפק</li>
+<li>החוזה מכסה: מפרטי מערכת, מחיר, תנאי תשלום, ציר זמן, אחריות, היקף תהליך ASEP</li>
+<li>תשלום מקדמה התקבל (בדרך כלל 30–50% משווי החוזה)</li>
+<li>פרויקט מופעל ב-CRM</li>
+</ul>
+<h3>סעיפים מרכזיים בחוזה (ייחודי לפנמה)</h3>
+<ul>
+<li><strong>כתב ויתור ציר זמן ASEP:</strong> &quot;ציר זמן אישור ENSA/EDECHI מחוץ לשליטת Solaris; משוער 8–20 שבועות&quot;</li>
+<li><strong>החלפת ציוד:</strong> זכות להחליף ציוד מקביל אם מוצר מפורט אינו זמין (עם הודעת לקוח)</li>
+<li><strong>מכס ייבוא:</strong> מחיר נקי מפטור חוק 45/2004; סיכון שינוי מכס מועבר ללקוח</li>
+<li><strong>כוח עליון:</strong> כולל מזג אוויר שלילי (עונת גשמים) המשפיע על ציר זמן ההתקנה</li>
+<li><strong>סיכון אישור מונה דו-כיווני:</strong> אם ASEP/מפיץ דוחה חיבור לרשת, Solaris תפעל לפתרון אך לא יכולה להבטיח ציר זמן אישור</li>
+</ul>
+<h3>תנאי תשלום (אופייניים)</h3>
+<ul>
+<li>40% מקדמה עם חתימת חוזה</li>
+<li>40% עם אספקת ציוד לאתר</li>
+<li>20% עם הפעלת מערכת (תשלום סופי)</li>
+</ul>
+<hr>
+<h2>שלב 7: 📦 רכש</h2>
+<h3>מה קורה</h3>
+<ul>
+<li>צוות רכש מזמין ציוד לפי BOM</li>
+<li>ציוד מוזמן מ: Proviento, PowerMundo, או ייבוא ישיר (סין/מיאמי)</li>
+<li>תעודת פטור מכס ייבוא מתקבלת מ-SNE (אם ייבוא ישיר)</li>
+<li>לוגיסטיקה מעקב ב-CRM</li>
+<li>ציוד התקבל במחסן Solaris; בדיקת QC עם ההגעה</li>
+</ul>
+<h3>דרישות CRM</h3>
+<ul>
+<li><strong>מודול רכש:</strong> ניהול PO; מעקב ספקים; סטטוס אספקה</li>
+<li><strong>מודול מלאי:</strong> מעקב מלאי במחסן Solaris</li>
+<li><strong>רשימת בדיקה QC:</strong> אמת כמות פאנלים, דגם, מצב; דגם אינוורטר; חומרה</li>
+</ul>
+<h3>ציר זמן רכש לפי מקור</h3>
+<ul>
+<li>מפיץ מקומי (במלאי): 3–7 ימים</li>
+<li>מיאמי / ארה&quot;ב: 7–14 ימים</li>
+<li>סין (ים): 30–45 ימים</li>
+</ul>
+<hr>
+<h2>שלב 8: 🔧 התקנה</h2>
+<h3>מה קורה</h3>
+<ul>
+<li>צוות התקנה מגויס; סקר גג מאושר לפני יום ההתקנה</li>
+<li>יום 1: מבנה עיגון והתקנת פאנלים</li>
+<li>יום 1–2: כיבול (DC + AC); קופסאות קומבינר; צינורות</li>
+<li>יום 2: התקנת אינוורטר; מנתק AC; הארקה</li>
+<li>לאחר התקנה: תיוג (ספרדית); תמונות; רשימת בדיקה</li>
+<li>המערכת לא מופעלת עד שהתקבל אישור ASEP/מפיץ</li>
+</ul>
+<h3>דרישות CRM</h3>
+<ul>
+<li><strong>לוח זמנים התקנה:</strong> תצוגת לוח שנה; הקצאת צוות; אתר פרויקט</li>
+<li><strong>רשימת בדיקה התקנה:</strong> לפי פרוטוקול QA של Solaris (לפי סעיף 9 של מדריך ההתקנה)</li>
+<li><strong>העלאת תמונות:</strong> תמונות חובה בכל שלב</li>
+<li><strong>מעקב זמן:</strong> שעות לפי תפקיד (לניתוח עלויות)</li>
+</ul>
+<h3>שער איכות התקנה</h3>
+<p>לפני הגשת בקשת פיקוח לאחר התקנה:</p>
+<ul>
+<li><input disabled="" type="checkbox"> כל העיגון הודק למפרט</li>
+<li><input disabled="" type="checkbox"> כל האטימות נאטמו (בדיקה ויזואלית + מבחן מים)</li>
+<li><input disabled="" type="checkbox"> כל הכיבול בצינורות; מתויג</li>
+<li><input disabled="" type="checkbox"> כל החיבורים מהודקים</li>
+<li><input disabled="" type="checkbox"> הארקה הושלמה</li>
+<li><input disabled="" type="checkbox"> תיוג הושלם (ספרדית)</li>
+<li><input disabled="" type="checkbox"> תמונות: 15+ המכסות כל הזוויות הנדרשות</li>
+<li><input disabled="" type="checkbox"> אישור מהנדס QA</li>
+</ul>
+<hr>
+<h2>שלב 9: 🔌 חיבור לרשת (אישור ASEP / מפיץ)</h2>
+<h3>מה קורה</h3>
+<ul>
+<li>הגשת בקשת מונה דו-כיווני לחברת חלוקה (ENSA / EDEMET / EDECHI)</li>
+<li>מעקב אחר סטטוס בקשה שבועי</li>
+<li>מענה מהיר לכל בקשות תיקון</li>
+<li>תזמון פיקוח לאחר התקנה עם חברת החלוקה</li>
+<li>תיאום התקנת מונה דו-כיווני</li>
+</ul>
+<h3>דרישות CRM</h3>
+<ul>
+<li><strong>מעקב היתרים:</strong> מספר אסמכתא בקשה; תאריך הגשה; תאריך מענה צפוי</li>
+<li><strong>כספת מסמכים:</strong> אחסן כל מסמכי הבקשה; עקוב גרסאות</li>
+<li><strong>תזכורות מעקב:</strong> פינג שבועי אם אין עדכון מהמפיץ</li>
+<li><strong>שלבי סטטוס:</strong> הוגש → בסקירה → תיקונים נדרשים → מאושר → פיקוח מתוזמן → פיקוח הושלם → מונה הוזמן → מונה הותקן → מאושר</li>
+</ul>
+<h3>ציר זמן ASEP / מפיץ (פנמה, 2026)</h3>
+<ul>
+<li>מגורים ≤10 kW (חוק 37): 4–8 שבועות אישור טכני + 2–4 שבועות מונה</li>
+<li>מסחרי 10–100 kW: 8–16 שבועות אישור + 2–4 שבועות מונה</li>
+<li>מסחרי 100–500 kW: 16–24 שבועות אישור + 2–6 שבועות מונה</li>
+</ul>
+<hr>
+<h2>שלב 10: ⚡ הפעלה</h2>
+<h3>מה קורה</h3>
+<ul>
+<li>כל האישורים התקבלו; מונה דו-כיווני הותקן</li>
+<li>נוהל הפעלה לפי פרוטוקול Solaris (ראה מדריך ההתקנה)</li>
+<li>המערכת מופעלת; ייצור מאושר בפלטפורמת ניטור</li>
+<li>אימות ביצועים: השווה ייצור לצפוי בקרינה הנוכחית</li>
+</ul>
+<h3>דרישות CRM</h3>
+<ul>
+<li><strong>דוח הפעלה:</strong> נוצר אוטומטית; לוכד תאריך, קריאות ראשוניות, תוצאות בדיקת ביצועים</li>
+<li><strong>הגדרת ניטור:</strong> אשר ניטור אינוורטר מחובר; ללקוח יש גישת אפליקציה</li>
+<li><strong>תיעוד כבנוי:</strong> דיאגרמת קו יחיד סופית אם בוצעו שינויי שדה כלשהם</li>
+</ul>
+<hr>
+<h2>שלב 11: 🎓 מסירה ללקוח</h2>
+<h3>מה קורה</h3>
+<ul>
+<li>פגישת מסירה באתר עם הלקוח</li>
+<li>הדרכה: איך סולאר עובד; איך לקרוא אפליקציית ניטור; מה לעשות בהתראה</li>
+<li>מסירה: מדריכי משתמש, כרטיסי אחריות, עותק הסכם חיבור לרשת ASEP</li>
+<li>הסבר תהליך חיוב מונה דו-כיווני (קרדיט חודשי; התאמה שנתית)</li>
+<li>גביית חשבונית ותשלום אחרון</li>
+</ul>
+<h3>חבילת מסירה</h3>
+<ol>
+<li>תעודת השלמת פרויקט (חתומה על ידי לקוח)</li>
+<li>כל תיעוד אחריות (פאנלים, אינוורטר, עיגון)</li>
+<li>הגדרת אפליקציית ניטור (אימייל + סיסמת לקוח)</li>
+<li>הסבר חיוב מונה דו-כיווני (מדריך של עמוד אחד)</li>
+<li>עותק הסכם חיבור לרשת ASEP</li>
+<li>חוברת שירות תפעול ותחזוקה Solaris + פרטי קשר</li>
+<li>כרטיס קשר חירום</li>
+</ol>
+<hr>
+<h2>שלב 12: 🔄 תפעול ותחזוקה</h2>
+<h3>מה קורה</h3>
+<ul>
+<li>מערכת מנוטרת מרחוק דרך פלטפורמת Solaris (FusionSolar / SolarEdge / ענן)</li>
+<li>ביקורי אתר שנתיים (או חצי-שנתיים) לפי תוכנית תפעול ותחזוקה</li>
+<li>ניקוי, בדיקה, תחזוקה מונעת</li>
+<li>מענה להתראות: ביצועים נמוכים, תקלות אינוורטר, אובדן תקשורת</li>
+<li>דוח ביצועים שנתי נמסר ללקוח</li>
+</ul>
+<h3>דרישות CRM</h3>
+<ul>
+<li><strong>מודול תפעול ותחזוקה:</strong> לוח שנה ביקורים מתוזמן; ניהול התראות; לוח ביצועים</li>
+<li><strong>פורטל לקוחות:</strong> לקוח רואה ייצור בזמן אמת + חיסכון + CO2 שנחסך</li>
+<li><strong>טיפול בהתראות:</strong> התראה אוטומטית → כרטיס → מוקצה לטכנאי → נפתר → סגור</li>
+<li><strong>מחולל דוחות שנתיים:</strong> סיכום ביצועים 12 חודש (קוט&quot;ש שיוצרו, קוט&quot;ש שנחסכו, דולרים שנחסכו, CO2 שנחסך)</li>
+</ul>
+<h3>שכבות שירות תפעול ותחזוקה</h3>
+<table>
+<thead>
+<tr>
+<th>שכבה</th>
+<th>עלות שנתית</th>
+<th>כולל</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>בסיסי</td>
+<td>$8/kWp/שנה</td>
+<td>ניטור מרחוק בלבד; אין ביקורי אתר</td>
+</tr>
+<tr>
+<td>סטנדרטי</td>
+<td>$14/kWp/שנה</td>
+<td>ביקור אתר 1/שנה + ניקוי + ניטור מרחוק</td>
+</tr>
+<tr>
+<td>פרמיום</td>
+<td>$22/kWp/שנה</td>
+<td>2 ביקורי אתר/שנה + ניקוי + SLA עדיפות 48 שעות + דוח שנתי</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>סיכום שרשרת הערך</h2>
+<table>
+<thead>
+<tr>
+<th>שלב</th>
+<th>בעלים</th>
+<th>משך</th>
+<th>מודול CRM</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. ליד</td>
+<td>מכירות</td>
+<td>יום 1</td>
+<td>ניהול לידים</td>
+</tr>
+<tr>
+<td>2. סקר</td>
+<td>מכירות טכניות</td>
+<td>ימים 2–5</td>
+<td>סקר אתר</td>
+</tr>
+<tr>
+<td>3. ניתוח</td>
+<td>מכירות טכניות</td>
+<td>ימים 3–7</td>
+<td>ניתוח חשמל</td>
+</tr>
+<tr>
+<td>4. עיצוב</td>
+<td>הנדסה</td>
+<td>ימים 5–10</td>
+<td>עיצוב מערכת</td>
+</tr>
+<tr>
+<td>5. הצעה</td>
+<td>מכירות</td>
+<td>ימים 8–12</td>
+<td>מחולל הצעות</td>
+</tr>
+<tr>
+<td>6. חוזה</td>
+<td>מכירות + משפטי</td>
+<td>ימים 10–20</td>
+<td>ניהול חוזים</td>
+</tr>
+<tr>
+<td>7. רכש</td>
+<td>פעילות</td>
+<td>ימים 15–45</td>
+<td>רכש + מלאי</td>
+</tr>
+<tr>
+<td>8. התקנה</td>
+<td>טכני</td>
+<td>ימים 30–50</td>
+<td>מתזמן התקנה</td>
+</tr>
+<tr>
+<td>9. ASEP/רשת</td>
+<td>היתרים</td>
+<td>שבועות 2–20</td>
+<td>מעקב היתרים</td>
+</tr>
+<tr>
+<td>10. הפעלה</td>
+<td>טכני</td>
+<td>יום ההפעלה</td>
+<td>דוח הפעלה</td>
+</tr>
+<tr>
+<td>11. מסירה</td>
+<td>טכני + מכירות</td>
+<td>יום ההפעלה</td>
+<td>רשימת בדיקה מסירה</td>
+</tr>
+<tr>
+<td>12. תפעול ותחזוקה</td>
+<td>פעילות</td>
+<td>שוטף (25 שנה)</td>
+<td>פלטפורמת תפעול ותחזוקה</td>
+</tr>
+</tbody></table>
+<hr>
+<p><em>שרשרת ערך זו היא הליבה התפעולית של Solaris פנמה. כל שלב ממופה למודול CRM, מבטיח עקביות, איכות ושביעות רצון לקוחות בכל פרויקט.</em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

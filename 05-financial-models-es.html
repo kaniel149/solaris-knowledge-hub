@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modelos Financieros de Solar en Panamá — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#FF980022;color:#FF9800;border:1px solid #FF980044;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Finanzas</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Modelos Financieros de <span class="accent">Solar</span> en Panamá</h1>
+<p class="subtitle">Solaris Panamá — Finanzas</p>
+</div>
+</div>
+<div class="content">
+<h1>Modelos Financieros de Solar en Panamá</h1>
+<p><strong>Documento de Investigación — Solaris CRM | Mercado de Panamá</strong>
+<strong>Fecha:</strong> Marzo 2026
+<strong>Estado:</strong> Investigación Integral (v1.0)</p>
+<hr>
+<h2>Tabla de Contenidos</h2>
+<ol>
+<li><a href="#1-panorama-del-modelo-financiero">Panorama del Modelo Financiero</a></li>
+<li><a href="#2-insumos-y-supuestos-clave">Insumos y Supuestos Clave</a></li>
+<li><a href="#3-modelo-para-sistema-residencial-5-kw">Modelo para Sistema Residencial (5 kW)</a></li>
+<li><a href="#4-modelo-para-sistema-comercial-100-kw">Modelo para Sistema Comercial (100 kW)</a></li>
+<li><a href="#5-modelo-para-sistema-industrial-300-kw">Modelo para Sistema Industrial (300 kW)</a></li>
+<li><a href="#6-an%C3%A1lisis-de-tir-y-vpn">Análisis de TIR y VPN</a></li>
+<li><a href="#7-an%C3%A1lisis-de-sensibilidad">Análisis de Sensibilidad</a></li>
+<li><a href="#8-opciones-de-financiamiento">Opciones de Financiamiento</a></li>
+<li><a href="#9-modelos-de-arrendamiento-y-ppa">Modelos de Arrendamiento y PPA</a></li>
+<li><a href="#10-resumen-de-m%C3%A9tricas-financieras-clave">Resumen de Métricas Financieras Clave</a></li>
+</ol>
+<hr>
+<h2>1. Panorama del Modelo Financiero</h2>
+<p>La modelación financiera solar en Panamá se centra en la <strong>economía del autoconsumo</strong> — el cliente instala solar para reducir las compras de electricidad de la red, y el beneficio financiero es el costo de electricidad evitado (a $0.18–0.22/kWh para clientes comerciales y residenciales de niveles superiores).</p>
+<h3>1.1 Fundamentos Financieros de la Solar en Panamá</h3>
+<table>
+<thead>
+<tr>
+<th>Parámetro</th>
+<th>Valor</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Tarifa eléctrica (C&amp;I)</td>
+<td>$0.18–0.22/kWh</td>
+<td>Proxy de ingresos clave</td>
+</tr>
+<tr>
+<td>Crédito de exportación por medición neta</td>
+<td>$0.08–0.10/kWh</td>
+<td>Tasa de costo evitado</td>
+</tr>
+<tr>
+<td>Recurso solar (GHI)</td>
+<td>1,600–1,900 kWh/m²/año</td>
+<td>Varía por provincia</td>
+</tr>
+<tr>
+<td>Rendimiento específico</td>
+<td>1,400–1,650 kWh/kWp/año</td>
+<td>Después de las pérdidas del sistema</td>
+</tr>
+<tr>
+<td>Degradación del sistema</td>
+<td>0.5%/año (Año 2+)</td>
+<td>Paneles de Nivel 1 típicos</td>
+</tr>
+<tr>
+<td>Costo O&amp;M</td>
+<td>$10–20/kWp/año</td>
+<td>Mantenimiento preventivo</td>
+</tr>
+<tr>
+<td>Reemplazo de inversor</td>
+<td>~$0.05/Wp al Año 12–15</td>
+<td>Fondo de reserva</td>
+</tr>
+<tr>
+<td>Período de análisis</td>
+<td>25 años</td>
+<td>Período de garantía del panel</td>
+</tr>
+<tr>
+<td>Inflación (tarifa eléctrica)</td>
+<td>2–4%/año</td>
+<td>Promedio histórico de Panamá</td>
+</tr>
+</tbody></table>
+<h3>1.2 Fórmula de la Propuesta de Valor</h3>
+<pre><code>Ahorros Anuales = (Energía solar autoconsumida × tarifa evitada)
+               + (Energía exportada × tasa de crédito de medición neta)
+
+Recuperación Simple = CAPEX del Sistema / Ahorros Anuales
+
+ROI (25 años) = (Ahorros totales a 25 años - CAPEX) / CAPEX × 100%
+</code></pre>
+<hr>
+<h2>2. Insumos y Supuestos Clave</h2>
+<h3>2.1 Insumos de Generación Solar</h3>
+<table>
+<thead>
+<tr>
+<th>Provincia</th>
+<th>GHI (kWh/m²/año)</th>
+<th>Rendimiento Específico (kWh/kWp/año)</th>
+<th>Razón de Rendimiento</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Los Santos / Herrera (arco seco)</td>
+<td>1,850–1,950</td>
+<td>1,550–1,650</td>
+<td>0.82</td>
+</tr>
+<tr>
+<td>Chiriquí (David)</td>
+<td>1,750–1,850</td>
+<td>1,450–1,550</td>
+<td>0.80</td>
+</tr>
+<tr>
+<td>Veraguas</td>
+<td>1,700–1,800</td>
+<td>1,400–1,500</td>
+<td>0.80</td>
+</tr>
+<tr>
+<td>Ciudad de Panamá (metro)</td>
+<td>1,600–1,700</td>
+<td>1,350–1,450</td>
+<td>0.80</td>
+</tr>
+<tr>
+<td>Colón (húmedo, costero)</td>
+<td>1,500–1,650</td>
+<td>1,300–1,400</td>
+<td>0.78</td>
+</tr>
+</tbody></table>
+<p><strong>Supuesto predeterminado para la modelación:</strong> 1,450 kWh/kWp/año (estimado conservador para Ciudad de Panamá)</p>
+<h3>2.2 Factores de Pérdida</h3>
+<table>
+<thead>
+<tr>
+<th>Factor de Pérdida</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ensuciamiento (polvo, polen, excrementos de aves)</td>
+<td>2–4%</td>
+</tr>
+<tr>
+<td>Sombreado (específico del sitio)</td>
+<td>0–5%</td>
+</tr>
+<tr>
+<td>Pérdidas de cableado</td>
+<td>1–2%</td>
+</tr>
+<tr>
+<td>Pérdida de eficiencia del inversor</td>
+<td>2–3%</td>
+</tr>
+<tr>
+<td>Coeficiente de temperatura del módulo</td>
+<td>2–4% (temp. promedio Panamá ~28°C)</td>
+</tr>
+<tr>
+<td>Desajuste de módulos</td>
+<td>1–2%</td>
+</tr>
+<tr>
+<td><strong>Pérdidas totales estimadas del sistema</strong></td>
+<td><strong>10–18%</strong></td>
+</tr>
+<tr>
+<td>Razón de Rendimiento (típica)</td>
+<td><strong>0.80–0.82</strong></td>
+</tr>
+</tbody></table>
+<h3>2.3 Supuestos Financieros</h3>
+<table>
+<thead>
+<tr>
+<th>Parámetro</th>
+<th>Conservador</th>
+<th>Caso Base</th>
+<th>Optimista</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Tarifa eléctrica ($/kWh)</td>
+<td>$0.17</td>
+<td>$0.19</td>
+<td>$0.22</td>
+</tr>
+<tr>
+<td>Escalada tarifaria (%/año)</td>
+<td>2%</td>
+<td>3%</td>
+<td>4%</td>
+</tr>
+<tr>
+<td>Razón de autoconsumo</td>
+<td>70%</td>
+<td>80%</td>
+<td>90%</td>
+</tr>
+<tr>
+<td>Degradación del sistema (%/año)</td>
+<td>0.7%</td>
+<td>0.5%</td>
+<td>0.3%</td>
+</tr>
+<tr>
+<td>Tasa de descuento (WACC)</td>
+<td>10%</td>
+<td>8%</td>
+<td>6%</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>3. Modelo para Sistema Residencial (5 kW)</h2>
+<h3>3.1 Especificaciones del Sistema</h3>
+<table>
+<thead>
+<tr>
+<th>Parámetro</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Capacidad del sistema</td>
+<td>5 kWp CC</td>
+</tr>
+<tr>
+<td>Inversor</td>
+<td>Cadena de 5 kW</td>
+</tr>
+<tr>
+<td>Generación anual (Año 1)</td>
+<td>7,250 kWh (1,450 kWh/kWp)</td>
+</tr>
+<tr>
+<td>Generación promedio mensual</td>
+<td>~604 kWh</td>
+</tr>
+<tr>
+<td>Consumo del hogar (asumido)</td>
+<td>700 kWh/mes</td>
+</tr>
+<tr>
+<td>Razón de autoconsumo</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>Exportación a la red</td>
+<td>25% de la generación</td>
+</tr>
+</tbody></table>
+<h3>3.2 Costos</h3>
+<table>
+<thead>
+<tr>
+<th>Ítem</th>
+<th>Costo (USD)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Compra del sistema (instalado)</td>
+<td>$7,500</td>
+</tr>
+<tr>
+<td>Permisología y conexión</td>
+<td>$900</td>
+</tr>
+<tr>
+<td><strong>CAPEX Total</strong></td>
+<td><strong>$8,400</strong></td>
+</tr>
+</tbody></table>
+<h3>3.3 Ahorros Anuales (Año 1)</h3>
+<pre><code>Generación anual:          7,250 kWh
+Autoconsumido (75%):       5,437 kWh × $0.19/kWh = $1,033
+Exportación a la red (25%):1,813 kWh × $0.09/kWh =   $163
+                                                       ------
+Total ahorros Año 1:                                 $1,196
+</code></pre>
+<h3>3.4 Recuperación Simple y ROI</h3>
+<table>
+<thead>
+<tr>
+<th>Métrica</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Período de recuperación simple</td>
+<td><strong>7.0 años</strong></td>
+</tr>
+<tr>
+<td>Ahorros acumulados a 25 años (con escalada tarifaria del 3%/año)</td>
+<td>~$42,000</td>
+</tr>
+<tr>
+<td>Beneficio neto a 25 años (después del CAPEX)</td>
+<td>~$33,600</td>
+</tr>
+<tr>
+<td>ROI (25 años)</td>
+<td>~400%</td>
+</tr>
+<tr>
+<td>TIR (25 años)</td>
+<td><strong>12–14%</strong></td>
+</tr>
+</tbody></table>
+<p><strong>Nota:</strong> Los sistemas residenciales en el nivel tarifario 3 de Ciudad de Panamá ($0.18/kWh) + nivel 4 ($0.22/kWh) ofrecen recuperaciones de 6–8 años. Los hogares con mayor consumo (nivel 4) tienen recuperaciones más rápidas.</p>
+<hr>
+<h2>4. Modelo para Sistema Comercial (100 kW)</h2>
+<h3>4.1 Especificaciones del Sistema</h3>
+<table>
+<thead>
+<tr>
+<th>Parámetro</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Capacidad del sistema</td>
+<td>100 kWp CC</td>
+</tr>
+<tr>
+<td>Generación anual (Año 1)</td>
+<td>145,000 kWh</td>
+</tr>
+<tr>
+<td>Consumo del negocio</td>
+<td>200,000 kWh/año</td>
+</tr>
+<tr>
+<td>Razón de autoconsumo</td>
+<td>85%</td>
+</tr>
+<tr>
+<td>Exportación a la red</td>
+<td>15% de la generación</td>
+</tr>
+<tr>
+<td>Tarifa eléctrica del negocio</td>
+<td>$0.19/kWh (energía) + $10/kW de cargo por demanda</td>
+</tr>
+</tbody></table>
+<h3>4.2 Costos</h3>
+<table>
+<thead>
+<tr>
+<th>Ítem</th>
+<th>Costo (USD)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sistema (instalado)</td>
+<td>$115,000</td>
+</tr>
+<tr>
+<td>Permisología y conexión</td>
+<td>$2,500</td>
+</tr>
+<tr>
+<td>Contingencia (5%)</td>
+<td>$5,875</td>
+</tr>
+<tr>
+<td><strong>CAPEX Total</strong></td>
+<td><strong>$123,375</strong></td>
+</tr>
+</tbody></table>
+<h3>4.3 Ahorros Anuales (Año 1)</h3>
+<pre><code>Generación anual:                  145,000 kWh
+Autoconsumido (85%):               123,250 kWh × $0.19/kWh = $23,418
+Exportación a la red (15%):         21,750 kWh × $0.09/kWh =  $1,958
+Reducción del cargo por demanda (est.):                        $3,600
+                                                               -------
+Total ahorros Año 1:                                          $28,976
+</code></pre>
+<h3>4.4 Resumen Financiero</h3>
+<table>
+<thead>
+<tr>
+<th>Métrica</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Recuperación simple</td>
+<td><strong>4.3 años</strong></td>
+</tr>
+<tr>
+<td>Retorno en efectivo sobre efectivo Año 1</td>
+<td>23.5%</td>
+</tr>
+<tr>
+<td>Ahorros acumulados a 25 años (escalada 3%/año)</td>
+<td>~$1,020,000</td>
+</tr>
+<tr>
+<td>Beneficio neto a 25 años</td>
+<td>~$896,625</td>
+</tr>
+<tr>
+<td>TIR (25 años)</td>
+<td><strong>22–25%</strong></td>
+</tr>
+<tr>
+<td>VPN (tasa de descuento 8%)</td>
+<td>~$285,000</td>
+</tr>
+</tbody></table>
+<p><strong>Este es el punto óptimo de Solaris.</strong> Los sistemas comerciales de 50–200 kW a las tarifas C&amp;I de Panamá entregan TIR de 20–28% — entre las mejores en América Latina.</p>
+<hr>
+<h2>5. Modelo para Sistema Industrial (300 kW)</h2>
+<h3>5.1 Especificaciones del Sistema</h3>
+<table>
+<thead>
+<tr>
+<th>Parámetro</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Capacidad del sistema</td>
+<td>300 kWp CC</td>
+</tr>
+<tr>
+<td>Generación anual (Año 1)</td>
+<td>420,000 kWh</td>
+</tr>
+<tr>
+<td>Consumo de la instalación</td>
+<td>600,000 kWh/año</td>
+</tr>
+<tr>
+<td>Razón de autoconsumo</td>
+<td>90%</td>
+</tr>
+<tr>
+<td>Exportación a la red</td>
+<td>10% de la generación</td>
+</tr>
+<tr>
+<td>Tarifa industrial</td>
+<td>$0.15/kWh (media tensión)</td>
+</tr>
+</tbody></table>
+<h3>5.2 Costos</h3>
+<table>
+<thead>
+<tr>
+<th>Ítem</th>
+<th>Costo (USD)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sistema (instalado)</td>
+<td>$315,000</td>
+</tr>
+<tr>
+<td>Permisología e ingeniería</td>
+<td>$8,000</td>
+</tr>
+<tr>
+<td>Contingencia (5%)</td>
+<td>$16,150</td>
+</tr>
+<tr>
+<td><strong>CAPEX Total</strong></td>
+<td><strong>$339,150</strong></td>
+</tr>
+</tbody></table>
+<h3>5.3 Ahorros Anuales (Año 1)</h3>
+<pre><code>Autoconsumido (90%):   378,000 kWh × $0.15/kWh = $56,700
+Exportación (10%):      42,000 kWh × $0.08/kWh =  $3,360
+                                                    ------
+Total ahorros Año 1:                              $60,060
+</code></pre>
+<h3>5.4 Resumen Financiero</h3>
+<table>
+<thead>
+<tr>
+<th>Métrica</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Recuperación simple</td>
+<td><strong>5.6 años</strong></td>
+</tr>
+<tr>
+<td>TIR (25 años)</td>
+<td><strong>16–19%</strong></td>
+</tr>
+<tr>
+<td>VPN (tasa de descuento 8%)</td>
+<td>~$240,000</td>
+</tr>
+<tr>
+<td>Beneficio neto a 25 años</td>
+<td>~$1,300,000</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>6. Análisis de TIR y VPN</h2>
+<h3>6.1 TIR por Tamaño de Sistema y Tarifa</h3>
+<table>
+<thead>
+<tr>
+<th>Tamaño del Sistema</th>
+<th>Tarifa $0.15/kWh</th>
+<th>Tarifa $0.19/kWh</th>
+<th>Tarifa $0.22/kWh</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5 kW residencial</td>
+<td>8–10%</td>
+<td>12–14%</td>
+<td>15–18%</td>
+</tr>
+<tr>
+<td>50 kW comercial</td>
+<td>14–17%</td>
+<td>18–22%</td>
+<td>22–27%</td>
+</tr>
+<tr>
+<td>100 kW comercial</td>
+<td>16–19%</td>
+<td>20–25%</td>
+<td>25–30%</td>
+</tr>
+<tr>
+<td>300 kW industrial</td>
+<td>13–16%</td>
+<td>17–20%</td>
+<td>20–24%</td>
+</tr>
+</tbody></table>
+<h3>6.2 Análisis de VPN (25 años, $0.19/kWh, escalada del 3%/año)</h3>
+<table>
+<thead>
+<tr>
+<th>Tamaño del Sistema</th>
+<th>CAPEX</th>
+<th>VPN (8%)</th>
+<th>VPN (10%)</th>
+<th>Razón Beneficio-Costo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5 kW</td>
+<td>$8,400</td>
+<td>$12,500</td>
+<td>$9,800</td>
+<td>2.5×</td>
+</tr>
+<tr>
+<td>50 kW</td>
+<td>$60,000</td>
+<td>$145,000</td>
+<td>$115,000</td>
+<td>3.4×</td>
+</tr>
+<tr>
+<td>100 kW</td>
+<td>$123,000</td>
+<td>$285,000</td>
+<td>$220,000</td>
+<td>3.3×</td>
+</tr>
+<tr>
+<td>300 kW</td>
+<td>$339,000</td>
+<td>$240,000</td>
+<td>$165,000</td>
+<td>1.7× (tarifa más baja)</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>7. Análisis de Sensibilidad</h2>
+<h3>7.1 Sensibilidad del Período de Recuperación — Sistema Comercial de 100 kW (caso base $0.19/kWh)</h3>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>-20%</th>
+<th>Base</th>
+<th>+20%</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>CAPEX</td>
+<td>3.4 años</td>
+<td>4.3 años</td>
+<td>5.2 años</td>
+</tr>
+<tr>
+<td>Tarifa eléctrica</td>
+<td>5.5 años</td>
+<td>4.3 años</td>
+<td>3.6 años</td>
+</tr>
+<tr>
+<td>Generación solar</td>
+<td>5.3 años</td>
+<td>4.3 años</td>
+<td>3.7 años</td>
+</tr>
+<tr>
+<td>Razón de autoconsumo</td>
+<td>5.0 años</td>
+<td>4.3 años</td>
+<td>3.9 años</td>
+</tr>
+</tbody></table>
+<h3>7.2 Sensibilidad de la TIR — Comercial de 100 kW</h3>
+<table>
+<thead>
+<tr>
+<th>Escenario</th>
+<th>TIR</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Caso base</td>
+<td>23%</td>
+</tr>
+<tr>
+<td>Pesimista (tarifa baja, generación baja, costo alto)</td>
+<td>14%</td>
+</tr>
+<tr>
+<td>Optimista (tarifa alta, pico de El Niño, costo bajo)</td>
+<td>31%</td>
+</tr>
+<tr>
+<td>Con almacenamiento en baterías (agregar $40,000)</td>
+<td>19%</td>
+</tr>
+</tbody></table>
+<p><strong>Conclusión:</strong> Incluso bajo supuestos pesimistas, la solar comercial en Panamá entrega una TIR &gt;14%, lo que compara favorablemente con la mayoría de las inversiones alternativas disponibles para las PyMEs.</p>
+<hr>
+<h2>8. Opciones de Financiamiento</h2>
+<h3>8.1 Financiamiento Bancario (Comercial)</h3>
+<table>
+<thead>
+<tr>
+<th>Banco</th>
+<th>Producto</th>
+<th>Tasa (aprox.)</th>
+<th>Plazo</th>
+<th>Inicial</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>BAC Credomatic</td>
+<td>Préstamo para equipos empresariales</td>
+<td>8–10% anual</td>
+<td>5–10 años</td>
+<td>20–30%</td>
+</tr>
+<tr>
+<td>Banistmo (HSBC)</td>
+<td>Préstamo verde para PyMEs</td>
+<td>9–11% anual</td>
+<td>5–8 años</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>Banco Nacional de Panamá</td>
+<td>Financiamiento de banco estatal</td>
+<td>7–9% anual</td>
+<td>7–10 años</td>
+<td>10–20%</td>
+</tr>
+<tr>
+<td>Caja de Ahorros</td>
+<td>Complemento hipotecario residencial</td>
+<td>6–8% anual</td>
+<td>Hasta 20 años</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>Banco de Desarrollo CAF</td>
+<td>Finanzas de proyecto (&gt;$1M)</td>
+<td>5–7%</td>
+<td>10–15 años</td>
+<td>—</td>
+</tr>
+</tbody></table>
+<h3>8.2 Ejemplo de ROI con Apalancamiento (100 kW, 70% financiado)</h3>
+<pre><code>CAPEX Total:                 $123,375
+Capital propio del cliente (30%):  $37,013
+Préstamo bancario (70%):           $86,363 @ 9%/año, 7 años
+Pago anual del préstamo:           ~$15,800
+
+Ahorros solares Año 1:             $28,976
+Pago del préstamo Año 1:          -$15,800
+                                    --------
+Flujo de caja neto Año 1:          $13,176
+
+ROE sobre el capital invertido:    35.6% (¡flujo de caja positivo desde el Día 1!)
+</code></pre>
+<p><strong>Mensaje clave para los clientes:</strong> Con financiamiento, la solar puede generar flujo de caja positivo desde el <strong>Día 1</strong> — el pago mensual solar es menor que la reducción de la factura eléctrica.</p>
+<h3>8.3 Financiamiento Residencial</h3>
+<table>
+<thead>
+<tr>
+<th>Producto</th>
+<th>Proveedor</th>
+<th>Tasa</th>
+<th>Plazo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Préstamo personal</td>
+<td>BAC, Banistmo</td>
+<td>12–18%</td>
+<td>3–5 años</td>
+</tr>
+<tr>
+<td>Capital hipotecario / complemento hipotecario</td>
+<td>Caja de Ahorros</td>
+<td>7–9%</td>
+<td>10–15 años</td>
+</tr>
+<tr>
+<td>Financiamiento del distribuidor (alianza Solaris)</td>
+<td>Socio local TBD</td>
+<td>10–14%</td>
+<td>5–8 años</td>
+</tr>
+<tr>
+<td>Programa de subsidio MICI para PyMEs</td>
+<td>Gobierno</td>
+<td>Subsidiada</td>
+<td>Verificar disponibilidad</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>9. Modelos de Arrendamiento y PPA</h2>
+<h3>9.1 Arrendamiento Solar (Arrendamiento Operativo)</h3>
+<p>Bajo una estructura de arrendamiento solar:</p>
+<ul>
+<li>El cliente paga una cuota de arrendamiento mensual fija por el sistema solar</li>
+<li>Solaris (o una SPV de financiamiento) es dueña del sistema</li>
+<li>El cliente se beneficia de un menor costo de electricidad (autoconsumo)</li>
+<li>Plazo típico de arrendamiento: 10–15 años</li>
+</ul>
+<p><strong>Ejemplo de economía del arrendamiento (100 kW):</strong></p>
+<pre><code>Ahorros mensuales del solar:    ~$2,415/mes
+Pago mensual del arrendamiento: ~$1,800/mes (10 años, 9% financiamiento + margen)
+Ahorros mensuales del cliente:  ~$615/mes de inmediato
+</code></pre>
+<h3>9.2 Contrato de Compraventa de Energía (PPA)</h3>
+<p>Bajo un PPA:</p>
+<ul>
+<li>Solaris es dueña del sistema solar</li>
+<li>El cliente paga por kilovatio-hora de energía solar consumida (tasa PPA)</li>
+<li>La tasa PPA se fija por debajo de la tarifa de la red (ej., $0.14/kWh vs. $0.19 de la red)</li>
+<li>Ahorros del cliente = (Tarifa de la red - Tasa PPA) × kWh consumidos</li>
+</ul>
+<p><strong>Guía de tasas PPA:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Segmento</th>
+<th>Tarifa de la Red</th>
+<th>Tasa PPA</th>
+<th>Ahorros del Cliente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Comercial</td>
+<td>$0.19/kWh</td>
+<td>$0.13–0.15/kWh</td>
+<td>$0.04–0.06/kWh</td>
+</tr>
+<tr>
+<td>Industrial</td>
+<td>$0.15/kWh</td>
+<td>$0.10–0.12/kWh</td>
+<td>$0.03–0.05/kWh</td>
+</tr>
+</tbody></table>
+<p><strong>Nota sobre el PPA:</strong> Las estructuras de PPA en Panamá aún no son convencionales. Puede ser necesaria claridad regulatoria sobre la venta de energía a terceros bajo medición neta — consultar con ASEP y asesoría legal antes de ofrecer productos PPA.</p>
+<hr>
+<h2>10. Resumen de Métricas Financieras Clave</h2>
+<table>
+<thead>
+<tr>
+<th>Segmento</th>
+<th>Tamaño del Sistema</th>
+<th>CAPEX (USD)</th>
+<th>Recuperación (años)</th>
+<th>TIR</th>
+<th>VPN a 25 años</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Residencial (nivel 3)</td>
+<td>5 kW</td>
+<td>$8,400</td>
+<td>7.0</td>
+<td>13%</td>
+<td>$12,500</td>
+</tr>
+<tr>
+<td>Residencial (nivel 4)</td>
+<td>10 kW</td>
+<td>$13,500</td>
+<td>5.8</td>
+<td>16%</td>
+<td>$28,000</td>
+</tr>
+<tr>
+<td>Pequeño comercial</td>
+<td>30 kW</td>
+<td>$35,000</td>
+<td>4.5</td>
+<td>21%</td>
+<td>$80,000</td>
+</tr>
+<tr>
+<td>Comercial</td>
+<td>100 kW</td>
+<td>$123,000</td>
+<td>4.3</td>
+<td>23%</td>
+<td>$285,000</td>
+</tr>
+<tr>
+<td>Industrial</td>
+<td>300 kW</td>
+<td>$339,000</td>
+<td>5.6</td>
+<td>18%</td>
+<td>$240,000</td>
+</tr>
+</tbody></table>
+<p><strong>Conclusión:</strong> Las tarifas eléctricas, el recurso solar y el marco de incentivos tributarios de Panamá crean un entorno de inversión solar excepcional. Los sistemas comerciales (50–200 kW) representan la oportunidad de mayor valor para Solaris, con períodos de recuperación de 4–5 años y TIR de 20–25%.</p>
+<hr>
+<p><em>Fuentes: Cronogramas tarifarios de ASEP 2024; estadísticas energéticas de la SNE; perfil país Panamá de IRENA; BloombergNEF Solar Market Outlook 2025; encuestas del sector bancario panameño (BAC, Banistmo, Banco Nacional).</em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>04 costs pricing — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#2196F322;color:#2196F3;border:1px solid #2196F344;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">מחקר שוק</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>04 costs pricing</h1>
+<p class="subtitle">סולאריס פנמה — מחקר שוק</p>
+</div></div>
+<div class="content"><h1>עלויות ותמחור סולאר בפנמה</h1>
+<p><strong>מסמך מחקר — Solaris CRM | שוק פנמה</strong>
+<strong>תאריך:</strong> מרץ 2026
+<strong>סטטוס:</strong> מחקר מקיף (v1.0)</p>
+<hr>
+<h2>תוכן עניינים</h2>
+<ol>
+<li><a href="#1-%D7%A1%D7%A7%D7%99%D7%A8%D7%AA-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA">סקירת עלויות</a></li>
+<li><a href="#2-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%A6%D7%99%D7%95%D7%93">עלויות ציוד</a></li>
+<li><a href="#3-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%95%D7%94%D7%AA%D7%A7%D7%A0%D7%94">עלויות עבודה והתקנה</a></li>
+<li><a href="#4-%D7%9E%D7%9B%D7%A1%D7%99-%D7%99%D7%91%D7%95%D7%90-%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94">מכסי יבוא ולוגיסטיקה</a></li>
+<li><a href="#5-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%95%D7%A8%D7%92%D7%95%D7%9C%D7%A6%D7%99%D7%94">עלויות רישוי ורגולציה</a></li>
+<li><a href="#6-%D7%AA%D7%9E%D7%97%D7%95%D7%A8-%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-%D7%9C%D7%A4%D7%99-%D7%92%D7%95%D7%93%D7%9C">תמחור מערכת לפי גודל</a></li>
+<li><a href="#7-%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA-%D7%99%D7%99%D7%97%D7%95%D7%A1-%D7%9E%D7%97%D7%99%D7%A8%D7%99%D7%9D-%D7%95%D7%AA%D7%A2%D7%A8%D7%99%D7%A4%D7%99-%D7%A9%D7%95%D7%A7">נקודות ייחוס מחירים ותעריפי שוק</a></li>
+<li><a href="#8-%D7%9E%D7%92%D7%9E%D7%95%D7%AA-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA">מגמות עלויות</a></li>
+<li><a href="#9-%D7%90%D7%A1%D7%98%D7%A8%D7%98%D7%92%D7%99%D7%99%D7%AA-%D7%AA%D7%9E%D7%97%D7%95%D7%A8-%D7%A2%D7%91%D7%95%D7%A8-solaris">אסטרטגיית תמחור עבור Solaris</a></li>
+</ol>
+<hr>
+<h2>1. סקירת עלויות</h2>
+<p>עלויות הסולאר בפנמה נמצאות בצומת בין שווקי ציוד בינלאומיים (בעיקר סינים ואירופאיים) לבין עלויות מקומיות של עבודה, רישוי ולוגיסטיקה. השימוש בדולר ארה&quot;ב מפשט את המודלים הפיננסיים. פטורי מכסי יבוא לפי חוק 45/2004 מפחיתים משמעותית את עלויות הציוד בהשוואה למדינות שכנות ללא תמריצים כאלה.</p>
+<h3>1.1 סיכום עלות מערכת כוללת (2025/2026)</h3>
+<table>
+<thead>
+<tr>
+<th>גודל מערכת</th>
+<th>מגזר</th>
+<th>עלות כוללת (USD)</th>
+<th>$/Watt (DC)</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5 kW</td>
+<td>מגורים</td>
+<td>$6,000–$8,500</td>
+<td>$1.20–$1.70</td>
+<td>גג רגיל</td>
+</tr>
+<tr>
+<td>10 kW</td>
+<td>מגורים</td>
+<td>$10,500–$14,000</td>
+<td>$1.05–$1.40</td>
+<td>מגורים פרמיום</td>
+</tr>
+<tr>
+<td>30 kW</td>
+<td>מסחרי קטן</td>
+<td>$30,000–$42,000</td>
+<td>$1.00–$1.40</td>
+<td>קמעונאות/מסעדה</td>
+</tr>
+<tr>
+<td>100 kW</td>
+<td>מסחרי</td>
+<td>$90,000–$130,000</td>
+<td>$0.90–$1.30</td>
+<td>מרכז קניות</td>
+</tr>
+<tr>
+<td>200 kW</td>
+<td>מסחרי/תעשייתי</td>
+<td>$170,000–$240,000</td>
+<td>$0.85–$1.20</td>
+<td>גג מפעל</td>
+</tr>
+<tr>
+<td>500 kW</td>
+<td>מסחרי גדול</td>
+<td>$390,000–$550,000</td>
+<td>$0.78–$1.10</td>
+<td>מחסן/תעשייתי</td>
+</tr>
+</tbody></table>
+<p><strong>נקודת ייחוס: ~$1.20/Wp מותקן (כולל הכל, מסחרי, מערכת ברמת ביניים)</strong></p>
+<hr>
+<h2>2. עלויות ציוד</h2>
+<h3>2.1 פאנלים סולאריים (מודולים)</h3>
+<table>
+<thead>
+<tr>
+<th>רמה</th>
+<th>דוגמאות מותגים</th>
+<th>טכנולוגיה</th>
+<th>מחיר (USD/W) FOB</th>
+<th>מחיר פנמה (USD/W)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>רמה 1 פרמיום</td>
+<td>LONGi, JA Solar, Canadian Solar</td>
+<td>Mono PERC / TOPCon</td>
+<td>$0.20–0.28</td>
+<td>$0.22–0.32</td>
+</tr>
+<tr>
+<td>רמה 1 רגיל</td>
+<td>Risen, Jinko, Trina</td>
+<td>Mono PERC</td>
+<td>$0.17–0.23</td>
+<td>$0.19–0.27</td>
+</tr>
+<tr>
+<td>רמה 2</td>
+<td>שונים סינים</td>
+<td>Poly/Mono</td>
+<td>$0.13–0.18</td>
+<td>$0.15–0.22</td>
+</tr>
+<tr>
+<td>פרמיום אירופי</td>
+<td>SunPower, Q CELLS</td>
+<td>HJT / N-Type</td>
+<td>$0.35–0.55</td>
+<td>$0.40–0.65</td>
+</tr>
+</tbody></table>
+<p><strong>המלצת תקן:</strong> פאנלי Tier 1 Mono PERC 400–600W. LONGi Hi-MO ו-JA Solar Deep Blue מוכרים בשוק פנמה וזמינים מהמפיצים המקומיים (Proviento, PowerMundo).</p>
+<p><strong>מפרט פאנל טיפוסי לפנמה:</strong></p>
+<ul>
+<li>400–550 Wp מונו-גבישי PERC או TOPCon</li>
+<li>מקדם טמפרטורה ≤ -0.35%/°C (חשוב בחום פנמה)</li>
+<li>תיבת הלחמה IP68</li>
+<li>אחריות הספק ליניארית ל-25 שנים, אחריות מוצר ל-12 שנים</li>
+<li>עומס מכני: ≥5400 Pa חזית (רוח/גשם)</li>
+</ul>
+<h3>2.2 אינוורטרים</h3>
+<table>
+<thead>
+<tr>
+<th>סוג</th>
+<th>דוגמאות מותגים</th>
+<th>טווח מחירים (USD)</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>אינוורטר מחרוזת (5–15 kW)</td>
+<td>Huawei SUN2000, Fronius Primo, SMA Sunny Boy</td>
+<td>$400–900/יחידה</td>
+<td>מגורים/מסחרי קטן רגיל</td>
+</tr>
+<tr>
+<td>אינוורטר מחרוזת (20–100 kW)</td>
+<td>Huawei SUN2000, SMA Sunny Tripower, Growatt</td>
+<td>$1,200–5,500/יחידה</td>
+<td>מסחרי; תלת-פאזי</td>
+</tr>
+<tr>
+<td>אינוורטר מרכזי (100–500 kW)</td>
+<td>Huawei, SMA, ABB</td>
+<td>$8,000–45,000/יחידה</td>
+<td>מסחרי גדול</td>
+</tr>
+<tr>
+<td>אינוורטר היברידי (עם סוללה)</td>
+<td>Huawei Luna, Growatt SPF, GoodWe</td>
+<td>$700–2,000/יחידה</td>
+<td>אחסון סוללות למגורים</td>
+</tr>
+</tbody></table>
+<p><strong>הנפוץ ביותר בפנמה:</strong> סדרת Huawei SUN2000 (מופצת רחבות, תמיכה מקומית טובה); Fronius (פרמיום, פופולרי אצל מתקינים מוכווני-איכות); Growatt (מגזר מסחרי תקציבי).</p>
+<p><strong>עלות כ-% ממערכת (מגורים 10 kW):</strong> אינוורטר ≈ 12–18% מהעלות הכוללת</p>
+<h3>2.3 מבני הרכבה</h3>
+<table>
+<thead>
+<tr>
+<th>סוג</th>
+<th>חומר</th>
+<th>טווח מחירים (USD/kW)</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>גג רעפי קונקרט</td>
+<td>מסילות + ווים אלומיניום</td>
+<td>$80–130/kW</td>
+<td>מגורים הנפוץ ביותר</td>
+</tr>
+<tr>
+<td>גג מתכת/אבץ (חדיר)</td>
+<td>אלומיניום + פלאשינגים אטימים</td>
+<td>$60–90/kW</td>
+<td>מחסנים תעשייתיים</td>
+</tr>
+<tr>
+<td>גג מתכת (מהדק)</td>
+<td>מהדקי אלומיניום (סגנון S-5!)</td>
+<td>$50–80/kW</td>
+<td>לא חדיר; פופולרי</td>
+</tr>
+<tr>
+<td>גג קונקרט שטוח</td>
+<td>מסגרות מאוזנות או מעוגנות</td>
+<td>$90–150/kW</td>
+<td>גגות מסחריים שטוחים</td>
+</tr>
+<tr>
+<td>הרכבה בקרקע</td>
+<td>פלדה מגולוונת</td>
+<td>$120–200/kW</td>
+<td>חקלאי/שירות</td>
+</tr>
+</tbody></table>
+<p><strong>הערה ספציפית לפנמה:</strong> כל חומרת ההרכבה חייבת להיות <strong>אלומיניום אנודייז או פלדה מגולוונת בחום</strong> (מינימום 80 µm). מהדקי נירוסטה מומלצים להתקנות חופיות (בתוך 5 ק&quot;מ מהים). סביבת הלחות ורסס המלח של פנמה דורשת הגנה נגד קורוזיה בדרגת ים.</p>
+<h3>2.4 חיווט, הגנה ו-BOS</h3>
+<table>
+<thead>
+<tr>
+<th>רכיב</th>
+<th>עלות ל-kW (USD)</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>כבלי DC (PV wire, USE-2)</td>
+<td>$25–45</td>
+<td>כל כבל חיצוני חייב להיות מדורג UV/עמיד לתנאי מזג אוויר</td>
+</tr>
+<tr>
+<td>כבלי AC (THWN-2)</td>
+<td>$15–30</td>
+<td>תואם NEC</td>
+</tr>
+<tr>
+<td>מאחדי DC / קופסת מאחד מחרוזות</td>
+<td>$20–40</td>
+<td>למערכות &gt;20 kW</td>
+</tr>
+<tr>
+<td>מפסק מנתק AC</td>
+<td>$40–80</td>
+<td>לפי דרישות ASEP/NEC</td>
+</tr>
+<tr>
+<td>הגנת עוצמת מתח (SPD) DC+AC</td>
+<td>$60–120</td>
+<td>קריטי בפנמה (ברקים)</td>
+</tr>
+<tr>
+<td>הארקה / קישור</td>
+<td>$15–30</td>
+<td></td>
+</tr>
+<tr>
+<td>צינורות ואביזרים</td>
+<td>$20–40</td>
+<td>צינור אטום לנוזלים לריצות חיצוניות</td>
+</tr>
+</tbody></table>
+<p><strong>אומדן BOS כולל:</strong> $200–350/kW מותקן</p>
+<h3>2.5 מערכת מעקב</h3>
+<table>
+<thead>
+<tr>
+<th>פתרון</th>
+<th>סוג</th>
+<th>עלות</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Huawei FusionSolar</td>
+<td>ענן (כלול עם אינוורטר)</td>
+<td>$0 (כלול)</td>
+<td>טוב למגורים</td>
+</tr>
+<tr>
+<td>SMA Sunny Portal</td>
+<td>ענן (כלול)</td>
+<td>$0 (כלול)</td>
+<td></td>
+</tr>
+<tr>
+<td>Fronius Solar.web</td>
+<td>ענן (כלול)</td>
+<td>$0 (כלול)</td>
+<td></td>
+</tr>
+<tr>
+<td>מעקב צד שלישי</td>
+<td>דמי פלטפורמה</td>
+<td>$50–200/שנה</td>
+<td>לניהול תיק עבודות</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>3. עלויות עבודה והתקנה</h2>
+<h3>3.1 מבנה תעריפי עבודה</h3>
+<p>לפנמה אחד מעלויות העבודה הגבוהות יותר במרכז אמריקה, המשקפים את רמת ההכנסה הגבוהה שלה:</p>
+<table>
+<thead>
+<tr>
+<th>תפקיד</th>
+<th>תעריף יומי (USD)</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>מתקין ראשי / חשמלאי</td>
+<td>$80–130/יום</td>
+<td>מורשה; רשום ב-ASEP</td>
+</tr>
+<tr>
+<td>טכנאי התקנה</td>
+<td>$50–80/יום</td>
+<td>מוכשר; עבודה בגבהים</td>
+</tr>
+<tr>
+<td>עוזר / פועל</td>
+<td>$30–50/יום</td>
+<td>תמיכה כללית</td>
+</tr>
+<tr>
+<td>מהנדס (שרטוטי היתרים)</td>
+<td>$400–800/פרויקט</td>
+<td>מהנדס אזרחי/חשמלי מורשה</td>
+</tr>
+<tr>
+<td>מהנדס מבנות</td>
+<td>$300–600/פרויקט</td>
+<td>לאישור מבנה</td>
+</tr>
+</tbody></table>
+<h3>3.2 עלות עבודת התקנה לפי גודל מערכת</h3>
+<table>
+<thead>
+<tr>
+<th>גודל מערכת</th>
+<th>צוות</th>
+<th>ימים</th>
+<th>עלות עבודה (USD)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5 kW מגורים</td>
+<td>2</td>
+<td>1–1.5</td>
+<td>$250–400</td>
+</tr>
+<tr>
+<td>10 kW מגורים</td>
+<td>2–3</td>
+<td>1.5–2</td>
+<td>$400–700</td>
+</tr>
+<tr>
+<td>30 kW מסחרי</td>
+<td>3–4</td>
+<td>2–3</td>
+<td>$900–1,500</td>
+</tr>
+<tr>
+<td>100 kW מסחרי</td>
+<td>4–5</td>
+<td>5–7</td>
+<td>$2,500–4,000</td>
+</tr>
+<tr>
+<td>200 kW תעשייתי</td>
+<td>5–6</td>
+<td>8–12</td>
+<td>$5,000–8,000</td>
+</tr>
+</tbody></table>
+<p><strong>עבודה כ-% מעלות מערכת:</strong> ~15–20% למגורים; ~10–15% למסחרי (חסכוני לגודל)</p>
+<h3>3.3 קבלנות משנה</h3>
+<p>לעבודות מיוחדות, Solaris תמסור קבלנות משנה:</p>
+<ul>
+<li><strong>תיקוני גג / אטימה:</strong> $5–15/מ&quot;ר (לפני התקנת סולאר אם הגג פגום)</li>
+<li><strong>חשמל מתח בינוני:</strong> חשמלאי MV מוסמך; $500–2,000/יום</li>
+<li><strong>חיזוק מבנה:</strong> משתנה לפי הערכה מבנית</li>
+<li><strong>עגורן (מסחרי גדול):</strong> $300–800/יום לשכירת עגורן</li>
+</ul>
+<hr>
+<h2>4. מכסי יבוא ולוגיסטיקה</h2>
+<h3>4.1 מכס יבוא (Arancel)</h3>
+<p>לפי חוק 45/2004, ציוד סולארי מתאים מיובא ב<strong>0% מכס</strong> בפנמה. עם זאת, היבואן חייב לקבל אישור מתאים מ-SNE/MEF.</p>
+<table>
+<thead>
+<tr>
+<th>ציוד</th>
+<th>Arancel רגיל</th>
+<th>עם פטור חוק 45</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>פאנלים סולאריים</td>
+<td>5%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>אינוורטרים</td>
+<td>5–10%</td>
+<td>0%–3% (אמתו לפי קוד HS)</td>
+</tr>
+<tr>
+<td>סוללות</td>
+<td>5%</td>
+<td>0%–3%</td>
+</tr>
+<tr>
+<td>הרכבה (אלומיניום)</td>
+<td>0–5%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>הרכבה (פלדה)</td>
+<td>5–10%</td>
+<td>0%–5% (תלוי בסיווג)</td>
+</tr>
+<tr>
+<td>כבל וחיווט</td>
+<td>10–15%</td>
+<td>תעריפים רגילים חלים (לא תמיד פטור)</td>
+</tr>
+</tbody></table>
+<p><strong>ITBMS (מע&quot;מ):</strong> 7% חל על ערך CIF + מכס ליבוא מסחרי. ניתן להחזר לישויות מסחריות רשומות.</p>
+<h3>4.2 עלויות משלוח ולוגיסטיקה</h3>
+<table>
+<thead>
+<tr>
+<th>מקור</th>
+<th>אופן</th>
+<th>זמן מעבר</th>
+<th>עלות משלוח (40&#39; מכל)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>סין (גואנגג&#39;ואו/שנגחאי)</td>
+<td>ים</td>
+<td>25–35 ימים</td>
+<td>$3,500–$6,000</td>
+</tr>
+<tr>
+<td>ארה&quot;ב (מיאמי)</td>
+<td>ים/משאית</td>
+<td>3–7 ימים</td>
+<td>$1,500–$3,000</td>
+</tr>
+<tr>
+<td>אירופה</td>
+<td>ים</td>
+<td>25–40 ימים</td>
+<td>$4,000–$7,000</td>
+</tr>
+<tr>
+<td>אוויר ממיאמי (הזמנות קטנות)</td>
+<td>אוויר</td>
+<td>2–4 ימים</td>
+<td>$2–5/ק&quot;ג</td>
+</tr>
+</tbody></table>
+<p><strong>נמל Balboa (עיר פנמה) ואזור הסחר החופשי של קולון</strong> הם נקודות הכניסה העיקריות. ZLC קולון מציעה יתרונות לוגיסטיים משמעותיים ליבואנים:</p>
+<ul>
+<li>לא ישולם מכס כאשר סחורות עוברות דרך ZLC לייצוא מחדש</li>
+<li>עלויות אחסון נמוכות יותר</li>
+<li>סליקת מכס מהירה יותר (~3–7 ימים)</li>
+</ul>
+<h3>4.3 תהליך סליקת מכס</h3>
+<ol>
+<li>שכרו <strong>מתווך מכס מורשה (agente corredor de aduanas)</strong></li>
+<li>הגישו הצהרת יבוא ל<strong>ANA (Autoridad Nacional de Aduanas)</strong></li>
+<li>הגישו: חשבון מסחרי, רשימת אריזה, שטר מטען, אישור פטור SNE</li>
+<li>בדיקת מכס (פיזית או מסמכית)</li>
+<li>תשלום מכס (אם רלוונטי) ושחרור</li>
+<li>סליקה משוערת: 3–10 ימי עסקים</li>
+</ol>
+<p><strong>עלות מתווך מכס:</strong> $300–800 לשינוע</p>
+<hr>
+<h2>5. עלויות רישוי ורגולציה</h2>
+<table>
+<thead>
+<tr>
+<th>דמי / עלות</th>
+<th>סכום (USD)</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>בקשת מונה דו-כיווני ASEP</td>
+<td>$0–50</td>
+<td>משתנה לפי חברה</td>
+</tr>
+<tr>
+<td>שדרוג מונה דו-כיווני</td>
+<td>$80–150</td>
+<td>משולם לחברת ההפצה</td>
+</tr>
+<tr>
+<td>היתר בנייה עירוני</td>
+<td>$100–400</td>
+<td>משתנה לפי עירייה וגודל מערכת</td>
+</tr>
+<tr>
+<td>דמי בדיקת חשמל</td>
+<td>$50–200</td>
+<td>נדרש לפני הפעלה</td>
+</tr>
+<tr>
+<td>רישום מתקין ASEP</td>
+<td>$200–500</td>
+<td>רישום חברה חד-פעמי</td>
+</tr>
+<tr>
+<td>חותמת מהנדס (שרטוטים)</td>
+<td>$300–700</td>
+<td>נדרש לבקשת היתר</td>
+</tr>
+<tr>
+<td>אישור מבנה</td>
+<td>$300–600</td>
+<td>לפרויקט</td>
+</tr>
+</tbody></table>
+<p><strong>תקציב רישוי כולל לפרויקט (אומדן):</strong></p>
+<ul>
+<li>מגורים (5–10 kW): $600–1,500</li>
+<li>מסחרי (50–200 kW): $1,500–3,500</li>
+</ul>
+<hr>
+<h2>6. תמחור מערכת לפי גודל</h2>
+<h3>6.1 מערכות מגורים</h3>
+<table>
+<thead>
+<tr>
+<th>מערכת</th>
+<th>פאנלים</th>
+<th>אינוורטר</th>
+<th>טווח CAPEX</th>
+<th>$/Wp כולל</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3 kW</td>
+<td>6 × 500W</td>
+<td>מחרוזת 3 kW</td>
+<td>$3,800–$5,500</td>
+<td>$1.27–$1.83</td>
+</tr>
+<tr>
+<td>5 kW</td>
+<td>10 × 500W</td>
+<td>מחרוזת 5 kW</td>
+<td>$6,000–$8,500</td>
+<td>$1.20–$1.70</td>
+</tr>
+<tr>
+<td>8 kW</td>
+<td>16 × 500W</td>
+<td>מחרוזת 8 kW</td>
+<td>$9,000–$12,500</td>
+<td>$1.13–$1.56</td>
+</tr>
+<tr>
+<td>10 kW</td>
+<td>20 × 500W</td>
+<td>מחרוזת 10 kW</td>
+<td>$10,500–$14,000</td>
+<td>$1.05–$1.40</td>
+</tr>
+</tbody></table>
+<h3>6.2 מערכות מסחריות</h3>
+<table>
+<thead>
+<tr>
+<th>מערכת</th>
+<th>פאנלים</th>
+<th>אינוורטר</th>
+<th>טווח CAPEX</th>
+<th>$/Wp כולל</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>30 kW</td>
+<td>60 × 500W</td>
+<td>2× 15kW או 1× 33kW</td>
+<td>$30,000–$42,000</td>
+<td>$1.00–$1.40</td>
+</tr>
+<tr>
+<td>50 kW</td>
+<td>100 × 500W</td>
+<td>50 kW</td>
+<td>$47,000–$65,000</td>
+<td>$0.94–$1.30</td>
+</tr>
+<tr>
+<td>100 kW</td>
+<td>200 × 500W</td>
+<td>מרכזי 100 kW</td>
+<td>$90,000–$130,000</td>
+<td>$0.90–$1.30</td>
+</tr>
+<tr>
+<td>150 kW</td>
+<td>300 × 500W</td>
+<td>150 kW</td>
+<td>$125,000–$180,000</td>
+<td>$0.83–$1.20</td>
+</tr>
+<tr>
+<td>200 kW</td>
+<td>400 × 500W</td>
+<td>2× 100kW</td>
+<td>$170,000–$240,000</td>
+<td>$0.85–$1.20</td>
+</tr>
+</tbody></table>
+<h3>6.3 מערכות תעשייתיות</h3>
+<table>
+<thead>
+<tr>
+<th>מערכת</th>
+<th>טווח CAPEX</th>
+<th>$/Wp כולל</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>300 kW</td>
+<td>$240,000–$340,000</td>
+<td>$0.80–$1.13</td>
+<td></td>
+</tr>
+<tr>
+<td>500 kW</td>
+<td>$390,000–$550,000</td>
+<td>$0.78–$1.10</td>
+<td>קרוב לגבול מונה דו-כיווני</td>
+</tr>
+<tr>
+<td>1 MW</td>
+<td>$700,000–$950,000</td>
+<td>$0.70–$0.95</td>
+<td>דורש זיכיון ייצור</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>7. נקודות ייחוס מחירים ותעריפי שוק</h2>
+<h3>7.1 תמחור שוק תחרותי (2025/2026)</h3>
+<p>על בסיס הצעות מחיר שנצפו בשוק פנמה וניתוח מתחרים:</p>
+<table>
+<thead>
+<tr>
+<th>מגזר</th>
+<th>מתחרה זול (USD/Wp)</th>
+<th>ברמת ביניים (USD/Wp)</th>
+<th>מתקין פרמיום (USD/Wp)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>מגורים 5–10 kW</td>
+<td>$1.00–$1.20</td>
+<td>$1.20–$1.50</td>
+<td>$1.50–$2.00</td>
+</tr>
+<tr>
+<td>מסחרי 30–100 kW</td>
+<td>$0.90–$1.10</td>
+<td>$1.00–$1.30</td>
+<td>$1.30–$1.70</td>
+</tr>
+<tr>
+<td>תעשייתי 100–500 kW</td>
+<td>$0.80–$1.00</td>
+<td>$0.90–$1.20</td>
+<td>$1.10–$1.40</td>
+</tr>
+</tbody></table>
+<p><strong>מיצוב Solaris:</strong> רמת ביניים עד פרמיום, מובחנת על ידי בטחון איכות, שירותי O&amp;M ופלטפורמת מעקב.</p>
+<h3>7.2 רכיבי מחיר מרכזיים (דוגמת מסחרי 100 kW)</h3>
+<table>
+<thead>
+<tr>
+<th>רכיב</th>
+<th>עלות</th>
+<th>% מהסך הכל</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>פאנלים סולאריים</td>
+<td>$27,000</td>
+<td>23%</td>
+</tr>
+<tr>
+<td>אינוורטר</td>
+<td>$12,000</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>הרכבה</td>
+<td>$12,000</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>BOS (כבלים, הגנה)</td>
+<td>$10,000</td>
+<td>8%</td>
+</tr>
+<tr>
+<td>עבודה (התקנה)</td>
+<td>$18,000</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>הנדסה והיתרים</td>
+<td>$4,000</td>
+<td>3%</td>
+</tr>
+<tr>
+<td>משלוח ומכס</td>
+<td>$6,000</td>
+<td>5%</td>
+</tr>
+<tr>
+<td>ניהול פרויקט</td>
+<td>$8,000</td>
+<td>7%</td>
+</tr>
+<tr>
+<td>אחריות ומרווח</td>
+<td>$22,000</td>
+<td>18% (מטרת שולי רווח גולמי)</td>
+</tr>
+<tr>
+<td><strong>סך הכל</strong></td>
+<td><strong>$119,000</strong></td>
+<td><strong>~$1.19/Wp</strong></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>8. מגמות עלויות</h2>
+<table>
+<thead>
+<tr>
+<th>רכיב</th>
+<th>מחיר 2022</th>
+<th>מחיר 2024</th>
+<th>מגמה</th>
+<th>תחזית 2026</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>פאנלים (Tier 1, $/Wp FOB)</td>
+<td>$0.30–0.40</td>
+<td>$0.18–0.25</td>
+<td>▼ ירידה</td>
+<td>יציב / ירידה מתונה</td>
+</tr>
+<tr>
+<td>אינוורטרים</td>
+<td>+20% לעומת 2024 (מחסור שבבים)</td>
+<td>$0.08–0.15/W</td>
+<td>▼ ירידה</td>
+<td>יציב</td>
+</tr>
+<tr>
+<td>עבודה</td>
+<td>$50–70/יום</td>
+<td>$60–80/יום</td>
+<td>▲ עלייה</td>
+<td>+5%/שנה</td>
+</tr>
+<tr>
+<td>משלוח (אסיה–פנמה)</td>
+<td>$12,000/מכל (שיא COVID)</td>
+<td>$4,500/מכל</td>
+<td>▼ ירד</td>
+<td>יציב</td>
+</tr>
+<tr>
+<td>פלדת מבנות</td>
+<td>גבוה (אחרי COVID)</td>
+<td>בינוני</td>
+<td>▼ ירידה</td>
+<td>יציב</td>
+</tr>
+</tbody></table>
+<p><strong>בסך הכל:</strong> עלויות מערכת כוללות ירדו ~35–40% מאז 2021, משפרות משמעותית את הכלכליות הסולארית. עלויות פאנלים קרובות לתחתית; הפחתה נוספת תהיה מתונה.</p>
+<hr>
+<h2>9. אסטרטגיית תמחור עבור Solaris</h2>
+<h3>9.1 מודל תמחור מומלץ</h3>
+<p><strong>שולי רווח גולמי יעד:</strong> 20–30% למגורים; 15–25% למסחרי; 12–18% לתעשייתי</p>
+<h3>9.2 מבנה הצעת מחיר</h3>
+<p>תמיד הכינו הצעות מחיר לפרויקטים עם:</p>
+<ol>
+<li><strong>מחיר מערכת בסיסי</strong> ($/Wp או מחיר קבוע)</li>
+<li><strong>חבילת רישוי</strong> (פריט נפרד, דמי קבועים)</li>
+<li><strong>מנוי מעקב</strong> (שנתי, אופציונלי)</li>
+<li><strong>תוכנית שירות O&amp;M</strong> (אופציונלי; חוזה שנתי)</li>
+<li><strong>אחריות מורחבת</strong> (שדרוג אופציונלי)</li>
+</ol>
+<h3>9.3 הנחות נפח</h3>
+<p>קבעו הסכמי רכישה בנפח עם ספקי פאנלים ואינוורטרים בעת רכישת:</p>
+<ul>
+<li><blockquote>
+<p>500 kW פאנלים להזמנה: יעד הנחה 5–8% לעומת מחיר מחירון</p>
+</blockquote>
+</li>
+<li><blockquote>
+<p>20 יחידות אינוורטרים: יעד הנחה 3–5%</p>
+</blockquote>
+</li>
+</ul>
+<h3>9.4 שילוב מימון</h3>
+<p>שלבו מימון בתהליך המכירה:</p>
+<ul>
+<li>שותפות עם BAC Credomatic או Banistmo למימון לקוחות</li>
+<li>השוואת תשלום חודשי לעומת חשבון חשמל נוכחי היא מסר המכירה המרכזי</li>
+<li>מטרה: תשלום חודשי סולאר &lt; חשבון חשמל נוכחי → תזרים מזומנים חיובי מיידי</li>
+</ul>
+<hr>
+<p><em>מקורות: נתוני שוק אנרגיה מתחדשת בינלאומיים (BloombergNEF רבעון 4 2025); סקרי שוק פנמה; ניתוח הצעות מחיר מתחרים; רשימות מחירים של מפיצים מקומיים (Proviento, PowerMundo, רבעון 1 2026).</em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

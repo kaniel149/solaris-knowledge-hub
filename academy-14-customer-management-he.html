@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>academy 14 customer management — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">אקדמיה</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>academy 14 customer management</h1>
+<p class="subtitle">סולאריס פנמה — אקדמיה</p>
+</div></div>
+<div class="content"><h1>מודול 4.2 — ניהול לקוחות</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | מודול 4: פעולות וצמיחה</p>
+</blockquote>
+<hr>
+<h2>סקירה כללית</h2>
+<p>לקוח סולארי אינו עסקה חד-פעמית. קשר לקוח מנוהל היטב מניב הפניות, חוזי O&amp;M, מכירות נוספות של סוללות ולידים מסחריים. Solaris CRM הוא הכלי הראשי שלך — אבל המשמעת להשתמש בו בעקביות היא מה שמפריד בין ביצועים מובילים לממוצעים.</p>
+<hr>
+<h2>מחזור חיי הלקוח</h2>
+<pre><code>ליד → הצעה → חוזה → התקנה → הפעלה → לקוח פעיל → לולאת הפניות
+                                              ↑                    |
+                                              └────────────────────┘
+</code></pre>
+<p>לכל שלב יש פעולות CRM ספציפיות, נקודות תקשורת והזדמנויות לבניית הקשר.</p>
+<hr>
+<h2>משמעת CRM</h2>
+<h3>כללי הזהב</h3>
+<ol>
+<li><strong>כל אינטראקציה מתועדת</strong> — שיחות, ביקורים, הודעות, אימיילים</li>
+<li><strong>כל שינוי שלב מוקלט מיד</strong> — לא בסוף היום</li>
+<li><strong>לכל משימה יש בעלים וצפייה</strong> — ללא משימה ללא מוקצה</li>
+<li><strong>אף ליד לא מתקרר</strong> — אם אין תגובה ב-3 ימים, קבע מעקב; אם עדיין אין תגובה ב-7 ימים, שלח בדיקה אחרונה</li>
+<li><strong>כל עסקה סגורה נסקרת</strong> — מה עבד? מה אפשר לשפר?</li>
+</ol>
+<h3>שגרת CRM יומית (15 דקות)</h3>
+<p><strong>בוקר:</strong></p>
+<ul>
+<li>בדוק משימות לאסיים היום</li>
+<li>סקור לידים חדשים מ-12 השעות האחרונות</li>
+<li>בדוק התראות ניטור לילי</li>
+</ul>
+<p><strong>סוף יום:</strong></p>
+<ul>
+<li>תעד כל אינטראקציות של היום</li>
+<li>קבע משימות מעקב למחר</li>
+<li>עדכן כל שלבי צינור שהשתנו</li>
+</ul>
+<hr>
+<h2>ניהול לידים</h2>
+<h3>תקני זמן תגובה</h3>
+<table>
+<thead>
+<tr>
+<th>מקור ליד</th>
+<th>זמן תגובה יעד</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>טופס אתר / WhatsApp</td>
+<td>&lt; 2 שעות (אותו יום עסקים)</td>
+</tr>
+<tr>
+<td>שיחת טלפון (שלא נענתה)</td>
+<td>&lt; 30 דקות התקשרות חזרה</td>
+</tr>
+<tr>
+<td>הפניה</td>
+<td>&lt; 1 שעה</td>
+</tr>
+<tr>
+<td>הודעת מדיה חברתית</td>
+<td>&lt; 4 שעות</td>
+</tr>
+<tr>
+<td>כניסה רגלית / אירוע</td>
+<td>מיד</td>
+</tr>
+</tbody></table>
+<p><strong>למה מהירות חשובה:</strong> מחקרים מראים עקביות שלידים שנוצר איתם קשר תוך 5 דקות סיכויים 9× גבוהים יותר להמרה מאלו שנוצר איתם קשר לאחר 30 דקות. לקוחות פנמה לעתים קרובות פונים ל-2–3 חברות — המגיב הראשון מנצח.</p>
+<h3>ציון כשירות ליד</h3>
+<p>דרג כל ליד 1–5 ב-CRM:</p>
+<table>
+<thead>
+<tr>
+<th>ציון</th>
+<th>קריטריונים</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5 — חם</td>
+<td>בעל בית, חשבון &gt;$200, מוכן לקנות, יש תקציב</td>
+</tr>
+<tr>
+<td>4 — חמים</td>
+<td>בעל בית, חשבון $120–$200, מעוניין אך לא דחוף</td>
+</tr>
+<tr>
+<td>3 — ניטרלי</td>
+<td>בעל בית, חשבון $80–$120, חוקר</td>
+</tr>
+<tr>
+<td>2 — קר</td>
+<td>שוכר, או חשבון &lt;$80, או התנגדות גדולה</td>
+</tr>
+<tr>
+<td>1 — לא מוסמך</td>
+<td>מספר שגוי, מתחרה, לא ליד אמיתי</td>
+</tr>
+</tbody></table>
+<p>תעדף את זמנך על 4 ו-5. אל תתעלם מ-3 — הם ממירים תוך 3–6 חודשים.</p>
+<hr>
+<h2>תקשורת לקוח פעיל</h2>
+<h3>עדכוני שלב התקנה</h3>
+<p>שלח עדכונים בכל אבן דרך להפחתת חרדת לקוח:</p>
+<table>
+<thead>
+<tr>
+<th>אבן דרך</th>
+<th>תקשורת</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>חוזה חתום</td>
+<td>הודעת &quot;ברוך הבא&quot; עם לוח זמני פרויקט</td>
+</tr>
+<tr>
+<td>ציוד הוזמן</td>
+<td>הצגת &quot;הציוד שלך הוזמן&quot;</td>
+</tr>
+<tr>
+<td>התקנה מתוזמנת</td>
+<td>הזמנת לוח שנה + אישור WhatsApp</td>
+</tr>
+<tr>
+<td>יום לפני התקנה</td>
+<td>תזכורת עם שם הטכנאי ושעת הגעה</td>
+</tr>
+<tr>
+<td>התקנה הושלמה</td>
+<td>&quot;המערכת שלך מותקנת! הנה מה שקורה הלאה&quot;</td>
+</tr>
+<tr>
+<td>ASEP הוגש</td>
+<td>&quot;מסמכים הוגשו — מספר הפניה #XXXX&quot;</td>
+</tr>
+<tr>
+<td>בדיקה מתוזמנת</td>
+<td>&quot;בדיקה ב-[תאריך] — המפקח יצטרך גישה 9 בבוקר–12 צהריים&quot;</td>
+</tr>
+<tr>
+<td>מערכת חיה</td>
+<td>הודעת מזל טוב עם צילום מסך ניטור ראשון</td>
+</tr>
+<tr>
+<td>חשבון ראשון עם סולארי</td>
+<td>&quot;כיצד לקרוא את חשבונך החדש — מדריך מצורף&quot;</td>
+</tr>
+</tbody></table>
+<h3>נקודות מגע לאחר התקנה</h3>
+<table>
+<thead>
+<tr>
+<th>עיתוי</th>
+<th>פעולה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>30 יום לאחר הפעלה</td>
+<td>בדיקה: &quot;כיצד האפליקציה? יש שאלות?&quot;</td>
+</tr>
+<tr>
+<td>חשבון ראשון שהתקבל (60–90 ימים)</td>
+<td>הסבר ללקוח כיצד לקרוא חשבון מדידה נטו</td>
+</tr>
+<tr>
+<td>6 חודשים</td>
+<td>&quot;המערכת שלך חסכה לך $X עד כה!&quot; — שתף נתוני ייצור</td>
+</tr>
+<tr>
+<td>12 חודשים</td>
+<td>סיכום שנתי: ייצור מול צפוי, חיסכון מול עלות חשמל</td>
+</tr>
+<tr>
+<td>18 חודשים</td>
+<td>&quot;שדרוג אחסון סוללות&quot; — הזדמנות מכירה נוספת אם הרשת לא אמינה</td>
+</tr>
+<tr>
+<td>24 חודשים</td>
+<td>חידוש חוזה O&amp;M</td>
+</tr>
+</tbody></table>
+<h3>הודעות תבנית (WhatsApp)</h3>
+<p><strong>ברוך הבא לאחר התקנה:</strong></p>
+<blockquote>
+<p>&quot;שלום [שם]! מערכת Solaris שלך מותקנת עכשיו. בזמן שאנחנו ממתינים ל-ENSA להתחבר למונה הדו-כיווני (בדרך כלל 6–10 שבועות), המערכת שלך כבר מייצרת חשמל ומפחיתה את צריכתך. אתה יכול לעקוב אחריה באפליקציית FusionSolar — אשלח לך את פרטי הכניסה בקרוב. לכל שאלה, אני כאן. — [שם סוכן], Solaris&quot;</p>
+</blockquote>
+<p><strong>הסבר חשבון ראשון:</strong></p>
+<blockquote>
+<p>&quot;שלום [שם]! החשבון הראשון שלך עם סולארי הגיע. הכנתי הסבר קצר כיצד לקרוא את מקטע מדידה הנטו — [צרף מדריך]. המערכת שלך ייצרה [X] kWh החודש וחסכה לך בערך $[Y]. מזל טוב! לשאלות, התקשר אלי בכל עת.&quot;</p>
+</blockquote>
+<hr>
+<h2>תוכנית הפניות</h2>
+<p>הפניות הן הלידים האיכותיים ביותר והזולים ביותר שלך. בנה תוכנית מובנית:</p>
+<h3>מבנה</h3>
+<table>
+<thead>
+<tr>
+<th>גורם</th>
+<th>פרס</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>הפניה מובילה לחוזה חתום</td>
+<td>$150–$200 מזומן או זיכוי חשבון</td>
+</tr>
+<tr>
+<td>הפניה בפרויקט מסחרי ($30,000+)</td>
+<td>$400–$600</td>
+</tr>
+<tr>
+<td>3+ הפניות שנסגרות</td>
+<td>פרס בונוס (ארוחת ערב, כרטיס מתנה)</td>
+</tr>
+</tbody></table>
+<h3>מתי לבקש הפניות</h3>
+<p><strong>רגעים מיטביים:</strong></p>
+<ol>
+<li>במסירת מערכת (הלקוח נרגש, אסיר תודה)</li>
+<li>בשיתוף החשבון הראשון עם חיסכון</li>
+<li>באבן הדרך של 6 חודשים</li>
+<li>כאשר לקוח שולח לך הודעה חיובית</li>
+</ol>
+<p><strong>תסריט:</strong></p>
+<blockquote>
+<p>&quot;אני ממש שמח שהמערכת עובדת כל כך טוב! האם אתה מכיר שכנים, חברים, או עמיתים שעשויים להפיק תועלת מחשבונות חשמל נמוכים יותר? אם הם מתקינים איתנו ומזכירים את שמך, נשלח לך $[X] כתודה.&quot;</p>
+</blockquote>
+<p><strong>מעקב:</strong> אם הם אומרים &quot;אולי&quot; — שלח כרטיס הפניה עם קוד ייחודי שלהם דרך WhatsApp תוך 24 שעות.</p>
+<hr>
+<h2>מכירות נוספות וצולבות</h2>
+<h3>אחסון סוללות (מכירה נוספת הנפוצה ביותר)</h3>
+<p><strong>מי לגשת אליו:</strong></p>
+<ul>
+<li>לקוחות שמתלוננים על הפסקות חשמל (נפוץ בפנים צ&#39;יריקי, חלק מאזורי עיר פנמה)</li>
+<li>לקוחות שחשבונם גדל מאז התקנת הסולארי (הוסיפו מזגן, EV, וכו&#39;)</li>
+<li>לקוחות שמתקרבים למגבלת מדידה נטו 10 kW שרוצים יותר צריכה עצמית</li>
+</ul>
+<p><strong>הודעה:</strong></p>
+<blockquote>
+<p>&quot;שלום [שם]! שמנו לב שהמערכת שלך עובדת נהדר. עם ההפסקות האחרונות ב-[אזור], האם חשבת על הוספת גיבוי סוללות? עם הממיר הקיים שלך, סוללה של 10 kWh תשמור את האורות והמקרר שלך פועלים בזמן הפסקות. יש לנו תעריף מיוחד ללקוחות Solaris קיימים.&quot;</p>
+</blockquote>
+<h3>הפניות מסחריות</h3>
+<p>לקוחות מגורים לעתים קרובות בעלים או מנהלים עסקים:</p>
+<blockquote>
+<p>&quot;שמתי לב שציינת שאתה מנהל מסעדה/משרד/חנות — האם אתה יודע אם שקלו סולארי שם? למערכות מסחריות לעתים קרובות יש ROI אפילו טוב יותר ממגורים.&quot;</p>
+</blockquote>
+<h3>שדרוג ניטור</h3>
+<p>ללקוחות ללא ניטור פרמיום:</p>
+<blockquote>
+<p>&quot;אנחנו מציעים כעת תוכנית ניטור מקצועית שמתריעה לנו מיד אם המערכת שלך מתת-ביצועת — לפני שאתה אפילו מבחין. זה $35/חודש ומשתלם בעצמו רק עם 2 קריאות שירות מנועות בשנה.&quot;</p>
+</blockquote>
+<hr>
+<h2>טיפול בתלונות לקוח</h2>
+<h3>מסגרת תגובה</h3>
+<ol>
+<li><strong>הכר מיד</strong> — גם אם אין לך עדיין את התשובה</li>
+<li><strong>חקור לפני תגובה עם פתרון</strong> — אל תבטיח תיקון שאינך יכול לספק</li>
+<li><strong>עדכן תוך 24 שעות</strong> — גם אם זה רק &quot;אנחנו עדיין חוקרים&quot;</li>
+<li><strong>פתור ואשר</strong> — אשר עם לקוח שהבעיה נפתרה לשביעות רצונו</li>
+<li><strong>תעד הכל</strong> — במקרה של תביעות אחריות או מחלוקות מאוחר יותר</li>
+</ol>
+<h3>תלונות נפוצות</h3>
+<table>
+<thead>
+<tr>
+<th>תלונה</th>
+<th>סיבה צפויה</th>
+<th>פתרון</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>&quot;החשבון שלי לא ירד&quot;</td>
+<td>ASEP/מונה עדיין לא מחובר</td>
+<td>הסבר תהליך כלי תלוי</td>
+</tr>
+<tr>
+<td>&quot;האפליקציה לא מציגה ייצור&quot;</td>
+<td>Wi-Fi מנותק</td>
+<td>עזור ללקוח לאפס ראוטר/Wi-Fi ממיר</td>
+</tr>
+<tr>
+<td>&quot;הייצור נמוך מהמובטח&quot;</td>
+<td>עונת גשמים, הצללה, לכלוך</td>
+<td>שתף בסיס צפוי חודשי, נקה פאנלים</td>
+</tr>
+<tr>
+<td>&quot;המערכת כבתה&quot;</td>
+<td>הפסקת חשמל, מפסק שפקע</td>
+<td>הנחה ללקוח לאפס; תזמן ביקור אם נדרש</td>
+</tr>
+<tr>
+<td>&quot;גג נוזל ליד פאנלים&quot;</td>
+<td>כשל באטימת התקנה</td>
+<td>תיקון אחריות, תזמן מיד</td>
+</tr>
+</tbody></table>
+<p><strong>זמן תגובה לתלונות:</strong></p>
+<ul>
+<li>קריטי (מערכת כבויה, נזיפת גג): <strong>תגובה ביום, ביקור ביום הבא</strong></li>
+<li>בלתי-קריטי: <strong>תגובה ב-24 שעות, פתרון ב-5 ימים</strong></li>
+</ul>
+<hr>
+<h2>מדידת שביעות רצון לקוח</h2>
+<p>לאחר התקנה ושוב ב-6 חודשים, שלח סקר שביעות רצון קצר (WhatsApp או אימייל):</p>
+<ol>
+<li>כמה אתה מרוצה מתהליך ההתקנה? (1–5)</li>
+<li>האם המערכת שלך מייצרת את האנרגיה שציפית? (כן / לא / לא בטוח)</li>
+<li>כמה סביר שתמליץ על Solaris לחבר? (0–10 — NPS)</li>
+<li>הערות או הצעות?</li>
+</ol>
+<p><strong>יעד NPS:</strong> 50+ (עולמי לחברת בנייה/אנרגיה)</p>
+<p>עקב אחר NPS לפי סוכן מכירות וצוות התקנה — זהה דפוסים.</p>
+<hr>
+<h2>טעויות ניהול לקוח נפוצות</h2>
+<ul>
+<li><strong>שתיקה לאחר התקנה</strong> — ללא חדשות זהו מידע רע; נקודות מגע חיוביות קבועות בונות נאמנות</li>
+<li><strong>אי-תיעוד אינטראקציות תלונה</strong> — יוצר אחריות ומונע זיהוי דפוסים</li>
+<li><strong>שכחת בקשת הפניות</strong> — רוב הלקוחות יפנו אם ישאלו; רובם אף פעם לא נשאלים</li>
+<li><strong>שליחת הודעות גנריות</strong> — התאמה אישית עם שם הלקוח, גודל מערכת ונתוני חיסכון בפועל</li>
+<li><strong>אי-מעקב אחר הזדמנויות מכירה נוספת</strong> — עניין באחסון סוללות לעתים קרובות מבוטא בצורה מקרית; תעד ועקב ב-12 חודשים</li>
+</ul>
+<hr>
+<p><em>הבא: <a href="15-scaling-operations.md">מודול 4.3 — הרחבת פעולות</a></em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

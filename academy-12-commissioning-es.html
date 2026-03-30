@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Módulo 3.4 — Puesta en Servicio y Conexión a la Red ASEP — Solaris Panamá</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-left:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(255,152,0,.15);color:#FFB74D;border:1px solid rgba(255,152,0,.3);margin-left:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Academia</span>
+<span class="lang">ES</span>
+</div>
+<a href="index.html">&larr; Volver al Índice</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1>Módulo 3.4 — Puesta en Servicio y Conexión a la Red <span class="accent">ASEP</span></h1>
+<p class="subtitle">Solaris Panamá — Academia</p>
+</div>
+</div>
+<div class="content">
+<h1>Módulo 3.4 — Puesta en Servicio y Conexión a la Red ASEP</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | Módulo 3: Operaciones Técnicas</p>
+</blockquote>
+<hr>
+<h2>Descripción General</h2>
+<p>La puesta en servicio es el paso final antes de que el cliente comience a ahorrar dinero. Implica probar el sistema, conectar al inversor y luego gestionar el proceso de aprobación de ASEP/distribuidora para conectarse legalmente a la red de ENSA o Naturgy.</p>
+<p>Aquí es donde los proyectos suelen atascarse. Entender el proceso y establecer las expectativas del cliente desde el principio es fundamental.</p>
+<hr>
+<h2>Parte 1: Puesta en Servicio Técnica</h2>
+<h3>Paso 1: Verificaciones Previas a la Energización</h3>
+<p>Antes de activar cualquier cosa:</p>
+<ul>
+<li><input disabled="" type="checkbox"> Todas las verificaciones de calidad de instalación del Módulo 3.3 completadas</li>
+<li><input disabled="" type="checkbox"> El DU en mano coincide con la instalación real</li>
+<li><input disabled="" type="checkbox"> Multímetro calibrado y listo</li>
+<li><input disabled="" type="checkbox"> Todos los breakers y desconexiones en posición OFF</li>
+<li><input disabled="" type="checkbox"> Cliente notificado de que está comenzando la puesta en servicio</li>
+</ul>
+<h3>Paso 2: Prueba de Strings DC</h3>
+<ol>
+<li><strong>Abrir todos los combinadores/fusibles de string</strong> (si aplica)</li>
+<li>Con el primer string conectado, medir el voltaje de circuito abierto del string en la entrada del inversor:<pre><code>Voc esperado = Voc del panel × Paneles en serie × Corrección de temperatura
+Rango aceptable: ±5% del esperado
+</code></pre>
+</li>
+<li>Medir corriente del string bajo carga (si se dispone de pinza amperimétrica)</li>
+<li>Repetir para cada string</li>
+<li>Verificar desequilibrio de voltaje entre strings (&gt;10% de diferencia = investigar)</li>
+</ol>
+<h3>Paso 3: Prueba de Resistencia de Aislamiento (Prueba con Megóhmetro)</h3>
+<p>Para sistemas &gt;5 kWp o cualquier sistema comercial, probar el aislamiento DC:</p>
+<ul>
+<li>Aislar todos los strings del inversor</li>
+<li>Prueba de megóhmetro: 500V DC, positivo a tierra y negativo a tierra</li>
+<li>Mínimo aceptable: <strong>&gt;1 MΩ</strong> (&gt;100 MΩ es ideal)</li>
+<li>Resultados por debajo de 1 MΩ = cable o conector dañado; encontrar y reparar antes de continuar</li>
+</ul>
+<h3>Paso 4: Verificación de Puesta a Tierra</h3>
+<ul>
+<li>Medir resistencia desde el marco de cada panel hasta la varilla de tierra usando una pinza amperimétrica</li>
+<li>Aceptable: <strong>&lt;1 Ω</strong> para todos los enlaces equipotenciales</li>
+<li>Verificar el enlace equipotencial en todas las secciones de riel</li>
+</ul>
+<h3>Paso 5: Energizar el Lado DC</h3>
+<ol>
+<li>Conectar strings DC al inversor (con el breaker AC todavía apagado)</li>
+<li>El inversor debe encenderse y mostrar lecturas de voltaje</li>
+<li>Verificar: sin códigos de error en la pantalla del inversor</li>
+<li>Confirmar que el voltaje DC de entrada en el inversor coincide con el valor esperado calculado</li>
+</ol>
+<h3>Paso 6: Energizar el Lado AC</h3>
+<ol>
+<li>Activar el breaker AC en el tablero principal (circuito solar)</li>
+<li>Activar la desconexión de salida AC del inversor</li>
+<li>El inversor iniciará la secuencia de conexión a la red — esto toma <strong>30–120 segundos</strong> (verificación antiislamiento)</li>
+<li>Después del arranque: el inversor debe mostrar &quot;Conectado a la Red&quot; o estado equivalente</li>
+<li>Verificar voltaje de salida AC: debe ser 120V o 240V ±5%</li>
+<li>Verificar frecuencia AC: 60 Hz ±0.5 Hz (frecuencia de la red panameña)</li>
+</ol>
+<h3>Paso 7: Verificación de Producción</h3>
+<p>Una vez en funcionamiento, verificar la producción:</p>
+<table>
+<thead>
+<tr>
+<th>Hora del Día</th>
+<th>Salida Esperada</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>8–9 AM</td>
+<td>30–50% de la capacidad nominal</td>
+</tr>
+<tr>
+<td>10–11 AM</td>
+<td>70–90% de la capacidad nominal</td>
+</tr>
+<tr>
+<td>11 AM – 2 PM</td>
+<td>90–100% de la capacidad nominal (cielo despejado)</td>
+</tr>
+<tr>
+<td>3–4 PM (acumulación típica de nubes)</td>
+<td>40–70%</td>
+</tr>
+</tbody></table>
+<p>Un sistema de 5 kWp a las 11am en un día despejado en Panamá debería estar produciendo <strong>4.0–5.0 kW</strong>. Si es significativamente menor, investigar.</p>
+<h3>Paso 8: Configuración de Monitoreo</h3>
+<ol>
+<li>Conectar el inversor al Wi-Fi (red doméstica del cliente)</li>
+<li>Crear cuenta del cliente en la app del fabricante (FusionSolar, mySolarEdge, ShinePhone, etc.)</li>
+<li>Verificar que aparecen los datos: potencia en tiempo real, kWh diarios</li>
+<li>Mostrar al cliente cómo leer la app</li>
+<li>En Solaris CRM: vincular el sistema a la cuenta del cliente para monitoreo remoto</li>
+</ol>
+<hr>
+<h2>Parte 2: Proceso de Conexión a la Red ASEP</h2>
+<p>Este es el camino regulatorio para exportar legalmente a la red de ENSA o Naturgy y recibir créditos de medición neta. <strong>No saltarse esto — operar un sistema conectado a la red sin aprobación de ASEP es ilegal y anula el seguro.</strong></p>
+<h3>Descripción General del Proceso</h3>
+<pre><code>Preparar Documentos → Presentar a ENSA/Naturgy → Revisión Técnica →
+Inspección → Carta de Aprobación → Instalación del Medidor Bidireccional → ¡Activo!
+</code></pre>
+<p><strong>Tiempo total:</strong> 4–12 semanas (varía según distribuidora y distrito)</p>
+<ul>
+<li>ENSA: típicamente más rápido, 4–8 semanas</li>
+<li>Naturgy: puede tomar 8–14 semanas en Ciudad de Panamá</li>
+</ul>
+<h3>Documentos Requeridos para la Presentación</h3>
+<table>
+<thead>
+<tr>
+<th>Documento</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Formulario de solicitud</td>
+<td>Formulario estándar de ENSA o Naturgy</td>
+</tr>
+<tr>
+<td>Copia del título de propiedad o contrato de arrendamiento</td>
+<td>Prueba del derecho del cliente sobre la propiedad</td>
+</tr>
+<tr>
+<td>Cédula del cliente / identificación</td>
+<td>Copia por delante y por detrás</td>
+</tr>
+<tr>
+<td>Factura de electricidad vigente</td>
+<td>Para confirmar el número de cuenta</td>
+</tr>
+<tr>
+<td>Diagrama Unifilar (DU) firmado</td>
+<td>Debe estar firmado por Ing. Eléctrico con licencia</td>
+</tr>
+<tr>
+<td>Fichas técnicas del equipo</td>
+<td>Hojas de especificaciones de paneles e inversor</td>
+</tr>
+<tr>
+<td>Inscripción del ingeniero en MTPE</td>
+<td>Prueba de la licencia del ingeniero</td>
+</tr>
+<tr>
+<td>Fotos del sitio</td>
+<td>Techo, paneles instalados, tablero principal</td>
+</tr>
+<tr>
+<td>Carta de descripción del sistema</td>
+<td>Descripción técnica breve (1 página)</td>
+</tr>
+<tr>
+<td>Poder notarial</td>
+<td>Si se presenta en nombre del cliente</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Para sistemas &gt;10 kW:</strong> Se requieren documentos adicionales — estudio técnico de ASEP, estudio de relé de protección y revisión coordinada con el departamento de ingeniería de ENSA/Naturgy.</p>
+</blockquote>
+<h3>Pasos de Presentación — ENSA</h3>
+<ol>
+<li>Presentar solicitud en la oficina comercial local de ENSA</li>
+<li>El departamento técnico de ENSA revisa los documentos (5–15 días hábiles)</li>
+<li>Si está incompleto: ENSA envía carta solicitando los elementos faltantes — <strong>responder dentro de 5 días hábiles para evitar reiniciar la cola</strong></li>
+<li>Si está completo: ENSA programa la visita de inspección</li>
+<li>El inspector visita el sitio — generalmente 2–4 semanas después de la aprobación de documentos</li>
+<li>Inspección aprobada: ENSA emite la <strong>Resolución de Aprobación</strong></li>
+<li>ENSA instala el medidor bidireccional (1–3 semanas después de la aprobación)</li>
+<li>El cliente está oficialmente activo en medición neta</li>
+</ol>
+<h3>Pasos de Presentación — Naturgy</h3>
+<p>El proceso es similar a ENSA pero:</p>
+<ul>
+<li>Presentar en la oficina centralizada de Naturgy (Ciudad de Panamá: mediante su portal de clientes o en persona)</li>
+<li>La revisión técnica de Naturgy puede tomar más tiempo (15–25 días hábiles)</li>
+<li>Programación de inspección típicamente 3–5 semanas después de la aprobación</li>
+<li>Instalación del medidor: 1–4 semanas después de la aprobación</li>
+</ul>
+<h3>Razones Comunes de Rechazo</h3>
+<table>
+<thead>
+<tr>
+<th>Problema</th>
+<th>Prevención</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>DU firmado por ingeniero no registrado</td>
+<td>Verificar inscripción en MTPE antes de contratar al ingeniero</td>
+</tr>
+<tr>
+<td>Fichas técnicas del equipo faltantes</td>
+<td>Siempre incluir los PDFs originales del fabricante</td>
+</tr>
+<tr>
+<td>Inversor no está en la lista aprobada</td>
+<td>Revisar la lista de inversores aprobados de ASEP/ENSA antes de comprar</td>
+</tr>
+<tr>
+<td>Vataje de paneles no coincide con el DU</td>
+<td>Usar el equipo final en el DU, no especificaciones preliminares</td>
+</tr>
+<tr>
+<td>Tamaño del sistema supera el límite permitido</td>
+<td>Residencial: ≤10 kW simplificado; &gt;10 kW requiere estudio completo</td>
+</tr>
+<tr>
+<td>Antiislamiento no certificado</td>
+<td>Usar inversores con certificación IEEE 1547 o equivalente</td>
+</tr>
+</tbody></table>
+<h3>Nota sobre Inversores Aprobados por ASEP</h3>
+<p>ASEP actualiza periódicamente su lista de equipos aprobados. Marcas comunes que están aprobadas (verificar lista vigente):</p>
+<ul>
+<li>Huawei SUN2000 series</li>
+<li>SolarEdge SE series</li>
+<li>Fronius Primo/Symo</li>
+<li>Growatt MIN/MID series</li>
+<li>Sungrow SG series</li>
+<li>ABB/FIMER UNO/Trio series</li>
+</ul>
+<p>Siempre confirmar el estado de aprobación antes de ordenar equipos para un proyecto.</p>
+<hr>
+<h2>Comunicación con el Cliente Durante Esta Fase</h2>
+<p>El proceso de ASEP/distribuidora está fuera de tu control. Gestiona las expectativas de forma proactiva:</p>
+<p><strong>Al firmar el contrato:</strong></p>
+<blockquote>
+<p>&quot;Después de que la instalación esté completa, enviaremos los documentos a ASEP. ENSA normalmente tarda 6–10 semanas en instalar el medidor bidireccional. Durante este tiempo, tu sistema ya estará produciendo energía y reduciendo tu consumo — simplemente aún no recibirás créditos por la energía exportada. Te mantendremos informado en cada paso.&quot;</p>
+</blockquote>
+<p><strong>Establecer hitos:</strong></p>
+<ul>
+<li>Semana 0: Documentos presentados → notificar al cliente con número de referencia de la presentación</li>
+<li>Semana 3–4: Revisión técnica esperada → enviar actualización de estado</li>
+<li>Semana 6–8: Inspección programada → notificar al cliente con 48 horas de anticipación</li>
+<li>Medidor instalado → enviar mensaje de felicitación con primeros datos de monitoreo</li>
+</ul>
+<hr>
+<h2>Entrega Post-Puesta en Servicio</h2>
+<p>Cuando el sistema del cliente esté completamente activo:</p>
+<h3>Lista de Verificación de Entrega al Cliente</h3>
+<ul>
+<li><input disabled="" type="checkbox"> Guiar al cliente a través de la app de monitoreo — mostrar producción diaria, vista mensual</li>
+<li><input disabled="" type="checkbox"> Explicar cómo se ve una curva de producción normal (curva de campana, caídas en días nublados)</li>
+<li><input disabled="" type="checkbox"> Mostrar procedimiento de emergencia: cómo apagar el sistema (ubicación del interruptor de desconexión AC)</li>
+<li><input disabled="" type="checkbox"> Explicar los créditos de medición neta en facturas futuras</li>
+<li><input disabled="" type="checkbox"> Entregar carpeta de documentos: tarjetas de garantía, copia del DU, carta de aprobación de ASEP, manuales de equipos</li>
+<li><input disabled="" type="checkbox"> Revisar opciones de contrato de O&amp;M (Operación y Mantenimiento) — <strong>el mejor momento para vender O&amp;M es en la entrega</strong></li>
+<li><input disabled="" type="checkbox"> Tomar fotos para el portafolio y marketing de Solaris (con autorización)</li>
+<li><input disabled="" type="checkbox"> Solicitar reseña en Google/redes sociales</li>
+<li><input disabled="" type="checkbox"> Pedir referencias: &quot;¿Tienes vecinos o colegas que podrían beneficiarse de esto?&quot;</li>
+</ul>
+<hr>
+<h2>Registro de Puesta en Servicio</h2>
+<p>Documentar en Solaris CRM:</p>
+<ul>
+<li>Fecha de la puesta en servicio técnica</li>
+<li>Voltajes de strings DC medidos</li>
+<li>Resultados de la prueba de aislamiento</li>
+<li>Primera lectura de producción (kWh)</li>
+<li>Monitoreo Wi-Fi activo (sí/no)</li>
+<li>Fecha de presentación a ASEP</li>
+<li>Fecha de aprobación de ASEP</li>
+<li>Fecha de instalación del medidor bidireccional</li>
+<li>Fecha de entrega del sistema</li>
+<li>Notas de satisfacción del cliente</li>
+</ul>
+<hr>
+<h2>Errores Comunes en la Puesta en Servicio</h2>
+<ul>
+<li><strong>Energizar sin verificación de polaridad</strong> — la polaridad inversa puede destruir un inversor en segundos; siempre medir primero</li>
+<li><strong>Conectar a la red antes de la aprobación de ASEP</strong> — ilegal; ENSA/Naturgy puede desconectar y multar</li>
+<li><strong>Omitir la configuración del monitoreo</strong> — los clientes que no tienen monitoreo están menos comprometidos y son menos propensos a referir</li>
+<li><strong>No explicar la espera de ASEP</strong> — el cliente espera comenzar a ahorrar inmediatamente; establecer expectativas realistas</li>
+<li><strong>Sin carpeta de documentos para el cliente</strong> — los reclamos de garantía y el servicio futuro son más difíciles sin documentación</li>
+</ul>
+<hr>
+<p><em>Siguiente: <a href="13-monitoring-maintenance.md">Módulo 4.1 — Monitoreo y Mantenimiento</a></em></p>
+
+</div>
+<div class="footer">Solaris Panamá · Soluciones de Energía Solar · 2026</div>
+</body>
+</html>

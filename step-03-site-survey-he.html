@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>step 03 site survey — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#00BCD422;color:#00BCD4;border:1px solid #00BCD444;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">מדריך CRM</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>step 03 site survey</h1>
+<p class="subtitle">סולאריס פנמה — מדריך CRM</p>
+</div></div>
+<div class="content"><h1>שלב 03 — סיור אתר</h1>
+<blockquote>
+<p><strong>מדריך Solaris CRM</strong> | שוק פנמה | שלב 3 מתוך 10</p>
+</blockquote>
+<hr>
+<h2>סקירה כללית</h2>
+<p>סיור האתר הוא ביקור פיזי בנכס הלקוח לאיסוף כל הנתונים הטכניים הדרושים לתכנון ותמחור המערכת הסולארית. זהו שלב קריטי — שגיאות או השמטות כאן ייזלגו לשלבים הבאים בצורת הצעת מחיר שגויה והפתעות יקרות בהתקנה.</p>
+<p>באקלים פנמה (טרופי, לחות גבוהה, קרינת UV עזה, עונת גשמים מאי–נובמבר), סיור האתר חייב להתחשב בשלמות הגג, ניקוז, הצללה מצמחייה טרופית ותשתית חשמלית שאולי אינה עומדת בסטנדרטים בינלאומיים.</p>
+<p><strong>משך:</strong> 45–90 דקות למגורים; 2–4 שעות למסחרי.</p>
+<hr>
+<h2>לפני הביקור</h2>
+<ul>
+<li><input disabled="" type="checkbox"> אשרו ביקור ב-WhatsApp יום לפני עם שעה וכתובת</li>
+<li><input disabled="" type="checkbox"> בדקו הערות הכשרת הליד ונתוני חשבון החשמל</li>
+<li><input disabled="" type="checkbox"> טעינו רחפן / מצלמה / טאבלט לפני היציאה</li>
+<li><input disabled="" type="checkbox"> ארזו ערכת סיור האתר (ראו סעיף ציוד למטה)</li>
+<li><input disabled="" type="checkbox"> טענו את כתובת הלקוח ב-Google Maps (אמתו שהיא קיימת — כתובות מסוימות בפנמה הן לא-פורמליות)</li>
+<li><input disabled="" type="checkbox"> הורידו את המפה הלא-מקוונת לאזור (קישוריות עלולה להיות ירודה בחלק מהמחוזות)</li>
+<li><input disabled="" type="checkbox"> ודאו שלטכנאי יש תג הזיהוי של Solaris</li>
+</ul>
+<hr>
+<h2>ציוד להביא</h2>
+<table>
+<thead>
+<tr>
+<th>פריט</th>
+<th>מטרה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>סרט מדידה (50 מ&#39;)</td>
+<td>מדידת ממדי גג</td>
+</tr>
+<tr>
+<td>מד מרחק לייזר</td>
+<td>מדידות מהירות ומדויקות</td>
+</tr>
+<tr>
+<td>מצפן או אפליקציית מצפן</td>
+<td>כיוון גג (אזימוט)</td>
+</tr>
+<tr>
+<td>מד שיפוע או אפליקציה</td>
+<td>זווית שיפוע גג</td>
+</tr>
+<tr>
+<td>מצלמה / סמארטפון</td>
+<td>תמונות — מינימום 20 תמונות לביקור</td>
+</tr>
+<tr>
+<td>רחפן (אם מורשה)</td>
+<td>תצוגת גג אווירית — מומלץ מאוד למסחרי</td>
+</tr>
+<tr>
+<td>מולטימטר</td>
+<td>בדיקת מתח לוח חשמל</td>
+</tr>
+<tr>
+<td>אפליקציית ניתוח הצללה (למשל, SunEye)</td>
+<td>חישוב גורם הצללה</td>
+</tr>
+<tr>
+<td>אפליקציית CRM נייד (טאבלט עדיף)</td>
+<td>הזנת נתונים חיה במהלך הביקור</td>
+</tr>
+<tr>
+<td>גלגל ניתוח הצללה או SolarPathfinder</td>
+<td>הערכת הצללה באתר</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>רשימת בדיקת גג</h2>
+<ul>
+<li><input disabled="" type="checkbox"> סוג גג זוהה: שטוח / חד-שיפועי / ירכתיים / גמלון / מעורב</li>
+<li><input disabled="" type="checkbox"> חומר גג: לוח בטון / מתכת גלית / רעף חרס / רעף אספלט / פוליקרבונט</li>
+<li><input disabled="" type="checkbox"> ממדי גג נמדדו (אורך × רוחב של כל חלק שמיש)</li>
+<li><input disabled="" type="checkbox"> כיוון גג תועד (אזימוט במעלות — אידיאלי הוא 0–30° מדרום אמיתי)</li>
+<li><input disabled="" type="checkbox"> זווית שיפוע/נטייה של גג תועדה (מעלות — גגות שטוחים ידרשו מסגרות הטיה)</li>
+<li><input disabled="" type="checkbox"> גיל הגג ומצבו הוערכו: טוב / סביר / גרוע (ציינו כל סדקים, חלודה, נזקי מים)</li>
+<li><input disabled="" type="checkbox"> יכולת נשיאת עומס הוערכה (גגות בטון בדרך כלל בסדר; מתכת דקה עלולה לדרוש חיזוק)</li>
+<li><input disabled="" type="checkbox"> תעלות ניקוז / פתחי ניקוז צוינו (פאנלים לא חייבים לחסום ניקוז)</li>
+<li><input disabled="" type="checkbox"> גישה לגג אושרה: גרם מדרגות / סולם / פתח עלייה</li>
+<li><input disabled="" type="checkbox"> כל פתחים בגג צוינו (צינורות קיימים, יחידות מיזוג, מיכלי מים)</li>
+<li><input disabled="" type="checkbox"> שטח גג ללא מכשולים חושב (שטח שמיש נטו ב-m²)</li>
+</ul>
+<hr>
+<h2>רשימת בדיקת ניתוח הצללה</h2>
+<ul>
+<li><input disabled="" type="checkbox"> עצים ברדיוס 30 מ&#39; זוהו וגובהם הוערך</li>
+<li><input disabled="" type="checkbox"> בניינים שכנים צוינו (גובה, מרחק, כיוון)</li>
+<li><input disabled="" type="checkbox"> מכשולי גג פנימיים: מיכלי מים, יחידות מיזוג, צלחות לוויין</li>
+<li><input disabled="" type="checkbox"> גורם הצללה הוערך: ללא / מינימלי (&lt;10%) / מתון (10–30%) / חמור (&gt;30%)</li>
+<li><input disabled="" type="checkbox"> זמן ההצללה הגרועה צוין (הצללת בוקר לעומת הצללת אחר הצהריים חשובה לייצור)</li>
+<li><input disabled="" type="checkbox"> הפסד הצללה השנתי הוערך כאחוז לחישובי הצעת המחיר</li>
+</ul>
+<hr>
+<h2>רשימת בדיקת תשתית חשמלית</h2>
+<ul>
+<li><input disabled="" type="checkbox"> מיקום לוח החשמל הראשי זוהה</li>
+<li><input disabled="" type="checkbox"> מותג הלוח ואמפר צוינו (למשל, Square D 200A, GE 150A)</li>
+<li><input disabled="" type="checkbox"> מספר פאזות: חד-פאזי / תלת-פאזי</li>
+<li><input disabled="" type="checkbox"> מקום פנוי בלוח למפסק חדש (לחיבור ממיר)</li>
+<li><input disabled="" type="checkbox"> מערכת הארקה קיימת: כן / לא</li>
+<li><input disabled="" type="checkbox"> מרחק מהלוח לגג נמדד (אומדן נתיב כבלים)</li>
+<li><input disabled="" type="checkbox"> גנרטור קיים: כן / לא (משפיע על בחירת ממיר/סוללה)</li>
+<li><input disabled="" type="checkbox"> אינטרנט/WiFi זמין במיקום הלוח: כן / לא (נדרש למעקב ממיר)</li>
+<li><input disabled="" type="checkbox"> סולארי או אנרגיה מתחדשת קיימת: כן / לא</li>
+</ul>
+<hr>
+<h2>דרישות צילום</h2>
+<p>צלמו מינימום 20 תמונות. צילומים נדרשים:</p>
+<ol>
+<li>חזית הנכס (תצוגה מלאה מהרחוב)</li>
+<li>גג מרמת הקרקע (כל 4 צדדים)</li>
+<li>תצוגה אווירית / רחפן (אם זמין)</li>
+<li>כל חלק גג שישמש (קרוב)</li>
+<li>מצב משטח הגג (כל נזק)</li>
+<li>לוח חשמל (פתוח, מציג מפסקים)</li>
+<li>מונה חשמל (חזית ולוחית דירוג)</li>
+<li>נקודת כניסת חשמל ראשית</li>
+<li>מיקום הרכבת ממיר מוצע</li>
+<li>נתיב ריצת כבלים מגג ללוח</li>
+<li>כל מכשולי הצללה (עצים, בניינים, מיכלים)</li>
+<li>צילום מסך Google Maps עם סיכת הנכס</li>
+</ol>
+<hr>
+<h2>שדות CRM למילוי (במהלך הביקור או מיד לאחריו)</h2>
+<table>
+<thead>
+<tr>
+<th>שדה</th>
+<th>נדרש</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>site_visit_date</code></td>
+<td>כן</td>
+<td>תאריך הביקור</td>
+</tr>
+<tr>
+<td><code>site_visit_technician</code></td>
+<td>כן</td>
+<td>שם האדם שביצע את הביקור</td>
+</tr>
+<tr>
+<td><code>roof_type</code></td>
+<td>כן</td>
+<td>אישור סופי</td>
+</tr>
+<tr>
+<td><code>roof_material</code></td>
+<td>כן</td>
+<td>בטון / מתכת / רעפים / וכד&#39;</td>
+</tr>
+<tr>
+<td><code>roof_area_m2</code></td>
+<td>כן</td>
+<td>שטח שמיש כולל ב-m²</td>
+</tr>
+<tr>
+<td><code>roof_azimuth</code></td>
+<td>כן</td>
+<td>מעלות מצפון</td>
+</tr>
+<tr>
+<td><code>roof_tilt_degrees</code></td>
+<td>כן</td>
+<td>זווית שיפוע</td>
+</tr>
+<tr>
+<td><code>shading_factor_pct</code></td>
+<td>כן</td>
+<td>% הפסד הצללה משוער</td>
+</tr>
+<tr>
+<td><code>electrical_phases</code></td>
+<td>כן</td>
+<td>פאזה אחת / שלוש פאזות</td>
+</tr>
+<tr>
+<td><code>panel_amperage</code></td>
+<td>כן</td>
+<td>למשל, 200A</td>
+</tr>
+<tr>
+<td><code>wifi_available</code></td>
+<td>כן</td>
+<td>כן / לא</td>
+</tr>
+<tr>
+<td><code>site_notes</code></td>
+<td>כן</td>
+<td>תצפיות מפורטות, דגלים, תנאים מיוחדים</td>
+</tr>
+<tr>
+<td><code>photos_uploaded</code></td>
+<td>כן</td>
+<td>אשרו שכל התמונות בתיקיית מדיה CRM</td>
+</tr>
+<tr>
+<td><code>survey_status</code></td>
+<td>כן</td>
+<td>הושלם / לא הושלם / דרוש ביקור חוזר</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>שיקולים ספציפיים לפנמה</h2>
+<h3>עונת גשמים (מאי–נובמבר)</h3>
+<ul>
+<li>תזמנו סיורי אתר בבוקר (גשמים בדרך כלל מתחילים באמצע אחר הצהריים)</li>
+<li>ניקוז גג קריטי — ודאו שפאנלים לא יצרו מי גשמים עומדים</li>
+<li>ציינו כל דליפות קיימות או חלודה בגגות מתכת (חייבים לתקן לפני ההתקנה)</li>
+</ul>
+<h3>צמחייה טרופית</h3>
+<ul>
+<li>עצי דקל גדלים מהר ויוצרים הצללה משמעותית — חשבנו צמיחה של 2–3 שנים</li>
+<li>עצי מנגו ועצי פרי לחם ליד גגות פונים דרומה נפוצים באזורי מגורים</li>
+<li>המליצו על גיזום עצים כחלק מהצעת ההתקנה אם ההצללה מתונה</li>
+</ul>
+<h3>לחות ובליה</h3>
+<ul>
+<li>באזורי חוף (מפרץ עיר פנמה, קולון, בוקאס דל טורו), קורוזיה ממי ים היא בעיה אמיתית</li>
+<li>המליצו על מערכות מסגרת אלומיניום וחומרה ימית לנכסים הנמצאים ב-2 ק&quot;מ מהאוקיינוס</li>
+</ul>
+<h3>תקני חשמל</h3>
+<ul>
+<li>פנמה משתמשת ב-110V/220V ב-60Hz (זהה לארה&quot;ב)</li>
+<li>רוב לוחות המגורים הם 150A או 200A</li>
+<li>בניינים ישנים (לפני 1990) עלולים להיות עם חיווט אלומיניום — סמנו כי נדרשת הערכת חשמלאי לפני ההתקנה</li>
+</ul>
+<hr>
+<h2>טעויות נפוצות</h2>
+<ol>
+<li><p><strong>אי-מדידת שטח הגג השמיש בפועל.</strong> חיסור מכשולים, מרווחי גישה ומרחקי ניקוז משטח הגג הכולל נותן מספר שונה מאוד מגודל הגג הכולל. מדדו תמיד שטח שמיש נטו.</p>
+</li>
+<li><p><strong>שכחת בדיקת זמינות WiFi.</strong> מעקב ממיר דורש חיבור לאינטרנט. אם אין WiFi במיקום הלוח, הלקוח צריך להתקין מאריך או להשתמש במכשיר נתוני סלולר. גלו זאת עכשיו, לא במהלך ההתקנה.</p>
+</li>
+<li><p><strong>הערכת חסר של הצללה.</strong> מה שנראה כגג נקי בבוקר עלול להיות מוצל אחר הצהריים על ידי הבניין השכן. השתמשו בכלי הצללה, אל תסתמכו רק על עין.</p>
+</li>
+<li><p><strong>אי-צילום מונה החשמל.</strong> דגם המונה ומחלקת התעריף קובעים האם בקשת מדידה נטו יכולה להיות מאושרת. צלמו תמיד את המונה.</p>
+</li>
+<li><p><strong>דילוג על הערכת מבנה בגגות ישנים.</strong> לפנמה יש בניינים רבים משנות ה-70-80 עם גגות בטון שעלולים לסבול מקורוזיה של ברזל. אם הגג נראה מדורדר, ציינו זאת והמליצו על אישור מהנדס קונסטרוקציה לפני התחייבות להצעת מחיר.</p>
+</li>
+</ol>
+<hr>
+<h2>טיפים</h2>
+<ul>
+<li><strong>בנו קשר במהלך הביקור.</strong> סיור האתר הוא גם שיחת מכירה. הסבירו מה אתם עושים ולמה. לקוחות שמרגישים מיודעים ומכובדים נוטים יותר לחתום.</li>
+<li><strong>הגדירו ציפיות לגבי לוח הזמנים.</strong> בסוף הביקור, אמרו: &quot;תהיה לי הצעת מחיר מוכנה עבורכם בתוך [2–3] ימי עסקים. אשלח אותה ב-WhatsApp.&quot;</li>
+<li><strong>צלמו יותר תמונות ממה שאתם חושבים שצריכים.</strong> תמונות נוספות לא עולות כלום. תמונות חסרות יכולות לעכב את תהליך התכנון בימים.</li>
+<li><strong>תעדו את הכתובת המדויקת של הלקוח ב-CRM.</strong> כתובות עיר פנמה לעיתים קרובות לא-פורמליות (&quot;50 מ&#39; אחרי ה-Riba Smith בViá Brasil&quot;). תעדו את קואורדינטות Google Maps או קוד Plus.</li>
+<li><strong>שאלו על הרחבה עתידית.</strong> &quot;האם אתם מתכננים להוסיף מיזוג אוויר או רכבים חשמליים בשנים הקרובות?&quot; תכנון לעומס עתידי עכשיו מונע פרויקט שני מאוחר יותר.</li>
+</ul>
+<hr>
+<h2>הצעד הבא</h2>
+<p>עם נתוני סיור מלאים, קדמו לתכנון מערכת ותמחור:</p>
+<p><strong><a href="./step-04-proposal.md">שלב 04 — הצעת מחיר ←</a></strong></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>

@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panama Solar Financial Models — Solaris Panama</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green:#1B5E20;--bg:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar a:hover{text-decoration:underline}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:#FF980022;color:#FF9800;border:1px solid #FF980044;margin-left:.8rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--bg) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:1rem}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem;max-width:650px}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem;color:var(--text)}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.8}
+.content ul,.content ol{margin:.8rem 0 .8rem 1.5rem;color:var(--muted)}
+.content li{margin:.4rem 0;line-height:1.7}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent}
+.content a:hover{border-bottom-color:var(--gold)}
+.content blockquote{border-left:3px solid var(--gold);padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:0 8px 8px 0}
+.content blockquote p{color:var(--text);margin:0}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold)}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:left;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.content img{max-width:100%;border-radius:8px}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content h2{font-size:1.3rem}.hero h1{font-size:1.8rem}.top-bar{padding:.6rem 1rem}.content table{font-size:.8rem}.content th,.content td{padding:.4rem .5rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">Financial</span>
+</div>
+<a href="index.html">← Back to Index</a>
+</div>
+<div class="hero">
+<div class="hero-inner">
+<h1><span class="accent">Panama</span> <span class="accent">Solar</span> Financial Models</h1>
+<p class="subtitle">Solaris Panama — Financial</p>
+</div>
+</div>
+<div class="content">
+<h1>Panama Solar Financial Models</h1>
+<p><strong>Research Document — Solaris CRM | Panama Market</strong>
+<strong>Date:</strong> March 2026
+<strong>Status:</strong> Comprehensive Research (v1.0)</p>
+<hr>
+<h2>Table of Contents</h2>
+<ol>
+<li><a href="#1-financial-model-overview">Financial Model Overview</a></li>
+<li><a href="#2-key-inputs--assumptions">Key Inputs &amp; Assumptions</a></li>
+<li><a href="#3-residential-system-model-5-kw">Residential System Model (5 kW)</a></li>
+<li><a href="#4-commercial-system-model-100-kw">Commercial System Model (100 kW)</a></li>
+<li><a href="#5-industrial-system-model-300-kw">Industrial System Model (300 kW)</a></li>
+<li><a href="#6-irr--npv-analysis">IRR &amp; NPV Analysis</a></li>
+<li><a href="#7-sensitivity-analysis">Sensitivity Analysis</a></li>
+<li><a href="#8-financing-options">Financing Options</a></li>
+<li><a href="#9-leasing--ppa-models">Leasing &amp; PPA Models</a></li>
+<li><a href="#10-key-financial-metrics-summary">Key Financial Metrics Summary</a></li>
+</ol>
+<hr>
+<h2>1. Financial Model Overview</h2>
+<p>Solar financial modeling in Panama centers on <strong>self-consumption economics</strong> — the customer installs solar to reduce grid electricity purchases, and the financial benefit is the avoided electricity cost (at $0.18–0.22/kWh for commercial and higher-tier residential consumers).</p>
+<h3>1.1 Panama Solar Financial Fundamentals</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Electricity tariff (C&amp;I)</td>
+<td>$0.18–0.22/kWh</td>
+<td>Key revenue proxy</td>
+</tr>
+<tr>
+<td>Net metering export credit</td>
+<td>$0.08–0.10/kWh</td>
+<td>Avoided cost rate</td>
+</tr>
+<tr>
+<td>Solar resource (GHI)</td>
+<td>1,600–1,900 kWh/m²/yr</td>
+<td>Varies by province</td>
+</tr>
+<tr>
+<td>Specific yield</td>
+<td>1,400–1,650 kWh/kWp/yr</td>
+<td>After system losses</td>
+</tr>
+<tr>
+<td>System degradation</td>
+<td>0.5%/yr (Year 2+)</td>
+<td>Typical Tier 1 panels</td>
+</tr>
+<tr>
+<td>O&amp;M cost</td>
+<td>$10–20/kWp/yr</td>
+<td>Preventive maintenance</td>
+</tr>
+<tr>
+<td>Inverter replacement</td>
+<td>~$0.05/Wp at Year 12–15</td>
+<td>Reserve fund</td>
+</tr>
+<tr>
+<td>Analysis period</td>
+<td>25 years</td>
+<td>Panel warranty period</td>
+</tr>
+<tr>
+<td>Inflation (electricity tariff)</td>
+<td>2–4%/yr</td>
+<td>Historical Panama average</td>
+</tr>
+</tbody></table>
+<h3>1.2 Value Proposition Formula</h3>
+<pre><code>Annual Savings = (Self-consumed solar energy × avoided tariff rate)
+              + (Exported energy × net metering credit rate)
+
+Simple Payback = System CAPEX / Annual Savings
+
+ROI (25yr) = (Total 25yr savings - CAPEX) / CAPEX × 100%
+</code></pre>
+<hr>
+<h2>2. Key Inputs &amp; Assumptions</h2>
+<h3>2.1 Solar Generation Inputs</h3>
+<table>
+<thead>
+<tr>
+<th>Province</th>
+<th>GHI (kWh/m²/yr)</th>
+<th>Specific Yield (kWh/kWp/yr)</th>
+<th>Performance Ratio</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Los Santos / Herrera (dry arc)</td>
+<td>1,850–1,950</td>
+<td>1,550–1,650</td>
+<td>0.82</td>
+</tr>
+<tr>
+<td>Chiriquí (David)</td>
+<td>1,750–1,850</td>
+<td>1,450–1,550</td>
+<td>0.80</td>
+</tr>
+<tr>
+<td>Veraguas</td>
+<td>1,700–1,800</td>
+<td>1,400–1,500</td>
+<td>0.80</td>
+</tr>
+<tr>
+<td>Panama City (metro)</td>
+<td>1,600–1,700</td>
+<td>1,350–1,450</td>
+<td>0.80</td>
+</tr>
+<tr>
+<td>Colón (humid, coastal)</td>
+<td>1,500–1,650</td>
+<td>1,300–1,400</td>
+<td>0.78</td>
+</tr>
+</tbody></table>
+<p><strong>Default assumption for modeling:</strong> 1,450 kWh/kWp/yr (conservative Panama City estimate)</p>
+<h3>2.2 Loss Factors</h3>
+<table>
+<thead>
+<tr>
+<th>Loss Factor</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Soiling (dust, pollen, bird droppings)</td>
+<td>2–4%</td>
+</tr>
+<tr>
+<td>Shading (site-specific)</td>
+<td>0–5%</td>
+</tr>
+<tr>
+<td>Wiring losses</td>
+<td>1–2%</td>
+</tr>
+<tr>
+<td>Inverter efficiency loss</td>
+<td>2–3%</td>
+</tr>
+<tr>
+<td>Module temperature coefficient</td>
+<td>2–4% (Panama avg. temp ~28°C)</td>
+</tr>
+<tr>
+<td>Module mismatch</td>
+<td>1–2%</td>
+</tr>
+<tr>
+<td><strong>Total estimated system losses</strong></td>
+<td><strong>10–18%</strong></td>
+</tr>
+<tr>
+<td>Performance Ratio (typical)</td>
+<td><strong>0.80–0.82</strong></td>
+</tr>
+</tbody></table>
+<h3>2.3 Financial Assumptions</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Conservative</th>
+<th>Base Case</th>
+<th>Optimistic</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Electricity tariff ($/kWh)</td>
+<td>$0.17</td>
+<td>$0.19</td>
+<td>$0.22</td>
+</tr>
+<tr>
+<td>Tariff escalation (%/yr)</td>
+<td>2%</td>
+<td>3%</td>
+<td>4%</td>
+</tr>
+<tr>
+<td>Self-consumption ratio</td>
+<td>70%</td>
+<td>80%</td>
+<td>90%</td>
+</tr>
+<tr>
+<td>System degradation (%/yr)</td>
+<td>0.7%</td>
+<td>0.5%</td>
+<td>0.3%</td>
+</tr>
+<tr>
+<td>Discount rate (WACC)</td>
+<td>10%</td>
+<td>8%</td>
+<td>6%</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>3. Residential System Model (5 kW)</h2>
+<h3>3.1 System Specifications</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System capacity</td>
+<td>5 kWp DC</td>
+</tr>
+<tr>
+<td>Inverter</td>
+<td>5 kW string</td>
+</tr>
+<tr>
+<td>Annual generation (Year 1)</td>
+<td>7,250 kWh (1,450 kWh/kWp)</td>
+</tr>
+<tr>
+<td>Monthly average generation</td>
+<td>~604 kWh</td>
+</tr>
+<tr>
+<td>Household consumption (assumed)</td>
+<td>700 kWh/month</td>
+</tr>
+<tr>
+<td>Self-consumption ratio</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>Grid export</td>
+<td>25% of generation</td>
+</tr>
+</tbody></table>
+<h3>3.2 Costs</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Cost (USD)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System purchase (installed)</td>
+<td>$7,500</td>
+</tr>
+<tr>
+<td>Permitting &amp; connection</td>
+<td>$900</td>
+</tr>
+<tr>
+<td><strong>Total CAPEX</strong></td>
+<td><strong>$8,400</strong></td>
+</tr>
+</tbody></table>
+<h3>3.3 Annual Savings (Year 1)</h3>
+<pre><code>Annual generation:         7,250 kWh
+Self-consumed (75%):       5,437 kWh × $0.19/kWh = $1,033
+Grid export (25%):         1,813 kWh × $0.09/kWh =   $163
+                                                      ------
+Total Year 1 savings:                                $1,196
+</code></pre>
+<h3>3.4 Simple Payback &amp; ROI</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Simple payback period</td>
+<td><strong>7.0 years</strong></td>
+</tr>
+<tr>
+<td>25-year cumulative savings (with 3%/yr tariff escalation)</td>
+<td>~$42,000</td>
+</tr>
+<tr>
+<td>25-year net benefit (after CAPEX)</td>
+<td>~$33,600</td>
+</tr>
+<tr>
+<td>ROI (25 years)</td>
+<td>~400%</td>
+</tr>
+<tr>
+<td>IRR (25-year)</td>
+<td><strong>12–14%</strong></td>
+</tr>
+</tbody></table>
+<p><strong>Note:</strong> Residential systems at Panama City tariff tier 3 ($0.18/kWh) + tier 4 ($0.22/kWh) provide paybacks of 6–8 years. Higher-consumption households (tier 4) see faster paybacks.</p>
+<hr>
+<h2>4. Commercial System Model (100 kW)</h2>
+<h3>4.1 System Specifications</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System capacity</td>
+<td>100 kWp DC</td>
+</tr>
+<tr>
+<td>Annual generation (Year 1)</td>
+<td>145,000 kWh</td>
+</tr>
+<tr>
+<td>Business consumption</td>
+<td>200,000 kWh/yr</td>
+</tr>
+<tr>
+<td>Self-consumption ratio</td>
+<td>85%</td>
+</tr>
+<tr>
+<td>Grid export</td>
+<td>15% of generation</td>
+</tr>
+<tr>
+<td>Business electricity tariff</td>
+<td>$0.19/kWh (energy) + $10/kW demand charge</td>
+</tr>
+</tbody></table>
+<h3>4.2 Costs</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Cost (USD)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System (installed)</td>
+<td>$115,000</td>
+</tr>
+<tr>
+<td>Permitting &amp; connection</td>
+<td>$2,500</td>
+</tr>
+<tr>
+<td>Contingency (5%)</td>
+<td>$5,875</td>
+</tr>
+<tr>
+<td><strong>Total CAPEX</strong></td>
+<td><strong>$123,375</strong></td>
+</tr>
+</tbody></table>
+<h3>4.3 Annual Savings (Year 1)</h3>
+<pre><code>Annual generation:                 145,000 kWh
+Self-consumed (85%):               123,250 kWh × $0.19/kWh = $23,418
+Grid export (15%):                  21,750 kWh × $0.09/kWh =  $1,958
+Demand charge reduction (estimated):                          $3,600
+                                                              -------
+Total Year 1 savings:                                        $28,976
+</code></pre>
+<h3>4.4 Financial Summary</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Simple payback</td>
+<td><strong>4.3 years</strong></td>
+</tr>
+<tr>
+<td>Year 1 cash-on-cash return</td>
+<td>23.5%</td>
+</tr>
+<tr>
+<td>25-year cumulative savings (3%/yr escalation)</td>
+<td>~$1,020,000</td>
+</tr>
+<tr>
+<td>25-year net benefit</td>
+<td>~$896,625</td>
+</tr>
+<tr>
+<td>IRR (25-year)</td>
+<td><strong>22–25%</strong></td>
+</tr>
+<tr>
+<td>NPV (8% discount rate)</td>
+<td>~$285,000</td>
+</tr>
+</tbody></table>
+<p><strong>This is the Solaris sweet spot.</strong> Commercial systems of 50–200 kW at Panama&#39;s C&amp;I tariff rates deliver IRR of 20–28% — among the best in Latin America.</p>
+<hr>
+<h2>5. Industrial System Model (300 kW)</h2>
+<h3>5.1 System Specifications</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System capacity</td>
+<td>300 kWp DC</td>
+</tr>
+<tr>
+<td>Annual generation (Year 1)</td>
+<td>420,000 kWh</td>
+</tr>
+<tr>
+<td>Facility consumption</td>
+<td>600,000 kWh/yr</td>
+</tr>
+<tr>
+<td>Self-consumption ratio</td>
+<td>90%</td>
+</tr>
+<tr>
+<td>Grid export</td>
+<td>10% of generation</td>
+</tr>
+<tr>
+<td>Industrial tariff</td>
+<td>$0.15/kWh (medium voltage)</td>
+</tr>
+</tbody></table>
+<h3>5.2 Costs</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Cost (USD)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>System (installed)</td>
+<td>$315,000</td>
+</tr>
+<tr>
+<td>Permitting &amp; engineering</td>
+<td>$8,000</td>
+</tr>
+<tr>
+<td>Contingency (5%)</td>
+<td>$16,150</td>
+</tr>
+<tr>
+<td><strong>Total CAPEX</strong></td>
+<td><strong>$339,150</strong></td>
+</tr>
+</tbody></table>
+<h3>5.3 Annual Savings (Year 1)</h3>
+<pre><code>Self-consumed (90%):   378,000 kWh × $0.15/kWh = $56,700
+Grid export (10%):      42,000 kWh × $0.08/kWh =  $3,360
+                                                    ------
+Total Year 1 savings:                              $60,060
+</code></pre>
+<h3>5.4 Financial Summary</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Simple payback</td>
+<td><strong>5.6 years</strong></td>
+</tr>
+<tr>
+<td>IRR (25-year)</td>
+<td><strong>16–19%</strong></td>
+</tr>
+<tr>
+<td>NPV (8% discount rate)</td>
+<td>~$240,000</td>
+</tr>
+<tr>
+<td>25-year net benefit</td>
+<td>~$1,300,000</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>6. IRR &amp; NPV Analysis</h2>
+<h3>6.1 IRR by System Size &amp; Tariff</h3>
+<table>
+<thead>
+<tr>
+<th>System Size</th>
+<th>Tariff $0.15/kWh</th>
+<th>Tariff $0.19/kWh</th>
+<th>Tariff $0.22/kWh</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5 kW residential</td>
+<td>8–10%</td>
+<td>12–14%</td>
+<td>15–18%</td>
+</tr>
+<tr>
+<td>50 kW commercial</td>
+<td>14–17%</td>
+<td>18–22%</td>
+<td>22–27%</td>
+</tr>
+<tr>
+<td>100 kW commercial</td>
+<td>16–19%</td>
+<td>20–25%</td>
+<td>25–30%</td>
+</tr>
+<tr>
+<td>300 kW industrial</td>
+<td>13–16%</td>
+<td>17–20%</td>
+<td>20–24%</td>
+</tr>
+</tbody></table>
+<h3>6.2 NPV Analysis (25-year, $0.19/kWh, 3%/yr escalation)</h3>
+<table>
+<thead>
+<tr>
+<th>System Size</th>
+<th>CAPEX</th>
+<th>NPV (8%)</th>
+<th>NPV (10%)</th>
+<th>Benefit-Cost Ratio</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5 kW</td>
+<td>$8,400</td>
+<td>$12,500</td>
+<td>$9,800</td>
+<td>2.5×</td>
+</tr>
+<tr>
+<td>50 kW</td>
+<td>$60,000</td>
+<td>$145,000</td>
+<td>$115,000</td>
+<td>3.4×</td>
+</tr>
+<tr>
+<td>100 kW</td>
+<td>$123,000</td>
+<td>$285,000</td>
+<td>$220,000</td>
+<td>3.3×</td>
+</tr>
+<tr>
+<td>300 kW</td>
+<td>$339,000</td>
+<td>$240,000</td>
+<td>$165,000</td>
+<td>1.7× (lower tariff)</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>7. Sensitivity Analysis</h2>
+<h3>7.1 Payback Sensitivity — 100 kW Commercial System ($0.19/kWh base case)</h3>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>-20%</th>
+<th>Base</th>
+<th>+20%</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>CAPEX</td>
+<td>3.4 yr</td>
+<td>4.3 yr</td>
+<td>5.2 yr</td>
+</tr>
+<tr>
+<td>Electricity tariff</td>
+<td>5.5 yr</td>
+<td>4.3 yr</td>
+<td>3.6 yr</td>
+</tr>
+<tr>
+<td>Solar generation</td>
+<td>5.3 yr</td>
+<td>4.3 yr</td>
+<td>3.7 yr</td>
+</tr>
+<tr>
+<td>Self-consumption ratio</td>
+<td>5.0 yr</td>
+<td>4.3 yr</td>
+<td>3.9 yr</td>
+</tr>
+</tbody></table>
+<h3>7.2 IRR Sensitivity — 100 kW Commercial</h3>
+<table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>IRR</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Base case</td>
+<td>23%</td>
+</tr>
+<tr>
+<td>Pessimistic (low tariff, low generation, high cost)</td>
+<td>14%</td>
+</tr>
+<tr>
+<td>Optimistic (high tariff, El Niño spike, low cost)</td>
+<td>31%</td>
+</tr>
+<tr>
+<td>With battery storage (add $40,000)</td>
+<td>19%</td>
+</tr>
+</tbody></table>
+<p><strong>Conclusion:</strong> Even under pessimistic assumptions, Panama commercial solar delivers IRR &gt;14%, which compares favorably with most alternative investments available to SMEs.</p>
+<hr>
+<h2>8. Financing Options</h2>
+<h3>8.1 Bank Financing (Commercial)</h3>
+<table>
+<thead>
+<tr>
+<th>Bank</th>
+<th>Product</th>
+<th>Rate (approx.)</th>
+<th>Term</th>
+<th>Down Payment</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>BAC Credomatic</td>
+<td>Business equipment loan</td>
+<td>8–10% annually</td>
+<td>5–10 years</td>
+<td>20–30%</td>
+</tr>
+<tr>
+<td>Banistmo (HSBC)</td>
+<td>SME green loan</td>
+<td>9–11% annually</td>
+<td>5–8 years</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>Banco Nacional de Panamá</td>
+<td>State bank financing</td>
+<td>7–9% annually</td>
+<td>7–10 years</td>
+<td>10–20%</td>
+</tr>
+<tr>
+<td>Caja de Ahorros</td>
+<td>Residential mortgage add-on</td>
+<td>6–8% annually</td>
+<td>Up to 20 years</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>CAF Development Bank</td>
+<td>Project finance (&gt;$1M)</td>
+<td>5–7%</td>
+<td>10–15 years</td>
+<td>—</td>
+</tr>
+</tbody></table>
+<h3>8.2 Leveraged ROI Example (100 kW, 70% financed)</h3>
+<pre><code>Total CAPEX:                $123,375
+Customer equity (30%):       $37,013
+Bank loan (70%):             $86,363 @ 9%/yr, 7 years
+Annual loan payment:         ~$15,800
+
+Year 1 solar savings:        $28,976
+Year 1 loan payment:        -$15,800
+                             --------
+Year 1 net cash flow:        $13,176
+
+ROE on equity invested:      35.6% (first year positive cash flow!)
+</code></pre>
+<p><strong>Key message for customers:</strong> With financing, solar can be cash-flow positive from <strong>Day 1</strong> — the monthly solar payment is less than the electricity bill reduction.</p>
+<h3>8.3 Residential Financing</h3>
+<table>
+<thead>
+<tr>
+<th>Product</th>
+<th>Provider</th>
+<th>Rate</th>
+<th>Term</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Personal loan</td>
+<td>BAC, Banistmo</td>
+<td>12–18%</td>
+<td>3–5 years</td>
+</tr>
+<tr>
+<td>Home equity / mortgage add-on</td>
+<td>Caja de Ahorros</td>
+<td>7–9%</td>
+<td>10–15 years</td>
+</tr>
+<tr>
+<td>Dealer financing (Solaris partnership)</td>
+<td>TBD local partner</td>
+<td>10–14%</td>
+<td>5–8 years</td>
+</tr>
+<tr>
+<td>MICI SME subsidy program</td>
+<td>Government</td>
+<td>Subsidized</td>
+<td>Check availability</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>9. Leasing &amp; PPA Models</h2>
+<h3>9.1 Solar Lease (Operating Lease)</h3>
+<p>Under a solar lease structure:</p>
+<ul>
+<li>Customer pays fixed monthly lease fee for the solar system</li>
+<li>Solaris (or financing SPV) owns the system</li>
+<li>Customer benefits from reduced electricity cost (self-consumption)</li>
+<li>Typical lease term: 10–15 years</li>
+</ul>
+<p><strong>Lease economics example (100 kW):</strong></p>
+<pre><code>Monthly savings from solar:   ~$2,415/month
+Monthly lease payment:        ~$1,800/month (10yr, 9% financing + margin)
+Customer monthly savings:     ~$615/month immediately
+</code></pre>
+<h3>9.2 Power Purchase Agreement (PPA)</h3>
+<p>Under a PPA:</p>
+<ul>
+<li>Solaris owns the solar system</li>
+<li>Customer pays per kWh of solar energy consumed (PPA rate)</li>
+<li>PPA rate set below grid tariff (e.g., $0.14/kWh vs. $0.19 grid rate)</li>
+<li>Customer savings = (Grid rate - PPA rate) × kWh consumed</li>
+</ul>
+<p><strong>PPA rate guide:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Segment</th>
+<th>Grid Tariff</th>
+<th>PPA Rate</th>
+<th>Customer Savings</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Commercial</td>
+<td>$0.19/kWh</td>
+<td>$0.13–0.15/kWh</td>
+<td>$0.04–0.06/kWh</td>
+</tr>
+<tr>
+<td>Industrial</td>
+<td>$0.15/kWh</td>
+<td>$0.10–0.12/kWh</td>
+<td>$0.03–0.05/kWh</td>
+</tr>
+</tbody></table>
+<p><strong>PPA note:</strong> PPA structures in Panama are not yet mainstream. Regulatory clarity on third-party power sales under net metering may be needed — consult with ASEP and legal counsel before offering PPA products.</p>
+<hr>
+<h2>10. Key Financial Metrics Summary</h2>
+<table>
+<thead>
+<tr>
+<th>Segment</th>
+<th>System Size</th>
+<th>CAPEX (USD)</th>
+<th>Payback (yrs)</th>
+<th>IRR</th>
+<th>25yr NPV</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Residential (tier 3)</td>
+<td>5 kW</td>
+<td>$8,400</td>
+<td>7.0</td>
+<td>13%</td>
+<td>$12,500</td>
+</tr>
+<tr>
+<td>Residential (tier 4)</td>
+<td>10 kW</td>
+<td>$13,500</td>
+<td>5.8</td>
+<td>16%</td>
+<td>$28,000</td>
+</tr>
+<tr>
+<td>Small commercial</td>
+<td>30 kW</td>
+<td>$35,000</td>
+<td>4.5</td>
+<td>21%</td>
+<td>$80,000</td>
+</tr>
+<tr>
+<td>Commercial</td>
+<td>100 kW</td>
+<td>$123,000</td>
+<td>4.3</td>
+<td>23%</td>
+<td>$285,000</td>
+</tr>
+<tr>
+<td>Industrial</td>
+<td>300 kW</td>
+<td>$339,000</td>
+<td>5.6</td>
+<td>18%</td>
+<td>$240,000</td>
+</tr>
+</tbody></table>
+<p><strong>Bottom line:</strong> Panama&#39;s electricity tariffs, solar resource, and tax incentive framework create an exceptional solar investment environment. Commercial systems (50–200 kW) represent Solaris&#39;s highest-value opportunity with paybacks of 4–5 years and IRR of 20–25%.</p>
+<hr>
+<p><em>Sources: ASEP tariff schedules 2024; SNE energy statistics; IRENA Panama country profile; BloombergNEF Solar Market Outlook 2025; Panama banking sector rate surveys (BAC, Banistmo, Banco Nacional).</em></p>
+
+</div>
+<div class="footer">Solaris Panama · Solar Energy Solutions · 2026</div>
+</body>
+</html>

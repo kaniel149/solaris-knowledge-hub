@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>academy 12 commissioning — סולאריס פנמה</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C8A84E;--green-deep:#071F17;--bg2:#0A2A1C;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);--text:#E8E6E1;--muted:rgba(255,255,255,.55)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Heebo',sans-serif;background:var(--green-deep);color:var(--text);line-height:1.8;overflow-x:hidden;direction:rtl}
+.top-bar{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,31,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.top-bar a{color:var(--gold);text-decoration:none;font-size:.85rem;font-weight:500}
+.top-bar .logo{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:700;direction:ltr}
+.top-bar .cat{padding:3px 10px;border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.04em;background:#4CAF5022;color:#4CAF50;border:1px solid #4CAF5044;margin-right:.8rem}
+.top-bar .lang{padding:3px 8px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(33,150,243,.15);color:#64B5F6;border:1px solid rgba(33,150,243,.3);margin-right:.5rem}
+.hero{min-height:45vh;display:flex;align-items:flex-end;padding:8rem 2rem 3rem;background:linear-gradient(170deg,var(--bg2),var(--green-deep) 70%);border-bottom:1px solid var(--border)}
+.hero-inner{max-width:900px;margin:0 auto;width:100%}
+.hero h1{font-family:'Heebo',sans-serif;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero h1 .accent{color:var(--gold)}
+.hero .subtitle{color:var(--muted);font-size:1.05rem}
+.content{max-width:900px;margin:0 auto;padding:3rem 2rem 5rem}
+.content h2{font-family:'Heebo',sans-serif;font-size:1.5rem;font-weight:700;margin:3rem 0 1.2rem;padding-top:2rem;border-top:1px solid var(--border);color:#fff}
+.content h2:first-child{border-top:none;padding-top:0}
+.content h3{font-size:1.15rem;font-weight:600;margin:2rem 0 .8rem;color:var(--gold)}
+.content h4{font-size:1rem;font-weight:600;margin:1.5rem 0 .6rem}
+.content p{margin:.8rem 0;color:var(--muted);line-height:1.9}
+.content ul,.content ol{margin:.8rem 1.5rem .8rem 0;color:var(--muted);padding-right:1rem}
+.content li{margin:.4rem 0;line-height:1.8}
+.content strong{color:var(--text);font-weight:600}
+.content a{color:var(--gold);text-decoration:none}
+.content blockquote{border-right:3px solid var(--gold);border-left:none;padding:1rem 1.5rem;margin:1.5rem 0;background:var(--surface);border-radius:8px 0 0 8px}
+.content code{background:rgba(200,168,78,.12);padding:2px 6px;border-radius:4px;font-size:.9em;color:var(--gold);direction:ltr;display:inline-block}
+.content pre{background:rgba(0,0,0,.4);border:1px solid var(--border);border-radius:8px;padding:1.2rem;overflow-x:auto;margin:1.2rem 0;direction:ltr;text-align:left}
+.content pre code{background:none;padding:0;color:var(--muted)}
+.content table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.9rem}
+.content th{text-align:right;padding:.7rem .8rem;background:var(--surface);color:var(--gold);font-size:.8rem;letter-spacing:.04em;border-bottom:2px solid var(--border);font-weight:600}
+.content td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--muted)}
+.content tr:hover td{background:rgba(255,255,255,.02)}
+.content hr{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+.footer{text-align:center;padding:2rem;color:rgba(255,255,255,.25);font-size:.8rem;border-top:1px solid var(--border)}
+@media(max-width:768px){.hero{padding:6rem 1.5rem 2rem}.content{padding:2rem 1.5rem 4rem}.content table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div style="display:flex;align-items:center">
+<span class="logo">Solaris</span>
+<span class="cat">אקדמיה</span>
+<span class="lang">HE</span>
+</div>
+<a href="index.html">חזרה לאינדקס &larr;</a>
+</div>
+<div class="hero"><div class="hero-inner">
+<h1>academy 12 commissioning</h1>
+<p class="subtitle">סולאריס פנמה — אקדמיה</p>
+</div></div>
+<div class="content"><h1>מודול 3.4 — הפעלה וחיבור לרשת ASEP</h1>
+<blockquote>
+<p><strong>Solaris Academy</strong> | מודול 3: פעולות טכניות</p>
+</blockquote>
+<hr>
+<h2>סקירה כללית</h2>
+<p>הפעלה היא השלב האחרון לפני שהלקוח מתחיל לחסוך כסף. היא כוללת בדיקת המערכת, חיבור לממיר, ואחר כך ניווט דרך תהליך האישור של ASEP/הכלי להתחבר חוקית לרשת ENSA או Naturgy.</p>
+<p>זה לעתים קרובות המקום בו פרויקטים נתקעים. הבנת התהליך וקביעת ציפיות לקוח מראש היא חיונית.</p>
+<hr>
+<h2>חלק 1: הפעלה טכנית</h2>
+<h3>שלב 1: בדיקות לפני הפעלה</h3>
+<p>לפני הפעלת כל דבר:</p>
+<ul>
+<li><input disabled="" type="checkbox"> כל בדיקות איכות ההתקנה ממודול 3.3 הושלמו</li>
+<li><input disabled="" type="checkbox"> SLD ביד מתאים להתקנה בפועל</li>
+<li><input disabled="" type="checkbox"> מולטימטר כויל ומוכן</li>
+<li><input disabled="" type="checkbox"> כל המפסקים והמנתקים בכיבוי</li>
+<li><input disabled="" type="checkbox"> לקוח הוצג שהפעלה מתחילה</li>
+</ul>
+<h3>שלב 2: בדיקת מחרוזת DC</h3>
+<ol>
+<li><strong>פתח כל מאחדי/פיוזי מחרוזת</strong> (אם ישים)</li>
+<li>עם המחרוזת הראשונה מחוברת, מדוד מתח מעגל-פתוח של מחרוזת בכניסת ממיר:<pre><code>Voc צפוי = Voc פאנל × פאנלים בטור × תיקון טמפרטורה
+טווח מקובל: ±5% מהצפוי
+</code></pre>
+</li>
+<li>מדוד זרם מחרוזת תחת עומס (אם אמפרמטר מהדק זמין)</li>
+<li>חזור עבור כל מחרוזת</li>
+<li>בדוק חוסר איזון מתח בין מחרוזות (הבדל &gt;10% = בדוק)</li>
+</ol>
+<h3>שלב 3: בדיקת עמידות בידוד (בדיקת Megger)</h3>
+<p>למערכות &gt;5 kWp או כל מערכת מסחרית, בדוק בידוד DC:</p>
+<ul>
+<li>בדד כל מחרוזות מממיר</li>
+<li>בדיקת Megger: 500V DC, חיובי לאדמה ושלילי לאדמה</li>
+<li>מינימום מקובל: <strong>&gt;1 MΩ</strong> (&gt;100 MΩ הוא אידיאלי)</li>
+<li>תוצאות מתחת ל-1 MΩ = כבל או מחבר פגום; מצא ותקן לפני המשך</li>
+</ul>
+<h3>שלב 4: אימות הארקה</h3>
+<ul>
+<li>מדוד עמידות מכל מסגרת פאנל למוט הארקה באמצעות אמפרמטר מהדק</li>
+<li>מקובל: <strong>&lt;1 Ω</strong> לכל הקישורים</li>
+<li>בדוק קישור על כל קטעי פסים</li>
+</ul>
+<h3>שלב 5: הפעל צד DC</h3>
+<ol>
+<li>חבר מחרוזות DC לממיר (עם מפסק AC עדיין כבוי)</li>
+<li>הממיר צריך להפעיל ולהציג קריאות מתח</li>
+<li>אמת: ללא קודי שגיאה בתצוגת ממיר</li>
+<li>אשר מתח כניסת DC בממיר מתאים לערך צפוי מחושב</li>
+</ol>
+<h3>שלב 6: הפעל צד AC</h3>
+<ol>
+<li>הפעל מפסק AC בלוח ראשי (מעגל סולארי)</li>
+<li>הפעל מנתק יציאת AC של ממיר</li>
+<li>הממיר יתחיל רצף חיבור לרשת — לוקח <strong>30–120 שניות</strong> (בדיקת אנטי-איים)</li>
+<li>לאחר הפעלה: הממיר צריך להציג &quot;Grid Connected&quot; או סטטוס שקול</li>
+<li>אמת מתח יציאת AC: צריך להיות 120V או 240V ±5%</li>
+<li>אמת תדירות AC: 60 Hz ±0.5 Hz (תדירות רשת פנמה)</li>
+</ol>
+<h3>שלב 7: אימות ייצור</h3>
+<p>לאחר הפעלה, אמת ייצור:</p>
+<table>
+<thead>
+<tr>
+<th>שעה</th>
+<th>תפוקה צפויה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>8–9 בבוקר</td>
+<td>30–50% מהנקוב</td>
+</tr>
+<tr>
+<td>10–11 בבוקר</td>
+<td>70–90% מהנקוב</td>
+</tr>
+<tr>
+<td>11 בבוקר – 2 אחה&quot;צ</td>
+<td>90–100% מהנקוב (שמיים נקיים)</td>
+</tr>
+<tr>
+<td>3–4 אחה&quot;צ (הצטברות ענן טיפוסית)</td>
+<td>40–70%</td>
+</tr>
+</tbody></table>
+<p>מערכת 5 kWp ב-11 בבוקר ביום נקי בפנמה צריכה לייצר <strong>4.0–5.0 kW</strong>. אם הרבה פחות, בדוק.</p>
+<h3>שלב 8: הגדרת ניטור</h3>
+<ol>
+<li>חבר ממיר ל-Wi-Fi (רשת הבית של הלקוח)</li>
+<li>צור חשבון לקוח באפליקציית היצרן (FusionSolar, mySolarEdge, ShinePhone, וכו&#39;)</li>
+<li>אמת שנתונים מופיעים: הספק בזמן אמת, kWh יומי</li>
+<li>הצג ללקוח כיצד לקרוא את האפליקציה</li>
+<li>ב-Solaris CRM: קשר מערכת לחשבון לקוח לניטור מרחוק</li>
+</ol>
+<hr>
+<h2>חלק 2: תהליך חיבור לרשת ASEP</h2>
+<p>זהו הנתיב הרגולטורי להזרמה חוקית לרשת ENSA או Naturgy ולקבלת זיכויי מדידה נטו. <strong>אל תדלג על זה — הפעלת מערכת מחוברת לרשת ללא אישור ASEP היא בלתי חוקית ומבטלת ביטוח.</strong></p>
+<h3>סקירת התהליך</h3>
+<pre><code>הכן מסמכים → הגש ל-ENSA/Naturgy → סקירה טכנית →
+בדיקה → מכתב אישור → התקנת מונה דו-כיווני → חי!
+</code></pre>
+<p><strong>לוח זמנים כולל:</strong> 4–12 שבועות (משתנה לפי מפיץ ומחוז)</p>
+<ul>
+<li>ENSA: בדרך כלל מהיר יותר, 4–8 שבועות</li>
+<li>Naturgy: יכול לקחת 8–14 שבועות בעיר פנמה</li>
+</ul>
+<h3>מסמכים נדרשים להגשה</h3>
+<table>
+<thead>
+<tr>
+<th>מסמך</th>
+<th>הערות</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>טופס בקשה (formulario de solicitud)</td>
+<td>טופס תקני ENSA או Naturgy</td>
+</tr>
+<tr>
+<td>עותק שטר קנייה או הסכם שכירות</td>
+<td>מוכיח זכות לקוח לנכס</td>
+</tr>
+<tr>
+<td>תעודת זהות/תושב של לקוח</td>
+<td>עותק קדמי ואחורי</td>
+</tr>
+<tr>
+<td>חשבון חשמל נוכחי</td>
+<td>לאישור מספר חשבון</td>
+</tr>
+<tr>
+<td>דיאגרמת קו יחיד חתומה (SLD)</td>
+<td>חייבת להיות חתומה על ידי Ing. Eléctrico מוסמך</td>
+</tr>
+<tr>
+<td>גיליוני מידע טכניים</td>
+<td>גיליוני מפרט פאנלים וממיר</td>
+</tr>
+<tr>
+<td>רישום מהנדס MTPE</td>
+<td>הוכחת רישיון מהנדס</td>
+</tr>
+<tr>
+<td>תמונות אתר</td>
+<td>גג, פאנלים מותקנים, לוח ראשי</td>
+</tr>
+<tr>
+<td>מכתב תיאור מערכת</td>
+<td>תיאור טכני קצר (עמוד 1)</td>
+</tr>
+<tr>
+<td>ייפוי כוח</td>
+<td>אם מגיש בשם לקוח</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>למערכות &gt;10 kW:</strong> נדרשים מסמכים נוספים — מחקר טכני ASEP, מחקר ממסר הגנה ובדיקה מתואמת עם מחלקת ההנדסה של ENSA/Naturgy.</p>
+</blockquote>
+<h3>שלבי הגשה — ENSA</h3>
+<ol>
+<li>הגש בקשה למשרד מסחרי מקומי של ENSA</li>
+<li>מחלקה טכנית של ENSA בוחנת מסמכים (5–15 ימי עסקים)</li>
+<li>אם לא שלם: ENSA שולח מכתב המבקש פריטים חסרים — <strong>ענה תוך 5 ימי עסקים כדי למנוע התחלת תור מחדש</strong></li>
+<li>אם שלם: ENSA מתזמן ביקור בדיקה</li>
+<li>המפקח מבקר באתר — בדרך כלל 2–4 שבועות לאחר אישור מסמכים</li>
+<li>בדיקה עברה: ENSA מוציא <strong>Resolución de Aprobación</strong></li>
+<li>ENSA מתקין מונה דו-כיווני (1–3 שבועות לאחר אישור)</li>
+<li>הלקוח חי רשמית על מדידה נטו</li>
+</ol>
+<h3>שלבי הגשה — Naturgy</h3>
+<p>התהליך מחקה ENSA אך:</p>
+<ul>
+<li>הגש לדלפק מרכזי של Naturgy (עיר פנמה: דרך פורטל הלקוח שלהם או אישית)</li>
+<li>בדיקה טכנית של Naturgy יכולה לקחת יותר (15–25 ימי עסקים)</li>
+<li>תזמון בדיקה בדרך כלל 3–5 שבועות לאחר אישור</li>
+<li>התקנת מונה: 1–4 שבועות לאחר אישור</li>
+</ul>
+<h3>סיבות דחייה נפוצות</h3>
+<table>
+<thead>
+<tr>
+<th>בעיה</th>
+<th>מניעה</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>SLD חתום על ידי מהנדס לא-רשום</td>
+<td>אמת רישום MTPE לפני גיוס מהנדס</td>
+</tr>
+<tr>
+<td>גיליוני מידע ציוד חסרים</td>
+<td>תמיד כלול PDF גיליוני מידע מקוריים של יצרן</td>
+</tr>
+<tr>
+<td>ממיר לא ברשימת מאושרים</td>
+<td>בדוק רשימת ממירים מאושרים של ASEP/ENSA לפני רכישה</td>
+</tr>
+<tr>
+<td>הספק פאנל אינו מתאים ל-SLD</td>
+<td>השתמש בציוד סופי ב-SLD, לא מפרטים ראשוניים</td>
+</tr>
+<tr>
+<td>גודל מערכת עולה על מגבלה מותרת</td>
+<td>מגורים: ≤10 kW מפושט; &gt;10 kW דורש מחקר מלא</td>
+</tr>
+<tr>
+<td>אנטי-איים לא מוסמך</td>
+<td>השתמש בממירים עם אישור IEEE 1547 או שקול</td>
+</tr>
+</tbody></table>
+<h3>הערת ממירים מאושרי ASEP</h3>
+<p>ASEP מעדכן מעת לעת את רשימת הציוד המאושר שלו. מותגים נפוצים שמאושרים (אמת רשימה נוכחית):</p>
+<ul>
+<li>סדרת Huawei SUN2000</li>
+<li>סדרת SolarEdge SE</li>
+<li>Fronius Primo/Symo</li>
+<li>סדרת Growatt MIN/MID</li>
+<li>סדרת Sungrow SG</li>
+<li>סדרת ABB/FIMER UNO/Trio</li>
+</ul>
+<p>אמת תמיד סטטוס אישור לפני הזמנת ציוד לפרויקט.</p>
+<hr>
+<h2>תקשורת לקוח במהלך שלב זה</h2>
+<p>תהליך ASEP/הכלי מחוץ לשליטתך. נהל ציפיות באופן יזום:</p>
+<p><strong>בחתימת חוזה:</strong></p>
+<blockquote>
+<p>&quot;לאחר השלמת ההתקנה, נגיש את ניירת ה-ASEP. ENSA לוקחת בדרך כלל 6–10 שבועות להתקין את המונה הדו-כיווני. במהלך זמן זה, המערכת שלך עדיין מייצרת חשמל ומפחיתה את חשבונך — פשוט עדיין לא תקבל זיכויים על חשמל שמוזרם. נעדכן אותך בכל שלב.&quot;</p>
+</blockquote>
+<p><strong>קבע אבני דרך:</strong></p>
+<ul>
+<li>שבוע 0: מסמכים הוגשו → הצג ללקוח עם מספר הפניית הגשה</li>
+<li>שבוע 3–4: סקירה טכנית צפויה → שלח עדכון סטטוס</li>
+<li>שבוע 6–8: בדיקה מתוזמנת → הצג ללקוח 48 שעות מראש</li>
+<li>מונה הותקן → שלח הודעת מזל טוב עם נתוני ניטור ראשוניים</li>
+</ul>
+<hr>
+<h2>מסירה לאחר הפעלה</h2>
+<p>כאשר המערכת של הלקוח חיה לחלוטין:</p>
+<h3>רשימת בדיקה למסירת לקוח</h3>
+<ul>
+<li><input disabled="" type="checkbox"> הצג ללקוח אפליקציית ניטור — הצג ייצור יומי, תצוגה חודשית</li>
+<li><input disabled="" type="checkbox"> הסבר כיצד נראית עקומת ייצור נורמלית (עקומת פעמון, ירידות בימים מעוננים)</li>
+<li><input disabled="" type="checkbox"> הצג נוהל חירום: כיצד לכבות את המערכת (מיקום מתג מנתק AC)</li>
+<li><input disabled="" type="checkbox"> הסבר זיכויי מדידה נטו על חשבונות עתידיים</li>
+<li><input disabled="" type="checkbox"> מסור תיקיית מסמכים: כרטיסי אחריות, עותק SLD, מכתב אישור ASEP, מדריכי ציוד</li>
+<li><input disabled="" type="checkbox"> סקור אפשרויות חוזה O&amp;M (תחזוקה) — <strong>הזמן הטוב ביותר למכור O&amp;M הוא במסירה</strong></li>
+<li><input disabled="" type="checkbox"> צלם תמונות לתיק עבודות ושיווק של Solaris (עם אישור)</li>
+<li><input disabled="" type="checkbox"> בקש ביקורת ב-Google/מדיה חברתית</li>
+<li><input disabled="" type="checkbox"> בקש הפניות: &quot;האם יש לך שכנים או עמיתים שעשויים להפיק תועלת מזה?&quot;</li>
+</ul>
+<hr>
+<h2>רשומת הפעלה</h2>
+<p>תעד ב-Solaris CRM:</p>
+<ul>
+<li>תאריך הפעלה טכנית</li>
+<li>מתחי מחרוזת DC נמדדו</li>
+<li>תוצאות בדיקת בידוד</li>
+<li>קריאת ייצור ראשונה (kWh)</li>
+<li>ניטור Wi-Fi פעיל (כן/לא)</li>
+<li>תאריך הגשת ASEP</li>
+<li>תאריך אישור ASEP</li>
+<li>תאריך התקנת מונה דו-כיווני</li>
+<li>תאריך מסירת מערכת</li>
+<li>הערות שביעות רצון לקוח</li>
+</ul>
+<hr>
+<h2>טעויות הפעלה נפוצות</h2>
+<ul>
+<li><strong>הפעלה ללא בדיקת קוטביות</strong> — קוטביות הפוכה יכולה להרוס ממיר בשניות; תמיד מדוד תחילה</li>
+<li><strong>חיבור לרשת לפני אישור ASEP</strong> — בלתי חוקי; ENSA/Naturgy יכולים לנתק ולקנוס</li>
+<li><strong>דילוג על הגדרת ניטור</strong> — לקוחות ללא ניטור פחות מעורבים ופחות נוטים להפנות</li>
+<li><strong>אי-הסבר ההמתנה ל-ASEP</strong> — לקוח מצפה להתחיל לחסוך מיד; קבע ציפיות ריאליות</li>
+<li><strong>ללא תיקיית מסמכים ללקוח</strong> — תביעות אחריות ושירות עתידי קשים יותר ללא תיעוד</li>
+</ul>
+<hr>
+<p><em>הבא: <a href="13-monitoring-maintenance.md">מודול 4.1 — ניטור ותחזוקה</a></em></p>
+</div>
+<div class="footer">סולאריס פנמה · פתרונות אנרגיה סולארית · 2026</div>
+</body></html>
